@@ -8381,6 +8381,10 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 var sessionData = player.GetSessionData();
                 if (sessionData == null) return;
                 if (sessionData.SappeData != -1) return;
+                // disabled: the payout multiplier is reported by the client (server.sapper.end), so any player
+                // could always claim x3. Re-enable only after the board is generated and validated server-side.
+                Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, "Мини-игра «Сапёр» временно недоступна", 3000);
+                return;
                 if (amount <= 0) return; // отрицательная ставка начисляла RedBucks
                 else if (accountData.RedBucks < amount)
                 {
