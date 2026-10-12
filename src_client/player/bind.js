@@ -325,10 +325,10 @@ global.userBinder = [ //Тут нужно переписать все досту
         menu: menuType.all//+
     },
     {//33
-        title: translateText("Меню репортов"),
+        title: translateText("Админ-панель"),
         keyCode: global.Keys.VK_F6,
         keyCodeDefault: global.Keys.VK_F6,
-        function: "o_reports",
+        function: "o_adminpanel",
         type: binderType.all,
         group: binderGroup.admin,
         menu: menuType.admin//+
@@ -591,6 +591,15 @@ global.userBinder = [ //Тут нужно переписать все досту
         group: binderGroup.user,
         menu: menuType.fast//+
     },
+    {//62 Старое меню репортов (по умолчанию без клавиши, репорты есть во вкладке админ-панели)
+        title: translateText("Меню репортов"),
+        keyCode: 0,
+        keyCodeDefault: 0,
+        function: "o_reports",
+        type: binderType.all,
+        group: binderGroup.admin,
+        menu: menuType.admin
+    },
      
 
 ];
@@ -606,6 +615,7 @@ global.binderFunctions.openReportInput = () => {
 global.binderFunctions.c_globalEscape = (isDeath = false) => {
     if (global.circleOpen) global.CloseCircle (true);
     if (global.reportactive) global.binderFunctions.c_reports ();
+    if (global.adminPanelActive) mp.events.call('client.adminpanel.close');
     if (global.BinderStatus) CloseBinder ();
     global.CloseDocs ();
     global.binderFunctions.blackjackExit ();

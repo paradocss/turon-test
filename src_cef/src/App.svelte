@@ -63,6 +63,7 @@
 
 	//Администрации
 
+	import AdminPanel from '@/views/admin/panel/index.svelte';
 	//import AdminPlayersView from '@/views/admin/playersView/index.svelte';
 	//import AdminReport from '@/views/admin/report/index.svelte';
 
@@ -175,6 +176,7 @@
 		CasinoJacpot,
 		CasinoRoullete,
 
+		AdminPanel,//Админ-панель (F6)
 		//AdminPlayersView,//Не работает
 		//AdminReport,
 

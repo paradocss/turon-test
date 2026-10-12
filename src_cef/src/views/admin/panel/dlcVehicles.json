@@ -1,0 +1,530 @@
+{
+ "source": "client_packages/game_resources/dlcpacks (folder names; verified = model present in NeptuneEvo/VehicleModel/Main.cs)",
+ "vehicles": [
+  {
+   "model": "16challenger",
+   "pack": "veh_16challenger",
+   "verified": true
+  },
+  {
+   "model": "206gti",
+   "pack": "veh_206gti",
+   "verified": false
+  },
+  {
+   "model": "apriora",
+   "pack": "apriora",
+   "verified": true
+  },
+  {
+   "model": "atlantic",
+   "pack": "veh_atlantic",
+   "verified": false
+  },
+  {
+   "model": "audir8",
+   "pack": "veh_audir8",
+   "verified": true
+  },
+  {
+   "model": "audirs7",
+   "pack": "veh_audirs7",
+   "verified": true
+  },
+  {
+   "model": "auditt",
+   "pack": "veh_auditt",
+   "verified": true
+  },
+  {
+   "model": "barricade",
+   "pack": "veh_barricade",
+   "verified": false
+  },
+  {
+   "model": "bcsod",
+   "pack": "bcsod",
+   "verified": false
+  },
+  {
+   "model": "bcsog",
+   "pack": "bcsog",
+   "verified": false
+  },
+  {
+   "model": "bcsor",
+   "pack": "bcsor",
+   "verified": false
+  },
+  {
+   "model": "bentleyc",
+   "pack": "veh_bentleyc",
+   "verified": true
+  },
+  {
+   "model": "bmwe38",
+   "pack": "veh_bmwe38",
+   "verified": true
+  },
+  {
+   "model": "bmwi8",
+   "pack": "veh_bmwi8",
+   "verified": true
+  },
+  {
+   "model": "bmwm3",
+   "pack": "veh_bmwm3",
+   "verified": true
+  },
+  {
+   "model": "bmwm5",
+   "pack": "veh_bmwm5",
+   "verified": true
+  },
+  {
+   "model": "bmwm8",
+   "pack": "veh_bmwm8",
+   "verified": true
+  },
+  {
+   "model": "bmwx5",
+   "pack": "veh_bmwx5",
+   "verified": true
+  },
+  {
+   "model": "bmwx6",
+   "pack": "veh_bmwx6",
+   "verified": true
+  },
+  {
+   "model": "brz13",
+   "pack": "brz13",
+   "verified": true
+  },
+  {
+   "model": "bug300ss",
+   "pack": "bug300ss",
+   "verified": false
+  },
+  {
+   "model": "bugatti",
+   "pack": "veh_bugatti",
+   "verified": false
+  },
+  {
+   "model": "c7",
+   "pack": "veh_c7",
+   "verified": true
+  },
+  {
+   "model": "c8z023",
+   "pack": "c8z023",
+   "verified": false
+  },
+  {
+   "model": "camry",
+   "pack": "veh_camry",
+   "verified": true
+  },
+  {
+   "model": "datsun",
+   "pack": "datsun",
+   "verified": true
+  },
+  {
+   "model": "dawn",
+   "pack": "dawn",
+   "verified": false
+  },
+  {
+   "model": "db11",
+   "pack": "veh_db11",
+   "verified": true
+  },
+  {
+   "model": "diablosv",
+   "pack": "diabloSV",
+   "verified": true
+  },
+  {
+   "model": "dodgecharger",
+   "pack": "veh_dodgecharger",
+   "verified": false
+  },
+  {
+   "model": "dodgeviper",
+   "pack": "veh_dodgeviper",
+   "verified": true
+  },
+  {
+   "model": "ecto1",
+   "pack": "ecto1",
+   "verified": true
+  },
+  {
+   "model": "eldorado59",
+   "pack": "veh_eldorado59",
+   "verified": false
+  },
+  {
+   "model": "emsnspeedo",
+   "pack": "emsnspeedo",
+   "verified": false
+  },
+  {
+   "model": "escalade900",
+   "pack": "veh_escalade900",
+   "verified": true
+  },
+  {
+   "model": "ferrari488",
+   "pack": "veh_ferrari488",
+   "verified": true
+  },
+  {
+   "model": "ffastback66",
+   "pack": "veh_ffastback66",
+   "verified": false
+  },
+  {
+   "model": "fmustang95",
+   "pack": "veh_fmustang95",
+   "verified": false
+  },
+  {
+   "model": "fordraptor",
+   "pack": "veh_fordraptor",
+   "verified": false
+  },
+  {
+   "model": "ftype",
+   "pack": "ftype",
+   "verified": true
+  },
+  {
+   "model": "fudocycle",
+   "pack": "veh_fudocycle",
+   "verified": true
+  },
+  {
+   "model": "fxxkevo",
+   "pack": "fxxkevo",
+   "verified": true
+  },
+  {
+   "model": "g636x6",
+   "pack": "veh_g636x6",
+   "verified": true
+  },
+  {
+   "model": "g_haters",
+   "pack": "g_haters",
+   "verified": false
+  },
+  {
+   "model": "gemera",
+   "pack": "gemera",
+   "verified": true
+  },
+  {
+   "model": "gemera",
+   "pack": "veh_gemera",
+   "verified": true
+  },
+  {
+   "model": "gov1",
+   "pack": "veh_gov1",
+   "verified": false
+  },
+  {
+   "model": "gov2",
+   "pack": "veh_gov2",
+   "verified": false
+  },
+  {
+   "model": "gov3",
+   "pack": "veh_gov3",
+   "verified": false
+  },
+  {
+   "model": "gov4",
+   "pack": "veh_gov4",
+   "verified": false
+  },
+  {
+   "model": "gov5",
+   "pack": "veh_gov5",
+   "verified": false
+  },
+  {
+   "model": "gs_rg",
+   "pack": "gs_rg",
+   "verified": false
+  },
+  {
+   "model": "impala67",
+   "pack": "veh_impala67",
+   "verified": true
+  },
+  {
+   "model": "jeepsrt8",
+   "pack": "veh_jeepsrt8",
+   "verified": true
+  },
+  {
+   "model": "jesko",
+   "pack": "veh_jesko",
+   "verified": true
+  },
+  {
+   "model": "lambo580",
+   "pack": "veh_lambo580",
+   "verified": true
+  },
+  {
+   "model": "lambo640",
+   "pack": "veh_lambo640",
+   "verified": true
+  },
+  {
+   "model": "lambo770",
+   "pack": "veh_lambo770",
+   "verified": true
+  },
+  {
+   "model": "lambo770p",
+   "pack": "veh_lambo770p",
+   "verified": false
+  },
+  {
+   "model": "lc100",
+   "pack": "veh_lc100",
+   "verified": true
+  },
+  {
+   "model": "lexusgsf",
+   "pack": "lexusgsf",
+   "verified": true
+  },
+  {
+   "model": "lp700r",
+   "pack": "lp700r",
+   "verified": true
+  },
+  {
+   "model": "lx570",
+   "pack": "veh_lx570",
+   "verified": true
+  },
+  {
+   "model": "m3gtr",
+   "pack": "m3gtr",
+   "verified": false
+  },
+  {
+   "model": "m750li",
+   "pack": "m750li",
+   "verified": true
+  },
+  {
+   "model": "markii",
+   "pack": "veh_markii",
+   "verified": true
+  },
+  {
+   "model": "mazdarx7",
+   "pack": "veh_mazdarx7",
+   "verified": true
+  },
+  {
+   "model": "mb63gls",
+   "pack": "veh_mb63gls",
+   "verified": true
+  },
+  {
+   "model": "mbamggt",
+   "pack": "veh_mbamggt",
+   "verified": true
+  },
+  {
+   "model": "mbc63",
+   "pack": "veh_mbc63",
+   "verified": true
+  },
+  {
+   "model": "mbc63s",
+   "pack": "veh_mbc63s",
+   "verified": true
+  },
+  {
+   "model": "mbe420",
+   "pack": "veh_mbe420",
+   "verified": true
+  },
+  {
+   "model": "mbg63",
+   "pack": "veh_mbg63",
+   "verified": true
+  },
+  {
+   "model": "minic",
+   "pack": "veh_minic",
+   "verified": true
+  },
+  {
+   "model": "mlevox",
+   "pack": "veh_mlevox",
+   "verified": true
+  },
+  {
+   "model": "monza",
+   "pack": "monza",
+   "verified": true
+  },
+  {
+   "model": "mysterycar",
+   "pack": "veh_mysterycar",
+   "verified": true
+  },
+  {
+   "model": "ngtr",
+   "pack": "veh_ngtr",
+   "verified": true
+  },
+  {
+   "model": "niva",
+   "pack": "veh_niva",
+   "verified": true
+  },
+  {
+   "model": "p1",
+   "pack": "p1",
+   "verified": true
+  },
+  {
+   "model": "panamera",
+   "pack": "veh_panamera",
+   "verified": true
+  },
+  {
+   "model": "pbpdc",
+   "pack": "pbpdc",
+   "verified": false
+  },
+  {
+   "model": "polcmd",
+   "pack": "polcmd",
+   "verified": false
+  },
+  {
+   "model": "polpatriotf",
+   "pack": "polpatriotf",
+   "verified": false
+  },
+  {
+   "model": "polsc1",
+   "pack": "polsc1",
+   "verified": false
+  },
+  {
+   "model": "porschegt4",
+   "pack": "veh_porschegt4",
+   "verified": true
+  },
+  {
+   "model": "quad1",
+   "pack": "veh_quad1",
+   "verified": true
+  },
+  {
+   "model": "raidenerf",
+   "pack": "veh_raidenerf",
+   "verified": false
+  },
+  {
+   "model": "rrcullinan",
+   "pack": "rrcullinan",
+   "verified": true
+  },
+  {
+   "model": "rrsvr",
+   "pack": "veh_rrsvr",
+   "verified": true
+  },
+  {
+   "model": "sahpicv",
+   "pack": "sahpicv",
+   "verified": false
+  },
+  {
+   "model": "sian",
+   "pack": "sian",
+   "verified": true
+  },
+  {
+   "model": "silvias15",
+   "pack": "veh_silvias15",
+   "verified": true
+  },
+  {
+   "model": "skyline",
+   "pack": "veh_skyline",
+   "verified": true
+  },
+  {
+   "model": "snowbike",
+   "pack": "veh_snowbike",
+   "verified": false
+  },
+  {
+   "model": "subaruwrx",
+   "pack": "veh_subaruwrx",
+   "verified": true
+  },
+  {
+   "model": "supra",
+   "pack": "veh_supra",
+   "verified": true
+  },
+  {
+   "model": "taycan",
+   "pack": "veh_taycan",
+   "verified": true
+  },
+  {
+   "model": "teslas",
+   "pack": "veh_teslas",
+   "verified": true
+  },
+  {
+   "model": "urus",
+   "pack": "veh_urus",
+   "verified": true
+  },
+  {
+   "model": "vapidse",
+   "pack": "veh_vapidse",
+   "verified": true
+  },
+  {
+   "model": "veg_ngtr",
+   "pack": "veg_ngtr",
+   "verified": false
+  },
+  {
+   "model": "volvoxc90",
+   "pack": "volvoxc90",
+   "verified": false
+  },
+  {
+   "model": "w223",
+   "pack": "veh_w223",
+   "verified": true
+  },
+  {
+   "model": "zagatosb",
+   "pack": "zagatosb",
+   "verified": true
+  }
+ ]
+}

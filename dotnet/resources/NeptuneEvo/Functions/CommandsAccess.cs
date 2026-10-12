@@ -681,6 +681,32 @@ namespace NeptuneEvo.Functions
             //Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы успешно обновили ресурсы! 2", 10000);
         }
 
+        /// <summary>
+        /// Та же проверка, что и в CanUseCmd, но без уведомления игрока (для UI админ-панели).
+        /// </summary>
+        public static bool HasCmdAccess(ExtPlayer player, string cmd)
+        {
+            var accountData = player.GetAccountData();
+            if (accountData == null) return false;
+
+            var characterData = player.GetCharacterData();
+            if (characterData == null) return false;
+
+            if (AdminAccess.ContainsKey(cmd) && characterData.AdminLVL >= AdminAccess[cmd]) return true;
+            if (VipAccess.ContainsKey(cmd) && accountData.VipLvl >= VipAccess[cmd]) return true;
+            if (LoginAccess.Contains(cmd) && LoginsDirector.Contains(accountData.Login)) return true;
+            return false;
+        }
+
+        /// <summary>
+        /// Минимальный уровень админки для команды (из adminaccess), -1 если команда доступна только по логину директора.
+        /// </summary>
+        public static int GetCmdMinRank(string cmd)
+        {
+            if (AdminAccess.ContainsKey(cmd)) return AdminAccess[cmd];
+            return -1;
+        }
+
         public static bool CanUseCmd(ExtPlayer player, string cmd, string args = "")
         {
             Accounts.Models.AccountData accountData = player.GetAccountData();

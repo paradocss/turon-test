@@ -317,6 +317,7 @@ require('./admin/markerteleport.js');
 require('./admin/noclip.js');
 require("./admin/spectate.js");
 require("./admin/cinematiccamera.js");
+require("./admin/panel.js");
 
 require("./inventory/attachments.js");
 require("./inventory/dropEditor.js");
