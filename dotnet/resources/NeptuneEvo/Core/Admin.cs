@@ -2006,6 +2006,7 @@ namespace NeptuneEvo.Core
                                 }
                                 if (targetCharacter.Adminlvl != 0 && targetCharacter.Adminlvl >= characterData.AdminLVL)
                                 {
+                                    string login = Main.GetLoginFromUUID(targetCharacter.Uuid);
 
                                     Trigger.SendToAdmins(3, $"{ChatColors.StrongOrange}[A] {player.Name} ({player.Value}) забанил {name} в оффлайне и был забанен системой.");
 

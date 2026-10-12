@@ -1,4 +1,4 @@
-﻿{
+{
   "IsCheck": false,
   "IsSaleEnable": true,
   "Convert": 5,
@@ -7,6 +7,6 @@
   "Name": "Donate",
   "Server": "127.0.0.1",
   "DataBase": "payments",
-  "User": "root",
+  "User": "redage",
   "Password": ""
 }
