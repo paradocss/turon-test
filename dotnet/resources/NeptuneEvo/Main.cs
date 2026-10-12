@@ -851,7 +851,15 @@ namespace NeptuneEvo
                 Organizations.Manager.onResourceStart();
                 Log.Write($"Organizations loaded.", nLog.Type.Success);
 
-                Timers.Start("savedb", 1000 * (60 * 60), () => Admin.SaveServer(), true);
+                // full save every 5 minutes (was hourly) — a crash loses at most 5 minutes of progress
+                Timers.Start("savedb", 1000 * (60 * 5), () => Admin.SaveServer(), true);
+                // graceful stop from outside: creating "stop.flag" next to ragemp-server.exe saves everything and exits
+                Timers.Start("stopflag", 2000, () =>
+                {
+                    if (Admin.IsServerStoping || !System.IO.File.Exists("stop.flag")) return;
+                    try { System.IO.File.Delete("stop.flag"); } catch { }
+                    NAPI.Task.Run(() => Admin.stopServer("console", "Сервер перезагружается, данные сохранены"));
+                }, true);
                 Timers.Start("ClearCollect", 1000 * (60 * 30), () => GarbageCollector(), true);
                 Timers.Start("playedMins", 1000 * 60, () => playedMinutesTrigger(), true);
                 Timers.Start("envTimer", 1000, () => enviromentChangeTrigger(), true);
