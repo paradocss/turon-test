@@ -1184,6 +1184,18 @@ namespace NeptuneEvo.Core
 
                         Main.Usernames[accountData.Login] = accountData.Chars;
 
+                        // persist the slot right away: the periodic account save runs every few minutes,
+                        // so a restart in between used to leave the new character orphaned
+                        await using (var slotDb = new ServerBD("MainDB"))
+                        {
+                            await slotDb.Accounts
+                                .Where(v => v.Login == accountData.Login)
+                                .Set(v => v.Character1, accountData.Chars[0])
+                                .Set(v => v.Character2, accountData.Chars[1])
+                                .Set(v => v.Character3, accountData.Chars[2])
+                                .UpdateAsync();
+                        }
+
                         if (custom == null)
                             custom = new PlayerCustomization();
                     }
