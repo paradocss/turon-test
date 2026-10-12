@@ -30,8 +30,8 @@ powershell -ExecutionPolicy Bypass -File scripts\mirror-cdn.ps1 -Dest D:\redage\
 - Crawls the nginx autoindex listings, downloads with `curl.exe --parallel`, then verifies every file size
   against the listing; re-running only fetches missing / mismatched files.
 - Executable/script file types are never downloaded.
-- Work files and the log are written to `<Dest>\_mirror\` (`manifest.tsv`, `mirror.log`, `curl-errors.log`);
-  the folder can be deleted afterwards.
+- Work files and the log are written to `D:\redage\_mirror-cdn\` (`-Work`, outside client_packages) (`manifest.tsv`, `mirror.log`, `curl-errors.log`);
+  that folder can be deleted afterwards.
 - Run it detached over SSH so it survives the session:
   `Invoke-CimMethod Win32_Process Create @{CommandLine='powershell -ExecutionPolicy Bypass -File D:\redage\mirror-cdn.ps1'}`.
 

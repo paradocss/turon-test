@@ -14,10 +14,11 @@ param(
   [string]$Dest  = "D:\redage\server\client_packages\interface",
   [string[]]$Roots = @("cloud/"),   # soundapi/ has no autoindex; its 2 files are kept in git (patched)
   [int]$Passes   = 6,
-  [int]$Parallel = 16
+  [int]$Parallel = 16,
+  [string]$Work = "D:\redage\_mirror-cdn"   # logs/manifest; keep OUTSIDE client_packages (it is sent to players)
 )
 $ErrorActionPreference = "Continue"
-$work = Join-Path $Dest "_mirror"
+$work = $Work
 New-Item -ItemType Directory -Force -Path $work | Out-Null
 $log = Join-Path $work "mirror.log"
 function Log($m) { $line = "{0:HH:mm:ss} {1}" -f (Get-Date), $m; Add-Content -Path $log -Value $line -Encoding UTF8; Write-Host $line }
