@@ -25,14 +25,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var svelte_store__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/store */ "./node_modules/svelte/store/index.mjs");
 /* harmony import */ var _ru_json__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./ru.json */ "./lang/ru.json");
-const url = "https://cloud.redage.net/lang";
+// Тексты берутся только из локального ru.json (раньше был вариант загрузки с cloud.redage.net).
 
 /*
 import { writable } from "svelte/store";
 export const langText = writable({});
 
 const getData = async (lang) => {
-    const response = await fetch(`${url}/${lang}.json`);
+    const response = await fetch(`${lang}.json`);
     const ajax = await response.json();
     langText.set(ajax);
 }
@@ -58,11 +58,6 @@ export const translateText = (_langText, key) => {
 let lang = _ru_json__WEBPACK_IMPORTED_MODULE_1__;
 
 
-const getData = async (value) => {
-    const response = await fetch(`${url}/${value}.json`);
-    const ajax = await response.json();
-    //lang = ajax;
-}
 
 const currentLang = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)('ru');
 currentLang.subscribe(value => {
@@ -7350,143 +7345,43 @@ module.exports = "/src/views/casino/jacpot/logo.svg";
 
 /***/ }),
 
-/***/ "./src/views/donate/main/assets/images/menu/cases.png":
-/*!************************************************************!*\
-  !*** ./src/views/donate/main/assets/images/menu/cases.png ***!
-  \************************************************************/
+/***/ "./src/views/donate/main/img/p_1.svg":
+/*!*******************************************!*\
+  !*** ./src/views/donate/main/img/p_1.svg ***!
+  \*******************************************/
 /***/ ((module) => {
 
-module.exports = "/src/views/donate/main/assets/images/menu/cases.png";
+module.exports = "/src/views/donate/main/img/p_1.svg";
 
 /***/ }),
 
-/***/ "./src/views/donate/main/assets/images/menu/packages.png":
-/*!***************************************************************!*\
-  !*** ./src/views/donate/main/assets/images/menu/packages.png ***!
-  \***************************************************************/
+/***/ "./src/views/donate/main/img/p_2.svg":
+/*!*******************************************!*\
+  !*** ./src/views/donate/main/img/p_2.svg ***!
+  \*******************************************/
 /***/ ((module) => {
 
-module.exports = "/src/views/donate/main/assets/images/menu/packages.png";
+module.exports = "/src/views/donate/main/img/p_2.svg";
 
 /***/ }),
 
-/***/ "./src/views/donate/main/assets/images/menu/premium.png":
-/*!**************************************************************!*\
-  !*** ./src/views/donate/main/assets/images/menu/premium.png ***!
-  \**************************************************************/
+/***/ "./src/views/donate/main/img/p_3.svg":
+/*!*******************************************!*\
+  !*** ./src/views/donate/main/img/p_3.svg ***!
+  \*******************************************/
 /***/ ((module) => {
 
-module.exports = "/src/views/donate/main/assets/images/menu/premium.png";
+module.exports = "/src/views/donate/main/img/p_3.svg";
 
 /***/ }),
 
-/***/ "./src/views/donate/main/assets/images/menu/shop.png":
-/*!***********************************************************!*\
-  !*** ./src/views/donate/main/assets/images/menu/shop.png ***!
-  \***********************************************************/
+/***/ "./src/views/donate/main/img/sapper.png":
+/*!**********************************************!*\
+  !*** ./src/views/donate/main/img/sapper.png ***!
+  \**********************************************/
 /***/ ((module) => {
 
-module.exports = "/src/views/donate/main/assets/images/menu/shop.png";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/buy.svg":
-/*!*********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/buy.svg ***!
-  \*********************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/buy.svg";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/char.png":
-/*!**********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/char.png ***!
-  \**********************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/char.png";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/conversion.svg":
-/*!****************************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/conversion.svg ***!
-  \****************************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/conversion.svg";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/number.png":
-/*!************************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/number.png ***!
-  \************************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/number.png";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/p_1.svg":
-/*!*********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/p_1.svg ***!
-  \*********************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/p_1.svg";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/p_2.svg":
-/*!*********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/p_2.svg ***!
-  \*********************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/p_2.svg";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/p_3.svg":
-/*!*********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/p_3.svg ***!
-  \*********************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/p_3.svg";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/sapper.png":
-/*!************************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/sapper.png ***!
-  \************************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/sapper.png";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/sim.png":
-/*!*********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/sim.png ***!
-  \*********************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/sim.png";
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/img/top_up.png":
-/*!************************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/img/top_up.png ***!
-  \************************************************************/
-/***/ ((module) => {
-
-module.exports = "/src/views/donate/main/elements/shop/img/top_up.png";
+module.exports = "/src/views/donate/main/img/sapper.png";
 
 /***/ }),
 
@@ -12020,20 +11915,20 @@ if (true) {
 
 /***/ }),
 
-/***/ "./src/views/donate/main/assets/main.sass":
-/*!************************************************!*\
-  !*** ./src/views/donate/main/assets/main.sass ***!
-  \************************************************/
+/***/ "./src/views/donate/sapper/main.scss":
+/*!*******************************************!*\
+  !*** ./src/views/donate/sapper/main.scss ***!
+  \*******************************************/
 /***/ (() => {
 
 // extracted by mini-css-extract-plugin
 
 /***/ }),
 
-/***/ "./src/views/donate/sapper/main.scss":
-/*!*******************************************!*\
-  !*** ./src/views/donate/sapper/main.scss ***!
-  \*******************************************/
+/***/ "./src/views/donate/ui/donate.scss":
+/*!*****************************************!*\
+  !*** ./src/views/donate/ui/donate.scss ***!
+  \*****************************************/
 /***/ (() => {
 
 // extracted by mini-css-extract-plugin
@@ -68376,10 +68271,10 @@ if (false) {}
 
 /***/ }),
 
-/***/ "./src/views/donate/main/bonus/unique.svelte":
-/*!***************************************************!*\
-  !*** ./src/views/donate/main/bonus/unique.svelte ***!
-  \***************************************************/
+/***/ "./src/views/donate/main/TopupModal.svelte":
+/*!*************************************************!*\
+  !*** ./src/views/donate/main/TopupModal.svelte ***!
+  \*************************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
@@ -68388,11 +68283,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* src/views/donate/main/bonus/unique.svelte generated by Svelte v3.59.2 */
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var _ui_Modal_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../ui/Modal.svelte */ "./src/views/donate/ui/Modal.svelte");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Coin_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../ui/Coin.svelte */ "./src/views/donate/ui/Coin.svelte");
+/* src/views/donate/main/TopupModal.svelte generated by Svelte v3.59.2 */
 
 
 
@@ -68400,3890 +68295,238 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[8] = list[i];
-	child_ctx[10] = i;
-	return child_ctx;
-}
-
-// (57:0) {#if ItemList.cases && ItemList.packages}
-function create_if_block(ctx) {
-	let div7;
-	let div0;
-	let show_if;
-	let t0;
-	let div6;
-	let div2;
-	let div1;
-	let t3;
-	let div3;
-	let t4_value = /*selectListId*/ ctx[1].name + "";
-	let t4;
-	let t5;
-	let t6;
-	let div5;
-	let div4;
-	let t7_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t7;
-	let t8;
-	let t9_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", Math.round(/*selectListId*/ ctx[1].price * 0.7)) + "";
-	let t9;
-	let t10;
-	let mounted;
-	let dispose;
-
-	function select_block_type(ctx, dirty) {
-		if (dirty & /*$accountUnique*/ 8) show_if = null;
-		if (show_if == null) show_if = !!(/*$accountUnique*/ ctx[3].split("_")[0] === "cases");
-		if (show_if) return create_if_block_3;
-		return create_else_block;
-	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block0 = current_block_type(ctx);
-
-	function select_block_type_1(ctx, dirty) {
-		if (/*selectListId*/ ctx[1].list) return create_if_block_1;
-		if (/*selectListId*/ ctx[1].desc) return create_if_block_2;
-	}
-
-	let current_block_type_1 = select_block_type_1(ctx, -1);
-	let if_block1 = current_block_type_1 && current_block_type_1(ctx);
-
-	return {
-		c() {
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if_block0.c();
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Предложение дня')} (-30%)`;
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block1) if_block1.c();
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t9_value);
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "main-menu__star-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "main-menu__timer box-center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "main-menu__timer-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "main-menu__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "main-menu__element-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "main-menu__header-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div7, "isBuy", /*isBuy*/ ctx[2]);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div7, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div0);
-			if_block0.m(div0, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t5);
-			if (if_block1) if_block1.m(div6, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t10);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", /*onSelectMenu*/ ctx[4]);
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block0) {
-				if_block0.p(ctx, dirty);
-			} else {
-				if_block0.d(1);
-				if_block0 = current_block_type(ctx);
-
-				if (if_block0) {
-					if_block0.c();
-					if_block0.m(div0, null);
-				}
-			}
-
-			if (dirty & /*selectListId*/ 2 && t4_value !== (t4_value = /*selectListId*/ ctx[1].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
-
-			if (current_block_type_1 === (current_block_type_1 = select_block_type_1(ctx, dirty)) && if_block1) {
-				if_block1.p(ctx, dirty);
-			} else {
-				if (if_block1) if_block1.d(1);
-				if_block1 = current_block_type_1 && current_block_type_1(ctx);
-
-				if (if_block1) {
-					if_block1.c();
-					if_block1.m(div6, t6);
-				}
-			}
-
-			if (dirty & /*selectListId*/ 2 && t9_value !== (t9_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", Math.round(/*selectListId*/ ctx[1].price * 0.7)) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
-
-			if (dirty & /*isBuy*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div7, "isBuy", /*isBuy*/ ctx[2]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div7);
-			if_block0.d();
-
-			if (if_block1) {
-				if_block1.d();
-			}
-
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (62:8) {:else}
-function create_else_block(ctx) {
-	let div;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background-image", "url(" + (document.cloud + `donate/personal/${/*selectListId*/ ctx[1].id + 1}.png`) + ")");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectListId*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background-image", "url(" + (document.cloud + `donate/personal/${/*selectListId*/ ctx[1].id + 1}.png`) + ")");
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (60:8) {#if $accountUnique.split("_")[0] === "cases"}
-function create_if_block_3(ctx) {
-	let div;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background-image", "url(" + (document.cloud + `img/roulette/${/*selectListId*/ ctx[1].image}.png`) + ")");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectListId*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background-image", "url(" + (document.cloud + `img/roulette/${/*selectListId*/ ctx[1].image}.png`) + ")");
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (77:36) 
-function create_if_block_2(ctx) {
-	let div;
-	let t_value = /*selectListId*/ ctx[1].desc + "";
-	let t;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "main-menu__paragraph");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectListId*/ 2 && t_value !== (t_value = /*selectListId*/ ctx[1].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (71:8) {#if selectListId.list}
-function create_if_block_1(ctx) {
-	let div;
-	let each_value = /*selectListId*/ ctx[1].list;
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "main-menu__paragraph");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectListId*/ 2) {
-				each_value = /*selectListId*/ ctx[1].list;
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (73:8) {#each selectListId.list as text, index}
-function create_each_block(ctx) {
-	let b;
-	let t1_value = /*text*/ ctx[8] + "";
-	let t1;
-	let br;
-
-	return {
-		c() {
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "- ";
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			br = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, br, anchor);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectListId*/ 2 && t1_value !== (t1_value = /*text*/ ctx[8] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(br);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let if_block_anchor;
-	let if_block = /*ItemList*/ ctx[0].cases && /*ItemList*/ ctx[0].packages && create_if_block(ctx);
-
-	return {
-		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, [dirty]) {
-			if (/*ItemList*/ ctx[0].cases && /*ItemList*/ ctx[0].packages) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountUnique;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_2__.accountUnique, $$value => $$invalidate(3, $accountUnique = $$value));
-	let { SetView } = $$props;
-	let { SetPopup } = $$props;
-	let ItemList = { packages: false, cases: false };
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClientAsync)("donate.getPack").then(result => {
-		if (result && typeof result === "string") {
-			$$invalidate(0, ItemList.packages = JSON.parse(result), ItemList);
-			getUnique();
-		}
-	});
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClientAsync)("donate.roulette.getList").then(result => {
-		if (result && typeof result === "string") {
-			$$invalidate(0, ItemList.cases = JSON.parse(result).caseData, ItemList);
-			getUnique();
-		}
-	});
-
-	let selectListId = {};
-	let isBuy = false;
-
-	const onSelectMenu = () => {
-		getUnique();
-		if (isBuy) return window.notificationAdd(4, 9, `Вы уже использовали данное предложение`, 3000);
-		let getList = $accountUnique.split("_")[0];
-		if (getList === "cases") SetView("Cases"); else SetPopup("PopupDpPopup", selectListId);
-	};
-
-	const getUnique = () => {
-		if ($accountUnique) {
-			let getData = $accountUnique.split("_");
-
-			if (ItemList[getData[0]][getData[1]]) {
-				$$invalidate(1, selectListId = ItemList[getData[0]][getData[1]]);
-				$$invalidate(2, isBuy = Number(getData[2]));
-			} else $$invalidate(2, isBuy = true);
-		} else $$invalidate(2, isBuy = true);
-	};
-
-	$$self.$$set = $$props => {
-		if ('SetView' in $$props) $$invalidate(5, SetView = $$props.SetView);
-		if ('SetPopup' in $$props) $$invalidate(6, SetPopup = $$props.SetPopup);
-	};
-
-	return [ItemList, selectListId, isBuy, $accountUnique, onSelectMenu, SetView, SetPopup];
-}
-
-class Unique extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetView: 5, SetPopup: 6 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Unique);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/bonus/uniquenew.svelte":
-/*!******************************************************!*\
-  !*** ./src/views/donate/main/bonus/uniquenew.svelte ***!
-  \******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* src/views/donate/main/bonus/uniquenew.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[3] = list[i];
-	child_ctx[5] = i;
-	return child_ctx;
-}
-
-// (43:36) 
-function create_if_block_1(ctx) {
-	let div;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = `${/*selectListId*/ ctx[0].desc}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "main-menu__paragraph");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (37:8) {#if selectListId.list}
 function create_if_block(ctx) {
 	let div;
-	let each_value = /*selectListId*/ ctx[0].list;
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
+	let icon;
+	let t0;
+	let t1;
+	let t2;
+	let current;
+	icon = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "sparkle" } });
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "main-menu__paragraph");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Сейчас действует бонус ×");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*$serverDonatMultiplier*/ ctx[1]);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" к пополнению.");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-note ok");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectListId*/ 1) {
-				each_value = /*selectListId*/ ctx[0].list;
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (39:8) {#each selectListId.list as text, index}
-function create_each_block(ctx) {
-	let b;
-	let t1_value = /*text*/ ctx[3] + "";
-	let t1;
-	let br;
-
-	return {
-		c() {
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "- ";
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			br = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, br, anchor);
-		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(br);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let div8;
-	let div1;
-	let div0;
-	let t0;
-	let div7;
-	let div3;
-	let div2;
-	let t2;
-	let div4;
-	let t4;
-	let t5;
-	let div6;
-	let div5;
-	let mounted;
-	let dispose;
-
-	function select_block_type(ctx, dirty) {
-		if (/*selectListId*/ ctx[0].list) return create_if_block;
-		if (/*selectListId*/ ctx[0].desc) return create_if_block_1;
-	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block = current_block_type && current_block_type(ctx);
-
-	return {
-		c() {
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Новое')}`;
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${/*selectListId*/ ctx[0].name}`;
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block) if_block.c();
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Перейти')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + /*selectListId*/ ctx[0].img + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "main-menu__star-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "main-menu__timer box-center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "main-menu__timer-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "main-menu__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "main-menu__element-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "main-menu__header-element");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div8, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t4);
-			if (if_block) if_block.m(div7, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", /*onSelectMenu*/ ctx[1]);
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (if_block) if_block.p(ctx, dirty);
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div8);
-
-			if (if_block) {
-				if_block.d();
-			}
-
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let { SetPopup } = $$props;
-
-	let selectListId = {
-		id: 0,
-		name: "Боевой пропуск Season 4",
-		class: "reborn", //ХЗ ЧЕ ЭТО)))
-		price: 7777,
-		img: document.cloud + 'inventoryItems/items/bp.png',
-		list: [
-			"Более 300 уникальных заданий",
-			"Огромное количество уникальной одежды",
-			"Два уникальных автомобиля, которые уже ждут тебя"
-		]
-	};
-
-	const onSelectMenu = () => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.close");
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)('client.battlepass.open');
-	};
-
-	$$self.$$set = $$props => {
-		if ('SetPopup' in $$props) $$invalidate(2, SetPopup = $$props.SetPopup);
-	};
-
-	return [selectListId, onSelectMenu, SetPopup];
-}
-
-class Uniquenew extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetPopup: 2 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Uniquenew);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/personal/dpPopup.svelte":
-/*!****************************************************************!*\
-  !*** ./src/views/donate/main/elements/personal/dpPopup.svelte ***!
-  \****************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* src/views/donate/main/elements/personal/dpPopup.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[8] = list[i];
-	child_ctx[10] = i;
-	return child_ctx;
-}
-
-// (37:16) {#each popupData.list as text, index}
-function create_each_block(ctx) {
-	let div;
-	let b;
-	let t1_value = /*text*/ ctx[8] + "";
-	let t1;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "- ";
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newdonate__special-text");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*popupData*/ 1 && t1_value !== (t1_value = /*text*/ ctx[8] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let div14;
-	let div9;
-	let div2;
-	let div0;
-	let t0;
-	let div1;
-	let t1;
-	let div8;
-	let div3;
-	let t2_value = /*popupData*/ ctx[0].name + "";
-	let t2;
-	let t3;
-	let div4;
-	let t6;
-	let div5;
-	let t7;
-	let div7;
-	let div6;
-	let t8_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t8;
-	let t9;
-	let t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*getPrice*/ ctx[3](/*popupData*/ ctx[0].price, /*popupData*/ ctx[0].id, /*$accountUnique*/ ctx[1])) + "";
-	let t10;
-	let t11;
-	let t12;
-	let div13;
-	let div11;
-	let t15;
-	let div12;
-	let mounted;
-	let dispose;
-	let each_value = /*popupData*/ ctx[0].list;
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Что входит в набор')}?`;
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div11.innerHTML = `<span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div>`;
-
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Нажми, чтобы закрыть')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__special-mainimg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__special-sunduk");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + (document.cloud + `donate/personal/${/*popupData*/ ctx[0].id + 1}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__specialblock-left");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__special-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__special-gray");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__special-nabor");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__special-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__special-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "newdonate__escape-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "newdonate__special");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div14, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div5, null);
-				}
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div7, "click", /*onBuy*/ ctx[2]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "mouseenter", /*mouseenter_handler*/ ctx[5]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "mouseleave", /*mouseleave_handler*/ ctx[6])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (dirty & /*popupData*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + (document.cloud + `donate/personal/${/*popupData*/ ctx[0].id + 1}.png`) + ")");
-			}
-
-			if (dirty & /*popupData*/ 1 && t2_value !== (t2_value = /*popupData*/ ctx[0].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-
-			if (dirty & /*popupData*/ 1) {
-				each_value = /*popupData*/ ctx[0].list;
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div5, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-
-			if (dirty & /*popupData, $accountUnique*/ 3 && t10_value !== (t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*getPrice*/ ctx[3](/*popupData*/ ctx[0].price, /*popupData*/ ctx[0].id, /*$accountUnique*/ ctx[1])) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountUnique;
-	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountUnique, $$value => $$invalidate(1, $accountUnique = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(7, $accountRedbucks = $$value));
-	let { popupData } = $$props;
-	let { SetPopup } = $$props;
-
-	const onBuy = () => {
-		if ($accountRedbucks < getPrice(popupData.price, popupData.id, $accountUnique)) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		SetPopup();
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.donate.buy.set", popupData.id);
-	};
-
-	const getPrice = (price, index, unique) => {
-		if (unique && unique.split("_")) {
-			let getData = unique.split("_");
-
-			if (getData[0] === "packages" && Number(getData[1]) === index && Number(getData[2]) === 0) {
-				price = Math.round(price * 0.7);
-			}
-		}
-
-		return price;
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	$$self.$$set = $$props => {
-		if ('popupData' in $$props) $$invalidate(0, popupData = $$props.popupData);
-		if ('SetPopup' in $$props) $$invalidate(4, SetPopup = $$props.SetPopup);
-	};
-
-	return [
-		popupData,
-		$accountUnique,
-		onBuy,
-		getPrice,
-		SetPopup,
-		mouseenter_handler,
-		mouseleave_handler
-	];
-}
-
-class DpPopup extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { popupData: 0, SetPopup: 4 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (DpPopup);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/personal/index.svelte":
-/*!**************************************************************!*\
-  !*** ./src/views/donate/main/elements/personal/index.svelte ***!
-  \**************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* src/views/donate/main/elements/personal/index.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[7] = list[i];
-	child_ctx[9] = i;
-	return child_ctx;
-}
-
-// (36:0) {#if isLoad}
-function create_if_block(ctx) {
-	let div1;
-	let div0;
-	let each_value = /*shopList*/ ctx[1];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "donatelist-elements");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "id", "newdonate__donatelist");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div0, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*onToServer, shopList, format, getPrice, $accountUnique, translateText, document*/ 30) {
-				each_value = /*shopList*/ ctx[1];
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div0, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (39:8) {#each shopList as item, index}
-function create_each_block(ctx) {
-	let div7;
-	let div0;
-	let t0;
-	let div6;
-	let div1;
-	let t1_value = /*item*/ ctx[7].name + "";
-	let t1;
-	let t2;
-	let div2;
-	let t3_value = /*item*/ ctx[7].desc + "";
-	let t3;
-	let t4;
-	let div5;
-	let div4;
-	let div3;
-	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t5;
-	let t6;
-	let t7_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*getPrice*/ ctx[4](/*item*/ ctx[7].price, /*index*/ ctx[9], /*$accountUnique*/ ctx[2])) + "";
-	let t7;
-	let t8;
-	let t9;
-	let mounted;
-	let dispose;
-
-	function click_handler() {
-		return /*click_handler*/ ctx[6](/*item*/ ctx[7]);
-	}
-
-	return {
-		c() {
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `donate/personal/${/*item*/ ctx[7].id + 1}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "donatelist-element__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "donatelist-element__paragraph");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__button_small donatelist-element__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "donatelist-element__button-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "donatelist-element__info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "donatelist-element");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div7, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t9);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", click_handler);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-
-			if (dirty & /*shopList*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `donate/personal/${/*item*/ ctx[7].id + 1}.png`) + ")");
-			}
-
-			if (dirty & /*shopList*/ 2 && t1_value !== (t1_value = /*item*/ ctx[7].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty & /*shopList*/ 2 && t3_value !== (t3_value = /*item*/ ctx[7].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-			if (dirty & /*shopList, $accountUnique*/ 6 && t7_value !== (t7_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*getPrice*/ ctx[4](/*item*/ ctx[7].price, /*index*/ ctx[9], /*$accountUnique*/ ctx[2])) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div7);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let if_block_anchor;
-	let if_block = /*isLoad*/ ctx[0] && create_if_block(ctx);
-
-	return {
-		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, [dirty]) {
-			if (/*isLoad*/ ctx[0]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountUnique;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(2, $accountUnique = $$value));
-	let { SetPopup } = $$props;
-
-	const onToServer = item => {
-		SetPopup("PopupDpPopup", item);
-	};
-
-	const getPrice = (price, index, unique) => {
-		if (unique && unique.split("_")) {
-			let getData = unique.split("_");
-
-			if (getData[0] === "packages" && Number(getData[1]) === index && Number(getData[2]) === 0) {
-				price = Math.round(price * 0.7);
-			}
-		}
-
-		return price;
-	};
-
-	let isLoad = false;
-	let shopList = [];
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClientAsync)("donate.getPack").then(result => {
-		if (result && typeof result === "string") {
-			$$invalidate(1, shopList = JSON.parse(result));
-			$$invalidate(0, isLoad = true);
-		}
-	});
-
-	const click_handler = item => onToServer(item);
-
-	$$self.$$set = $$props => {
-		if ('SetPopup' in $$props) $$invalidate(5, SetPopup = $$props.SetPopup);
-	};
-
-	return [
-		isLoad,
-		shopList,
-		$accountUnique,
-		onToServer,
-		getPrice,
-		SetPopup,
-		click_handler
-	];
-}
-
-class Personal extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetPopup: 5 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Personal);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/premium/index.svelte":
-/*!*************************************************************!*\
-  !*** ./src/views/donate/main/elements/premium/index.svelte ***!
-  \*************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* src/views/donate/main/elements/premium/index.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[12] = list[i];
-	child_ctx[14] = i;
-	return child_ctx;
-}
-
-function get_each_context_1(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[15] = list[i];
-	child_ctx[14] = i;
-	return child_ctx;
-}
-
-// (66:0) {#if isLoad}
-function create_if_block(ctx) {
-	let div;
-	let each_value = /*vipLists*/ ctx[2];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "id", "newdonate__premium");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*vipLists, showPopup, format, Bool, $accountSubscribe, onReward, moment, unixTime, translateText, document*/ 125) {
-				each_value = /*vipLists*/ ctx[2];
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (73:12) {#each item.list as text, index}
-function create_each_block_1(ctx) {
-	let b;
-	let t1_value = /*text*/ ctx[15] + "";
-	let t1;
-	let br;
-
-	return {
-		c() {
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "- ";
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			br = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, br, anchor);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*vipLists*/ 4 && t1_value !== (t1_value = /*text*/ ctx[15] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(br);
-		}
-	};
-}
-
-// (91:8) {:else}
-function create_else_block_1(ctx) {
-	let div1;
-	let div0;
-	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t0;
-	let t1;
-	let t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*item*/ ctx[12].price) + "";
-	let t2;
-	let t3;
-	let mounted;
-	let dispose;
-
-	function click_handler_1() {
-		return /*click_handler_1*/ ctx[9](/*item*/ ctx[12], /*index*/ ctx[14]);
-	}
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button_small");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", click_handler_1);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty & /*vipLists*/ 4 && t2_value !== (t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*item*/ ctx[12].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (77:8) {#if item.id === 0}
-function create_if_block_1(ctx) {
-	let show_if;
-	let if_block_anchor;
-
-	function select_block_type_1(ctx, dirty) {
-		if (dirty & /*$accountSubscribe*/ 8) show_if = null;
-		if (show_if == null) show_if = !!/*Bool*/ ctx[4](/*$accountSubscribe*/ ctx[3]);
-		if (show_if) return create_if_block_2;
-		if (/*unixTime*/ ctx[0] > 0) return create_if_block_3;
-		return create_else_block;
-	}
-
-	let current_block_type = select_block_type_1(ctx, -1);
-	let if_block = current_block_type(ctx);
-
-	return {
-		c() {
-			if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, dirty) {
-			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
-			} else {
-				if_block.d(1);
-				if_block = current_block_type(ctx);
-
-				if (if_block) {
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			}
-		},
-		d(detaching) {
-			if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-// (86:12) {:else}
-function create_else_block(ctx) {
-	let div1;
-	let div0;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Забрать')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button_small");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", /*onReward*/ ctx[6]);
-				mounted = true;
-			}
-		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (82:35) 
-function create_if_block_3(ctx) {
-	let div1;
-	let div0;
-	let t_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[0]).format("HH:mm") + "";
-	let t;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button_small");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", /*onReward*/ ctx[6]);
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*unixTime*/ 1 && t_value !== (t_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[0]).format("HH:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (78:12) {#if Bool ($accountSubscribe)}
-function create_if_block_2(ctx) {
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*item*/ ctx[12].price) + "";
-	let t1;
-	let t2;
-	let mounted;
-	let dispose;
-
-	function click_handler() {
-		return /*click_handler*/ ctx[8](/*item*/ ctx[12], /*index*/ ctx[14]);
-	}
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить за ");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button_small");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", click_handler);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty & /*vipLists*/ 4 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*item*/ ctx[12].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (68:4) {#each vipLists as item, index}
-function create_each_block(ctx) {
-	let div3;
-	let div0;
-	let t0;
-	let div1;
-	let t1_value = /*item*/ ctx[12].name + "";
-	let t1;
-	let t2;
-	let div2;
-	let t3;
-	let t4;
-	let div3_class_value;
-	let each_value_1 = /*item*/ ctx[12].list;
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value_1.length; i += 1) {
-		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
-	}
-
-	function select_block_type(ctx, dirty) {
-		if (/*item*/ ctx[12].id === 0) return create_if_block_1;
-		return create_else_block_1;
-	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block = current_block_type(ctx);
-
-	return {
-		c() {
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if_block.c();
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `donate/premium/${/*item*/ ctx[12].img}.svg`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__premium-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__premium-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", div3_class_value = "newdonate__premium-element " + /*item*/ ctx[12].class);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div2, null);
-				}
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-			if_block.m(div3, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*vipLists*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `donate/premium/${/*item*/ ctx[12].img}.svg`) + ")");
-			}
-
-			if (dirty & /*vipLists*/ 4 && t1_value !== (t1_value = /*item*/ ctx[12].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-
-			if (dirty & /*vipLists*/ 4) {
-				each_value_1 = /*item*/ ctx[12].list;
-				let i;
-
-				for (i = 0; i < each_value_1.length; i += 1) {
-					const child_ctx = get_each_context_1(ctx, each_value_1, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block_1(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div2, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value_1.length;
-			}
-
-			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
-			} else {
-				if_block.d(1);
-				if_block = current_block_type(ctx);
-
-				if (if_block) {
-					if_block.c();
-					if_block.m(div3, t4);
-				}
-			}
-
-			if (dirty & /*vipLists*/ 4 && div3_class_value !== (div3_class_value = "newdonate__premium-element " + /*item*/ ctx[12].class)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", div3_class_value);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			if_block.d();
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let if_block_anchor;
-	let if_block = /*isLoad*/ ctx[1] && create_if_block(ctx);
-
-	return {
-		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, [dirty]) {
-			if (/*isLoad*/ ctx[1]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountSubscribe;
-	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountSubscribe, $$value => $$invalidate(3, $accountSubscribe = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(11, $accountRedbucks = $$value));
-	let { SetPopup } = $$props;
-
-	const Bool = text => {
-		return String(text).toLowerCase() === "false";
-	};
-
-	const showPopup = (item, index) => {
-		if (item.id === 0) {
-			if (Bool($accountSubscribe) && $accountRedbucks < item.price) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		} else if ($accountRedbucks < item.price) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-
-		SetPopup("PopupPremium", vipLists[index]);
-	};
-
-	const onReward = () => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.donate.reward");
-	};
-
-	let unixTime = 0;
-	let unixInterval = null;
-
-	store_account__WEBPACK_IMPORTED_MODULE_4__.accountSubscribe.subscribe(value => {
-		if (Bool(value)) return;
-		$$invalidate(0, unixTime = value !== false ? (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)(value).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()) : 0);
-		if (unixTime > 86500 - 1000 * 60) $$invalidate(0, unixTime -= 1000 * 60);
-	});
-
-	(0,svelte__WEBPACK_IMPORTED_MODULE_7__.onMount)(() => {
-		unixInterval = setInterval(
-			() => {
-				if (unixTime > 0) {
-					$$invalidate(0, unixTime = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)($accountSubscribe).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()));
-					if (unixTime > 86500 - 1000 * 60) $$invalidate(0, unixTime -= 1000 * 60);
-				}
-			},
-			1000
-		);
-	});
-
-	(0,svelte__WEBPACK_IMPORTED_MODULE_7__.onDestroy)(() => {
-		clearInterval(unixInterval);
-		unixInterval = null;
-	});
-
-	let isLoad = false;
-	let vipLists = [];
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClientAsync)("donate.vipLists").then(result => {
-		if (result && typeof result === "string") {
-			$$invalidate(2, vipLists = JSON.parse(result));
-			$$invalidate(1, isLoad = true);
-		}
-	});
-
-	const click_handler = (item, index) => showPopup(item, index);
-	const click_handler_1 = (item, index) => showPopup(item, index);
-
-	$$self.$$set = $$props => {
-		if ('SetPopup' in $$props) $$invalidate(7, SetPopup = $$props.SetPopup);
-	};
-
-	return [
-		unixTime,
-		isLoad,
-		vipLists,
-		$accountSubscribe,
-		Bool,
-		showPopup,
-		onReward,
-		SetPopup,
-		click_handler,
-		click_handler_1
-	];
-}
-
-class Premium extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetPopup: 7 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Premium);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/premium/popup.svelte":
-/*!*************************************************************!*\
-  !*** ./src/views/donate/main/elements/premium/popup.svelte ***!
-  \*************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* src/views/donate/main/elements/premium/popup.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[7] = list[i];
-	child_ctx[9] = i;
-	return child_ctx;
-}
-
-// (33:16) {#each popupData.list as text, index}
-function create_each_block(ctx) {
-	let div;
-	let b;
-	let t1_value = /*text*/ ctx[7] + "";
-	let t1;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "- ";
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newdonate__special-text");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*popupData*/ 1 && t1_value !== (t1_value = /*text*/ ctx[7] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let div14;
-	let div9;
-	let div2;
-	let div0;
-	let t0;
-	let div1;
-	let t1;
-	let div8;
-	let div3;
-	let t2_value = /*popupData*/ ctx[0].name + "";
-	let t2;
-	let t3;
-	let div4;
-	let t6;
-	let div5;
-	let t7;
-	let div7;
-	let div6;
-	let t8_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t8;
-	let t9;
-	let t10_value = /*getPrice*/ ctx[3](/*popupData*/ ctx[0].price, /*popupData*/ ctx[0].id, /*$accountSubscribe*/ ctx[1]) + "";
-	let t10;
-	let t11;
-	let t12;
-	let div13;
-	let div11;
-	let t15;
-	let div12;
-	let mounted;
-	let dispose;
-	let each_value = /*popupData*/ ctx[0].list;
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Что входит в набор')}?`;
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div11.innerHTML = `<span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div>`;
-
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Нажми, чтобы закрыть')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__special-mainimg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__special-sunduk h-premium");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + (document.cloud + `donate/premium/${/*popupData*/ ctx[0].img}.svg`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__specialblock-left");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__special-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__special-gray");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__special-nabor");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__special-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__special-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "newdonate__escape-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "newdonate__special");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div14, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div5, null);
-				}
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div7, "click", /*onBuy*/ ctx[2]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "mouseenter", /*mouseenter_handler*/ ctx[5]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "mouseleave", /*mouseleave_handler*/ ctx[6])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (dirty & /*popupData*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + (document.cloud + `donate/premium/${/*popupData*/ ctx[0].img}.svg`) + ")");
-			}
-
-			if (dirty & /*popupData*/ 1 && t2_value !== (t2_value = /*popupData*/ ctx[0].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-
-			if (dirty & /*popupData*/ 1) {
-				each_value = /*popupData*/ ctx[0].list;
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div5, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-
-			if (dirty & /*popupData, $accountSubscribe*/ 3 && t10_value !== (t10_value = /*getPrice*/ ctx[3](/*popupData*/ ctx[0].price, /*popupData*/ ctx[0].id, /*$accountSubscribe*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountSubscribe;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe, $$value => $$invalidate(1, $accountSubscribe = $$value));
-	let { popupData } = $$props;
-	let { SetPopup } = $$props;
-
-	const onBuy = () => {
-		SetPopup();
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buy.premium", popupData.id);
-	};
-
-	const getPrice = (price, index, unique) => {
-		if (!unique) {
-			if (0 === index) {
-				price = Math.round(price * 0.7);
-			}
-		}
-
-		return price;
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	$$self.$$set = $$props => {
-		if ('popupData' in $$props) $$invalidate(0, popupData = $$props.popupData);
-		if ('SetPopup' in $$props) $$invalidate(4, SetPopup = $$props.SetPopup);
-	};
-
-	return [
-		popupData,
-		$accountSubscribe,
-		onBuy,
-		getPrice,
-		SetPopup,
-		mouseenter_handler,
-		mouseleave_handler
-	];
-}
-
-class Popup extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { popupData: 0, SetPopup: 4 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Popup);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/roulette/index.svelte":
-/*!**************************************************************!*\
-  !*** ./src/views/donate/main/elements/roulette/index.svelte ***!
-  \**************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var _state_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./state.js */ "./src/views/donate/main/elements/roulette/state.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* src/views/donate/main/elements/roulette/index.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[21] = list[i];
-	child_ctx[23] = i;
-	return child_ctx;
-}
-
-// (51:0) {#if isLoad}
-function create_if_block(ctx) {
-	let div3;
-	let t0;
-	let div2;
-	let t1;
-	let div0;
-	let t4;
-	let div1;
-	let if_block0 = /*caseData*/ ctx[1].price > 0 && create_if_block_2(ctx);
-	let if_block1 = /*caseData*/ ctx[1].price > 0 && create_if_block_1(ctx);
-	let each_value = /*caseData*/ ctx[1].items;
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if (if_block0) if_block0.c();
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if (if_block1) if_block1.c();
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Что есть в кейсе')}?`;
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__roulette-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__roulette-items");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__roulette_hidden-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "id", "newdonate__roulette");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
-			if (if_block0) if_block0.m(div3, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			if (if_block1) if_block1.m(div2, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div1, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (/*caseData*/ ctx[1].price > 0) {
-				if (if_block0) {
-					if_block0.p(ctx, dirty);
-				} else {
-					if_block0 = create_if_block_2(ctx);
-					if_block0.c();
-					if_block0.m(div3, t0);
-				}
-			} else if (if_block0) {
-				if_block0.d(1);
-				if_block0 = null;
-			}
-
-			if (/*caseData*/ ctx[1].price > 0) {
-				if (if_block1) {
-					if_block1.p(ctx, dirty);
-				} else {
-					if_block1 = create_if_block_1(ctx);
-					if_block1.c();
-					if_block1.m(div2, t1);
-				}
-			} else if (if_block1) {
-				if_block1.d(1);
-				if_block1 = null;
-			}
-
-			if (dirty & /*caseData, document*/ 2) {
-				each_value = /*caseData*/ ctx[1].items;
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div1, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
-			if (if_block0) if_block0.d();
-			if (if_block1) if_block1.d();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (53:4) {#if caseData.price > 0}
-function create_if_block_2(ctx) {
-	let div0;
-	let t1;
-	let div10;
-	let div1;
-	let t3;
-	let div2;
-	let t5;
-	let div3;
-	let t7;
-	let div4;
-	let t9;
-	let div5;
-	let t11;
-	let div6;
-	let t13;
-	let div7;
-	let t15;
-	let div8;
-	let t17;
-	let div9;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Количество кейсов')}`;
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = "1";
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.textContent = "2";
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3.textContent = "3";
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = "4";
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = "5";
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6.textContent = "10";
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7.textContent = "25";
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8.textContent = "50";
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9.textContent = "100";
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__roulette-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*currentCount*/ ctx[2] === 1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "active", /*currentCount*/ ctx[2] === 2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*currentCount*/ ctx[2] === 3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*currentCount*/ ctx[2] === 4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*currentCount*/ ctx[2] === 5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*currentCount*/ ctx[2] === 10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div7, "active", /*currentCount*/ ctx[2] === 25);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*currentCount*/ ctx[2] === 50);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__roulette-circle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div9, "active", /*currentCount*/ ctx[2] === 100);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__roulette-count");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div10, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", /*click_handler*/ ctx[7]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*click_handler_1*/ ctx[8]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div3, "click", /*click_handler_2*/ ctx[9]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", /*click_handler_3*/ ctx[10]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", /*click_handler_4*/ ctx[11]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", /*click_handler_5*/ ctx[12]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div7, "click", /*click_handler_6*/ ctx[13]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div8, "click", /*click_handler_7*/ ctx[14]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "click", /*click_handler_8*/ ctx[15])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*currentCount*/ ctx[2] === 1);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "active", /*currentCount*/ ctx[2] === 2);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*currentCount*/ ctx[2] === 3);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*currentCount*/ ctx[2] === 4);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*currentCount*/ ctx[2] === 5);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*currentCount*/ ctx[2] === 10);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div7, "active", /*currentCount*/ ctx[2] === 25);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*currentCount*/ ctx[2] === 50);
-			}
-
-			if (dirty & /*currentCount*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div9, "active", /*currentCount*/ ctx[2] === 100);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div10);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-// (69:8) {#if caseData.price > 0}
-function create_if_block_1(ctx) {
-	let div2;
-	let div1;
-	let div0;
-	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t0;
-	let t1;
-	let t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_5__.format)("money", /*getPrice*/ ctx[5](/*caseData*/ ctx[1].price * /*currentCount*/ ctx[2], /*caseData*/ ctx[1].index, /*$accountUnique*/ ctx[3])) + "";
-	let t2;
-	let t3;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__roulette-buttons");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", /*click_handler_9*/ ctx[16]);
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*caseData, currentCount, $accountUnique*/ 14 && t2_value !== (t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_5__.format)("money", /*getPrice*/ ctx[5](/*caseData*/ ctx[1].price * /*currentCount*/ ctx[2], /*caseData*/ ctx[1].index, /*$accountUnique*/ ctx[3])) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (80:12) {#each caseData.items as value, index}
-function create_each_block(ctx) {
-	let div1;
-	let div0;
-	let t;
-	let div1_class_value;
-	let div1_tooltip_value;
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "roulette-element__img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*value*/ ctx[21].image}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "newdonate__roulette-element " + /*value*/ ctx[21].color);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value = /*value*/ ctx[21].title);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*caseData*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*value*/ ctx[21].image}.png`) + ")");
-			}
-
-			if (dirty & /*caseData*/ 2 && div1_class_value !== (div1_class_value = "newdonate__roulette-element " + /*value*/ ctx[21].color)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value);
-			}
-
-			if (dirty & /*caseData*/ 2 && div1_tooltip_value !== (div1_tooltip_value = /*value*/ ctx[21].title)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let if_block_anchor;
-	let if_block = /*isLoad*/ ctx[0] && create_if_block(ctx);
-
-	return {
-		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, [dirty]) {
-			if (/*isLoad*/ ctx[0]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountUnique;
-	let $accountRedbucks;
-	let $selectCase;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_6__.accountUnique, $$value => $$invalidate(3, $accountUnique = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_6__.accountRedbucks, $$value => $$invalidate(19, $accountRedbucks = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _state_js__WEBPACK_IMPORTED_MODULE_4__.selectCase, $$value => $$invalidate(20, $selectCase = $$value));
-	let isLoad = false;
-	let caseData = {};
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClientAsync)("donate.roulette.getCase", $selectCase).then(result => {
-		if (result && typeof result === "string") {
-			$$invalidate(1, caseData = JSON.parse(result));
-			$$invalidate(0, isLoad = true);
-		}
-	});
-
-	let antiFlud = 0;
-	let currentCount = 1;
-	let toggledFast = false;
-
-	const onOpen = (_toggledFast = false) => {
-		if (antiFlud > new Date().getTime()) return; else if ($accountRedbucks < getPrice(caseData.price * currentCount, caseData.index, $accountUnique)) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		antiFlud = new Date().getTime() + 2500;
-		toggledFast = _toggledFast;
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.roullete.buy", caseData.index, currentCount);
-	};
-
-	const getPrice = (price, index, unique) => {
-		if (unique && unique.split("_")) {
-			let getData = unique.split("_");
-
-			if (getData[0] === "cases" && Number(getData[1]) === index && Number(getData[2]) === 0) {
-				price = Math.round(price * 0.7);
-			}
-		}
-
-		return price;
-	};
-
-	const onCurrentCount = count => {
-		if (antiFlud > new Date().getTime()) return;
-		$$invalidate(2, currentCount = count);
-	};
-
-	const click_handler = () => onCurrentCount(1);
-	const click_handler_1 = () => onCurrentCount(2);
-	const click_handler_2 = () => onCurrentCount(3);
-	const click_handler_3 = () => onCurrentCount(4);
-	const click_handler_4 = () => onCurrentCount(5);
-	const click_handler_5 = () => onCurrentCount(10);
-	const click_handler_6 = () => onCurrentCount(25);
-	const click_handler_7 = () => onCurrentCount(50);
-	const click_handler_8 = () => onCurrentCount(100);
-	const click_handler_9 = () => onOpen();
-
-	return [
-		isLoad,
-		caseData,
-		currentCount,
-		$accountUnique,
-		onOpen,
-		getPrice,
-		onCurrentCount,
-		click_handler,
-		click_handler_1,
-		click_handler_2,
-		click_handler_3,
-		click_handler_4,
-		click_handler_5,
-		click_handler_6,
-		click_handler_7,
-		click_handler_8,
-		click_handler_9
-	];
-}
-
-class Roulette extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Roulette);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/roulette/list.svelte":
-/*!*************************************************************!*\
-  !*** ./src/views/donate/main/elements/roulette/list.svelte ***!
-  \*************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var _state_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./state.js */ "./src/views/donate/main/elements/roulette/state.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* src/views/donate/main/elements/roulette/list.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[12] = list[i];
-	child_ctx[14] = i;
-	return child_ctx;
-}
-
-function get_each_context_1(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[12] = list[i];
-	return child_ctx;
-}
-
-// (58:0) {#if isLoad}
-function create_if_block(ctx) {
-	let div2;
-	let div0;
-	let t;
-	let div1;
-	let each_value_1 = /*caseData*/ ctx[1];
-	let each_blocks_1 = [];
-
-	for (let i = 0; i < each_value_1.length; i += 1) {
-		each_blocks_1[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
-	}
-
-	let each_value = /*shopList*/ ctx[2];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks_1.length; i += 1) {
-				each_blocks_1[i].c();
-			}
-
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "shop-elements");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "shop-categorie");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "id", "newdonate__shop");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-
-			for (let i = 0; i < each_blocks_1.length; i += 1) {
-				if (each_blocks_1[i]) {
-					each_blocks_1[i].m(div0, null);
-				}
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div1, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*onOpenCase, caseData, format, getPrice, $accountUnique, translateText, document*/ 178) {
-				each_value_1 = /*caseData*/ ctx[1];
-				let i;
-
-				for (i = 0; i < each_value_1.length; i += 1) {
-					const child_ctx = get_each_context_1(ctx, each_value_1, i);
-
-					if (each_blocks_1[i]) {
-						each_blocks_1[i].p(child_ctx, dirty);
-					} else {
-						each_blocks_1[i] = create_each_block_1(child_ctx);
-						each_blocks_1[i].c();
-						each_blocks_1[i].m(div0, null);
-					}
-				}
-
-				for (; i < each_blocks_1.length; i += 1) {
-					each_blocks_1[i].d(1);
-				}
-
-				each_blocks_1.length = each_value_1.length;
-			}
-
-			if (dirty & /*selectIndex, onSelectCases, document, shopList*/ 69) {
-				each_value = /*shopList*/ ctx[2];
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div1, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (61:8) {#each caseData as item}
-function create_each_block_1(ctx) {
-	let div7;
-	let div0;
-	let t0;
-	let div6;
-	let div1;
-	let t1_value = /*item*/ ctx[12].name + "";
-	let t1;
-	let t2;
-	let div2;
-	let t3_value = /*item*/ ctx[12].desc + "";
-	let t3;
-	let t4;
-	let div5;
-	let div4;
-	let div3;
-	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t5;
-	let t6;
-	let t7_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*getPrice*/ ctx[7](/*item*/ ctx[12].price, /*item*/ ctx[12].index, /*$accountUnique*/ ctx[4])) + "";
-	let t7;
-	let t8;
-	let t9;
-	let mounted;
-	let dispose;
-
-	function click_handler() {
-		return /*click_handler*/ ctx[9](/*item*/ ctx[12]);
-	}
-
-	return {
-		c() {
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "shop-element__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "shop-element__paragraph");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__button_small shop-element__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "shop-element__button-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "shop-element__info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "shop-element");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div7, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t9);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div7, "click", click_handler);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-
-			if (dirty & /*caseData*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`) + ")");
-			}
-
-			if (dirty & /*caseData*/ 2 && t1_value !== (t1_value = /*item*/ ctx[12].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty & /*caseData*/ 2 && t3_value !== (t3_value = /*item*/ ctx[12].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-			if (dirty & /*caseData, $accountUnique*/ 18 && t7_value !== (t7_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*getPrice*/ ctx[7](/*item*/ ctx[12].price, /*item*/ ctx[12].index, /*$accountUnique*/ ctx[4])) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div7);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (79:8) {#each shopList as item, index}
-function create_each_block(ctx) {
-	let div5;
-	let div3;
-	let div1;
-	let t0;
-	let div2;
-	let t1_value = /*item*/ ctx[12].title + "";
-	let t1;
-	let t2;
-	let div4;
-	let t3;
-	let mounted;
-	let dispose;
-
-	function click_handler_1() {
-		return /*click_handler_1*/ ctx[10](/*index*/ ctx[14]);
-	}
-
-	return {
-		c() {
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.innerHTML = `<div class="shop-categorie__checkbox_active"></div>`;
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "shop-categorie__checkbox");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "shop-element__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "shop-categorie__info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "shop-categorie__element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*selectIndex*/ ctx[0] === /*index*/ ctx[14]);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div5, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t3);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", click_handler_1);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty & /*shopList*/ 4 && t1_value !== (t1_value = /*item*/ ctx[12].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-
-			if (dirty & /*shopList*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`) + ")");
-			}
-
-			if (dirty & /*selectIndex*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*selectIndex*/ ctx[0] === /*index*/ ctx[14]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div5);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let if_block_anchor;
-	let if_block = /*isLoad*/ ctx[3] && create_if_block(ctx);
-
-	return {
-		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, [dirty]) {
-			if (/*isLoad*/ ctx[3]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountUnique;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_5__.accountUnique, $$value => $$invalidate(4, $accountUnique = $$value));
-	let { SetView } = $$props;
-
-	const onOpenCase = index => {
-		_state_js__WEBPACK_IMPORTED_MODULE_3__.selectCase.set(index);
-		SetView("Roulette");
-	};
-
-	let selectIndex = 0;
-	let caseData = [];
-
-	const onSelectCases = index => {
-		$$invalidate(0, selectIndex = index);
-		$$invalidate(1, caseData = []);
-
-		shopList[selectIndex].cases.forEach(index => {
-			const cs = casesData.find(c => c.index === index);
-			if (cs) caseData.push(cs);
-		});
-	};
-
-	const getPrice = (price, index, unique) => {
-		if (unique && unique.split("_")) {
-			let getData = unique.split("_");
-
-			if (getData[0] === "cases" && Number(getData[1]) === index && Number(getData[2]) === 0) {
-				price = Math.round(price * 0.7);
-			}
-		}
-
-		return price;
-	};
-
-	let shopList = [];
-	let casesData = [];
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.roulette.getList").then(result => {
-		if (result && typeof result === "string") {
-			result = JSON.parse(result);
-			$$invalidate(2, shopList = result.shopList);
-			casesData = result.caseData;
-			onSelectCases(0);
-			$$invalidate(3, isLoad = true);
-		}
-	});
-
-	let isLoad = false;
-	const click_handler = item => onOpenCase(item.index);
-	const click_handler_1 = index => onSelectCases(index);
-
-	$$self.$$set = $$props => {
-		if ('SetView' in $$props) $$invalidate(8, SetView = $$props.SetView);
-	};
-
-	return [
-		selectIndex,
-		caseData,
-		shopList,
-		isLoad,
-		$accountUnique,
-		onOpenCase,
-		onSelectCases,
-		getPrice,
-		SetView,
-		click_handler,
-		click_handler_1
-	];
-}
-
-class List extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetView: 8 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (List);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/cPopup.svelte":
-/*!***********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/cPopup.svelte ***!
-  \***********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* src/views/donate/main/elements/shop/cPopup.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-function create_fragment(ctx) {
-	let div15;
-	let div10;
-	let div2;
-	let div0;
-	let t0;
-	let div1;
-	let t1;
-	let div9;
-	let div3;
-	let t2_value = /*popupData*/ ctx[0].name + "";
-	let t2;
-	let t3;
-	let div4;
-	let t6;
-	let div6;
-	let div5;
-	let t7_value = /*popupData*/ ctx[0].text + "";
-	let t7;
-	let t8;
-	let div8;
-	let div7;
-	let t9_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t9;
-	let t10;
-	let t11_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*popupData*/ ctx[0].price) + "";
-	let t11;
-	let t12;
-	let t13;
-	let div14;
-	let div12;
-	let t16;
-	let div13;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Что входит в набор')}?`;
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t9_value);
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div12.innerHTML = `<span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div>`;
-
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div13.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Нажми, чтобы закрыть')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__special-mainimg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__special-sunduk");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + /*popupData*/ ctx[0].img + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__specialblock-left");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__special-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__special-gray");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__special-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__special-nabor");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__special-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__special-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newdonate__escape-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "newdonate__special");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div15, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div8, "click", /*onBuy*/ ctx[1]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div10, "mouseenter", /*mouseenter_handler*/ ctx[3]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div10, "mouseleave", /*mouseleave_handler*/ ctx[4])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (dirty & /*popupData*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + /*popupData*/ ctx[0].img + ")");
-			}
-
-			if (dirty & /*popupData*/ 1 && t2_value !== (t2_value = /*popupData*/ ctx[0].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-			if (dirty & /*popupData*/ 1 && t7_value !== (t7_value = /*popupData*/ ctx[0].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
-			if (dirty & /*popupData*/ 1 && t11_value !== (t11_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*popupData*/ ctx[0].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div15);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(5, $accountRedbucks = $$value));
-	let { popupData } = $$props;
-	let { SetPopup } = $$props;
-
-	const onBuy = () => {
-		if ($accountRedbucks < popupData.price) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		SetPopup();
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.donate.buy.clothes", popupData.id);
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	$$self.$$set = $$props => {
-		if ('popupData' in $$props) $$invalidate(0, popupData = $$props.popupData);
-		if ('SetPopup' in $$props) $$invalidate(2, SetPopup = $$props.SetPopup);
-	};
-
-	return [popupData, onBuy, SetPopup, mouseenter_handler, mouseleave_handler];
-}
-
-class CPopup extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { popupData: 0, SetPopup: 2 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (CPopup);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/index.svelte":
-/*!**********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/index.svelte ***!
-  \**********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
-/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
-/* harmony import */ var _img_top_up_png__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./img/top_up.png */ "./src/views/donate/main/elements/shop/img/top_up.png");
-/* harmony import */ var _img_top_up_png__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_img_top_up_png__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var _img_char_png__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./img/char.png */ "./src/views/donate/main/elements/shop/img/char.png");
-/* harmony import */ var _img_char_png__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_img_char_png__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var _img_buy_svg__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./img/buy.svg */ "./src/views/donate/main/elements/shop/img/buy.svg");
-/* harmony import */ var _img_buy_svg__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_img_buy_svg__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var _img_conversion_svg__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./img/conversion.svg */ "./src/views/donate/main/elements/shop/img/conversion.svg");
-/* harmony import */ var _img_conversion_svg__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_img_conversion_svg__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var _img_sapper_png__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./img/sapper.png */ "./src/views/donate/main/elements/shop/img/sapper.png");
-/* harmony import */ var _img_sapper_png__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_img_sapper_png__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./img/p_1.svg */ "./src/views/donate/main/elements/shop/img/p_1.svg");
-/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_img_p_1_svg__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./img/p_2.svg */ "./src/views/donate/main/elements/shop/img/p_2.svg");
-/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_img_p_2_svg__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./img/p_3.svg */ "./src/views/donate/main/elements/shop/img/p_3.svg");
-/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(_img_p_3_svg__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var _img_sim_png__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./img/sim.png */ "./src/views/donate/main/elements/shop/img/sim.png");
-/* harmony import */ var _img_sim_png__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_img_sim_png__WEBPACK_IMPORTED_MODULE_13__);
-/* harmony import */ var _img_number_png__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./img/number.png */ "./src/views/donate/main/elements/shop/img/number.png");
-/* harmony import */ var _img_number_png__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(_img_number_png__WEBPACK_IMPORTED_MODULE_14__);
-/* src/views/donate/main/elements/shop/index.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-function get_each_context(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[13] = list[i];
-	child_ctx[15] = i;
-	return child_ctx;
-}
-
-function get_each_context_1(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[13] = list[i];
-	child_ctx[15] = i;
-	return child_ctx;
-}
-
-// (541:12) {:else}
-function create_else_block_2(ctx) {
-	let div;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background-image", "url(" + /*item*/ ctx[13].img + ")");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectIndex*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background-image", "url(" + /*item*/ ctx[13].img + ")");
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (537:12) {#if item.icon}
-function create_if_block_2(ctx) {
-	let div;
-	let span;
-	let span_class_value;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "" + (/*item*/ ctx[13].icon + " element__icon"));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "shop-element__icon");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectIndex*/ 1 && span_class_value !== (span_class_value = "" + (/*item*/ ctx[13].icon + " element__icon"))) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (550:16) {:else}
-function create_else_block_1(ctx) {
-	let div;
-	let t_value = /*item*/ ctx[13].desc + "";
-	let t;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "shop-element__paragraph");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectIndex*/ 1 && t_value !== (t_value = /*item*/ ctx[13].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (547:16) {#if item.isName}
-function create_if_block_1(ctx) {
-	let input0;
-	let t;
-	let input1;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			input1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "class", "shop-element__input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "placeholder", "Имя");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "type", "text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "class", "shop-element__input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "placeholder", "Фамилия");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "type", "text");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, input0, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*FirstName*/ ctx[1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, input1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*LastName*/ ctx[2]);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[6]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[7])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*FirstName*/ 2 && input0.value !== /*FirstName*/ ctx[1]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*FirstName*/ ctx[1]);
-			}
-
-			if (dirty & /*LastName*/ 4 && input1.value !== /*LastName*/ ctx[2]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*LastName*/ ctx[2]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(input0);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(input1);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-// (557:24) {:else}
-function create_else_block(ctx) {
-	let div;
-	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t0;
-	let t1;
-	let t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*item*/ ctx[13].price) + "";
-	let t2;
-	let t3;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newdonate__button-text");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t3);
+			current = true;
 		},
 		p(ctx, dirty) {
-			if (dirty & /*selectIndex*/ 1 && t2_value !== (t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*item*/ ctx[13].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (!current || dirty & /*$serverDonatMultiplier*/ 2) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*$serverDonatMultiplier*/ ctx[1]);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
 		}
 	};
 }
 
-// (555:24) {#if item.btnName}
-function create_if_block(ctx) {
-	let div;
-	let t_value = /*item*/ ctx[13].btnName + "";
-	let t;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newdonate__button-text");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*selectIndex*/ 1 && t_value !== (t_value = /*item*/ ctx[13].btnName + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (535:8) {#each shopList[selectIndex].list as item, index}
-function create_each_block_1(ctx) {
-	let div4;
-	let t0;
-	let div3;
-	let div0;
-	let t1_value = /*item*/ ctx[13].name + "";
-	let t1;
-	let t2;
-	let t3;
-	let div2;
-	let div1;
-	let t4;
-	let mounted;
-	let dispose;
-
-	function select_block_type(ctx, dirty) {
-		if (/*item*/ ctx[13].icon) return create_if_block_2;
-		return create_else_block_2;
-	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block0 = current_block_type(ctx);
-
-	function select_block_type_1(ctx, dirty) {
-		if (/*item*/ ctx[13].isName) return create_if_block_1;
-		return create_else_block_1;
-	}
-
-	let current_block_type_1 = select_block_type_1(ctx, -1);
-	let if_block1 = current_block_type_1(ctx);
-
-	function select_block_type_2(ctx, dirty) {
-		if (/*item*/ ctx[13].btnName) return create_if_block;
-		return create_else_block;
-	}
-
-	let current_block_type_2 = select_block_type_2(ctx, -1);
-	let if_block2 = current_block_type_2(ctx);
-
-	function click_handler() {
-		return /*click_handler*/ ctx[8](/*item*/ ctx[13]);
-	}
-
-	return {
-		c() {
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if_block0.c();
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if_block1.c();
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if_block2.c();
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "shop-element__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button_small shop-element__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "shop-element__button-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "shop-element__info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "shop-element");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
-			if_block0.m(div4, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			if_block1.m(div3, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			if_block2.m(div1, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t4);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", click_handler);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-
-			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block0) {
-				if_block0.p(ctx, dirty);
-			} else {
-				if_block0.d(1);
-				if_block0 = current_block_type(ctx);
-
-				if (if_block0) {
-					if_block0.c();
-					if_block0.m(div4, t0);
-				}
-			}
-
-			if (dirty & /*selectIndex*/ 1 && t1_value !== (t1_value = /*item*/ ctx[13].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-
-			if (current_block_type_1 === (current_block_type_1 = select_block_type_1(ctx, dirty)) && if_block1) {
-				if_block1.p(ctx, dirty);
-			} else {
-				if_block1.d(1);
-				if_block1 = current_block_type_1(ctx);
-
-				if (if_block1) {
-					if_block1.c();
-					if_block1.m(div3, t3);
-				}
-			}
-
-			if (current_block_type_2 === (current_block_type_2 = select_block_type_2(ctx, dirty)) && if_block2) {
-				if_block2.p(ctx, dirty);
-			} else {
-				if_block2.d(1);
-				if_block2 = current_block_type_2(ctx);
-
-				if (if_block2) {
-					if_block2.c();
-					if_block2.m(div1, null);
-				}
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
-			if_block0.d();
-			if_block1.d();
-			if_block2.d();
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (568:8) {#each shopList as item, index}
-function create_each_block(ctx) {
+// (10:0) <Modal {close} width="calc(var(--u) * 620)">
+function create_default_slot(ctx) {
 	let div6;
-	let div4;
-	let div1;
+	let div0;
+	let coin;
 	let t0;
-	let div2;
-	let t1_value = /*item*/ ctx[13].title + "";
-	let t1;
+	let div1;
 	let t2;
-	let div3;
-	let t3_value = /*item*/ ctx[13].desc + "";
-	let t3;
+	let div2;
 	let t4;
-	let div5;
+	let div3;
+	let icon0;
 	let t5;
+	let t6;
+	let t7;
+	let div4;
+	let t9;
+	let ul;
+	let li0;
+	let icon1;
+	let span0;
+	let t11;
+	let li1;
+	let icon2;
+	let span1;
+	let t13;
+	let li2;
+	let icon3;
+	let span2;
+	let t15;
+	let div5;
+	let button;
+	let current;
 	let mounted;
 	let dispose;
-
-	function click_handler_1() {
-		return /*click_handler_1*/ ctx[9](/*index*/ ctx[15]);
-	}
+	coin = new _ui_Coin_svelte__WEBPACK_IMPORTED_MODULE_4__.default({});
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "clock" } });
+	let if_block = /*$serverDonatMultiplier*/ ctx[1] > 1 && create_if_block(ctx);
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "check" } });
+	icon2 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "check" } });
+	icon3 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "check" } });
 
 	return {
 		c() {
 			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.innerHTML = `<div class="shop-categorie__checkbox_active"></div>`;
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(coin.$$.fragment);
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.textContent = "Пополнение баланса";
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2.textContent = "Пополнение RB";
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Пополнение через администрацию / сайт проекта — скоро. Следите за новостями сервера.");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block) if_block.c();
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4.textContent = "Как получить RB уже сейчас";
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+			li0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Подписка — RB каждый день, забирайте награду раз в 24 часа";
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			li1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "VIP Platinum и Diamond — RB на счёт каждый PayDay";
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			li2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon3.$$.fragment);
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span2.textContent = "Выигрыши в кейсах и мини-играх";
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "shop-categorie__checkbox");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "shop-element__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "shop-element__paragraph");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "shop-categorie__info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "background-image", "url(" + /*item*/ ctx[13].img + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "shop-categorie__element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*selectIndex*/ ctx[0] === /*index*/ ctx[15]);
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button.textContent = "Понятно";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-topup__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-eyebrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-buy__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-note info");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-buy__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "ds-perks");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-buy__actions");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-topup");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(coin, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t6);
+			if (if_block) if_block.m(div6, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, ul);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, li0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, li1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li1, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon3, li2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li2, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t15);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, button);
+			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", click_handler_1);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", function () {
+					if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*close*/ ctx[0])) /*close*/ ctx[0].apply(this, arguments);
+				});
+
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty & /*selectIndex*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*selectIndex*/ ctx[0] === /*index*/ ctx[15]);
+			if (/*$serverDonatMultiplier*/ ctx[1] > 1) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+
+					if (dirty & /*$serverDonatMultiplier*/ 2) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+					}
+				} else {
+					if_block = create_if_block(ctx);
+					if_block.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+					if_block.m(div6, t7);
+				}
+			} else if (if_block) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block, 1, 1, () => {
+					if_block = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(coin.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon3.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(coin.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon3.$$.fragment, local);
+			current = false;
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(coin);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			if (if_block) if_block.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon3);
 			mounted = false;
 			dispose();
 		}
@@ -72291,887 +68534,74 @@ function create_each_block(ctx) {
 }
 
 function create_fragment(ctx) {
-	let div2;
-	let div0;
-	let t;
-	let div1;
-	let each_value_1 = /*shopList*/ ctx[3][/*selectIndex*/ ctx[0]].list;
-	let each_blocks_1 = [];
+	let modal;
+	let current;
 
-	for (let i = 0; i < each_value_1.length; i += 1) {
-		each_blocks_1[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
-	}
-
-	let each_value = /*shopList*/ ctx[3];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
+	modal = new _ui_Modal_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+			props: {
+				close: /*close*/ ctx[0],
+				width: "calc(var(--u) * 620)",
+				$$slots: { default: [create_default_slot] },
+				$$scope: { ctx }
+			}
+		});
 
 	return {
 		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks_1.length; i += 1) {
-				each_blocks_1[i].c();
-			}
-
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "shop-elements");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "shop-categorie");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "id", "newdonate__shop");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(modal.$$.fragment);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-
-			for (let i = 0; i < each_blocks_1.length; i += 1) {
-				if (each_blocks_1[i]) {
-					each_blocks_1[i].m(div0, null);
-				}
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div1, null);
-				}
-			}
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(modal, target, anchor);
+			current = true;
 		},
 		p(ctx, [dirty]) {
-			if (dirty & /*onToServer, shopList, selectIndex, format, translateText, LastName, FirstName*/ 31) {
-				each_value_1 = /*shopList*/ ctx[3][/*selectIndex*/ ctx[0]].list;
-				let i;
+			const modal_changes = {};
+			if (dirty & /*close*/ 1) modal_changes.close = /*close*/ ctx[0];
 
-				for (i = 0; i < each_value_1.length; i += 1) {
-					const child_ctx = get_each_context_1(ctx, each_value_1, i);
-
-					if (each_blocks_1[i]) {
-						each_blocks_1[i].p(child_ctx, dirty);
-					} else {
-						each_blocks_1[i] = create_each_block_1(child_ctx);
-						each_blocks_1[i].c();
-						each_blocks_1[i].m(div0, null);
-					}
-				}
-
-				for (; i < each_blocks_1.length; i += 1) {
-					each_blocks_1[i].d(1);
-				}
-
-				each_blocks_1.length = each_value_1.length;
+			if (dirty & /*$$scope, close, $serverDonatMultiplier*/ 7) {
+				modal_changes.$$scope = { dirty, ctx };
 			}
 
-			if (dirty & /*selectIndex, shopList*/ 9) {
-				each_value = /*shopList*/ ctx[3];
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div1, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
+			modal.$set(modal_changes);
 		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(modal.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(modal.$$.fragment, local);
+			current = false;
+		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(modal, detaching);
 		}
 	};
 }
 
 function instance($$self, $$props, $$invalidate) {
 	let $serverDonatMultiplier;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_3__.serverDonatMultiplier, $$value => $$invalidate(10, $serverDonatMultiplier = $$value));
-	let selectIndex = 0;
-	let { SetPopup } = $$props;
-
-	const getDonate = text => {
-		if (text < 0) text = 0; else if (text > 999999) text = 999999;
-		let tallage = 0;
-
-		if ($serverDonatMultiplier > 1) {
-			text = text * $serverDonatMultiplier;
-		} else {
-			if (text >= 20000) {
-				tallage = 50;
-			} else if (text >= 10000) {
-				tallage = 30;
-			} else if (text >= 3000) {
-				tallage = 20;
-			} else if (text >= 1000) {
-				tallage = 10;
-			}
-		}
-
-		return `${Math.round(text) + Math.round(text / 100 * tallage)}`;
-	};
-
-	/*import ImgClM_1 from './img/clothes/male/1.png';
-import ImgClM_2 from './img/clothes/male/2.png';
-import ImgClM_3 from './img/clothes/male/3.png';
-import ImgClM_4 from './img/clothes/male/4.png';
-import ImgClM_5 from './img/clothes/male/5.png';
-import ImgClM_6 from './img/clothes/male/6.png';
-import ImgClM_7 from './img/clothes/male/7.png';
-import ImgClM_8 from './img/clothes/male/8.png';
-import ImgClM_9 from './img/clothes/male/9.png';
-import ImgClM_10 from './img/clothes/male/10.png';
-import ImgClM_11 from './img/clothes/male/11.png';
-import ImgClM_12 from './img/clothes/male/12.png';
-import ImgClM_13 from './img/clothes/male/13.png';
-import ImgClM_14 from './img/clothes/male/14.png';
-import ImgClM_15 from './img/clothes/male/15.png';
-import ImgClM_16 from './img/clothes/male/16.png';
-import ImgClM_17 from './img/clothes/male/17.png';
-import ImgClM_18 from './img/clothes/male/18.png';
-import ImgClM_19 from './img/clothes/male/19.png';
-import ImgClM_20 from './img/clothes/male/20.png';
-import ImgClM_21 from './img/clothes/male/21.png';
-import ImgClM_22 from './img/clothes/male/22.png';
-import ImgClM_23 from './img/clothes/male/23.png';
-
-import ImgClF_1 from './img/clothes/female/1.png';
-import ImgClF_2 from './img/clothes/female/2.png';
-import ImgClF_3 from './img/clothes/female/3.png';
-import ImgClF_4 from './img/clothes/female/4.png';
-import ImgClF_5 from './img/clothes/female/5.png';
-import ImgClF_6 from './img/clothes/female/6.png';
-import ImgClF_7 from './img/clothes/female/7.png';
-import ImgClF_8 from './img/clothes/female/8.png';
-import ImgClF_9 from './img/clothes/female/9.png';
-import ImgClF_10 from './img/clothes/female/10.png';
-import ImgClF_17 from './img/clothes/female/17.png';
-import ImgClF_18 from './img/clothes/female/18.png';
-import ImgClF_19 from './img/clothes/female/19.png';
-import ImgClF_20 from './img/clothes/female/20.png';
-import ImgClF_21 from './img/clothes/female/21.png';
-import ImgClF_22 from './img/clothes/female/22.png';
-import ImgClF_23 from './img/clothes/female/23.png';*/
-	const shopList = [
-		{
-			title: "Основное",
-			desc: "",
-			function: "onSelectPrice",
-			img: (_img_buy_svg__WEBPACK_IMPORTED_MODULE_7___default()),
-			list: [
-				/*{
-    name: "Пополнить",
-    desc: "",
-    btnName: "Купить",
-    img: ImgBuy,
-},*/
-				{
-					name: "Конвертация",
-					btnName: "Конвертировать",
-					desc: "",
-					img: (_img_conversion_svg__WEBPACK_IMPORTED_MODULE_8___default())
-				},
-				{
-					name: "Игра сапер",
-					btnName: "Играть",
-					desc: "",
-					img: (_img_sapper_png__WEBPACK_IMPORTED_MODULE_9___default())
-				}
-			]
-		},
-		{
-			title: "Персонаж",
-			desc: "",
-			function: "onSelectP",
-			img: (_img_char_png__WEBPACK_IMPORTED_MODULE_6___default()),
-			list: [
-				{
-					id: 0,
-					isName: true,
-					name: "Сменить имя",
-					desc: "",
-					text: `Позволяет один раз сменить имя одного
-                            Вашего персонажа.
-                            После смены имени персонаж забудет о совершенных ранее рукопожатиях,
-                            при этом инвентарь и статистика персонажа никак не изменятся. Только никнейм.`,
-					img: (_img_p_1_svg__WEBPACK_IMPORTED_MODULE_10___default()),
-					price: 800
-				},
-				{
-					id: 1,
-					name: "Сменить внешность",
-					desc: "",
-					text: `После оплаты этой функции,
-                            Ваш персонаж будет отправлен в редактор внешности (как при создании персонажа),
-                            где Вы сможете заново настроить его внешность.
-                            Содержимое инвентаря и татуировки останутся.`,
-					img: (_img_p_2_svg__WEBPACK_IMPORTED_MODULE_11___default()),
-					price: 1000
-				},
-				{
-					id: 2,
-					name: "Снятие варна",
-					desc: "",
-					text: `Warn - предупреждение от Администрации. Эта донат-функция снимает только 1 warn.
-                        В случае, если у вас 2 warn'a, то для полного снятия потребуется дважды оплатить "Снятие WARN".
-                        Если у вас накопится 3 warn'a одновременно - персонаж будет автоматически заблокирован на 30 дней.`,
-					img: (_img_p_3_svg__WEBPACK_IMPORTED_MODULE_12___default()),
-					price: 1000
-				},
-				{
-					id: 3,
-					isNumber: true,
-					name: "Покупка номера",
-					desc: "",
-					text: `Долгожданная система покупки номера для автомобиля!
-                        Соберите свой уникальный номер из букв и/или цифр и пусть все вокруг завидуют...
-                        Номер на авто выдаётся как предмет в инвентарь.`,
-					img: (_img_number_png__WEBPACK_IMPORTED_MODULE_14___default()),
-					btnName: "Купить"
-				},
-				{
-					id: 4,
-					isSim: true,
-					name: "Покупка SIM",
-					desc: "",
-					text: `Долгожданная система покупки номера для телефона!
-                        Соберите свой уникальный номер из любых цифр и пусть все вокруг завидуют...
-                        Номер на авто выдаётся как предмет в инвентарь.`,
-					img: (_img_sim_png__WEBPACK_IMPORTED_MODULE_13___default()),
-					btnName: "Купить"
-				}
-			]
-		}
-	]; /*{
-    title: "Мужская одежда",
-    desc: "",
-    function: "onSelectC",
-    img: ImgClM_11,
-    list: [
-        {
-            id: 0,
-            name: "Борода",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_2,
-            price: 30000,
-        },
-        {
-            id: 1,
-            name: "Маска крысы",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_17,
-            price: 1000,
-        },
-        {
-            id: 2,
-            name: "Неоновая маска",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_18,
-            price: 2000,
-        },
-        {
-            id: 3,
-            name: "Маска Marshmallow",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_5,
-            price: 35000,
-        },
-        {
-            id: 4,
-            name: "Неоновые очки",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_19,
-            price: 10000,
-        },
-        {
-            id: 5,
-            name: "Неоновый шлем",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_20,
-            price: 30000,
-        },
-        {
-            id: 6,
-            name: "Фуражка адмирала",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_21,
-            price: 1500,
-        },
-        {
-            id: 7,
-            name: "Модная повязка",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_6,
-            price: 4200,
-        },
-        {
-            id: 8,
-            name: "Неоновые штаны",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_23,
-            price: 25000,
-        },
-        {
-            id: 9,
-            name: "Яркие штаны",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_13,
-            price: 20000,
-        },
-        {
-            id: 10,
-            name: "Штаны с подсветкой",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_16,
-            price: 20000,
-        },
-        {
-            id: 11,
-            name: "Шорты Supreme",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_1,
-            price: 5000,
-        },
-        {
-            id: 12,
-            name: "Штаны GUCCI",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_12,
-            price: 30000,
-        },
-        {
-            id: 13,
-            name: "Неоновая обувь",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_22,
-            price: 25000,
-        },
-        {
-            id: 14,
-            name: "Ласты",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_4,
-            price: 3000,
-        },
-        {
-            id: 15,
-            name: "Неоновый верх",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_10,
-            price: 15000,
-        },
-        {
-            id: 16,
-            name: "Яркий верх",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_14,
-            price: 10000,
-        },
-        {
-            id: 17,
-            name: "Верх с подсветкой",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_15,
-            price: 10000,
-        },
-        {
-            id: 18,
-            name: "Толстовка GUCCI",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_11,
-            price: 30000,
-        },
-        {
-            id: 19,
-            name: "Модная футболка",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClM_7,
-            price: 5000,
-        },
-    ]
-},
-{
-    title: "Женская одежда",
-    desc: "",
-    function: "onSelectC",
-    img: ImgClF_1,
-    list: [
-        {
-            id: 20,
-            name: "Маска крысы",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_17,
-            price: 1000,
-        },
-        {
-            id: 21,
-            name: "Неоновая маска",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_18,
-            price: 2000,
-        },
-        {
-            id: 22,
-            name: "Маска Marshmallow",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_7,
-            price: 35000,
-        },
-        {
-            id: 23,
-            name: "Неоновые очки",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_19,
-            price: 10000,
-        },
-        {
-            id: 24,
-            name: "Неоновый шлем",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_20,
-            price: 30000,
-        },
-        {
-            id: 25,
-            name: "Фуражка адмирала",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_21,
-            price: 1500,
-        },
-        {
-            id: 26,
-            name: "Неоновые штаны",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_2,
-            price: 25000,
-        },
-        {
-            id: 27,
-            name: "Яркие штаны",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_5,
-            price: 20000,
-        },
-        {
-            id: 28,
-            name: "Штаны с подсветкой",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_10,
-            price: 20000,
-        },
-        {
-            id: 29,
-            name: "Неоновая обувь",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_22,
-            price: 10000,
-        },
-        {
-            id: 30,
-            name: "Ласты",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_8,
-            price: 3000,
-        },
-        {
-            id: 31,
-            name: "Неоновый верх",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_3,
-            price: 15000,
-        },
-        {
-            id: 32,
-            name: "Яркий верх",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_6,
-            price: 10000,
-        },
-        {
-            id: 33,
-            name: "Верх с подсветкой",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_9,
-            price: 10000,
-        },
-        {
-            id: 34,
-            name: "Модная футболка",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_1,
-            price: 2000,
-        },
-        {
-            id: 35,
-            name: "Пошлая футболка",
-            desc: "",
-            text: `Одежда`,
-            img: ImgClF_4,
-            price: 4000,
-        },
-    ]
-}*/
-
-	let FirstName = "", LastName = "";
-
-	const onToServer = item => {
-		switch (shopList[selectIndex].function) {
-			case "onSelectPrice":
-				if (item.btnName === "Купить") SetPopup("PopupPayment", 0); else if (item.btnName === "Конвертировать") SetPopup("PopupChange"); else window.router.setView('DonateSapper');
-				break;
-			case "onSelectP":
-				if (item.isNumber) {
-					SetPopup("PopupNomer");
-					return;
-				}
-				if (item.isSim) {
-					SetPopup("PopupSim");
-					return;
-				}
-				if (item.isName) {
-					let check;
-					check = (0,api_validation__WEBPACK_IMPORTED_MODULE_4__.validate)("name", FirstName);
-
-					if (!check.valid) {
-						window.notificationAdd(4, 9, check.text, 3000);
-						return;
-					}
-
-					check = (0,api_validation__WEBPACK_IMPORTED_MODULE_4__.validate)("surname", LastName);
-
-					if (!check.valid) {
-						window.notificationAdd(4, 9, check.text, 3000);
-						return;
-					}
-
-					item.isName = `${FirstName}_${LastName}`;
-					item.text = `Вы действительно хотите сменить ник на ${item.isName}`;
-				}
-				SetPopup("PopupPPopup", item);
-				break;
-			case "onSelectC":
-				SetPopup("PopupCPopup", item);
-				break;
-		}
-	};
-
-	const onSelectPrice = item => {
-		if (!item.price) SetPopup("PopupPayment", 0); else SetPopup("PopupPayment", item.priceReal);
-	};
-
-	function input0_input_handler() {
-		FirstName = this.value;
-		$$invalidate(1, FirstName);
-	}
-
-	function input1_input_handler() {
-		LastName = this.value;
-		$$invalidate(2, LastName);
-	}
-
-	const click_handler = item => onToServer(item);
-	const click_handler_1 = index => $$invalidate(0, selectIndex = index);
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_1__.serverDonatMultiplier, $$value => $$invalidate(1, $serverDonatMultiplier = $$value));
+	let { close } = $$props;
 
 	$$self.$$set = $$props => {
-		if ('SetPopup' in $$props) $$invalidate(5, SetPopup = $$props.SetPopup);
+		if ('close' in $$props) $$invalidate(0, close = $$props.close);
 	};
 
-	return [
-		selectIndex,
-		FirstName,
-		LastName,
-		shopList,
-		onToServer,
-		SetPopup,
-		input0_input_handler,
-		input1_input_handler,
-		click_handler,
-		click_handler_1
-	];
+	return [close, $serverDonatMultiplier];
 }
 
-class Shop extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+class TopupModal extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetPopup: 5 });
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { close: 0 });
 	}
 }
 
 
 if (false) {}
 
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Shop);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/elements/shop/pPopup.svelte":
-/*!***********************************************************!*\
-  !*** ./src/views/donate/main/elements/shop/pPopup.svelte ***!
-  \***********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* src/views/donate/main/elements/shop/pPopup.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-function create_fragment(ctx) {
-	let div15;
-	let div10;
-	let div2;
-	let div0;
-	let t0;
-	let div1;
-	let t1;
-	let div9;
-	let div3;
-	let t2_value = /*popupData*/ ctx[0].name + "";
-	let t2;
-	let t3;
-	let div4;
-	let t6;
-	let div6;
-	let div5;
-	let t7_value = /*popupData*/ ctx[0].text + "";
-	let t7;
-	let t8;
-	let div8;
-	let div7;
-	let t9_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Купить за') + "";
-	let t9;
-	let t10;
-	let t11_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*popupData*/ ctx[0].price) + "";
-	let t11;
-	let t12;
-	let t13;
-	let div14;
-	let div12;
-	let t16;
-	let div13;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Что входит в набор')}?`;
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t9_value);
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div12.innerHTML = `<span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div>`;
-
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div13.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Нажми, чтобы закрыть')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__special-mainimg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__special-sunduk");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + /*popupData*/ ctx[0].img + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__specialblock-left");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__special-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__special-gray");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__special-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__special-nabor");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__special-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__special-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newdonate__escape-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "newdonate__special");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div15, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div8, "click", /*onBuy*/ ctx[1]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div10, "mouseenter", /*mouseenter_handler*/ ctx[3]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div10, "mouseleave", /*mouseleave_handler*/ ctx[4])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (dirty & /*popupData*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + /*popupData*/ ctx[0].img + ")");
-			}
-
-			if (dirty & /*popupData*/ 1 && t2_value !== (t2_value = /*popupData*/ ctx[0].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-			if (dirty & /*popupData*/ 1 && t7_value !== (t7_value = /*popupData*/ ctx[0].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
-			if (dirty & /*popupData*/ 1 && t11_value !== (t11_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_2__.format)("money", /*popupData*/ ctx[0].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div15);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(5, $accountRedbucks = $$value));
-	let { popupData } = $$props;
-	let { SetPopup } = $$props;
-
-	const onBuy = () => {
-		if ($accountRedbucks < popupData.price) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		SetPopup();
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.donate.buy.char", popupData.id, !popupData.isName ? "" : popupData.isName);
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	$$self.$$set = $$props => {
-		if ('popupData' in $$props) $$invalidate(0, popupData = $$props.popupData);
-		if ('SetPopup' in $$props) $$invalidate(2, SetPopup = $$props.SetPopup);
-	};
-
-	return [popupData, onBuy, SetPopup, mouseenter_handler, mouseleave_handler];
-}
-
-class PPopup extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { popupData: 0, SetPopup: 2 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (PPopup);
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (TopupModal);
 
 
 /***/ }),
@@ -73188,31 +68618,33 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var _assets_main_sass__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./assets/main.sass */ "./src/views/donate/main/assets/main.sass");
-/* harmony import */ var _assets_main_sass__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_assets_main_sass__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _ui_donate_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../ui/donate.scss */ "./src/views/donate/ui/donate.scss");
+/* harmony import */ var _ui_donate_scss__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_ui_donate_scss__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* harmony import */ var svelte_transition__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! svelte/transition */ "./node_modules/svelte/transition/index.mjs");
 /* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
 /* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
-/* harmony import */ var _mainmenu_svelte__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./mainmenu.svelte */ "./src/views/donate/main/mainmenu.svelte");
-/* harmony import */ var _elements_shop_index_svelte__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./elements/shop/index.svelte */ "./src/views/donate/main/elements/shop/index.svelte");
-/* harmony import */ var _elements_personal_index_svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./elements/personal/index.svelte */ "./src/views/donate/main/elements/personal/index.svelte");
-/* harmony import */ var _elements_roulette_index_svelte__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./elements/roulette/index.svelte */ "./src/views/donate/main/elements/roulette/index.svelte");
-/* harmony import */ var _elements_roulette_list_svelte__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./elements/roulette/list.svelte */ "./src/views/donate/main/elements/roulette/list.svelte");
-/* harmony import */ var _elements_premium_index_svelte__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./elements/premium/index.svelte */ "./src/views/donate/main/elements/premium/index.svelte");
-/* harmony import */ var _popup_popupchange_svelte__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./popup/popupchange.svelte */ "./src/views/donate/main/popup/popupchange.svelte");
-/* harmony import */ var _elements_premium_popup_svelte__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./elements/premium/popup.svelte */ "./src/views/donate/main/elements/premium/popup.svelte");
-/* harmony import */ var _popup_popuppayment_svelte__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./popup/popuppayment.svelte */ "./src/views/donate/main/popup/popuppayment.svelte");
-/* harmony import */ var _elements_personal_dpPopup_svelte__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./elements/personal/dpPopup.svelte */ "./src/views/donate/main/elements/personal/dpPopup.svelte");
-/* harmony import */ var _elements_shop_pPopup_svelte__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./elements/shop/pPopup.svelte */ "./src/views/donate/main/elements/shop/pPopup.svelte");
-/* harmony import */ var _elements_shop_cPopup_svelte__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./elements/shop/cPopup.svelte */ "./src/views/donate/main/elements/shop/cPopup.svelte");
-/* harmony import */ var _popup_popupnomer_svelte__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./popup/popupnomer.svelte */ "./src/views/donate/main/popup/popupnomer.svelte");
-/* harmony import */ var _popup_popupsim_svelte__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./popup/popupsim.svelte */ "./src/views/donate/main/popup/popupsim.svelte");
-/* harmony import */ var _popup_popupinfo_svelte__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./popup/popupinfo.svelte */ "./src/views/donate/main/popup/popupinfo.svelte");
-/* harmony import */ var api_functions__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! api/functions */ "./src/api/functions.js");
+/* harmony import */ var api_functions__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! api/functions */ "./src/api/functions.js");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Coin_svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../ui/Coin.svelte */ "./src/views/donate/ui/Coin.svelte");
+/* harmony import */ var _ui_Toasts_svelte__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../ui/Toasts.svelte */ "./src/views/donate/ui/Toasts.svelte");
+/* harmony import */ var _ui_BuyModal_svelte__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../ui/BuyModal.svelte */ "./src/views/donate/ui/BuyModal.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _ui_pricing_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../ui/pricing.js */ "./src/views/donate/ui/pricing.js");
+/* harmony import */ var _state_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./state.js */ "./src/views/donate/main/state.js");
+/* harmony import */ var _TopupModal_svelte__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./TopupModal.svelte */ "./src/views/donate/main/TopupModal.svelte");
+/* harmony import */ var _sections_Home_svelte__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./sections/Home.svelte */ "./src/views/donate/main/sections/Home.svelte");
+/* harmony import */ var _sections_Packs_svelte__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./sections/Packs.svelte */ "./src/views/donate/main/sections/Packs.svelte");
+/* harmony import */ var _sections_Premium_svelte__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./sections/Premium.svelte */ "./src/views/donate/main/sections/Premium.svelte");
+/* harmony import */ var _sections_Cases_svelte__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./sections/Cases.svelte */ "./src/views/donate/main/sections/Cases.svelte");
+/* harmony import */ var _sections_CaseView_svelte__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./sections/CaseView.svelte */ "./src/views/donate/main/sections/CaseView.svelte");
+/* harmony import */ var _sections_Services_svelte__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./sections/Services.svelte */ "./src/views/donate/main/sections/Services.svelte");
+/* harmony import */ var _sections_Numbers_svelte__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./sections/Numbers.svelte */ "./src/views/donate/main/sections/Numbers.svelte");
+/* harmony import */ var _sections_Exchange_svelte__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./sections/Exchange.svelte */ "./src/views/donate/main/sections/Exchange.svelte");
+/* harmony import */ var _sections_Games_svelte__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./sections/Games.svelte */ "./src/views/donate/main/sections/Games.svelte");
 /* src/views/donate/main/index.svelte generated by Svelte v3.59.2 */
 
 
@@ -73241,364 +68673,203 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function create_if_block(ctx) {
-	let t0;
-	let div21;
-	let div2;
-	let div1;
-	let div0;
-	let t1_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[5], "H:mm") + "";
-	let t1;
-	let t2;
-	let t3_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[5], "DD.MM.YYYY") + "";
-	let t3;
-	let t4;
-	let div20;
-	let div9;
-	let div7;
-	let div3;
-	let t5;
-	let div4;
-	let t7;
-	let div6;
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[24] = list[i];
+	return child_ctx;
+}
+
+// (115:12) {#each NAV as n}
+function create_each_block(ctx) {
+	let button;
+	let icon;
 	let span;
-	let t8;
-	let div5;
-	let t10;
-	let div8;
-	let t11_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Добро пожаловать! На этой странице представлены к приобретению за') + "";
-	let t11;
-	let b;
-	let t13;
-	let t14_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'кейсы, подписки, VIP-статусы, донат-пакеты, редкие вещи, смена имени/внешности, конвертация валюты и другие интересности') + "";
-	let t14;
-	let t15;
-	let t16;
-	let div19;
-	let div15;
-	let div14;
-	let div12;
-	let div10;
-	let t17;
-	let div11;
-	let t18_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*$accountRedbucks*/ ctx[6]) + "";
-	let t18;
-	let t19;
-	let div13;
-	let t21;
-	let div18;
-	let div17;
-	let div16;
-	let t23;
-	let t24;
-	let switch_instance;
+	let t0_value = /*n*/ ctx[24].label + "";
+	let t0;
+	let t1;
 	let current;
 	let mounted;
 	let dispose;
-	let if_block0 = /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]] && create_if_block_2(ctx);
-	let if_block1 = /*$serverDonatMultiplier*/ ctx[7] > 1 && create_if_block_1(ctx);
-	var switch_value = /*Views*/ ctx[8][/*SelectView*/ ctx[0]];
+	icon = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_10__.default({ props: { name: /*n*/ ctx[24].icon } });
 
-	function switch_props(ctx) {
-		return {
-			props: {
-				SetView: /*SetView*/ ctx[9],
-				SetPopup: /*SetPopup*/ ctx[11],
-				isPopup: /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]]
-			}
-		};
-	}
-
-	if (switch_value) {
-		switch_instance = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.construct_svelte_component)(switch_value, switch_props(ctx));
+	function click_handler() {
+		return /*click_handler*/ ctx[15](/*n*/ ctx[24]);
 	}
 
 	return {
 		c() {
-			if (if_block0) if_block0.c();
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Донат-меню')}`;
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Назад')}`;
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "RB";
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(":");
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t14_value);
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(";");
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div13.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Подробнее')}`;
-			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div16.textContent = "Донат в lk.redage.net";
-			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block1) if_block1.c();
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(switch_instance.$$.fragment);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "time");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "box-time");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "box-date");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "shop-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "back-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "back-button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*SelectView*/ ctx[0] !== "MainMenu");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "header__title-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__subtitle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__header-left");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__coin redbucks");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "newdonate__count");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "header-coin__top");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newdonate__header-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "newdonate__header-coin");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "newdonate__header-coins");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "newdonate__button-main");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div18, "class", "newdonate__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div19, "class", "newdonate__header-right");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div20, "class", "newdonate__header");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div21, "id", "newdonate");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div21, "popupOpened", /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]]);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-nav__item");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*navActive*/ ctx[5] === /*n*/ ctx[24].id);
 		},
 		m(target, anchor) {
-			if (if_block0) if_block0.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div21, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, div20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t23);
-			if (if_block1) if_block1.m(div17, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, t24);
-			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div21, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t1);
 			current = true;
 
 			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", /*click_handler_1*/ ctx[16]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div14, "click", /*click_handler_2*/ ctx[17])
-				];
-
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
 				mounted = true;
 			}
 		},
-		p(ctx, dirty) {
-			if (/*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]]) {
-				if (if_block0) {
-					if_block0.p(ctx, dirty);
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
 
-					if (dirty & /*SelectPopup*/ 2) {
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
-					}
-				} else {
-					if_block0 = create_if_block_2(ctx);
-					if_block0.c();
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
-					if_block0.m(t0.parentNode, t0);
-				}
-			} else if (if_block0) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0, 1, 1, () => {
-					if_block0 = null;
-				});
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
-			}
-
-			if ((!current || dirty & /*$serverDateTime*/ 32) && t1_value !== (t1_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[5], "H:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if ((!current || dirty & /*$serverDateTime*/ 32) && t3_value !== (t3_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[5], "DD.MM.YYYY") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-
-			if (!current || dirty & /*SelectView*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*SelectView*/ ctx[0] !== "MainMenu");
-			}
-
-			if ((!current || dirty & /*$accountRedbucks*/ 64) && t18_value !== (t18_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*$accountRedbucks*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, t18_value);
-
-			if (/*$serverDonatMultiplier*/ ctx[7] > 1) {
-				if (if_block1) {
-					if_block1.p(ctx, dirty);
-				} else {
-					if_block1 = create_if_block_1(ctx);
-					if_block1.c();
-					if_block1.m(div17, null);
-				}
-			} else if (if_block1) {
-				if_block1.d(1);
-				if_block1 = null;
-			}
-
-			const switch_instance_changes = {};
-			if (dirty & /*SelectPopup*/ 2) switch_instance_changes.isPopup = /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]];
-
-			if (dirty & /*SelectView*/ 1 && switch_value !== (switch_value = /*Views*/ ctx[8][/*SelectView*/ ctx[0]])) {
-				if (switch_instance) {
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
-					const old_component = switch_instance;
-
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(old_component.$$.fragment, 1, 0, () => {
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(old_component, 1);
-					});
-
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
-				}
-
-				if (switch_value) {
-					switch_instance = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.construct_svelte_component)(switch_value, switch_props(ctx));
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(switch_instance.$$.fragment);
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(switch_instance.$$.fragment, 1);
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div21, null);
-				} else {
-					switch_instance = null;
-				}
-			} else if (switch_value) {
-				switch_instance.$set(switch_instance_changes);
-			}
-
-			if (!current || dirty & /*Popups, SelectPopup*/ 1026) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div21, "popupOpened", /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]]);
+			if (!current || dirty & /*navActive, NAV*/ 544) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*navActive*/ ctx[5] === /*n*/ ctx[24].id);
 			}
 		},
 		i(local) {
 			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0);
-			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(switch_instance.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
 			current = true;
 		},
 		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0);
-			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(switch_instance.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
 			current = false;
 		},
 		d(detaching) {
-			if (if_block0) if_block0.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div21);
-			if (if_block1) if_block1.d();
-			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(switch_instance);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
 			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+			dispose();
 		}
 	};
 }
 
-// (93:4) {#if Popups[SelectPopup]}
+// (141:20) {#if $serverDonatMultiplier > 1}
+function create_if_block_3(ctx) {
+	let span;
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("×");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*$serverDonatMultiplier*/ ctx[8]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-btn__chip");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*$serverDonatMultiplier*/ 256) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*$serverDonatMultiplier*/ ctx[8]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (154:12) {:else}
+function create_else_block(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `<span class="ds-spinner"></span>Загружаем магазин…`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-loading");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (148:12) {#if isLoad}
 function create_if_block_2(ctx) {
+	let previous_key = /*section*/ ctx[0];
+	let key_block_anchor;
+	let current;
+	let key_block = create_key_block(ctx);
+
+	return {
+		c() {
+			key_block.c();
+			key_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			key_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, key_block_anchor, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty & /*section*/ 1 && (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal)(previous_key, previous_key = /*section*/ ctx[0])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(key_block, 1, 1, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				key_block = create_key_block(ctx);
+				key_block.c();
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(key_block, 1);
+				key_block.m(key_block_anchor.parentNode, key_block_anchor);
+			} else {
+				key_block.p(ctx, dirty);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(key_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(key_block);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(key_block_anchor);
+			key_block.d(detaching);
+		}
+	};
+}
+
+// (149:16) {#key section}
+function create_key_block(ctx) {
 	let div;
 	let switch_instance;
 	let div_intro;
-	let div_outro;
 	let current;
-	let mounted;
-	let dispose;
-	var switch_value = /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]];
+	var switch_value = /*page*/ ctx[1].view;
 
 	function switch_props(ctx) {
-		return {
-			props: {
-				SetPopup: /*SetPopup*/ ctx[11],
-				popupData: /*SelectPopupData*/ ctx[2]
-			}
-		};
+		return {};
 	}
 
 	if (switch_value) {
 		switch_instance = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.construct_svelte_component)(switch_value, switch_props(ctx));
-		switch_instance.$on("mouseenter", /*mouseenter_handler*/ ctx[13]);
-		switch_instance.$on("mouseleave", /*mouseleave_handler*/ ctx[14]);
 	}
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(switch_instance.$$.fragment);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "id", "newdonate__popup");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-page");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div, null);
 			current = true;
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*click_handler*/ ctx[15]);
-				mounted = true;
-			}
 		},
 		p(ctx, dirty) {
-			const switch_instance_changes = {};
-			if (dirty & /*SelectPopupData*/ 4) switch_instance_changes.popupData = /*SelectPopupData*/ ctx[2];
-
-			if (dirty & /*SelectPopup*/ 2 && switch_value !== (switch_value = /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]])) {
+			if (dirty & /*page*/ 2 && switch_value !== (switch_value = /*page*/ ctx[1].view)) {
 				if (switch_instance) {
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 					const old_component = switch_instance;
@@ -73612,8 +68883,6 @@ function create_if_block_2(ctx) {
 
 				if (switch_value) {
 					switch_instance = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.construct_svelte_component)(switch_value, switch_props(ctx));
-					switch_instance.$on("mouseenter", /*mouseenter_handler*/ ctx[13]);
-					switch_instance.$on("mouseleave", /*mouseleave_handler*/ ctx[14]);
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(switch_instance.$$.fragment);
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(switch_instance.$$.fragment, 1);
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div, null);
@@ -73621,225 +68890,732 @@ function create_if_block_2(ctx) {
 					switch_instance = null;
 				}
 			} else if (switch_value) {
-				switch_instance.$set(switch_instance_changes);
-			}
-
-			if (!current || dirty & /*Popups, SelectPopup*/ 1026) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*Popups*/ ctx[10][/*SelectPopup*/ ctx[1]]);
+				
 			}
 		},
 		i(local) {
 			if (current) return;
 			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(switch_instance.$$.fragment, local);
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
-				if (!current) return;
-				if (div_outro) div_outro.end(1);
-				div_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div, svelte_transition__WEBPACK_IMPORTED_MODULE_3__.fade, { duration: 250 });
-				div_intro.start();
-			});
+			if (!div_intro) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
+					div_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div, svelte_transition__WEBPACK_IMPORTED_MODULE_3__.fade, { duration: 160 });
+					div_intro.start();
+				});
+			}
 
 			current = true;
 		},
 		o(local) {
 			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(switch_instance.$$.fragment, local);
-			if (div_intro) div_intro.invalidate();
-			div_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div, svelte_transition__WEBPACK_IMPORTED_MODULE_3__.fade, { duration: 200 });
 			current = false;
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
 			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(switch_instance);
-			if (detaching && div_outro) div_outro.end();
-			mounted = false;
-			dispose();
 		}
 	};
 }
 
-// (140:24) {#if $serverDonatMultiplier > 1}
+// (163:42) 
 function create_if_block_1(ctx) {
-	let div;
-	let t0;
-	let t1;
+	let topupmodal;
+	let current;
+	topupmodal = new _TopupModal_svelte__WEBPACK_IMPORTED_MODULE_17__.default({ props: { close: /*closeModal*/ ctx[11] } });
 
 	return {
 		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("x");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*$serverDonatMultiplier*/ ctx[7]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newdonate__button-x2");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(topupmodal.$$.fragment);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(topupmodal, target, anchor);
+			current = true;
 		},
-		p(ctx, dirty) {
-			if (dirty & /*$serverDonatMultiplier*/ 128) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*$serverDonatMultiplier*/ ctx[7]);
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(topupmodal.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(topupmodal.$$.fragment, local);
+			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(topupmodal, detaching);
+		}
+	};
+}
+
+// (161:0) {#if modal && modal.type === "buy"}
+function create_if_block(ctx) {
+	let buymodal;
+	let current;
+
+	buymodal = new _ui_BuyModal_svelte__WEBPACK_IMPORTED_MODULE_13__.default({
+			props: {
+				data: /*modal*/ ctx[3].data,
+				close: /*closeModal*/ ctx[11],
+				openTopup: /*openTopup*/ ctx[12]
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(buymodal.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(buymodal, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const buymodal_changes = {};
+			if (dirty & /*modal*/ 8) buymodal_changes.data = /*modal*/ ctx[3].data;
+			buymodal.$set(buymodal_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(buymodal.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(buymodal.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(buymodal, detaching);
 		}
 	};
 }
 
 function create_fragment(ctx) {
-	let if_block_anchor;
+	let div11;
+	let div10;
+	let aside;
+	let div4;
+	let div0;
+	let icon0;
+	let t0;
+	let div3;
+	let t4;
+	let nav;
+	let t5;
+	let div7;
+	let div5;
+	let icon1;
+	let t6_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[6], "H:mm") + "";
+	let t6;
+	let t7;
+	let t8_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[6], "DD.MM.YYYY") + "";
+	let t8;
+	let t9;
+	let div6;
+	let t12;
+	let main;
+	let header;
+	let div8;
+	let h1;
+	let t13_value = /*page*/ ctx[1].title + "";
+	let t13;
+	let t14;
+	let p;
+	let t15_value = /*page*/ ctx[1].sub + "";
+	let t15;
+	let t16;
+	let div9;
+	let button0;
+	let coin;
+	let t17;
+	let span1;
+	let t18_value = ((0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*$accountRedbucks*/ ctx[7]) || 0) + "";
+	let t18;
+	let t19;
+	let span2;
+	let t21;
+	let button1;
+	let icon2;
+	let t22;
+	let t23;
+	let button2;
+	let icon3;
+	let t24;
+	let section_1;
+	let current_block_type_index;
+	let if_block1;
+	let t25;
+	let current_block_type_index_1;
+	let if_block2;
+	let t26;
+	let toasts;
 	let current;
 	let mounted;
 	let dispose;
-	let if_block = /*isLoad*/ ctx[4] && create_if_block(ctx);
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_10__.default({ props: { name: "bag" } });
+	let each_value = /*NAV*/ ctx[9];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_10__.default({ props: { name: "clock" } });
+	coin = new _ui_Coin_svelte__WEBPACK_IMPORTED_MODULE_11__.default({});
+	icon2 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_10__.default({ props: { name: "plus" } });
+	let if_block0 = /*$serverDonatMultiplier*/ ctx[8] > 1 && create_if_block_3(ctx);
+	icon3 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_10__.default({ props: { name: "close" } });
+	const if_block_creators = [create_if_block_2, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*isLoad*/ ctx[4]) return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	const if_block_creators_1 = [create_if_block, create_if_block_1];
+	const if_blocks_1 = [];
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*modal*/ ctx[3] && /*modal*/ ctx[3].type === "buy") return 0;
+		if (/*modal*/ ctx[3] && /*modal*/ ctx[3].type === "topup") return 1;
+		return -1;
+	}
+
+	if (~(current_block_type_index_1 = select_block_type_1(ctx, -1))) {
+		if_block2 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+	}
+
+	toasts = new _ui_Toasts_svelte__WEBPACK_IMPORTED_MODULE_12__.default({});
 
 	return {
 		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			aside = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("aside");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div3.innerHTML = `<div class="ds-brand__name">Донат-магазин</div> 
+                <div class="ds-brand__sub">Покупки за RB</div>`;
+
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			nav = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("nav");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ");
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6.innerHTML = `<span class="ds-kbd">ESC</span>назад / закрыть`;
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			main = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("main");
+			header = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("header");
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			h1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("h1");
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t13_value);
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t15_value);
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(coin.$$.fragment);
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span2.textContent = "RB";
+			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
+			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Пополнить\n                    ");
+			if (if_block0) if_block0.c();
+			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon3.$$.fragment);
+			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			section_1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
+			if_block1.c();
+			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(toasts.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-brand__mark");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-brand");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(nav, "class", "ds-nav");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-side__time");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-side__hint");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-side__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(aside, "class", "ds-side");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "ds-header__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ds-balance__num");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "ds-balance__cur");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ds-balance");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "title", "Баланс RB");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ds-btn primary");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "class", "ds-iconbtn");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "title", "Закрыть (ESC)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "ds-header__right");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(header, "class", "ds-header");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section_1, "class", "ds-content");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(main, "class", "ds-main");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "id", "dshop");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div10, "blurred", !!/*modal*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "ds-root");
 		},
 		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div11, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, aside);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, nav);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(nav, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div5, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, main);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(main, header);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, h1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(h1, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, p);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(p, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(coin, button0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, t19);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t21);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, button1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t22);
+			if (if_block0) if_block0.m(button1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t23);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, button2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon3, button2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(main, t24);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(main, section_1);
+			if_blocks[current_block_type_index].m(section_1, null);
+			/*section_1_binding*/ ctx[16](section_1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t25);
+
+			if (~current_block_type_index_1) {
+				if_blocks_1[current_block_type_index_1].m(div11, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t26);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(toasts, div11, null);
 			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window, "keyup", /*HandleKeyDown*/ ctx[12]);
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window, "keyup", /*HandleKeyDown*/ ctx[14]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*openTopup*/ ctx[12]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*openTopup*/ ctx[12]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button2, "click", /*close*/ ctx[13])
+				];
+
 				mounted = true;
 			}
 		},
 		p(ctx, [dirty]) {
-			if (/*isLoad*/ ctx[4]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
+			if (dirty & /*navActive, NAV, go*/ 1568) {
+				each_value = /*NAV*/ ctx[9];
+				let i;
 
-					if (dirty & /*isLoad*/ 16) {
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(nav, null);
 					}
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
 				}
-			} else if (if_block) {
+
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block, 1, 1, () => {
-					if_block = null;
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if ((!current || dirty & /*$serverDateTime*/ 64) && t6_value !== (t6_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[6], "H:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+			if ((!current || dirty & /*$serverDateTime*/ 64) && t8_value !== (t8_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_8__.TimeFormat)(/*$serverDateTime*/ ctx[6], "DD.MM.YYYY") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+			if ((!current || dirty & /*page*/ 2) && t13_value !== (t13_value = /*page*/ ctx[1].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, t13_value);
+			if ((!current || dirty & /*page*/ 2) && t15_value !== (t15_value = /*page*/ ctx[1].sub + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t15, t15_value);
+			if ((!current || dirty & /*$accountRedbucks*/ 128) && t18_value !== (t18_value = ((0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*$accountRedbucks*/ ctx[7]) || 0) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, t18_value);
+
+			if (/*$serverDonatMultiplier*/ ctx[8] > 1) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_3(ctx);
+					if_block0.c();
+					if_block0.m(button1, null);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
 				});
 
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block1 = if_blocks[current_block_type_index];
+
+				if (!if_block1) {
+					if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block1.c();
+				} else {
+					if_block1.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+				if_block1.m(section_1, null);
+			}
+
+			if (!current || dirty & /*modal*/ 8) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div10, "blurred", !!/*modal*/ ctx[3]);
+			}
+
+			let previous_block_index_1 = current_block_type_index_1;
+			current_block_type_index_1 = select_block_type_1(ctx, dirty);
+
+			if (current_block_type_index_1 === previous_block_index_1) {
+				if (~current_block_type_index_1) {
+					if_blocks_1[current_block_type_index_1].p(ctx, dirty);
+				}
+			} else {
+				if (if_block2) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks_1[previous_block_index_1], 1, 1, () => {
+						if_blocks_1[previous_block_index_1] = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+
+				if (~current_block_type_index_1) {
+					if_block2 = if_blocks_1[current_block_type_index_1];
+
+					if (!if_block2) {
+						if_block2 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+						if_block2.c();
+					} else {
+						if_block2.p(ctx, dirty);
+					}
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					if_block2.m(div11, t26);
+				} else {
+					if_block2 = null;
+				}
 			}
 		},
 		i(local) {
 			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(coin.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon3.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(toasts.$$.fragment, local);
 			current = true;
 		},
 		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(coin.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon3.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(toasts.$$.fragment, local);
 			current = false;
 		},
 		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(coin);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+			if (if_block0) if_block0.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon3);
+			if_blocks[current_block_type_index].d();
+			/*section_1_binding*/ ctx[16](null);
+
+			if (~current_block_type_index_1) {
+				if_blocks_1[current_block_type_index_1].d();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(toasts);
 			mounted = false;
-			dispose();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
 function instance($$self, $$props, $$invalidate) {
+	let page;
+	let navActive;
+	let $accountUnique;
 	let $serverDateTime;
 	let $accountRedbucks;
 	let $serverDonatMultiplier;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDateTime, $$value => $$invalidate(5, $serverDateTime = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(6, $accountRedbucks = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDonatMultiplier, $$value => $$invalidate(7, $serverDonatMultiplier = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountUnique, $$value => $$invalidate(18, $accountUnique = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDateTime, $$value => $$invalidate(6, $serverDateTime = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(7, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDonatMultiplier, $$value => $$invalidate(8, $serverDonatMultiplier = $$value));
 
-	let Views = {
-		MainMenu: _mainmenu_svelte__WEBPACK_IMPORTED_MODULE_9__.default,
-		Shop: _elements_shop_index_svelte__WEBPACK_IMPORTED_MODULE_10__.default,
-		Personal: _elements_personal_index_svelte__WEBPACK_IMPORTED_MODULE_11__.default,
-		Roulette: _elements_roulette_index_svelte__WEBPACK_IMPORTED_MODULE_12__.default,
-		Cases: _elements_roulette_list_svelte__WEBPACK_IMPORTED_MODULE_13__.default,
-		Premium: _elements_premium_index_svelte__WEBPACK_IMPORTED_MODULE_14__.default
+	const NAV = [
+		{
+			id: "home",
+			label: "Главная",
+			icon: "home",
+			title: "Главная",
+			sub: "Предложения дня и новинки магазина",
+			view: _sections_Home_svelte__WEBPACK_IMPORTED_MODULE_18__.default
+		},
+		{
+			id: "packs",
+			label: "Наборы",
+			icon: "box",
+			title: "Наборы",
+			sub: "Готовые пакеты: деньги, транспорт, VIP и кейсы",
+			view: _sections_Packs_svelte__WEBPACK_IMPORTED_MODULE_19__.default
+		},
+		{
+			id: "premium",
+			label: "VIP и подписка",
+			icon: "crown",
+			title: "VIP и подписка",
+			sub: "Бонусы к зарплате, опыту и ежедневные награды",
+			view: _sections_Premium_svelte__WEBPACK_IMPORTED_MODULE_20__.default
+		},
+		{
+			id: "cases",
+			label: "Кейсы",
+			icon: "gift",
+			title: "Кейсы",
+			sub: "Автомобили, одежда, оружие и редкие предметы",
+			view: _sections_Cases_svelte__WEBPACK_IMPORTED_MODULE_21__.default
+		},
+		{
+			id: "services",
+			label: "Персонаж",
+			icon: "user",
+			title: "Услуги персонажа",
+			sub: "Имя, внешность и снятие предупреждений",
+			view: _sections_Services_svelte__WEBPACK_IMPORTED_MODULE_23__.default
+		},
+		{
+			id: "numbers",
+			label: "Номера",
+			icon: "car",
+			title: "Номера",
+			sub: "Уникальные номера для транспорта и телефона",
+			view: _sections_Numbers_svelte__WEBPACK_IMPORTED_MODULE_24__.default
+		},
+		{
+			id: "exchange",
+			label: "Обмен валюты",
+			icon: "exchange",
+			title: "Обмен валюты",
+			sub: "Конвертация RB в игровые деньги",
+			view: _sections_Exchange_svelte__WEBPACK_IMPORTED_MODULE_25__.default
+		},
+		{
+			id: "games",
+			label: "Мини-игры",
+			icon: "gamepad",
+			title: "Мини-игры",
+			sub: "Испытайте удачу на RB",
+			view: _sections_Games_svelte__WEBPACK_IMPORTED_MODULE_26__.default
+		}
+	];
+
+	const CASE_PAGE = {
+		id: "case",
+		nav: "cases",
+		title: "Кейс",
+		sub: "Содержимое и покупка",
+		view: _sections_CaseView_svelte__WEBPACK_IMPORTED_MODULE_22__.default
 	};
 
-	let SelectView = "MainMenu";
+	let section = "home";
+	let content;
 
-	const SetView = view => {
-		$$invalidate(0, SelectView = view);
+	const go = id => {
+		$$invalidate(0, section = id);
+		if (content) $$invalidate(2, content.scrollTop = 0, content);
 	};
 
-	let Popups = {
-		PopupChange: _popup_popupchange_svelte__WEBPACK_IMPORTED_MODULE_15__.default,
-		PopupPremium: _elements_premium_popup_svelte__WEBPACK_IMPORTED_MODULE_16__.default,
-		PopupDpPopup: _elements_personal_dpPopup_svelte__WEBPACK_IMPORTED_MODULE_18__.default,
-		PopupPPopup: _elements_shop_pPopup_svelte__WEBPACK_IMPORTED_MODULE_19__.default,
-		PopupInfo: _popup_popupinfo_svelte__WEBPACK_IMPORTED_MODULE_23__.default,
-		PopupSim: _popup_popupsim_svelte__WEBPACK_IMPORTED_MODULE_22__.default,
-		PopupPayment: _popup_popuppayment_svelte__WEBPACK_IMPORTED_MODULE_17__.default,
-		PopupCPopup: _elements_shop_cPopup_svelte__WEBPACK_IMPORTED_MODULE_20__.default,
-		PopupNomer: _popup_popupnomer_svelte__WEBPACK_IMPORTED_MODULE_21__.default
+	// modal: { type: "buy", data } | { type: "topup" }
+	let modal = null;
+
+	const closeModal = () => $$invalidate(3, modal = null);
+	const openBuy = data => $$invalidate(3, modal = { type: "buy", data });
+	const openTopup = () => $$invalidate(3, modal = { type: "topup" });
+
+	const openCase = index => {
+		_state_js__WEBPACK_IMPORTED_MODULE_16__.selectCase.set(index);
+		go("case");
 	};
 
-	let SelectPopup = "";
-	let SelectPopupData = null;
-	let AreaPopup = false;
+	const buyPack = item => {
+		const price = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_15__.uniquePrice)(item.price, "packages", item.id, $accountUnique);
 
-	const SetPopup = (popup = null, data = null) => {
-		if (popup === -1 && AreaPopup) return;
-		$$invalidate(2, SelectPopupData = data);
-		$$invalidate(1, SelectPopup = popup);
+		openBuy({
+			title: `Набор «${item.name}»`,
+			img: document.cloud + `donate/personal/${item.id + 1}.png`,
+			icon: "box",
+			perks: item.list,
+			price,
+			oldPrice: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_15__.hasUniqueDiscount)($accountUnique, "packages", item.id)
+			? item.price
+			: null,
+			onConfirm: () => (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.buy.set", item.id)
+		});
 	};
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.setContext)("donate", {
+		go,
+		openBuy,
+		openTopup,
+		openCase,
+		buyPack
+	});
+
+	const close = () => (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.close");
 
 	const HandleKeyDown = event => {
-		const { keyCode } = event;
-		if (keyCode !== 27) return;
+		if (event.keyCode !== 27) return;
+		if (modal) $$invalidate(3, modal = null); else if (section === "case") go("cases"); else if (section !== "home") go("home"); else close();
+	};
 
-		if (Popups[SelectPopup]) {
-			$$invalidate(1, SelectPopup = "");
-			$$invalidate(2, SelectPopupData = null);
-		} else {
-			if (SelectView === "MainMenu") {
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.close");
-			} else $$invalidate(0, SelectView = "MainMenu");
+	// Тост «Покупка совершена» по факту списания RB
+	let prevBalance = null;
+
+	const unsubBalance = store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks.subscribe(value => {
+		(0,_ui_toast_js__WEBPACK_IMPORTED_MODULE_14__.onBalanceChange)(prevBalance, value);
+		prevBalance = value;
+	});
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onDestroy)(unsubBalance);
+	let isLoad = false;
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.load");
+	(0,api_functions__WEBPACK_IMPORTED_MODULE_9__.addListernEvent)("donate.init", () => $$invalidate(4, isLoad = true));
+	const click_handler = n => go(n.id);
+
+	function section_1_binding($$value) {
+		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks[$$value ? 'unshift' : 'push'](() => {
+			content = $$value;
+			$$invalidate(2, content);
+		});
+	}
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*section*/ 1) {
+			$: $$invalidate(1, page = section === "case"
+			? CASE_PAGE
+			: NAV.find(n => n.id === section) || NAV[0]);
+		}
+
+		if ($$self.$$.dirty & /*page*/ 2) {
+			$: $$invalidate(5, navActive = page.nav || page.id);
 		}
 	};
 
-	let isLoad = false;
-
-	const getData = () => {
-		$$invalidate(4, isLoad = true);
-	};
-
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.load");
-	(0,api_functions__WEBPACK_IMPORTED_MODULE_24__.addListernEvent)("donate.init", getData);
-	const mouseenter_handler = e => $$invalidate(3, AreaPopup = true);
-	const mouseleave_handler = e => $$invalidate(3, AreaPopup = false);
-	const click_handler = () => SetPopup(-1);
-	const click_handler_1 = () => SetView("MainMenu");
-	const click_handler_2 = () => $$invalidate(1, SelectPopup = "PopupInfo");
-
 	return [
-		SelectView,
-		SelectPopup,
-		SelectPopupData,
-		AreaPopup,
+		section,
+		page,
+		content,
+		modal,
 		isLoad,
+		navActive,
 		$serverDateTime,
 		$accountRedbucks,
 		$serverDonatMultiplier,
-		Views,
-		SetView,
-		Popups,
-		SetPopup,
+		NAV,
+		go,
+		closeModal,
+		openTopup,
+		close,
 		HandleKeyDown,
-		mouseenter_handler,
-		mouseleave_handler,
 		click_handler,
-		click_handler_1,
-		click_handler_2
+		section_1_binding
 	];
 }
 
@@ -73858,242 +69634,9 @@ if (false) {}
 
 /***/ }),
 
-/***/ "./src/views/donate/main/mainmenu.svelte":
-/*!***********************************************!*\
-  !*** ./src/views/donate/main/mainmenu.svelte ***!
-  \***********************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var _assets_images_menu_shop_png__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./assets/images/menu/shop.png */ "./src/views/donate/main/assets/images/menu/shop.png");
-/* harmony import */ var _assets_images_menu_shop_png__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_assets_images_menu_shop_png__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var _assets_images_menu_packages_png__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./assets/images/menu/packages.png */ "./src/views/donate/main/assets/images/menu/packages.png");
-/* harmony import */ var _assets_images_menu_packages_png__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_assets_images_menu_packages_png__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var _assets_images_menu_cases_png__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./assets/images/menu/cases.png */ "./src/views/donate/main/assets/images/menu/cases.png");
-/* harmony import */ var _assets_images_menu_cases_png__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_assets_images_menu_cases_png__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var _assets_images_menu_premium_png__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./assets/images/menu/premium.png */ "./src/views/donate/main/assets/images/menu/premium.png");
-/* harmony import */ var _assets_images_menu_premium_png__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_assets_images_menu_premium_png__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var _bonus_unique_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./bonus/unique.svelte */ "./src/views/donate/main/bonus/unique.svelte");
-/* harmony import */ var _bonus_uniquenew_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./bonus/uniquenew.svelte */ "./src/views/donate/main/bonus/uniquenew.svelte");
-/* src/views/donate/main/mainmenu.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-
-
-function create_fragment(ctx) {
-	let div14;
-	let div0;
-	let uniquenew;
-	let t0;
-	let unique;
-	let t1;
-	let div13;
-	let div3;
-	let div1;
-	let t2;
-	let div2;
-	let t4;
-	let div6;
-	let div4;
-	let t5;
-	let div5;
-	let t7;
-	let div9;
-	let div7;
-	let t8;
-	let div8;
-	let t10;
-	let div12;
-	let div10;
-	let t11;
-	let div11;
-	let current;
-	let mounted;
-	let dispose;
-	uniquenew = new _bonus_uniquenew_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { SetPopup: /*SetPopup*/ ctx[1] } });
-
-	unique = new _bonus_unique_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
-			props: {
-				SetView: /*SetView*/ ctx[0],
-				SetPopup: /*SetPopup*/ ctx[1]
-			}
-		});
-
-	return {
-		c() {
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(uniquenew.$$.fragment);
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(unique.$$.fragment);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Магазин')}`;
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Донат-пакеты')}`;
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Кейсы')}`;
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Подписки и премиум')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "main-menu__header-elements");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "main-menu__main-element-img star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "background-image", "url(" + (_assets_images_menu_shop_png__WEBPACK_IMPORTED_MODULE_2___default()) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "main-menu__main-element-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "main-menu__main-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "main-menu__main-element-img star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "background-image", "url(" + (_assets_images_menu_packages_png__WEBPACK_IMPORTED_MODULE_3___default()) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "main-menu__main-element-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "main-menu__main-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "main-menu__main-element-img star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "background-image", "url(" + (_assets_images_menu_cases_png__WEBPACK_IMPORTED_MODULE_4___default()) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "main-menu__main-element-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "main-menu__main-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "main-menu__main-element-img star-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div10, "background-image", "url(" + (_assets_images_menu_premium_png__WEBPACK_IMPORTED_MODULE_5___default()) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "main-menu__main-element-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "main-menu__main-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "main-menu__main-elements");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "id", "newdonate__main-menu");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div14, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(uniquenew, div0, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(unique, div0, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
-			current = true;
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div3, "click", /*click_handler*/ ctx[2]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", /*click_handler_1*/ ctx[3]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "click", /*click_handler_2*/ ctx[4]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div12, "click", /*click_handler_3*/ ctx[5])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			const uniquenew_changes = {};
-			if (dirty & /*SetPopup*/ 2) uniquenew_changes.SetPopup = /*SetPopup*/ ctx[1];
-			uniquenew.$set(uniquenew_changes);
-			const unique_changes = {};
-			if (dirty & /*SetView*/ 1) unique_changes.SetView = /*SetView*/ ctx[0];
-			if (dirty & /*SetPopup*/ 2) unique_changes.SetPopup = /*SetPopup*/ ctx[1];
-			unique.$set(unique_changes);
-		},
-		i(local) {
-			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(uniquenew.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(unique.$$.fragment, local);
-			current = true;
-		},
-		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(uniquenew.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(unique.$$.fragment, local);
-			current = false;
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(uniquenew);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(unique);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let { SetView } = $$props;
-	let { SetPopup } = $$props;
-	const click_handler = () => SetView("Shop");
-	const click_handler_1 = () => SetView("Personal");
-	const click_handler_2 = () => SetView("Cases");
-	const click_handler_3 = () => SetView("Premium");
-
-	$$self.$$set = $$props => {
-		if ('SetView' in $$props) $$invalidate(0, SetView = $$props.SetView);
-		if ('SetPopup' in $$props) $$invalidate(1, SetPopup = $$props.SetPopup);
-	};
-
-	return [
-		SetView,
-		SetPopup,
-		click_handler,
-		click_handler_1,
-		click_handler_2,
-		click_handler_3
-	];
-}
-
-class Mainmenu extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetView: 0, SetPopup: 1 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Mainmenu);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/popup/popupchange.svelte":
+/***/ "./src/views/donate/main/sections/CaseView.svelte":
 /*!********************************************************!*\
-  !*** ./src/views/donate/main/popup/popupchange.svelte ***!
+  !*** ./src/views/donate/main/sections/CaseView.svelte ***!
   \********************************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -74103,661 +69646,1003 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
-/* src/views/donate/main/popup/popupchange.svelte generated by Svelte v3.59.2 */
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var _state_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../state.js */ "./src/views/donate/main/state.js");
+/* harmony import */ var _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../ui/Img.svelte */ "./src/views/donate/ui/Img.svelte");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* harmony import */ var _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/Empty.svelte */ "./src/views/donate/ui/Empty.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _ui_pricing_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../ui/pricing.js */ "./src/views/donate/ui/pricing.js");
+/* src/views/donate/main/sections/CaseView.svelte generated by Svelte v3.59.2 */
 
 
 
 
 
 
-function create_fragment(ctx) {
-	let div16;
-	let div11;
-	let div7;
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[16] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[19] = list[i];
+	return child_ctx;
+}
+
+// (66:0) {:else}
+function create_else_block(ctx) {
+	let div6;
+	let div3;
 	let div1;
 	let div0;
 	let t0;
-	let input0;
+	let img;
 	let t1;
-	let div4;
-	let div2;
 	let t2;
-	let div3;
+	let div2;
+	let t3_value = /*caseData*/ ctx[0].name + "";
 	let t3;
-	let t4_value = Math.round(10 * /*$serverDonateDoubleConvert*/ ctx[2]) + "";
 	let t4;
 	let t5;
-	let div6;
-	let div5;
+	let current_block_type_index;
+	let if_block2;
 	let t6;
-	let input1;
+	let div5;
+	let div4;
 	let t7;
-	let div10;
-	let div9;
+	let span;
+	let t8;
+	let t9_value = /*caseData*/ ctx[0].items.length + "";
 	let t9;
-	let div15;
-	let mounted;
-	let dispose;
+	let t10;
+	let current_block_type_index_1;
+	let if_block3;
+	let current;
+
+	img = new _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
+			props: {
+				src: document.cloud + `img/roulette/${/*caseData*/ ctx[0].image}.png`,
+				alt: /*caseData*/ ctx[0].name,
+				icon: "gift"
+			}
+		});
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*caseData*/ ctx[0].price <= 0) return create_if_block_5;
+		if (/*discount*/ ctx[4]) return create_if_block_6;
+	}
+
+	let current_block_type = select_block_type_1(ctx, -1);
+	let if_block0 = current_block_type && current_block_type(ctx);
+	let if_block1 = /*caseData*/ ctx[0].desc && create_if_block_4(ctx);
+	const if_block_creators = [create_if_block_3, create_else_block_2];
+	const if_blocks = [];
+
+	function select_block_type_2(ctx, dirty) {
+		if (/*caseData*/ ctx[0].price > 0) return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type_2(ctx, -1);
+	if_block2 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	const if_block_creators_1 = [create_if_block_2, create_else_block_1];
+	const if_blocks_1 = [];
+
+	function select_block_type_3(ctx, dirty) {
+		if (/*caseData*/ ctx[0].items.length) return 0;
+		return 1;
+	}
+
+	current_block_type_index_1 = select_block_type_3(ctx, -1);
+	if_block3 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
 
 	return {
 		c() {
-			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img.$$.fragment);
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block0) if_block0.c();
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("1 RB к $");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block2.c();
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			input1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9.innerHTML = `<div class="newdonate__button-text">Обменять</div>`;
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div15.innerHTML = `<div class="box-flex"><span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div></div> 
-        <div class="newdonate__escape-text">Нажми, чтобы закрыть</div>`;
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__change-img redbucks");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "class", "newdonate__change-input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "placeholder", "10");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__change-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__change-img progress");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__change-curs");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__change-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__change-img money");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "class", "newdonate__change-input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "placeholder", "10");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__change-element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__change-top");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__change-bottom");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "newdonate__change-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "newdonate__change");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Что может выпасть ");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("· ");
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t9_value);
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block3.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-card__glow big");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-case__media");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-case__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-case__main");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "--tone", "255, 45, 85");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-section-title flat");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-case__items");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-case");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div16, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, input0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*changeRbBtn*/ ctx[0]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			if (if_block0) if_block0.m(div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+			if (if_block1) if_block1.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
+			if_blocks[current_block_type_index].m(div3, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, input1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*changeCashBtn*/ ctx[1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t10);
+			if_blocks_1[current_block_type_index_1].m(div5, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const img_changes = {};
+			if (dirty & /*caseData*/ 1) img_changes.src = document.cloud + `img/roulette/${/*caseData*/ ctx[0].image}.png`;
+			if (dirty & /*caseData*/ 1) img_changes.alt = /*caseData*/ ctx[0].name;
+			img.$set(img_changes);
 
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[8]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input_handler*/ ctx[9]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[10]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input_handler_1*/ ctx[11]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "click", /*onChange*/ ctx[4]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div11, "mouseenter", /*mouseenter_handler*/ ctx[6]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div11, "mouseleave", /*mouseleave_handler*/ ctx[7])
-				];
+			if (current_block_type !== (current_block_type = select_block_type_1(ctx, dirty))) {
+				if (if_block0) if_block0.d(1);
+				if_block0 = current_block_type && current_block_type(ctx);
 
-				mounted = true;
+				if (if_block0) {
+					if_block0.c();
+					if_block0.m(div1, null);
+				}
+			}
+
+			if ((!current || dirty & /*caseData*/ 1) && t3_value !== (t3_value = /*caseData*/ ctx[0].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (/*caseData*/ ctx[0].desc) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block_4(ctx);
+					if_block1.c();
+					if_block1.m(div3, t5);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type_2(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block2 = if_blocks[current_block_type_index];
+
+				if (!if_block2) {
+					if_block2 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block2.c();
+				} else {
+					if_block2.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+				if_block2.m(div3, null);
+			}
+
+			if ((!current || dirty & /*caseData*/ 1) && t9_value !== (t9_value = /*caseData*/ ctx[0].items.length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
+			let previous_block_index_1 = current_block_type_index_1;
+			current_block_type_index_1 = select_block_type_3(ctx, dirty);
+
+			if (current_block_type_index_1 === previous_block_index_1) {
+				if_blocks_1[current_block_type_index_1].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks_1[previous_block_index_1], 1, 1, () => {
+					if_blocks_1[previous_block_index_1] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block3 = if_blocks_1[current_block_type_index_1];
+
+				if (!if_block3) {
+					if_block3 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+					if_block3.c();
+				} else {
+					if_block3.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
+				if_block3.m(div5, null);
 			}
 		},
-		p(ctx, [dirty]) {
-			if (dirty & /*changeRbBtn*/ 1 && input0.value !== /*changeRbBtn*/ ctx[0]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*changeRbBtn*/ ctx[0]);
-			}
-
-			if (dirty & /*$serverDonateDoubleConvert*/ 4 && t4_value !== (t4_value = Math.round(10 * /*$serverDonateDoubleConvert*/ ctx[2]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
-
-			if (dirty & /*changeCashBtn*/ 2 && input1.value !== /*changeCashBtn*/ ctx[1]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*changeCashBtn*/ ctx[1]);
-			}
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3);
+			current = true;
 		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block3);
+			current = false;
+		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div16);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img);
+
+			if (if_block0) {
+				if_block0.d();
+			}
+
+			if (if_block1) if_block1.d();
+			if_blocks[current_block_type_index].d();
+			if_blocks_1[current_block_type_index_1].d();
 		}
 	};
 }
 
-function instance($$self, $$props, $$invalidate) {
-	let $accountRedbucks;
-	let $serverDonateDoubleConvert;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_2__.accountRedbucks, $$value => $$invalidate(12, $accountRedbucks = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_3__.serverDonateDoubleConvert, $$value => $$invalidate(2, $serverDonateDoubleConvert = $$value));
-	let { SetPopup } = $$props;
-
-	let changeRbBtn = 10,
-		changeCashBtn = Math.round(changeRbBtn * Math.round(10 * $serverDonateDoubleConvert));
-
-	const onHandleInputTransfer = (value, isRb = false) => {
-		value = Math.round(value.replace(/\D+/g, ""));
-		if (value < 0) value = 0; else if (!isRb && value > Math.round(999999 * Math.round(10 * $serverDonateDoubleConvert))) value = Math.round(999999 * Math.round(10 * $serverDonateDoubleConvert)); else if (isRb && value > 999999) value = 999999;
-
-		if (!isRb) {
-			$$invalidate(1, changeCashBtn = value);
-			$$invalidate(0, changeRbBtn = Math.round(value / Math.round(10 * $serverDonateDoubleConvert)));
-			if (changeRbBtn < 0) $$invalidate(0, changeRbBtn = 0);
-		} else {
-			$$invalidate(1, changeCashBtn = Math.round(value * Math.round(10 * $serverDonateDoubleConvert)));
-			$$invalidate(0, changeRbBtn = value);
-		}
-	};
-
-	const onChange = () => {
-		if ($accountRedbucks < changeRbBtn) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		SetPopup();
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_1__.executeClient)("client.donate.change", changeRbBtn);
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function input0_input_handler() {
-		changeRbBtn = this.value;
-		$$invalidate(0, changeRbBtn);
-	}
-
-	const input_handler = event => onHandleInputTransfer(event.target.value, true);
-
-	function input1_input_handler() {
-		changeCashBtn = this.value;
-		$$invalidate(1, changeCashBtn);
-	}
-
-	const input_handler_1 = event => onHandleInputTransfer(event.target.value);
-
-	$$self.$$set = $$props => {
-		if ('SetPopup' in $$props) $$invalidate(5, SetPopup = $$props.SetPopup);
-	};
-
-	return [
-		changeRbBtn,
-		changeCashBtn,
-		$serverDonateDoubleConvert,
-		onHandleInputTransfer,
-		onChange,
-		SetPopup,
-		mouseenter_handler,
-		mouseleave_handler,
-		input0_input_handler,
-		input_handler,
-		input1_input_handler,
-		input_handler_1
-	];
-}
-
-class Popupchange extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { SetPopup: 5 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Popupchange);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/popup/popupinfo.svelte":
-/*!******************************************************!*\
-  !*** ./src/views/donate/main/popup/popupinfo.svelte ***!
-  \******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* src/views/donate/main/popup/popupinfo.svelte generated by Svelte v3.59.2 */
-
-
-function create_fragment(ctx) {
-	let div11;
+// (64:18) 
+function create_if_block_1(ctx) {
+	let div1;
 
 	return {
 		c() {
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div11.innerHTML = `<div class="newdonate__info-block"><div class="newdonate__info-question"></div> 
-        <div class="newdonate__info-info"><div class="box-flex"><div class="redbucks-img"></div> 
-                <div class="newdonate__info-title">Что такое RB?</div></div> 
-            <div class="newdonate__info-paragraph"><b>RedBucks</b> - это донат-валюта проекта, получить которую можно путём пожертвования, используя внутриигровой интерфейс (кнопка &quot;Купить&quot; справа) или <b>личный кабинет</b> (lk.redage.net). <br/>  <br/> Так же <b>RB</b> можно получить просто так, каждый день, просто проводя время в игре! <br/> Если коротко: в месяц можно получить до <b>1200 RedBucks абсолютно бесплатно</b>.  Подробнее об этом можно узнать на нашей <b>Википедии</b> (wiki.redage.net)</div></div></div> 
-    <div class="newdonate__escape"><div class="box-flex"><span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div></div> 
-        <div class="newdonate__escape-text">Нажми, чтобы закрыть</div></div>`;
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "newdonate__info");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.innerHTML = `<div class="ds-skel__media"></div>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-case ds-skel");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div11, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
 		},
 		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div11);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
 		}
 	};
 }
 
-class Popupinfo extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, null, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Popupinfo);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/popup/popupnomer.svelte":
-/*!*******************************************************!*\
-  !*** ./src/views/donate/main/popup/popupnomer.svelte ***!
-  \*******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
-/* src/views/donate/main/popup/popupnomer.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-function create_else_block(ctx) {
-	let div6;
-	let div2;
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "";
-	let t1;
-	let t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "";
-	let t2;
-	let t3;
-	let t4;
-	let div5;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить за ");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("?");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.innerHTML = `<div class="newdonate__button-main"><div class="newdonate__button-text">Отмена</div></div>`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button-main");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__button number-1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__button number-2");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box-flex");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*onBuy*/ ctx[3]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", /*click_handler*/ ctx[8])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*number*/ 1 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty & /*number*/ 1 && t2_value !== (t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-// (86:8) {#if !confirm}
+// (62:0) {#if failed}
 function create_if_block(ctx) {
-	let div2;
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "";
-	let t1;
-	let t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "";
-	let t2;
-	let mounted;
-	let dispose;
+	let empty_1;
+	let current;
+
+	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__.default({
+			props: {
+				icon: "gift",
+				title: "Не удалось загрузить кейс",
+				text: "Попробуйте открыть его снова"
+			}
+		});
 
 	return {
 		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить за ");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button-main");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__button number");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(empty_1.$$.fragment);
 		},
 		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(empty_1, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(empty_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(empty_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(empty_1, detaching);
+		}
+	};
+}
+
+// (73:35) 
+function create_if_block_6(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `<span class="ds-badge sale">−30%</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-badges");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (72:16) {#if caseData.price <= 0}
+function create_if_block_5(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `<span class="ds-badge ok">Бесплатно</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-badges");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (76:12) {#if caseData.desc}
+function create_if_block_4(ctx) {
+	let div;
+	let t_value = /*caseData*/ ctx[0].desc + "";
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-case__desc");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*caseData*/ 1 && t_value !== (t_value = /*caseData*/ ctx[0].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (89:12) {:else}
+function create_else_block_2(ctx) {
+	let div;
+	let icon;
+	let t;
+	let current;
+	icon = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "clock" } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Этот кейс выдаётся бесплатно за время, проведённое в игре.");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-note");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (78:12) {#if caseData.price > 0}
+function create_if_block_3(ctx) {
+	let div0;
+	let t1;
+	let div1;
+	let t2;
+	let div2;
+	let price;
+	let t3;
+	let button;
+	let current;
+	let mounted;
+	let dispose;
+	let each_value_1 = /*COUNTS*/ ctx[7];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				price: /*total*/ ctx[5],
+				oldPrice: /*discount*/ ctx[4]
+				? /*caseData*/ ctx[0].price * /*currentCount*/ ctx[1]
+				: null,
+				size: "lg"
+			}
+		});
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Количество";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button.textContent = "Купить";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-buy__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-counts");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary lg");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-case__foot");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price, div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, button);
+			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*onBuy*/ ctx[3]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onOpen*/ ctx[8]);
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty & /*number*/ 1 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty & /*number*/ 1 && t2_value !== (t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty & /*currentCount, COUNTS, onCurrentCount*/ 642) {
+				each_value_1 = /*COUNTS*/ ctx[7];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div1, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_1.length;
+			}
+
+			const price_changes = {};
+			if (dirty & /*total*/ 32) price_changes.price = /*total*/ ctx[5];
+
+			if (dirty & /*discount, caseData, currentCount*/ 19) price_changes.oldPrice = /*discount*/ ctx[4]
+			? /*caseData*/ ctx[0].price * /*currentCount*/ ctx[1]
+			: null;
+
+			price.$set(price_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price.$$.fragment, local);
+			current = false;
 		},
 		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-function create_fragment(ctx) {
-	let div10;
-	let div5;
-	let div0;
-	let input;
-	let input_maxlength_value;
-	let t0;
-	let div4;
-	let div2;
-	let t2;
-	let div3;
-	let t3;
-	let br0;
-	let br1;
-	let b;
-	let t4_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[2] + "";
-	let t4;
-	let t5;
-	let t6;
-	let t7;
-	let div9;
+// (81:20) {#each COUNTS as c}
+function create_each_block_1(ctx) {
+	let button;
+	let t_value = /*c*/ ctx[19] + "";
+	let t;
 	let mounted;
 	let dispose;
 
-	function select_block_type(ctx, dirty) {
-		if (!/*confirm*/ ctx[1]) return create_if_block;
-		return create_else_block;
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[12](/*c*/ ctx[19]);
 	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block = current_block_type(ctx);
 
 	return {
 		c() {
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			input = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.innerHTML = `<div class="newdonate__info-title">Номер для транспорта</div>`;
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Нажмите на картинку слева и введите желаемый номер. Номер не должен начинаться с 0. ");
-			br0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-			br1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" номер транспортного средства позволит притянуть завистливые взгляды окружающих к вашему авто! Цена формируется динамически в зависимости от количества символов и формата номера.");
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if_block.c();
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div9.innerHTML = `<div class="box-flex"><span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div></div> 
-        <div class="newdonate__escape-text">Нажми, чтобы закрыть</div>`;
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "type", "text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "class", "newdonate__number_input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", "REDAGE");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "maxlength", input_maxlength_value = 8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__info-number");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__info-paragraph");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__info-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__info-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__info ");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*currentCount*/ ctx[1] === /*c*/ ctx[19]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div10, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, input);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*number*/ ctx[0]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, br0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, br1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t6);
-			if_block.m(div5, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
 
 			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[6]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "focus", /*focus_handler*/ ctx[7]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "mouseenter", /*mouseenter_handler*/ ctx[4]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "mouseleave", /*mouseleave_handler*/ ctx[5])
-				];
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
 
+			if (dirty & /*currentCount, COUNTS*/ 130) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*currentCount*/ ctx[1] === /*c*/ ctx[19]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (105:12) {:else}
+function create_else_block_1(ctx) {
+	let empty_1;
+	let current;
+
+	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__.default({
+			props: {
+				icon: "gift",
+				title: "Содержимое кейса уточняется"
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(empty_1.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(empty_1, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(empty_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(empty_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(empty_1, detaching);
+		}
+	};
+}
+
+// (96:12) {#if caseData.items.length}
+function create_if_block_2(ctx) {
+	let div;
+	let current;
+	let each_value = /*caseData*/ ctx[0].items;
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-loot");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty & /*caseData, document*/ 1) {
+				each_value = /*caseData*/ ctx[0].items;
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (98:20) {#each caseData.items as value}
+function create_each_block(ctx) {
+	let div2;
+	let div0;
+	let img;
+	let t0;
+	let div1;
+	let t1_value = /*value*/ ctx[16].title + "";
+	let t1;
+	let t2;
+	let div2_class_value;
+	let div2_title_value;
+	let current;
+
+	img = new _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
+			props: {
+				src: document.cloud + `img/roulette/${/*value*/ ctx[16].image}.png`,
+				alt: /*value*/ ctx[16].title,
+				icon: "gift"
+			}
+		});
+
+	return {
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-loot__img");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-loot__name");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value = "ds-loot__item " + /*value*/ ctx[16].color);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "title", div2_title_value = /*value*/ ctx[16].title);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t2);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const img_changes = {};
+			if (dirty & /*caseData*/ 1) img_changes.src = document.cloud + `img/roulette/${/*value*/ ctx[16].image}.png`;
+			if (dirty & /*caseData*/ 1) img_changes.alt = /*value*/ ctx[16].title;
+			img.$set(img_changes);
+			if ((!current || dirty & /*caseData*/ 1) && t1_value !== (t1_value = /*value*/ ctx[16].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (!current || dirty & /*caseData*/ 1 && div2_class_value !== (div2_class_value = "ds-loot__item " + /*value*/ ctx[16].color)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value);
+			}
+
+			if (!current || dirty & /*caseData*/ 1 && div2_title_value !== (div2_title_value = /*value*/ ctx[16].title)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "title", div2_title_value);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let button;
+	let icon;
+	let t0;
+	let t1;
+	let current_block_type_index;
+	let if_block;
+	let if_block_anchor;
+	let current;
+	let mounted;
+	let dispose;
+	icon = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "back" } });
+	const if_block_creators = [create_if_block, create_if_block_1, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*failed*/ ctx[3]) return 0;
+		if (!/*isLoad*/ ctx[2]) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Все кейсы");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-backlink");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			if_blocks[current_block_type_index].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[11]);
 				mounted = true;
 			}
 		},
 		p(ctx, [dirty]) {
-			if (dirty & /*number*/ 1 && input.value !== /*number*/ ctx[0]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*number*/ ctx[0]);
-			}
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
 
-			if (dirty & /*number*/ 1 && t4_value !== (t4_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
-
-			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
 			} else {
-				if_block.d(1);
-				if_block = current_block_type(ctx);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 
-				if (if_block) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
 					if_block.c();
-					if_block.m(div5, null);
+				} else {
+					if_block.p(ctx, dirty);
 				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(if_block_anchor.parentNode, if_block_anchor);
 			}
 		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div10);
-			if_block.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if_blocks[current_block_type_index].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
 			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+			dispose();
 		}
 	};
 }
 
 function instance($$self, $$props, $$invalidate) {
-	let $charMoney;
+	let total;
+	let discount;
 	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_3__.charMoney, $$value => $$invalidate(9, $charMoney = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_2__.accountRedbucks, $$value => $$invalidate(10, $accountRedbucks = $$value));
-	let number = "";
+	let $accountUnique;
+	let $selectCase;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(14, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(10, $accountUnique = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _state_js__WEBPACK_IMPORTED_MODULE_4__.selectCase, $$value => $$invalidate(15, $selectCase = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+	let isLoad = false;
+	let failed = false;
+	let caseData = {};
 
-	const getPrice = text => {
-		text = text.toLowerCase();
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.roulette.getCase", $selectCase).then(result => {
+		if (result && typeof result === "string") {
+			$$invalidate(0, caseData = JSON.parse(result) || {});
+			if (!caseData.items) $$invalidate(0, caseData.items = [], caseData);
+			$$invalidate(2, isLoad = true);
+		} else $$invalidate(3, failed = true);
+	});
 
-		if (text.match(/^([A-Za-z]{1,1})([0-9]{1,1})([0-9]{1,1})([0-9]{1,1})([A-Za-z]{1,1})$/)) {
-			let coincidence = 0;
+	const COUNTS = [1, 2, 3, 4, 5, 10, 25, 50, 100];
+	let antiFlud = 0;
+	let currentCount = 1;
 
-			for (var i = 1; i < 4; i++) {
-				for (var x = i + 1; x < 4; x++) {
-					if (text[i] == text[x]) coincidence++;
-				}
+	const onOpen = () => {
+		if (antiFlud > new Date().getTime()) return;
+		if ($accountRedbucks < total) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__.toast.error("Недостаточно RB на балансе");
+		const count = currentCount;
+
+		ds.openBuy({
+			title: count > 1
+			? `${caseData.name} × ${count}`
+			: caseData.name,
+			img: document.cloud + `img/roulette/${caseData.image}.png`,
+			icon: "gift",
+			desc: caseData.desc,
+			price: total,
+			oldPrice: discount ? caseData.price * count : null,
+			confirmText: "Открыть",
+			onConfirm: () => {
+				if (antiFlud > new Date().getTime()) return false;
+				antiFlud = new Date().getTime() + 2500;
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.roullete.buy", caseData.index, count);
 			}
-
-			if (text[0] != text[4]) {
-				if (coincidence == 0) return [500000, "$", "Обычный"]; else if (coincidence == 1 && text[1] != text[3]) return [3000, "RB", "Редкий"]; else if (coincidence == 1 && text[1] == text[3]) return [5000, "RB", "Уникальный"]; else if (coincidence == 3) return [7500, "RB", "Уникальный"]; //вирты
-			} else if (text[0] == text[4]) {
-				if (coincidence == 0) return [3000, "RB", "Редкий"]; else if (coincidence == 1 && text[1] != text[3]) return [5000, "RB", "Уникальный"]; else if (coincidence == 1 && text[1] == text[3]) return [7500, "RB", "Уникальный"]; else if (coincidence == 3) return [10000, "RB", "Люкс"];
-			}
-		}
-
-		return [30000, "RB", "Люкс"];
+		});
 	};
 
-	let confirm = false;
-
-	const onBuy = () => {
-		let check = (0,api_validation__WEBPACK_IMPORTED_MODULE_5__.validate)("vehicleNumber", number);
-
-		if (!check.valid) {
-			window.notificationAdd(4, 9, check.text, 3000);
-			return;
-		}
-
-		const numberData = getPrice(number);
-		if (numberData[1] === "RB" && $accountRedbucks < numberData[0]) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-		if (numberData[1] === "$" && $charMoney < numberData[0]) return window.notificationAdd(4, 9, `Недостаточно денег!`, 3000);
-
-		if (!confirm) $$invalidate(1, confirm = true); else {
-			if (!window.loaderData.delay("donate.onBuy", 1.5)) return;
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.donate.buyVehNumber", number);
-		}
+	const onCurrentCount = count => {
+		if (antiFlud > new Date().getTime()) return;
+		$$invalidate(1, currentCount = count);
 	};
 
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
+	const click_handler = () => ds.go("cases");
+	const click_handler_1 = c => onCurrentCount(c);
 
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*caseData, currentCount, $accountUnique*/ 1027) {
+			$: $$invalidate(5, total = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_10__.uniquePrice)(caseData.price * currentCount, "cases", caseData.index, $accountUnique));
+		}
 
-	function input_input_handler() {
-		number = this.value;
-		$$invalidate(0, number);
-	}
-
-	const focus_handler = () => $$invalidate(1, confirm = false);
-	const click_handler = () => $$invalidate(1, confirm = false);
+		if ($$self.$$.dirty & /*$accountUnique, caseData*/ 1025) {
+			$: $$invalidate(4, discount = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_10__.hasUniqueDiscount)($accountUnique, "cases", caseData.index));
+		}
+	};
 
 	return [
-		number,
-		confirm,
-		getPrice,
-		onBuy,
-		mouseenter_handler,
-		mouseleave_handler,
-		input_input_handler,
-		focus_handler,
-		click_handler
+		caseData,
+		currentCount,
+		isLoad,
+		failed,
+		discount,
+		total,
+		ds,
+		COUNTS,
+		onOpen,
+		onCurrentCount,
+		$accountUnique,
+		click_handler,
+		click_handler_1
 	];
 }
 
-class Popupnomer extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+class CaseView extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
 		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
@@ -74767,386 +70652,14 @@ class Popupnomer extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComp
 
 if (false) {}
 
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Popupnomer);
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (CaseView);
 
 
 /***/ }),
 
-/***/ "./src/views/donate/main/popup/popuppayment.svelte":
-/*!*********************************************************!*\
-  !*** ./src/views/donate/main/popup/popuppayment.svelte ***!
-  \*********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var axios__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! axios */ "./node_modules/axios/lib/axios.js");
-/* harmony import */ var querystring__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! querystring */ "./node_modules/querystring/index.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
-/* src/views/donate/main/popup/popuppayment.svelte generated by Svelte v3.59.2 */
-
-
-
-
-
-
-
-
-function create_if_block(ctx) {
-	let div13;
-	let div8;
-	let div0;
-	let t0;
-	let div1;
-	let t2;
-	let input;
-	let t3;
-	let div3;
-	let span0;
-	let t4;
-	let div2;
-	let t5_value = /*getDonate*/ ctx[5](/*donateText*/ ctx[1]) + "";
-	let t5;
-	let t6;
-	let t7;
-	let div4;
-	let t9;
-	let div5;
-	let t11;
-	let ul;
-	let li0;
-	let span1;
-	let span2;
-	let t13;
-	let li1;
-	let span3;
-	let span4;
-	let t15;
-	let div7;
-	let div6;
-	let t17;
-	let div12;
-	let mounted;
-	let dispose;
-
-	return {
-		c() {
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = "Пополнение RB";
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			input = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = "Вы получите";
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = "Выберете платежную систему";
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			li0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2.textContent = "Unitpay";
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			li1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span4.textContent = "Qiwi";
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6.textContent = "Далее";
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div12.innerHTML = `<div class="box-flex"><span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div></div> 
-        <div class="newdonate__escape-text">Нажми, чтобы закрыть</div>`;
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__payment-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__payment-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "class", "newdonate__input margin-bottom-22");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", "Сумма");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "type", "text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "redbucks-small-img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__payment-description");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__payment-subtitle");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "check active");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "active", /*donateSelect*/ ctx[2] === "unitpay");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "check");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span3, "active", /*donateSelect*/ ctx[2] === "qiwi");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "newdonate__payment-list");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newdonate__button_small");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newdonate__payment-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newdonate__payment");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div13, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, input);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*donateText*/ ctx[1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, ul);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li0, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li0, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li1, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li1, span4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[9]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[10]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li0, "click", /*click_handler*/ ctx[11]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li1, "click", /*click_handler_1*/ ctx[12]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", /*onDonate*/ ctx[4]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div8, "mouseenter", /*mouseenter_handler*/ ctx[7]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div8, "mouseleave", /*mouseleave_handler*/ ctx[8])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty & /*donateText*/ 2 && input.value !== /*donateText*/ ctx[1]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*donateText*/ ctx[1]);
-			}
-
-			if (dirty & /*donateText*/ 2 && t5_value !== (t5_value = /*getDonate*/ ctx[5](/*donateText*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
-
-			if (dirty & /*donateSelect*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "active", /*donateSelect*/ ctx[2] === "unitpay");
-			}
-
-			if (dirty & /*donateSelect*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span3, "active", /*donateSelect*/ ctx[2] === "qiwi");
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div13);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let if_block_anchor;
-	let if_block = /*donateToggled*/ ctx[0] && create_if_block(ctx);
-
-	return {
-		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
-		},
-		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-		},
-		p(ctx, [dirty]) {
-			if (/*donateToggled*/ ctx[0]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
-		}
-	};
-}
-
-function instance($$self, $$props, $$invalidate) {
-	let $serverDonatMultiplier;
-	let $serverId;
-	let $accountLogin;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_4__.serverDonatMultiplier, $$value => $$invalidate(14, $serverDonatMultiplier = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_4__.serverId, $$value => $$invalidate(15, $serverId = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountLogin, $$value => $$invalidate(16, $accountLogin = $$value));
-
-	let donateUrl = false,
-		donateToggled = true,
-		donateText = "1",
-		donateSelect = "unitpay";
-
-	let { popupData } = $$props;
-
-	const onHandleInput = value => {
-		value = Math.round(value.replace(/\D+/g, ""));
-		if (value < 0) value = 0; else if (value > 999999) value = 999999;
-		$$invalidate(1, donateText = value);
-	};
-
-	const onDonate = () => {
-		//if (!isLogin(player.login))
-		//    return window.showTooltip("#donateInput", 2, "Что пошло не так...");
-		if (donateText < 0 || donateText > 999999) return window.showTooltip("#donateInput", 2, "Неверный формат");
-
-		$$invalidate(0, donateToggled = false);
-
-		const config = {
-			headers: {
-				'Content-Type': 'application/x-www-form-urlencoded'
-			}
-		};
-
-		axios__WEBPACK_IMPORTED_MODULE_5__.default.post(
-			'https://pay.redage.net/',
-			querystring__WEBPACK_IMPORTED_MODULE_2__.stringify({
-				name: $accountLogin,
-				sum: Math.round(donateText),
-				srv: Math.round($serverId),
-				type: donateSelect
-			}),
-			config
-		).then(function (response) {
-			response = response.data;
-
-			if (response.status === 'success') {
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_1__.executeClient)("client.opendonatesite", response.url);
-			} else if (response.status == 'error') {
-				window.notificationAdd(4, 9, response.msg, 3000);
-				donateUrl = false;
-				$$invalidate(0, donateToggled = true);
-			}
-		});
-	};
-
-	if (popupData && popupData > 0) {
-		donateText = String(popupData);
-		donateToggled = false;
-		onDonate();
-	}
-
-	const getDonate = text => {
-		if (text < 0) text = 0; else if (text > 999999) text = 999999;
-		let tallage = 0;
-
-		if ($serverDonatMultiplier > 1) {
-			text = text * $serverDonatMultiplier;
-		} else {
-			if (text >= 20000) {
-				tallage = 50;
-			} else if (text >= 10000) {
-				tallage = 30;
-			} else if (text >= 3000) {
-				tallage = 20;
-			} else if (text >= 1000) {
-				tallage = 10;
-			}
-		}
-
-		return `${Math.round(text) + Math.round(text / 100 * tallage)}`;
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function input_input_handler() {
-		donateText = this.value;
-		$$invalidate(1, donateText);
-	}
-
-	const input_handler = event => onHandleInput(event.target.value);
-	const click_handler = () => $$invalidate(2, donateSelect = "unitpay");
-	const click_handler_1 = () => $$invalidate(2, donateSelect = "qiwi");
-
-	$$self.$$set = $$props => {
-		if ('popupData' in $$props) $$invalidate(6, popupData = $$props.popupData);
-	};
-
-	return [
-		donateToggled,
-		donateText,
-		donateSelect,
-		onHandleInput,
-		onDonate,
-		getDonate,
-		popupData,
-		mouseenter_handler,
-		mouseleave_handler,
-		input_input_handler,
-		input_handler,
-		click_handler,
-		click_handler_1
-	];
-}
-
-class Popuppayment extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
-	constructor(options) {
-		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { popupData: 6 });
-	}
-}
-
-
-if (false) {}
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Popuppayment);
-
-
-/***/ }),
-
-/***/ "./src/views/donate/main/popup/popupsim.svelte":
+/***/ "./src/views/donate/main/sections/Cases.svelte":
 /*!*****************************************************!*\
-  !*** ./src/views/donate/main/popup/popupsim.svelte ***!
+  !*** ./src/views/donate/main/sections/Cases.svelte ***!
   \*****************************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -75156,13 +70669,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
-/* harmony import */ var _views_player_hudevo_phonenew_components_calls_addContact_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @/views/player/hudevo/phonenew/components/calls/addContact.svelte */ "./src/views/player/hudevo/phonenew/components/calls/addContact.svelte");
-/* src/views/donate/main/popup/popupsim.svelte generated by Svelte v3.59.2 */
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
+/* harmony import */ var _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../ui/Img.svelte */ "./src/views/donate/ui/Img.svelte");
+/* harmony import */ var _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Skeleton.svelte */ "./src/views/donate/ui/Skeleton.svelte");
+/* harmony import */ var _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Empty.svelte */ "./src/views/donate/ui/Empty.svelte");
+/* harmony import */ var _ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/pricing.js */ "./src/views/donate/ui/pricing.js");
+/* harmony import */ var _state_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../state.js */ "./src/views/donate/main/state.js");
+/* src/views/donate/main/sections/Cases.svelte generated by Svelte v3.59.2 */
 
 
 
@@ -75173,323 +70689,606 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function create_else_block(ctx) {
-	let div6;
-	let div2;
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "";
-	let t1;
-	let t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "";
-	let t2;
-	let t3;
-	let t4;
-	let div5;
-	let mounted;
-	let dispose;
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[12] = list[i];
+	child_ctx[14] = i;
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[12] = list[i];
+	child_ctx[16] = i;
+	return child_ctx;
+}
+
+// (42:0) {#if isLoad && shopList.length > 1}
+function create_if_block_2(ctx) {
+	let div;
+	let current;
+	let each_value_1 = /*shopList*/ ctx[2];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
 
 	return {
 		c() {
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить за ");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("?");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.innerHTML = `<div class="newdonate__button-main"><div class="newdonate__button-text">Отмена</div></div>`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button-main");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__button number-1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__button number-2");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box-flex");
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-chips");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*onBuy*/ ctx[3]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", /*click_handler*/ ctx[7])
-				];
-
-				mounted = true;
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
 			}
+
+			current = true;
 		},
 		p(ctx, dirty) {
-			if (dirty & /*number*/ 1 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty & /*number*/ 1 && t2_value !== (t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty & /*selectIndex, onSelectCases, shopList, document*/ 69) {
+				each_value_1 = /*shopList*/ ctx[2];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value_1.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value_1.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 		}
 	};
 }
 
-// (80:8) {#if !confirm}
-function create_if_block(ctx) {
-	let div2;
-	let div1;
-	let div0;
+// (44:8) {#each shopList as item, index}
+function create_each_block_1(ctx) {
+	let button;
+	let span;
+	let img;
 	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "";
+	let t1_value = /*item*/ ctx[12].title + "";
 	let t1;
-	let t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "";
 	let t2;
+	let current;
 	let mounted;
 	let dispose;
 
+	img = new _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
+			props: {
+				src: document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`,
+				icon: "gift"
+			}
+		});
+
+	function click_handler() {
+		return /*click_handler*/ ctx[7](/*index*/ ctx[16]);
+	}
+
 	return {
 		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить за ");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__button-text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newdonate__button-main");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newdonate__button number");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-chip__img");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-chip");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*selectIndex*/ ctx[0] === /*index*/ ctx[16]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img, span, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t2);
+			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*onBuy*/ ctx[3]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
 				mounted = true;
 			}
 		},
-		p(ctx, dirty) {
-			if (dirty & /*number*/ 1 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", /*getPrice*/ ctx[2](/*number*/ ctx[0])[0]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty & /*number*/ 1 && t2_value !== (t2_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const img_changes = {};
+			if (dirty & /*shopList*/ 4) img_changes.src = document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`;
+			img.$set(img_changes);
+			if ((!current || dirty & /*shopList*/ 4) && t1_value !== (t1_value = /*item*/ ctx[12].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (!current || dirty & /*selectIndex*/ 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*selectIndex*/ ctx[0] === /*index*/ ctx[16]);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img.$$.fragment, local);
+			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-function create_fragment(ctx) {
-	let div10;
-	let div5;
-	let div0;
-	let input;
-	let input_maxlength_value;
-	let t0;
-	let div4;
-	let div2;
-	let t2;
-	let div3;
-	let t3;
-	let br0;
-	let t4;
-	let br1;
-	let t5;
-	let b;
-	let t6_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[2] + "";
-	let t6;
-	let t7;
-	let t8;
-	let t9;
-	let div9;
-	let mounted;
-	let dispose;
+// (57:0) {:else}
+function create_else_block(ctx) {
+	let div;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let current;
+	let each_value = /*caseData*/ ctx[1];
+	const get_key = ctx => /*item*/ ctx[12].index;
 
-	function select_block_type(ctx, dirty) {
-		if (!/*confirm*/ ctx[1]) return create_if_block;
-		return create_else_block;
+	for (let i = 0; i < each_value.length; i += 1) {
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
 	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block = current_block_type(ctx);
 
 	return {
 		c() {
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			input = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.innerHTML = `<div class="newdonate__info-title">Номер для телефона</div>`;
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Нажмите на картинку слева и введите желаемый номер. Номер не должен начинаться с 0. ");
-			br0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			br1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" Ваш ");
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" номер телефона подчеркнет индивидуальность и позволит ощутить себя по-настоящему эксклюзивно! Цена формируется динамически в зависимости от количества символов.");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if_block.c();
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
-			div9.innerHTML = `<div class="box-flex"><span class="donateicons-esc"></span> 
-            <div class="newdonate__escape-title">ESC</div></div> 
-        <div class="newdonate__escape-text">Нажми, чтобы закрыть</div>`;
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "type", "text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "class", "newdonate__number_input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", "420");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "maxlength", input_maxlength_value = 9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newdonate__info-sim");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newdonate__info-paragraph");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newdonate__info-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newdonate__info-block");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "newdonate__escape");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "newdonate__info ");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-grid");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div10, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, input);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*number*/ ctx[0]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, br0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, br1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t8);
-			if_block.m(div5, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[6]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "mouseenter", /*mouseenter_handler*/ ctx[4]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "mouseleave", /*mouseleave_handler*/ ctx[5])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (dirty & /*number*/ 1 && input.value !== /*number*/ ctx[0]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*number*/ ctx[0]);
-			}
-
-			if (dirty & /*number*/ 1 && t6_value !== (t6_value = /*getPrice*/ ctx[2](/*number*/ ctx[0])[2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
-
-			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
-			} else {
-				if_block.d(1);
-				if_block = current_block_type(ctx);
-
-				if (if_block) {
-					if_block.c();
-					if_block.m(div5, null);
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
 				}
 			}
+
+			current = true;
 		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		p(ctx, dirty) {
+			if (dirty & /*document, caseData, uniquePrice, $accountUnique, hasUniqueDiscount, tone, selectIndex, ds*/ 51) {
+				each_value = /*caseData*/ ctx[1];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, null, get_each_context);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div10);
-			if_block.d();
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+		}
+	};
+}
+
+// (55:27) 
+function create_if_block_1(ctx) {
+	let empty_1;
+	let current;
+
+	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				icon: "gift",
+				title: "В этой категории пока нет кейсов"
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(empty_1.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(empty_1, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(empty_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(empty_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(empty_1, detaching);
+		}
+	};
+}
+
+// (53:0) {#if !isLoad}
+function create_if_block(ctx) {
+	let skeleton;
+	let current;
+	skeleton = new _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { count: 8 } });
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(skeleton.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(skeleton, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(skeleton.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(skeleton.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(skeleton, detaching);
+		}
+	};
+}
+
+// (73:16) 
+function create_price_slot(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "За время в игре";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "slot", "price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (59:8) {#each caseData as item, i (item.index)}
+function create_each_block(key_1, ctx) {
+	let first;
+	let productcard;
+	let current;
+
+	function open_handler() {
+		return /*open_handler*/ ctx[8](/*item*/ ctx[12]);
+	}
+
+	function buy_handler() {
+		return /*buy_handler*/ ctx[9](/*item*/ ctx[12]);
+	}
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				img: document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`,
+				icon: "gift",
+				title: /*item*/ ctx[12].name,
+				desc: /*item*/ ctx[12].desc,
+				price: /*item*/ ctx[12].price > 0
+				? (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.uniquePrice)(/*item*/ ctx[12].price, "cases", /*item*/ ctx[12].index, /*$accountUnique*/ ctx[4])
+				: null,
+				oldPrice: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.hasUniqueDiscount)(/*$accountUnique*/ ctx[4], "cases", /*item*/ ctx[12].index)
+				? /*item*/ ctx[12].price
+				: null,
+				badges: /*item*/ ctx[12].price <= 0
+				? [{ text: "Бесплатно", kind: "ok" }]
+				: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.hasUniqueDiscount)(/*$accountUnique*/ ctx[4], "cases", /*item*/ ctx[12].index)
+					? [{ text: "−30%", kind: "sale" }]
+					: [],
+				cta: /*item*/ ctx[12].price > 0 ? "Купить" : "Подробнее",
+				ctaKind: /*item*/ ctx[12].price > 0 ? "primary" : "secondary",
+				tone: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.tone)(/*i*/ ctx[14] + /*selectIndex*/ ctx[0]),
+				$$slots: { price: [create_price_slot] },
+				$$scope: { ctx }
+			}
+		});
+
+	productcard.$on("open", open_handler);
+	productcard.$on("buy", buy_handler);
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			first = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+			this.first = first;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, first, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const productcard_changes = {};
+			if (dirty & /*caseData*/ 2) productcard_changes.img = document.cloud + `img/roulette/${/*item*/ ctx[12].image}.png`;
+			if (dirty & /*caseData*/ 2) productcard_changes.title = /*item*/ ctx[12].name;
+			if (dirty & /*caseData*/ 2) productcard_changes.desc = /*item*/ ctx[12].desc;
+
+			if (dirty & /*caseData, $accountUnique*/ 18) productcard_changes.price = /*item*/ ctx[12].price > 0
+			? (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.uniquePrice)(/*item*/ ctx[12].price, "cases", /*item*/ ctx[12].index, /*$accountUnique*/ ctx[4])
+			: null;
+
+			if (dirty & /*$accountUnique, caseData*/ 18) productcard_changes.oldPrice = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.hasUniqueDiscount)(/*$accountUnique*/ ctx[4], "cases", /*item*/ ctx[12].index)
+			? /*item*/ ctx[12].price
+			: null;
+
+			if (dirty & /*caseData, $accountUnique*/ 18) productcard_changes.badges = /*item*/ ctx[12].price <= 0
+			? [{ text: "Бесплатно", kind: "ok" }]
+			: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.hasUniqueDiscount)(/*$accountUnique*/ ctx[4], "cases", /*item*/ ctx[12].index)
+				? [{ text: "−30%", kind: "sale" }]
+				: [];
+
+			if (dirty & /*caseData*/ 2) productcard_changes.cta = /*item*/ ctx[12].price > 0 ? "Купить" : "Подробнее";
+			if (dirty & /*caseData*/ 2) productcard_changes.ctaKind = /*item*/ ctx[12].price > 0 ? "primary" : "secondary";
+			if (dirty & /*caseData, selectIndex*/ 3) productcard_changes.tone = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.tone)(/*i*/ ctx[14] + /*selectIndex*/ ctx[0]);
+
+			if (dirty & /*$$scope*/ 131072) {
+				productcard_changes.$$scope = { dirty, ctx };
+			}
+
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(first);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let t;
+	let current_block_type_index;
+	let if_block1;
+	let if_block1_anchor;
+	let current;
+	let if_block0 = /*isLoad*/ ctx[3] && /*shopList*/ ctx[2].length > 1 && create_if_block_2(ctx);
+	const if_block_creators = [create_if_block, create_if_block_1, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (!/*isLoad*/ ctx[3]) return 0;
+		if (!/*caseData*/ ctx[1].length) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			if (if_block0) if_block0.c();
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block1.c();
+			if_block1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			if (if_block0) if_block0.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
+			if_blocks[current_block_type_index].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block1_anchor, anchor);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			if (/*isLoad*/ ctx[3] && /*shopList*/ ctx[2].length > 1) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+
+					if (dirty & /*isLoad, shopList*/ 12) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
+					}
+				} else {
+					if_block0 = create_if_block_2(ctx);
+					if_block0.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
+					if_block0.m(t.parentNode, t);
+				}
+			} else if (if_block0) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0, 1, 1, () => {
+					if_block0 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block1 = if_blocks[current_block_type_index];
+
+				if (!if_block1) {
+					if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block1.c();
+				} else {
+					if_block1.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+				if_block1.m(if_block1_anchor.parentNode, if_block1_anchor);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			current = false;
+		},
+		d(detaching) {
+			if (if_block0) if_block0.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t);
+			if_blocks[current_block_type_index].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block1_anchor);
 		}
 	};
 }
 
 function instance($$self, $$props, $$invalidate) {
-	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_2__.accountRedbucks, $$value => $$invalidate(8, $accountRedbucks = $$value));
-	let number = "";
+	let $caseCategory;
+	let $accountUnique;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _state_js__WEBPACK_IMPORTED_MODULE_9__.caseCategory, $$value => $$invalidate(11, $caseCategory = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(4, $accountUnique = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+	let selectIndex = $caseCategory || 0;
+	let caseData = [];
+	let shopList = [];
+	let casesData = [];
+	let isLoad = false;
 
-	const getPrice = text => {
-		text = Number(text);
-		const length = text.toString().length;
-		if (length == 1) return [50000, "RB", "Люкс"]; else if (length == 2) return [40000, "RB", "Люкс"]; else if (length == 3) return [30000, "RB", "Люкс"]; else if (length == 4) return [20000, "RB", "Редкий"]; else if (length == 5) return [15000, "RB", "Редкий"]; else if (length == 6) return [10000, "RB", "Уникальный"]; else if (length == 7) return [7500, "RB", "Уникальный"]; else if (length == 8) return [5000, "RB", "Уникальный"]; else if (length == 9) return [2500, "RB", "Обычный"];
-		return [0, "RB", "Обычный"];
+	const onSelectCases = index => {
+		$$invalidate(0, selectIndex = index);
+		_state_js__WEBPACK_IMPORTED_MODULE_9__.caseCategory.set(index);
+		const list = [];
+
+		(shopList[selectIndex] && shopList[selectIndex].cases || []).forEach(idx => {
+			const cs = casesData.find(c => c.index === idx);
+			if (cs) list.push(cs);
+		});
+
+		$$invalidate(1, caseData = list);
 	};
 
-	let confirm = false;
-
-	const onBuy = () => {
-		const sim = Number(number);
-		let check = (0,api_validation__WEBPACK_IMPORTED_MODULE_5__.validate)("phonenumber", sim);
-
-		if (!check.valid) {
-			window.notificationAdd(4, 9, check.text, 3000);
-			return;
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.roulette.getList").then(result => {
+		if (result && typeof result === "string") {
+			result = JSON.parse(result);
+			$$invalidate(2, shopList = result.shopList || []);
+			casesData = result.caseData || [];
+			onSelectCases(selectIndex < shopList.length ? selectIndex : 0);
+			$$invalidate(3, isLoad = true);
 		}
+	});
 
-		const numberData = getPrice(sim);
-		if (numberData[1] === "RB" && $accountRedbucks < numberData[0]) return window.notificationAdd(4, 9, `Недостаточно Redbucks!`, 3000);
-
-		if (!confirm) $$invalidate(1, confirm = true); else {
-			if (!window.loaderData.delay("donate.onBuy", 1.5)) return;
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.donate.buySim", sim);
-		}
-	};
-
-	function mouseenter_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function mouseleave_handler(event) {
-		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
-	}
-
-	function input_input_handler() {
-		number = this.value;
-		$$invalidate(0, number);
-	}
-
-	const click_handler = () => $$invalidate(1, confirm = false);
+	const click_handler = index => onSelectCases(index);
+	const open_handler = item => ds.openCase(item.index);
+	const buy_handler = item => ds.openCase(item.index);
 
 	return [
-		number,
-		confirm,
-		getPrice,
-		onBuy,
-		mouseenter_handler,
-		mouseleave_handler,
-		input_input_handler,
-		click_handler
+		selectIndex,
+		caseData,
+		shopList,
+		isLoad,
+		$accountUnique,
+		ds,
+		onSelectCases,
+		click_handler,
+		open_handler,
+		buy_handler
 	];
 }
 
-class Popupsim extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+class Cases extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
 		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
@@ -75499,7 +71298,3795 @@ class Popupsim extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteCompon
 
 if (false) {}
 
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Popupsim);
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Cases);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Exchange.svelte":
+/*!********************************************************!*\
+  !*** ./src/views/donate/main/sections/Exchange.svelte ***!
+  \********************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Coin_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Coin.svelte */ "./src/views/donate/ui/Coin.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* src/views/donate/main/sections/Exchange.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[13] = list[i];
+	return child_ctx;
+}
+
+// (73:8) {#each PRESETS as p}
+function create_each_block(ctx) {
+	let button;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*p*/ ctx[13]) + "";
+	let t0;
+	let t1;
+	let mounted;
+	let dispose;
+
+	function click_handler() {
+		return /*click_handler*/ ctx[10](/*p*/ ctx[13]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", Number(/*changeRbBtn*/ ctx[0]) === /*p*/ ctx[13]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t1);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (dirty & /*Number, changeRbBtn, PRESETS*/ 33) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", Number(/*changeRbBtn*/ ctx[0]) === /*p*/ ctx[13]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div5;
+	let div1;
+	let label0;
+	let span0;
+	let t1;
+	let span2;
+	let coin;
+	let t2;
+	let input0;
+	let t3;
+	let span1;
+	let t5;
+	let div0;
+	let icon0;
+	let t6;
+	let label1;
+	let span3;
+	let t8;
+	let span6;
+	let span4;
+	let t10;
+	let input1;
+	let t11;
+	let span5;
+	let t13;
+	let div2;
+	let t14;
+	let button0;
+	let t16;
+	let div4;
+	let div3;
+	let icon1;
+	let t17;
+	let t18;
+	let t19;
+	let t20;
+	let button1;
+	let current;
+	let mounted;
+	let dispose;
+	coin = new _ui_Coin_svelte__WEBPACK_IMPORTED_MODULE_7__.default({});
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "exchange" } });
+	let each_value = /*PRESETS*/ ctx[5];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "info" } });
+
+	return {
+		c() {
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			label0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("label");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Отдаёте";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(coin.$$.fragment);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "RB";
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			label1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("label");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span3.textContent = "Получаете";
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span4.textContent = "$";
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span5.textContent = "USD";
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button0.textContent = "Всё";
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Курс: 1 RB = ");
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*rate*/ ctx[2]);
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button1.textContent = "Обменять";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ds-exfield__label");
+			input0.value = /*changeRbBtn*/ ctx[0];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "placeholder", "10");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ds-exfield__cur");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "ds-exfield__box");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(label0, "class", "ds-exfield");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-exchange__swap");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "ds-exfield__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "ds-dollar");
+			input1.value = /*changeCashBtn*/ ctx[1];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "placeholder", "10");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span5, "class", "ds-exfield__cur");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span6, "class", "ds-exfield__box");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(label1, "class", "ds-exfield");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-exchange__row");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ds-count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-exchange__presets");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-exchange__rate");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ds-btn primary lg");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-exchange__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-exchange");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "--tone", "52, 199, 120");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div5, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, label0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(label0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(label0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(label0, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(coin, span2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, input0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, label1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(label1, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(label1, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(label1, span6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span6, span4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span6, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span6, input1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span6, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span6, span5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div2);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div2, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t19);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t20);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, button1);
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input_handler*/ ctx[8]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input_handler_1*/ ctx[9]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_1*/ ctx[11]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*onChange*/ ctx[6])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, [dirty]) {
+			if (!current || dirty & /*changeRbBtn*/ 1 && input0.value !== /*changeRbBtn*/ ctx[0]) {
+				input0.value = /*changeRbBtn*/ ctx[0];
+			}
+
+			if (!current || dirty & /*changeCashBtn*/ 2 && input1.value !== /*changeCashBtn*/ ctx[1]) {
+				input1.value = /*changeCashBtn*/ ctx[1];
+			}
+
+			if (dirty & /*Number, changeRbBtn, PRESETS, onHandleInputTransfer, String, format*/ 49) {
+				each_value = /*PRESETS*/ ctx[5];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div2, t14);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value.length;
+			}
+
+			if (!current || dirty & /*rate*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, /*rate*/ ctx[2]);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(coin.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(coin.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(coin);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let rate;
+	let $accountRedbucks;
+	let $serverDonateDoubleConvert;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(3, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDonateDoubleConvert, $$value => $$invalidate(7, $serverDonateDoubleConvert = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+	let changeRbBtn = 10;
+	let changeCashBtn = Math.round(changeRbBtn * Math.round(10 * $serverDonateDoubleConvert));
+
+	const onHandleInputTransfer = (value, isRb = false) => {
+		value = Math.round(String(value).replace(/\D+/g, ""));
+		if (value < 0) value = 0; else if (!isRb && value > Math.round(999999 * rate)) value = Math.round(999999 * rate); else if (isRb && value > 999999) value = 999999;
+
+		if (!isRb) {
+			$$invalidate(1, changeCashBtn = value);
+			$$invalidate(0, changeRbBtn = Math.round(value / rate));
+			if (changeRbBtn < 0) $$invalidate(0, changeRbBtn = 0);
+		} else {
+			$$invalidate(1, changeCashBtn = Math.round(value * rate));
+			$$invalidate(0, changeRbBtn = value);
+		}
+	};
+
+	const PRESETS = [100, 500, 1000, 5000];
+
+	const onChange = () => {
+		const amount = Number(changeRbBtn);
+		if (!amount || amount <= 0) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Укажите сумму обмена");
+		if ($accountRedbucks < amount) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно RB на балансе");
+
+		ds.openBuy({
+			title: "Обмен валюты",
+			icon: "exchange",
+			tone: "52, 199, 120",
+			perks: [`${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", Math.round(amount * rate))} $ на руки`],
+			price: amount,
+			confirmText: "Обменять",
+			onConfirm: () => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.change", amount)
+		});
+	};
+
+	const input_handler = e => onHandleInputTransfer(e.target.value, true);
+	const input_handler_1 = e => onHandleInputTransfer(e.target.value);
+	const click_handler = p => onHandleInputTransfer(String(p), true);
+	const click_handler_1 = () => onHandleInputTransfer(String($accountRedbucks || 0), true);
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$serverDonateDoubleConvert*/ 128) {
+			$: $$invalidate(2, rate = Math.round(10 * $serverDonateDoubleConvert));
+		}
+	};
+
+	return [
+		changeRbBtn,
+		changeCashBtn,
+		rate,
+		$accountRedbucks,
+		onHandleInputTransfer,
+		PRESETS,
+		onChange,
+		$serverDonateDoubleConvert,
+		input_handler,
+		input_handler_1,
+		click_handler,
+		click_handler_1
+	];
+}
+
+class Exchange extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Exchange);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Games.svelte":
+/*!*****************************************************!*\
+  !*** ./src/views/donate/main/sections/Games.svelte ***!
+  \*****************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
+/* harmony import */ var _img_sapper_png__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../img/sapper.png */ "./src/views/donate/main/img/sapper.png");
+/* harmony import */ var _img_sapper_png__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_img_sapper_png__WEBPACK_IMPORTED_MODULE_2__);
+/* src/views/donate/main/sections/Games.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+function create_price_slot(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Ставка от 10 RB";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "slot", "price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div;
+	let productcard;
+	let current;
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_1__.default({
+			props: {
+				img: (_img_sapper_png__WEBPACK_IMPORTED_MODULE_2___default()),
+				icon: "bomb",
+				title: "Сапёр",
+				tone: "255, 149, 64",
+				desc: "Делайте ставку в RB и проходите поле ряд за рядом — чем дальше, тем выше множитель выигрыша.",
+				perks: [
+					"Ставка от 10 до 5 000 RB",
+					"Множитель до ×3",
+					"Забрать выигрыш можно в любой момент"
+				],
+				cta: "Играть",
+				$$slots: { price: [create_price_slot] },
+				$$scope: { ctx }
+			}
+		});
+
+	productcard.$on("open", /*onSapper*/ ctx[0]);
+	productcard.$on("buy", /*onSapper*/ ctx[0]);
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-grid");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, div, null);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			const productcard_changes = {};
+
+			if (dirty & /*$$scope*/ 2) {
+				productcard_changes.$$scope = { dirty, ctx };
+			}
+
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard);
+		}
+	};
+}
+
+function instance($$self) {
+	const onSapper = () => window.router.setView('DonateSapper');
+	return [onSapper];
+}
+
+class Games extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Games);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Home.svelte":
+/*!****************************************************!*\
+  !*** ./src/views/donate/main/sections/Home.svelte ***!
+  \****************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ui/Img.svelte */ "./src/views/donate/ui/Img.svelte");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/pricing.js */ "./src/views/donate/ui/pricing.js");
+/* src/views/donate/main/sections/Home.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[13] = list[i];
+	child_ctx[15] = i;
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[16] = list[i];
+	return child_ctx;
+}
+
+// (101:56) 
+function create_if_block_3(ctx) {
+	let div2;
+
+	return {
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2.innerHTML = `<div class="ds-skel__line w40"></div><div class="ds-skel__line w60"></div>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-hero ds-skel");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+		}
+	};
+}
+
+// (76:8) {#if selected}
+function create_if_block(ctx) {
+	let div6;
+	let div3;
+	let div0;
+	let span;
+	let t1;
+	let t2;
+	let div1;
+	let t3_value = /*selected*/ ctx[0].name + "";
+	let t3;
+	let t4;
+	let t5;
+	let div2;
+	let price;
+	let t6;
+	let button;
+
+	let t7_value = (/*isBuy*/ ctx[3]
+	? "Предложение использовано"
+	: /*category*/ ctx[1] === "cases"
+		? "К кейсу"
+		: "Купить со скидкой") + "";
+
+	let t7;
+	let t8;
+	let div5;
+	let div4;
+	let t9;
+	let img;
+	let current;
+	let mounted;
+	let dispose;
+	let if_block0 = /*isBuy*/ ctx[3] && create_if_block_2(ctx);
+	let if_block1 = /*heroPerks*/ ctx[4].length && create_if_block_1(ctx);
+
+	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				price: Math.round(/*selected*/ ctx[0].price * 0.7),
+				oldPrice: /*selected*/ ctx[0].price,
+				size: "xl"
+			}
+		});
+
+	img = new _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				src: /*heroImg*/ ctx[5],
+				alt: /*selected*/ ctx[0].name,
+				icon: /*category*/ ctx[1] === "cases" ? "gift" : "box"
+			}
+		});
+
+	return {
+		c() {
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Предложение дня · −30%";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-badge sale");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-badges static");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-hero__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary lg");
+			button.disabled = /*isBuy*/ ctx[3];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-hero__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-hero__info");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-card__glow big");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-hero__media");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-hero");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "--tone", "255, 45, 85");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "used", /*isBuy*/ ctx[3]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
+			if (if_block0) if_block0.m(div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
+			if (if_block1) if_block1.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price, div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img, div5, null);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onHero*/ ctx[7]);
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (/*isBuy*/ ctx[3]) {
+				if (if_block0) {
+					
+				} else {
+					if_block0 = create_if_block_2(ctx);
+					if_block0.c();
+					if_block0.m(div0, null);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if ((!current || dirty & /*selected*/ 1) && t3_value !== (t3_value = /*selected*/ ctx[0].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (/*heroPerks*/ ctx[4].length) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+
+					if (dirty & /*heroPerks*/ 16) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					}
+				} else {
+					if_block1 = create_if_block_1(ctx);
+					if_block1.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					if_block1.m(div3, t5);
+				}
+			} else if (if_block1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1, 1, 1, () => {
+					if_block1 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			const price_changes = {};
+			if (dirty & /*selected*/ 1) price_changes.price = Math.round(/*selected*/ ctx[0].price * 0.7);
+			if (dirty & /*selected*/ 1) price_changes.oldPrice = /*selected*/ ctx[0].price;
+			price.$set(price_changes);
+
+			if ((!current || dirty & /*isBuy, category*/ 10) && t7_value !== (t7_value = (/*isBuy*/ ctx[3]
+			? "Предложение использовано"
+			: /*category*/ ctx[1] === "cases"
+				? "К кейсу"
+				: "Купить со скидкой") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
+
+			if (!current || dirty & /*isBuy*/ 8) {
+				button.disabled = /*isBuy*/ ctx[3];
+			}
+
+			const img_changes = {};
+			if (dirty & /*heroImg*/ 32) img_changes.src = /*heroImg*/ ctx[5];
+			if (dirty & /*selected*/ 1) img_changes.alt = /*selected*/ ctx[0].name;
+			if (dirty & /*category*/ 2) img_changes.icon = /*category*/ ctx[1] === "cases" ? "gift" : "box";
+			img.$set(img_changes);
+
+			if (!current || dirty & /*isBuy*/ 8) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "used", /*isBuy*/ ctx[3]);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
+			if (if_block0) if_block0.d();
+			if (if_block1) if_block1.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (81:24) {#if isBuy}
+function create_if_block_2(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Использовано";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-badge muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (84:20) {#if heroPerks.length}
+function create_if_block_1(ctx) {
+	let ul;
+	let current;
+	let each_value_1 = /*heroPerks*/ ctx[4].slice(0, 6);
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "ds-perks");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(ul, "cols", /*heroPerks*/ ctx[4].length > 3);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(ul, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty & /*heroPerks*/ 16) {
+				each_value_1 = /*heroPerks*/ ctx[4].slice(0, 6);
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(ul, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value_1.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (!current || dirty & /*heroPerks*/ 16) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(ul, "cols", /*heroPerks*/ ctx[4].length > 3);
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value_1.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (86:28) {#each heroPerks.slice(0, 6) as p}
+function create_each_block_1(ctx) {
+	let li;
+	let icon;
+	let span;
+	let t_value = /*p*/ ctx[16] + "";
+	let t;
+	let current;
+	icon = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "check" } });
+
+	return {
+		c() {
+			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, li, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if ((!current || dirty & /*heroPerks*/ 16) && t_value !== (t_value = /*p*/ ctx[16] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (121:8) {#each TILES as t, i}
+function create_each_block(ctx) {
+	let div5;
+	let div0;
+	let icon0;
+	let t0;
+	let div3;
+	let div1;
+	let t1_value = /*t*/ ctx[13].title + "";
+	let t1;
+	let t2;
+	let div2;
+	let t3_value = /*t*/ ctx[13].text + "";
+	let t3;
+	let t4;
+	let div4;
+	let icon1;
+	let t5;
+	let current;
+	let mounted;
+	let dispose;
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: /*t*/ ctx[13].icon } });
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "arrow" } });
+
+	function click_handler() {
+		return /*click_handler*/ ctx[11](/*t*/ ctx[13]);
+	}
+
+	return {
+		c() {
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-tile__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-tile__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-tile__sub");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-tile__text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-tile__arrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-tile");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "--tone", (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_8__.tone)(/*i*/ ctx[15]));
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div5, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t5);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", click_handler);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div8;
+	let div5;
+	let current_block_type_index;
+	let if_block;
+	let t0;
+	let div4;
+	let div0;
+	let t1;
+	let div1;
+	let img;
+	let t2;
+	let div2;
+	let t4;
+	let div3;
+	let t6;
+	let ul;
+	let li0;
+	let icon0;
+	let span1;
+	let t8;
+	let li1;
+	let icon1;
+	let span2;
+	let t10;
+	let li2;
+	let icon2;
+	let span3;
+	let t12;
+	let button;
+	let t13;
+	let icon3;
+	let t14;
+	let div6;
+	let t16;
+	let div7;
+	let current;
+	let mounted;
+	let dispose;
+	const if_block_creators = [create_if_block, create_if_block_3];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*selected*/ ctx[0]) return 0;
+		if (!/*ItemList*/ ctx[2].packages || !/*ItemList*/ ctx[2].cases) return 1;
+		return -1;
+	}
+
+	if (~(current_block_type_index = select_block_type(ctx, -1))) {
+		if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	}
+
+	img = new _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				src: "",
+				alt: "Боевой пропуск",
+				icon: "ticket"
+			}
+		});
+
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "check" } });
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "check" } });
+	icon2 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "check" } });
+	icon3 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "arrow" } });
+	let each_value = /*TILES*/ ctx[9];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block) if_block.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img.$$.fragment);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2.innerHTML = `<span class="ds-badge new">Новинка</span>`;
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div3.textContent = "Боевой пропуск";
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+			li0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Более 300 уникальных заданий";
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			li1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span2.textContent = "Эксклюзивная одежда";
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			li2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span3.textContent = "Два уникальных автомобиля";
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Перейти ");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon3.$$.fragment);
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6.textContent = "Разделы магазина";
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-card__glow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-promo__media");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-badges static");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-promo__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "ds-perks");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn secondary");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-promo");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "--tone", "175, 110, 255");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "wide", !/*selected*/ ctx[0] && /*ItemList*/ ctx[2].packages && /*ItemList*/ ctx[2].cases);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-hero-row");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-section-title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-tiles");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "ds-home");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div8, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].m(div5, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, ul);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, li0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, li1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li1, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, li2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, li2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li2, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon3, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div7, null);
+				}
+			}
+
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onBattlePass*/ ctx[8]);
+				mounted = true;
+			}
+		},
+		p(ctx, [dirty]) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if (~current_block_type_index) {
+					if_blocks[current_block_type_index].p(ctx, dirty);
+				}
+			} else {
+				if (if_block) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+						if_blocks[previous_block_index] = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+
+				if (~current_block_type_index) {
+					if_block = if_blocks[current_block_type_index];
+
+					if (!if_block) {
+						if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+						if_block.c();
+					} else {
+						if_block.p(ctx, dirty);
+					}
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+					if_block.m(div5, t0);
+				} else {
+					if_block = null;
+				}
+			}
+
+			if (!current || dirty & /*selected, ItemList*/ 5) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "wide", !/*selected*/ ctx[0] && /*ItemList*/ ctx[2].packages && /*ItemList*/ ctx[2].cases);
+			}
+
+			if (dirty & /*tone, ds, TILES*/ 576) {
+				each_value = /*TILES*/ ctx[9];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(div7, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon3.$$.fragment, local);
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon3.$$.fragment, local);
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div8);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].d();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let heroImg;
+	let heroPerks;
+	let $accountUnique;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(10, $accountUnique = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+	let ItemList = { packages: false, cases: false };
+	let selected = null;
+	let category = "";
+	let isBuy = true;
+
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.getPack").then(result => {
+		if (result && typeof result === "string") {
+			$$invalidate(2, ItemList.packages = JSON.parse(result), ItemList);
+			getUnique();
+		}
+	});
+
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.roulette.getList").then(result => {
+		if (result && typeof result === "string") {
+			$$invalidate(2, ItemList.cases = JSON.parse(result).caseData, ItemList);
+			getUnique();
+		}
+	});
+
+	const getUnique = () => {
+		if (!ItemList.packages || !ItemList.cases) return;
+		$$invalidate(0, selected = null);
+		$$invalidate(3, isBuy = true);
+
+		if ($accountUnique) {
+			const d = $accountUnique.split("_");
+			const list = ItemList[d[0]];
+
+			if (list && list[d[1]]) {
+				$$invalidate(0, selected = list[d[1]]);
+				$$invalidate(1, category = d[0]);
+				$$invalidate(3, isBuy = !!Number(d[2]));
+			}
+		}
+	};
+
+	const onHero = () => {
+		getUnique();
+		if (isBuy) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_7__.toast.error("Вы уже использовали данное предложение");
+		if (category === "cases") ds.openCase(selected.index); else ds.buyPack(selected);
+	};
+
+	const onBattlePass = () => {
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.close");
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.battlepass.open");
+	};
+
+	const TILES = [
+		{
+			id: "packs",
+			title: "Наборы",
+			text: "Деньги, транспорт, VIP и кейсы в одном пакете",
+			icon: "box"
+		},
+		{
+			id: "premium",
+			title: "VIP и подписка",
+			text: "Бонусы к зарплате, опыт и ежедневные награды",
+			icon: "crown"
+		},
+		{
+			id: "cases",
+			title: "Кейсы",
+			text: "Испытайте удачу — автомобили, одежда, оружие",
+			icon: "gift"
+		},
+		{
+			id: "services",
+			title: "Персонаж",
+			text: "Смена имени, внешности, снятие предупреждения",
+			icon: "user"
+		},
+		{
+			id: "numbers",
+			title: "Номера",
+			text: "Уникальный номер авто и SIM-карты",
+			icon: "car"
+		},
+		{
+			id: "exchange",
+			title: "Обмен валюты",
+			text: "Конвертация RB в игровые деньги",
+			icon: "exchange"
+		}
+	];
+
+	const click_handler = t => ds.go(t.id);
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$accountUnique*/ 1024) {
+			$: ($accountUnique, getUnique());
+		}
+
+		if ($$self.$$.dirty & /*selected, category*/ 3) {
+			$: $$invalidate(5, heroImg = !selected
+			? ""
+			: category === "cases"
+				? document.cloud + `img/roulette/${selected.image}.png`
+				: document.cloud + `donate/personal/${selected.id + 1}.png`);
+		}
+
+		if ($$self.$$.dirty & /*selected*/ 1) {
+			$: $$invalidate(4, heroPerks = selected
+			? selected.list && selected.list.length
+				? selected.list
+				: selected.desc ? [selected.desc] : []
+			: []);
+		}
+	};
+
+	return [
+		selected,
+		category,
+		ItemList,
+		isBuy,
+		heroPerks,
+		heroImg,
+		ds,
+		onHero,
+		onBattlePass,
+		TILES,
+		$accountUnique,
+		click_handler
+	];
+}
+
+class Home extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Home);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Numbers.svelte":
+/*!*******************************************************!*\
+  !*** ./src/views/donate/main/sections/Numbers.svelte ***!
+  \*******************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* src/views/donate/main/sections/Numbers.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+
+function create_if_block_3(ctx) {
+	let span;
+	let t_value = /*plateData*/ ctx[3][2] + "";
+	let t;
+	let span_class_value;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*plateData*/ ctx[3][2]]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*plateData*/ 8 && t_value !== (t_value = /*plateData*/ ctx[3][2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty & /*plateData*/ 8 && span_class_value !== (span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*plateData*/ ctx[3][2]])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (120:87) {:else}
+function create_else_block_1(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Введите номер, чтобы узнать цену";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (120:12) {#if plate}
+function create_if_block_2(ctx) {
+	let price;
+	let current;
+
+	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				price: /*plateData*/ ctx[3][0],
+				currency: /*plateData*/ ctx[3][1],
+				size: "lg"
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const price_changes = {};
+			if (dirty & /*plateData*/ 8) price_changes.price = /*plateData*/ ctx[3][0];
+			if (dirty & /*plateData*/ 8) price_changes.currency = /*plateData*/ ctx[3][1];
+			price.$set(price_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price, detaching);
+		}
+	};
+}
+
+// (139:12) {#if sim}
+function create_if_block_1(ctx) {
+	let span;
+	let t_value = /*simData*/ ctx[2][2] + "";
+	let t;
+	let span_class_value;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*simData*/ ctx[2][2]]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*simData*/ 4 && t_value !== (t_value = /*simData*/ ctx[2][2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty & /*simData*/ 4 && span_class_value !== (span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*simData*/ ctx[2][2]])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (143:59) {:else}
+function create_else_block(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Введите номер, чтобы узнать цену";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (143:12) {#if sim}
+function create_if_block(ctx) {
+	let price;
+	let current;
+
+	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: { price: /*simData*/ ctx[2][0], size: "lg" }
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const price_changes = {};
+			if (dirty & /*simData*/ 4) price_changes.price = /*simData*/ ctx[2][0];
+			price.$set(price_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price, detaching);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div18;
+	let div8;
+	let div4;
+	let div0;
+	let icon0;
+	let t0;
+	let div3;
+	let t4;
+	let div5;
+	let span0;
+	let t6;
+	let input0;
+	let t7;
+	let div6;
+	let t8;
+	let span1;
+	let t10;
+	let div7;
+	let current_block_type_index;
+	let if_block1;
+	let t11;
+	let button0;
+	let t12;
+	let button0_disabled_value;
+	let t13;
+	let div17;
+	let div13;
+	let div9;
+	let icon1;
+	let t14;
+	let div12;
+	let t18;
+	let div14;
+	let span2;
+	let icon2;
+	let t19;
+	let input1;
+	let t20;
+	let div15;
+	let t21;
+	let span3;
+	let t23;
+	let div16;
+	let current_block_type_index_1;
+	let if_block3;
+	let t24;
+	let button1;
+	let t25;
+	let button1_disabled_value;
+	let current;
+	let mounted;
+	let dispose;
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "car" } });
+	let if_block0 = /*plate*/ ctx[0] && create_if_block_3(ctx);
+	const if_block_creators = [create_if_block_2, create_else_block_1];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*plate*/ ctx[0]) return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "phone" } });
+	icon2 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "phone" } });
+	let if_block2 = /*sim*/ ctx[1] && create_if_block_1(ctx);
+	const if_block_creators_1 = [create_if_block, create_else_block];
+	const if_blocks_1 = [];
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*sim*/ ctx[1]) return 0;
+		return 1;
+	}
+
+	current_block_type_index_1 = select_block_type_1(ctx, -1);
+	if_block3 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+
+	return {
+		c() {
+			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div3.innerHTML = `<div class="ds-panel__title">Номер для транспорта</div> 
+                <div class="ds-panel__sub">Соберите свой номер из латинских букв и цифр</div>`;
+
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "SA";
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block0) if_block0.c();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Цена зависит от количества символов и формата номера";
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block1.c();
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить");
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div12.innerHTML = `<div class="ds-panel__title">Номер SIM-карты</div> 
+                <div class="ds-panel__sub">Чем короче номер — тем он эксклюзивнее</div>`;
+
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block2) if_block2.c();
+			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span3.textContent = "Номер не должен начинаться с 0";
+			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block3.c();
+			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-tile__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-panel__head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ds-plate__tag");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "class", "ds-plate__input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "type", "text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "placeholder", "A777AA");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "maxlength", "8");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "spellcheck", "false");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-plate");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ds-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-panel__meta");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ds-btn primary");
+			button0.disabled = button0_disabled_value = !/*plate*/ ctx[0];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-card__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "ds-panel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "--tone", "64, 156, 255");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "ds-tile__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "ds-panel__head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "ds-plate__tag");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "class", "ds-plate__input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "type", "text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "placeholder", "777");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "maxlength", "9");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "spellcheck", "false");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "ds-plate phone");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "ds-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "ds-panel__meta");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ds-btn primary");
+			button1.disabled = button1_disabled_value = !/*sim*/ ctx[1];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "ds-card__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "ds-panel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div17, "--tone", "52, 199, 120");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div18, "class", "ds-grid two");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div18, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, input0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*plate*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
+			if (if_block0) if_block0.m(div6, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			if_blocks[current_block_type_index].m(div7, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div9, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, span2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t19);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, input1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*sim*/ ctx[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t20);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div15);
+			if (if_block2) if_block2.m(div15, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t21);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t23);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div16);
+			if_blocks_1[current_block_type_index_1].m(div16, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t24);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t25);
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[7]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*onBuyPlate*/ ctx[4]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[8]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input_handler*/ ctx[9]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*onBuySim*/ ctx[5])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, [dirty]) {
+			if (dirty & /*plate*/ 1 && input0.value !== /*plate*/ ctx[0]) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*plate*/ ctx[0]);
+			}
+
+			if (/*plate*/ ctx[0]) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_3(ctx);
+					if_block0.c();
+					if_block0.m(div6, t8);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block1 = if_blocks[current_block_type_index];
+
+				if (!if_block1) {
+					if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block1.c();
+				} else {
+					if_block1.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+				if_block1.m(div7, t11);
+			}
+
+			if (!current || dirty & /*plate*/ 1 && button0_disabled_value !== (button0_disabled_value = !/*plate*/ ctx[0])) {
+				button0.disabled = button0_disabled_value;
+			}
+
+			if (dirty & /*sim*/ 2 && input1.value !== /*sim*/ ctx[1]) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*sim*/ ctx[1]);
+			}
+
+			if (/*sim*/ ctx[1]) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+				} else {
+					if_block2 = create_if_block_1(ctx);
+					if_block2.c();
+					if_block2.m(div15, t21);
+				}
+			} else if (if_block2) {
+				if_block2.d(1);
+				if_block2 = null;
+			}
+
+			let previous_block_index_1 = current_block_type_index_1;
+			current_block_type_index_1 = select_block_type_1(ctx, dirty);
+
+			if (current_block_type_index_1 === previous_block_index_1) {
+				if_blocks_1[current_block_type_index_1].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks_1[previous_block_index_1], 1, 1, () => {
+					if_blocks_1[previous_block_index_1] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block3 = if_blocks_1[current_block_type_index_1];
+
+				if (!if_block3) {
+					if_block3 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+					if_block3.c();
+				} else {
+					if_block3.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
+				if_block3.m(div16, t24);
+			}
+
+			if (!current || dirty & /*sim*/ 2 && button1_disabled_value !== (button1_disabled_value = !/*sim*/ ctx[1])) {
+				button1.disabled = button1_disabled_value;
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block3);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			if (if_block0) if_block0.d();
+			if_blocks[current_block_type_index].d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+			if (if_block2) if_block2.d();
+			if_blocks_1[current_block_type_index_1].d();
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let plateData;
+	let simData;
+	let $accountRedbucks;
+	let $charMoney;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(10, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charMoney, $$value => $$invalidate(11, $charMoney = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+
+	// ---- Номер для транспорта (логика цены 1:1 с прежней) ----
+	let plate = "";
+
+	const getPlatePrice = text => {
+		text = text.toLowerCase();
+
+		if (text.match(/^([A-Za-z]{1,1})([0-9]{1,1})([0-9]{1,1})([0-9]{1,1})([A-Za-z]{1,1})$/)) {
+			let coincidence = 0;
+			for (let i = 1; i < 4; i++) for (let x = i + 1; x < 4; x++) if (text[i] == text[x]) coincidence++;
+
+			if (text[0] != text[4]) {
+				if (coincidence == 0) return [500000, "$", "Обычный"]; else if (coincidence == 1 && text[1] != text[3]) return [3000, "RB", "Редкий"]; else if (coincidence == 1 && text[1] == text[3]) return [5000, "RB", "Уникальный"]; else if (coincidence == 3) return [7500, "RB", "Уникальный"];
+			} else if (text[0] == text[4]) {
+				if (coincidence == 0) return [3000, "RB", "Редкий"]; else if (coincidence == 1 && text[1] != text[3]) return [5000, "RB", "Уникальный"]; else if (coincidence == 1 && text[1] == text[3]) return [7500, "RB", "Уникальный"]; else if (coincidence == 3) return [10000, "RB", "Люкс"];
+			}
+		}
+
+		return [30000, "RB", "Люкс"];
+	};
+
+	const onBuyPlate = () => {
+		const check = (0,api_validation__WEBPACK_IMPORTED_MODULE_3__.validate)("vehicleNumber", plate);
+		if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error(check.text);
+		const data = getPlatePrice(plate);
+		if (data[1] === "RB" && $accountRedbucks < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно RB на балансе");
+		if (data[1] === "$" && $charMoney < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно денег");
+		const number = plate;
+
+		ds.openBuy({
+			title: `Номер «${number.toUpperCase()}»`,
+			icon: "car",
+			tone: "64, 156, 255",
+			desc: "Номер выдаётся как предмет в инвентарь.",
+			perks: [`Редкость: ${data[2]}`],
+			price: data[0],
+			currency: data[1],
+			onConfirm: () => {
+				if (!window.loaderData.delay("donate.onBuy", 1.5)) return false;
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buyVehNumber", number);
+			}
+		});
+	};
+
+	// ---- Номер SIM (логика цены 1:1 с прежней) ----
+	let sim = "";
+
+	const getSimPrice = text => {
+		text = Number(text);
+		const length = text.toString().length;
+		if (length == 1) return [50000, "RB", "Люкс"]; else if (length == 2) return [40000, "RB", "Люкс"]; else if (length == 3) return [30000, "RB", "Люкс"]; else if (length == 4) return [20000, "RB", "Редкий"]; else if (length == 5) return [15000, "RB", "Редкий"]; else if (length == 6) return [10000, "RB", "Уникальный"]; else if (length == 7) return [7500, "RB", "Уникальный"]; else if (length == 8) return [5000, "RB", "Уникальный"]; else if (length == 9) return [2500, "RB", "Обычный"];
+		return [0, "RB", "Обычный"];
+	};
+
+	const onBuySim = () => {
+		const number = Number(sim);
+		const check = (0,api_validation__WEBPACK_IMPORTED_MODULE_3__.validate)("phonenumber", number);
+		if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error(check.text);
+		const data = getSimPrice(number);
+		if (data[1] === "RB" && $accountRedbucks < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно RB на балансе");
+
+		ds.openBuy({
+			title: `SIM-номер ${number}`,
+			icon: "phone",
+			tone: "52, 199, 120",
+			desc: "Номер телефона выдаётся как предмет в инвентарь.",
+			perks: [`Редкость: ${data[2]}`],
+			price: data[0],
+			onConfirm: () => {
+				if (!window.loaderData.delay("donate.onBuy", 1.5)) return false;
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buySim", number);
+			}
+		});
+	};
+
+	const RARITY = {
+		"Обычный": "",
+		"Редкий": "blue",
+		"Уникальный": "purple",
+		"Люкс": "gold"
+	};
+
+	function input0_input_handler() {
+		plate = this.value;
+		$$invalidate(0, plate);
+	}
+
+	function input1_input_handler() {
+		sim = this.value;
+		$$invalidate(1, sim);
+	}
+
+	const input_handler = () => $$invalidate(1, sim = String(sim).replace(/\D+/g, ""));
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*plate*/ 1) {
+			$: $$invalidate(3, plateData = getPlatePrice(plate));
+		}
+
+		if ($$self.$$.dirty & /*sim*/ 2) {
+			$: $$invalidate(2, simData = getSimPrice(sim));
+		}
+	};
+
+	return [
+		plate,
+		sim,
+		simData,
+		plateData,
+		onBuyPlate,
+		onBuySim,
+		RARITY,
+		input0_input_handler,
+		input1_input_handler,
+		input_handler
+	];
+}
+
+class Numbers extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Numbers);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Packs.svelte":
+/*!*****************************************************!*\
+  !*** ./src/views/donate/main/sections/Packs.svelte ***!
+  \*****************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
+/* harmony import */ var _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../ui/Skeleton.svelte */ "./src/views/donate/ui/Skeleton.svelte");
+/* harmony import */ var _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Empty.svelte */ "./src/views/donate/ui/Empty.svelte");
+/* harmony import */ var _ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/pricing.js */ "./src/views/donate/ui/pricing.js");
+/* src/views/donate/main/sections/Packs.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[6] = list[i];
+	child_ctx[8] = i;
+	return child_ctx;
+}
+
+// (26:0) {:else}
+function create_else_block(ctx) {
+	let div;
+	let current;
+	let each_value = /*shopList*/ ctx[1];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-grid");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty & /*document, shopList, uniquePrice, $accountUnique, hasUniqueDiscount, tone, ds*/ 14) {
+				each_value = /*shopList*/ ctx[1];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (24:27) 
+function create_if_block_1(ctx) {
+	let empty_1;
+	let current;
+
+	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				icon: "box",
+				title: "Наборы пока недоступны",
+				text: "Загляните чуть позже"
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(empty_1.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(empty_1, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(empty_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(empty_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(empty_1, detaching);
+		}
+	};
+}
+
+// (22:0) {#if !isLoad}
+function create_if_block(ctx) {
+	let skeleton;
+	let current;
+	skeleton = new _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { count: 6 } });
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(skeleton.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(skeleton, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(skeleton.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(skeleton.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(skeleton, detaching);
+		}
+	};
+}
+
+// (28:8) {#each shopList as item, index}
+function create_each_block(ctx) {
+	let productcard;
+	let current;
+
+	function open_handler() {
+		return /*open_handler*/ ctx[4](/*item*/ ctx[6]);
+	}
+
+	function buy_handler() {
+		return /*buy_handler*/ ctx[5](/*item*/ ctx[6]);
+	}
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				img: document.cloud + `donate/personal/${/*item*/ ctx[6].id + 1}.png`,
+				icon: "box",
+				title: /*item*/ ctx[6].name,
+				desc: /*item*/ ctx[6].desc,
+				perks: /*item*/ ctx[6].list,
+				maxPerks: 5,
+				price: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.uniquePrice)(/*item*/ ctx[6].price, "packages", /*item*/ ctx[6].id, /*$accountUnique*/ ctx[2]),
+				oldPrice: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.hasUniqueDiscount)(/*$accountUnique*/ ctx[2], "packages", /*item*/ ctx[6].id)
+				? /*item*/ ctx[6].price
+				: null,
+				badges: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.hasUniqueDiscount)(/*$accountUnique*/ ctx[2], "packages", /*item*/ ctx[6].id)
+				? [{ text: "−30%", kind: "sale" }]
+				: [],
+				tone: (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.tone)(/*index*/ ctx[8])
+			}
+		});
+
+	productcard.$on("open", open_handler);
+	productcard.$on("buy", buy_handler);
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const productcard_changes = {};
+			if (dirty & /*shopList*/ 2) productcard_changes.img = document.cloud + `donate/personal/${/*item*/ ctx[6].id + 1}.png`;
+			if (dirty & /*shopList*/ 2) productcard_changes.title = /*item*/ ctx[6].name;
+			if (dirty & /*shopList*/ 2) productcard_changes.desc = /*item*/ ctx[6].desc;
+			if (dirty & /*shopList*/ 2) productcard_changes.perks = /*item*/ ctx[6].list;
+			if (dirty & /*shopList, $accountUnique*/ 6) productcard_changes.price = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.uniquePrice)(/*item*/ ctx[6].price, "packages", /*item*/ ctx[6].id, /*$accountUnique*/ ctx[2]);
+
+			if (dirty & /*$accountUnique, shopList*/ 6) productcard_changes.oldPrice = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.hasUniqueDiscount)(/*$accountUnique*/ ctx[2], "packages", /*item*/ ctx[6].id)
+			? /*item*/ ctx[6].price
+			: null;
+
+			if (dirty & /*$accountUnique, shopList*/ 6) productcard_changes.badges = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_7__.hasUniqueDiscount)(/*$accountUnique*/ ctx[2], "packages", /*item*/ ctx[6].id)
+			? [{ text: "−30%", kind: "sale" }]
+			: [];
+
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let current_block_type_index;
+	let if_block;
+	let if_block_anchor;
+	let current;
+	const if_block_creators = [create_if_block, create_if_block_1, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (!/*isLoad*/ ctx[0]) return 0;
+		if (!/*shopList*/ ctx[1].length) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			if_blocks[current_block_type_index].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block.c();
+				} else {
+					if_block.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(if_block_anchor.parentNode, if_block_anchor);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if_blocks[current_block_type_index].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let $accountUnique;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(2, $accountUnique = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+	let isLoad = false;
+	let shopList = [];
+
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.getPack").then(result => {
+		if (result && typeof result === "string") {
+			$$invalidate(1, shopList = JSON.parse(result));
+			$$invalidate(0, isLoad = true);
+		}
+	});
+
+	const open_handler = item => ds.buyPack(item);
+	const buy_handler = item => ds.buyPack(item);
+	return [isLoad, shopList, $accountUnique, ds, open_handler, buy_handler];
+}
+
+class Packs extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Packs);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Premium.svelte":
+/*!*******************************************************!*\
+  !*** ./src/views/donate/main/sections/Premium.svelte ***!
+  \*******************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
+/* harmony import */ var _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Skeleton.svelte */ "./src/views/donate/ui/Skeleton.svelte");
+/* harmony import */ var _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/Empty.svelte */ "./src/views/donate/ui/Empty.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* src/views/donate/main/sections/Premium.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[20] = list[i];
+	return child_ctx;
+}
+
+// (90:0) {:else}
+function create_else_block(ctx) {
+	let t0;
+	let div0;
+	let t2;
+	let div1;
+	let current;
+	let if_block = /*sub*/ ctx[4] && create_if_block_2(ctx);
+	let each_value = /*vips*/ ctx[3];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			if (if_block) if_block.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "VIP-статусы";
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-section-title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-grid");
+		},
+		m(target, anchor) {
+			if (if_block) if_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (/*sub*/ ctx[4]) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+
+					if (dirty & /*sub*/ 16) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+					}
+				} else {
+					if_block = create_if_block_2(ctx);
+					if_block.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+					if_block.m(t0.parentNode, t0);
+				}
+			} else if (if_block) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block, 1, 1, () => {
+					if_block = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (dirty & /*imgOf, vips, TONE, showPopup*/ 904) {
+				each_value = /*vips*/ ctx[3];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(div1, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (if_block) if_block.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (88:27) 
+function create_if_block_1(ctx) {
+	let empty_1;
+	let current;
+
+	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__.default({
+			props: {
+				icon: "crown",
+				title: "Статусы пока недоступны"
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(empty_1.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(empty_1, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(empty_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(empty_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(empty_1, detaching);
+		}
+	};
+}
+
+// (86:0) {#if !isLoad}
+function create_if_block(ctx) {
+	let skeleton;
+	let current;
+	skeleton = new _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { count: 5 } });
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(skeleton.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(skeleton, target, anchor);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(skeleton.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(skeleton.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(skeleton, detaching);
+		}
+	};
+}
+
+// (91:4) {#if sub}
+function create_if_block_2(ctx) {
+	let div0;
+	let t1;
+	let div1;
+	let show_if;
+	let current_block_type_index;
+	let if_block;
+	let current;
+	const if_block_creators = [create_if_block_3, create_if_block_4, create_else_block_1];
+	const if_blocks = [];
+
+	function select_block_type_1(ctx, dirty) {
+		if (dirty & /*$accountSubscribe*/ 32) show_if = null;
+		if (show_if == null) show_if = !!/*Bool*/ ctx[6](/*$accountSubscribe*/ ctx[5]);
+		if (show_if) return 0;
+		if (/*unixTime*/ ctx[1] > 0) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type_1(ctx, -1);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Подписка";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-section-title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-grid one");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			if_blocks[current_block_type_index].m(div1, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type_1(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block.c();
+				} else {
+					if_block.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(div1, null);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if_blocks[current_block_type_index].d();
+		}
+	};
+}
+
+// (107:12) {:else}
+function create_else_block_1(ctx) {
+	let productcard;
+	let current;
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				img: /*imgOf*/ ctx[7](/*sub*/ ctx[4]),
+				icon: "crown",
+				title: /*sub*/ ctx[4].name,
+				perks: /*sub*/ ctx[4].list,
+				maxPerks: 6,
+				tone: /*TONE*/ ctx[8][/*sub*/ ctx[4].img],
+				active: true,
+				badges: [{ text: "Награда готова", kind: "ok" }],
+				cta: "Забрать награду",
+				$$slots: { price: [create_price_slot_1] },
+				$$scope: { ctx }
+			}
+		});
+
+	productcard.$on("buy", /*onReward*/ ctx[10]);
+	productcard.$on("open", /*onReward*/ ctx[10]);
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const productcard_changes = {};
+			if (dirty & /*sub*/ 16) productcard_changes.img = /*imgOf*/ ctx[7](/*sub*/ ctx[4]);
+			if (dirty & /*sub*/ 16) productcard_changes.title = /*sub*/ ctx[4].name;
+			if (dirty & /*sub*/ 16) productcard_changes.perks = /*sub*/ ctx[4].list;
+			if (dirty & /*sub*/ 16) productcard_changes.tone = /*TONE*/ ctx[8][/*sub*/ ctx[4].img];
+
+			if (dirty & /*$$scope*/ 8388608) {
+				productcard_changes.$$scope = { dirty, ctx };
+			}
+
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+// (99:35) 
+function create_if_block_4(ctx) {
+	let productcard;
+	let current;
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				img: /*imgOf*/ ctx[7](/*sub*/ ctx[4]),
+				icon: "crown",
+				title: /*sub*/ ctx[4].name,
+				perks: /*sub*/ ctx[4].list,
+				maxPerks: 6,
+				tone: /*TONE*/ ctx[8][/*sub*/ ctx[4].img],
+				active: true,
+				badges: [{ text: "Активна", kind: "ok" }],
+				cta: `Награда через ${moment__WEBPACK_IMPORTED_MODULE_5___default().utc(/*unixTime*/ ctx[1]).format("HH:mm")}`,
+				ctaKind: "ghost",
+				ctaDisabled: true,
+				$$slots: { price: [create_price_slot] },
+				$$scope: { ctx }
+			}
+		});
+
+	productcard.$on("buy", /*onReward*/ ctx[10]);
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const productcard_changes = {};
+			if (dirty & /*sub*/ 16) productcard_changes.img = /*imgOf*/ ctx[7](/*sub*/ ctx[4]);
+			if (dirty & /*sub*/ 16) productcard_changes.title = /*sub*/ ctx[4].name;
+			if (dirty & /*sub*/ 16) productcard_changes.perks = /*sub*/ ctx[4].list;
+			if (dirty & /*sub*/ 16) productcard_changes.tone = /*TONE*/ ctx[8][/*sub*/ ctx[4].img];
+			if (dirty & /*unixTime*/ 2) productcard_changes.cta = `Награда через ${moment__WEBPACK_IMPORTED_MODULE_5___default().utc(/*unixTime*/ ctx[1]).format("HH:mm")}`;
+
+			if (dirty & /*$$scope*/ 8388608) {
+				productcard_changes.$$scope = { dirty, ctx };
+			}
+
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+// (94:12) {#if Bool($accountSubscribe)}
+function create_if_block_3(ctx) {
+	let productcard;
+	let current;
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				img: /*imgOf*/ ctx[7](/*sub*/ ctx[4]),
+				icon: "crown",
+				title: /*sub*/ ctx[4].name,
+				perks: /*sub*/ ctx[4].list,
+				maxPerks: 6,
+				price: /*sub*/ ctx[4].price,
+				priceLabel: "30 дней",
+				tone: /*TONE*/ ctx[8][/*sub*/ ctx[4].img],
+				badges: [{ text: "Ежедневные награды", kind: "hot" }]
+			}
+		});
+
+	productcard.$on("open", /*open_handler*/ ctx[11]);
+	productcard.$on("buy", /*buy_handler*/ ctx[12]);
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const productcard_changes = {};
+			if (dirty & /*sub*/ 16) productcard_changes.img = /*imgOf*/ ctx[7](/*sub*/ ctx[4]);
+			if (dirty & /*sub*/ 16) productcard_changes.title = /*sub*/ ctx[4].name;
+			if (dirty & /*sub*/ 16) productcard_changes.perks = /*sub*/ ctx[4].list;
+			if (dirty & /*sub*/ 16) productcard_changes.price = /*sub*/ ctx[4].price;
+			if (dirty & /*sub*/ 16) productcard_changes.tone = /*TONE*/ ctx[8][/*sub*/ ctx[4].img];
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+// (112:20) 
+function create_price_slot_1(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Подписка активна";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "slot", "price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (105:20) 
+function create_price_slot(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Следующая награда скоро";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "slot", "price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (120:8) {#each vips as item}
+function create_each_block(ctx) {
+	let productcard;
+	let current;
+
+	function open_handler_1() {
+		return /*open_handler_1*/ ctx[13](/*item*/ ctx[20]);
+	}
+
+	function buy_handler_1() {
+		return /*buy_handler_1*/ ctx[14](/*item*/ ctx[20]);
+	}
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				img: /*imgOf*/ ctx[7](/*item*/ ctx[20]),
+				icon: "crown",
+				title: `VIP ${/*item*/ ctx[20].name}`,
+				perks: /*item*/ ctx[20].list,
+				maxPerks: 7,
+				price: /*item*/ ctx[20].price,
+				tone: /*TONE*/ ctx[8][/*item*/ ctx[20].img]
+			}
+		});
+
+	productcard.$on("open", open_handler_1);
+	productcard.$on("buy", buy_handler_1);
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const productcard_changes = {};
+			if (dirty & /*vips*/ 8) productcard_changes.img = /*imgOf*/ ctx[7](/*item*/ ctx[20]);
+			if (dirty & /*vips*/ 8) productcard_changes.title = `VIP ${/*item*/ ctx[20].name}`;
+			if (dirty & /*vips*/ 8) productcard_changes.perks = /*item*/ ctx[20].list;
+			if (dirty & /*vips*/ 8) productcard_changes.price = /*item*/ ctx[20].price;
+			if (dirty & /*vips*/ 8) productcard_changes.tone = /*TONE*/ ctx[8][/*item*/ ctx[20].img];
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let current_block_type_index;
+	let if_block;
+	let if_block_anchor;
+	let current;
+	const if_block_creators = [create_if_block, create_if_block_1, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (!/*isLoad*/ ctx[2]) return 0;
+		if (!/*vipLists*/ ctx[0].length) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			if_blocks[current_block_type_index].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block.c();
+				} else {
+					if_block.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(if_block_anchor.parentNode, if_block_anchor);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if_blocks[current_block_type_index].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let sub;
+	let vips;
+	let $accountSubscribe;
+	let $accountRedbucks;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe, $$value => $$invalidate(5, $accountSubscribe = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(16, $accountRedbucks = $$value));
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+
+	// "false" (строкой) — подписки нет
+	const Bool = text => String(text).toLowerCase() === "false";
+
+	// Картинка подписки на CDN — логотип старого проекта, поэтому показываем нейтральную заглушку
+	const imgOf = item => item.img === "subscripte"
+	? ""
+	: document.cloud + `donate/premium/${item.img}.svg`;
+
+	const TONE = {
+		subscripte: "255, 45, 85",
+		silver: "190, 200, 214",
+		gold: "255, 196, 64",
+		platinum: "110, 205, 255",
+		bronze: "175, 110, 255"
+	};
+
+	// Скидка из прежнего popup премиума (сохранена 1:1)
+	const getPrice = (price, index, unique) => !unique && index === 0 ? Math.round(price * 0.7) : price;
+
+	const showPopup = item => {
+		if (item.id === 0) {
+			if (Bool($accountSubscribe) && $accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__.toast.error("Недостаточно RB на балансе");
+		} else if ($accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__.toast.error("Недостаточно RB на балансе");
+
+		const price = getPrice(item.price, item.id, $accountSubscribe);
+
+		ds.openBuy({
+			title: item.id === 0 ? item.name : `VIP ${item.name}`,
+			img: imgOf(item),
+			icon: "crown",
+			tone: TONE[item.img],
+			perks: item.list,
+			price,
+			oldPrice: price < item.price ? item.price : null,
+			onConfirm: () => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buy.premium", item.id)
+		});
+	};
+
+	const onReward = () => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.reward");
+	let unixTime = 0;
+	let unixInterval = null;
+
+	const unsub = store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe.subscribe(value => {
+		if (Bool(value)) return;
+		$$invalidate(1, unixTime = value !== false ? (0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)(value).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)()) : 0);
+		if (unixTime > 86500 - 1000 * 60) $$invalidate(1, unixTime -= 1000 * 60);
+	});
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onMount)(() => {
+		unixInterval = setInterval(
+			() => {
+				if (unixTime > 0) {
+					$$invalidate(1, unixTime = (0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)($accountSubscribe).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)()));
+					if (unixTime > 86500 - 1000 * 60) $$invalidate(1, unixTime -= 1000 * 60);
+				}
+			},
+			1000
+		);
+	});
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(() => {
+		clearInterval(unixInterval);
+		unsub();
+	});
+
+	let isLoad = false;
+	let vipLists = [];
+
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.vipLists").then(result => {
+		if (result && typeof result === "string") {
+			$$invalidate(0, vipLists = JSON.parse(result));
+			$$invalidate(2, isLoad = true);
+		}
+	});
+
+	const open_handler = () => showPopup(sub);
+	const buy_handler = () => showPopup(sub);
+	const open_handler_1 = item => showPopup(item);
+	const buy_handler_1 = item => showPopup(item);
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*vipLists*/ 1) {
+			$: $$invalidate(4, sub = vipLists.find(v => v.id === 0));
+		}
+
+		if ($$self.$$.dirty & /*vipLists*/ 1) {
+			$: $$invalidate(3, vips = vipLists.filter(v => v.id !== 0));
+		}
+	};
+
+	return [
+		vipLists,
+		unixTime,
+		isLoad,
+		vips,
+		sub,
+		$accountSubscribe,
+		Bool,
+		imgOf,
+		TONE,
+		showPopup,
+		onReward,
+		open_handler,
+		buy_handler,
+		open_handler_1,
+		buy_handler_1
+	];
+}
+
+class Premium extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Premium);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/main/sections/Services.svelte":
+/*!********************************************************!*\
+  !*** ./src/views/donate/main/sections/Services.svelte ***!
+  \********************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
+/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../img/p_1.svg */ "./src/views/donate/main/img/p_1.svg");
+/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_img_p_1_svg__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../img/p_2.svg */ "./src/views/donate/main/img/p_2.svg");
+/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_img_p_2_svg__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../img/p_3.svg */ "./src/views/donate/main/img/p_3.svg");
+/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_img_p_3_svg__WEBPACK_IMPORTED_MODULE_8__);
+/* src/views/donate/main/sections/Services.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[9] = list[i];
+	return child_ctx;
+}
+
+// (61:12) {#if item.isName}
+function create_if_block(ctx) {
+	let div;
+	let input0;
+	let t;
+	let input1;
+	let mounted;
+	let dispose;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "class", "ds-input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "placeholder", "Имя");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "type", "text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "maxlength", "25");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "class", "ds-input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "placeholder", "Фамилия");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "type", "text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "maxlength", "25");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-fields");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, input0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*FirstName*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, input1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*LastName*/ ctx[1]);
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[5]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[6]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.stop_propagation)(/*click_handler*/ ctx[4]))
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty & /*FirstName*/ 1 && input0.value !== /*FirstName*/ ctx[0]) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*FirstName*/ ctx[0]);
+			}
+
+			if (dirty & /*LastName*/ 2 && input1.value !== /*LastName*/ ctx[1]) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*LastName*/ ctx[1]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+// (59:8) <ProductCard img={item.img} icon={item.icon} title={item.name} desc={item.text} price={item.price} tone={item.tone}             on:buy={() => onBuy(item)}>
+function create_default_slot(ctx) {
+	let t;
+	let if_block = /*item*/ ctx[9].isName && create_if_block(ctx);
+
+	return {
+		c() {
+			if (if_block) if_block.c();
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+		},
+		m(target, anchor) {
+			if (if_block) if_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
+		},
+		p(ctx, dirty) {
+			if (/*item*/ ctx[9].isName) if_block.p(ctx, dirty);
+		},
+		d(detaching) {
+			if (if_block) if_block.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t);
+		}
+	};
+}
+
+// (58:4) {#each list as item}
+function create_each_block(ctx) {
+	let productcard;
+	let current;
+
+	function buy_handler() {
+		return /*buy_handler*/ ctx[7](/*item*/ ctx[9]);
+	}
+
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				img: /*item*/ ctx[9].img,
+				icon: /*item*/ ctx[9].icon,
+				title: /*item*/ ctx[9].name,
+				desc: /*item*/ ctx[9].text,
+				price: /*item*/ ctx[9].price,
+				tone: /*item*/ ctx[9].tone,
+				$$slots: { default: [create_default_slot] },
+				$$scope: { ctx }
+			}
+		});
+
+	productcard.$on("buy", buy_handler);
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
+			current = true;
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const productcard_changes = {};
+
+			if (dirty & /*$$scope, LastName, FirstName*/ 4099) {
+				productcard_changes.$$scope = { dirty, ctx };
+			}
+
+			productcard.$set(productcard_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(productcard.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(productcard.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div;
+	let current;
+	let each_value = /*list*/ ctx[2];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-grid wide");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			if (dirty & /*list, onBuy, LastName, FirstName*/ 15) {
+				each_value = /*list*/ ctx[2];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
+
+	const list = [
+		{
+			id: 0,
+			isName: true,
+			icon: "idcard",
+			img: (_img_p_1_svg__WEBPACK_IMPORTED_MODULE_6___default()),
+			price: 800,
+			tone: "64, 156, 255",
+			name: "Смена имени",
+			text: "Позволяет один раз сменить имя одного вашего персонажа. Персонаж забудет о совершённых ранее рукопожатиях, инвентарь и статистика не изменятся — только никнейм."
+		},
+		{
+			id: 1,
+			icon: "face",
+			img: (_img_p_2_svg__WEBPACK_IMPORTED_MODULE_7___default()),
+			price: 1000,
+			tone: "175, 110, 255",
+			name: "Смена внешности",
+			text: "Персонаж будет отправлен в редактор внешности (как при создании), где вы сможете заново настроить его облик. Инвентарь и татуировки сохранятся."
+		},
+		{
+			id: 2,
+			icon: "shield",
+			img: (_img_p_3_svg__WEBPACK_IMPORTED_MODULE_8___default()),
+			price: 1000,
+			tone: "52, 199, 120",
+			name: "Снятие предупреждения",
+			text: "Снимает 1 warn от администрации. При двух предупреждениях услугу нужно оплатить дважды. При трёх warn персонаж автоматически блокируется на 30 дней."
+		}
+	];
+
+	let FirstName = "";
+	let LastName = "";
+
+	const onBuy = item => {
+		let newName = "";
+
+		if (item.isName) {
+			let check = (0,api_validation__WEBPACK_IMPORTED_MODULE_3__.validate)("name", FirstName);
+			if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_5__.toast.error(check.text);
+			check = (0,api_validation__WEBPACK_IMPORTED_MODULE_3__.validate)("surname", LastName);
+			if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_5__.toast.error(check.text);
+			newName = `${FirstName}_${LastName}`;
+		}
+
+		ds.openBuy({
+			title: item.name,
+			img: item.img,
+			icon: item.icon,
+			tone: item.tone,
+			desc: item.text,
+			perks: item.isName ? [`Новое имя: ${newName}`] : [],
+			price: item.price,
+			onConfirm: () => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buy.char", item.id, newName)
+		});
+	};
+
+	function click_handler(event) {
+		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bubble.call(this, $$self, event);
+	}
+
+	function input0_input_handler() {
+		FirstName = this.value;
+		$$invalidate(0, FirstName);
+	}
+
+	function input1_input_handler() {
+		LastName = this.value;
+		$$invalidate(1, LastName);
+	}
+
+	const buy_handler = item => onBuy(item);
+
+	return [
+		FirstName,
+		LastName,
+		list,
+		onBuy,
+		click_handler,
+		input0_input_handler,
+		input1_input_handler,
+		buy_handler
+	];
+}
+
+class Services extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Services);
 
 
 /***/ }),
@@ -76216,6 +75803,3175 @@ class Sapper extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponen
 if (false) {}
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Sapper);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/BuyModal.svelte":
+/*!*********************************************!*\
+  !*** ./src/views/donate/ui/BuyModal.svelte ***!
+  \*********************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
+/* harmony import */ var _Modal_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Modal.svelte */ "./src/views/donate/ui/Modal.svelte");
+/* harmony import */ var _Img_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./Img.svelte */ "./src/views/donate/ui/Img.svelte");
+/* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _Price_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* harmony import */ var _toast_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./toast.js */ "./src/views/donate/ui/toast.js");
+/* src/views/donate/ui/BuyModal.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[13] = list[i];
+	return child_ctx;
+}
+
+// (56:12) {#if data.desc}
+function create_if_block_5(ctx) {
+	let div;
+	let t_value = /*data*/ ctx[0].desc + "";
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-buy__desc");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*data*/ 1 && t_value !== (t_value = /*data*/ ctx[0].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (57:12) {#if data.perks && data.perks.length}
+function create_if_block_4(ctx) {
+	let div;
+	let t1;
+	let ul;
+	let current;
+	let each_value = /*data*/ ctx[0].perks;
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.textContent = "Что вы получите";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-buy__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "ds-perks scroll");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(ul, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty & /*data*/ 1) {
+				each_value = /*data*/ ctx[0].perks;
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(ul, null);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (60:20) {#each data.perks as p}
+function create_each_block(ctx) {
+	let li;
+	let icon;
+	let span;
+	let t_value = /*p*/ ctx[13] + "";
+	let t;
+	let current;
+	icon = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "check" } });
+
+	return {
+		c() {
+			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, li, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if ((!current || dirty & /*data*/ 1) && t_value !== (t_value = /*p*/ ctx[13] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (69:33) 
+function create_if_block_3(ctx) {
+	let div;
+	let icon;
+	let t;
+	let current;
+	icon = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "alert" } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Точно купить? Покупка дорогая, отменить её будет нельзя.");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-note warn");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (67:12) {#if insufficient}
+function create_if_block_2(ctx) {
+	let div;
+	let icon;
+	let t0;
+	let t1_value = (/*balance*/ ctx[4] || 0) + "";
+	let t1;
+	let t2;
+	let t3;
+	let current;
+	icon = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "alert" } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Недостаточно средств: на балансе ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*currency*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-note error");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t3);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if ((!current || dirty & /*balance*/ 16) && t1_value !== (t1_value = (/*balance*/ ctx[4] || 0) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (!current || dirty & /*currency*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*currency*/ ctx[3]);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (76:16) {:else}
+function create_else_block(ctx) {
+	let button;
+	let button_disabled_value;
+	let mounted;
+	let dispose;
+
+	function select_block_type_2(ctx, dirty) {
+		if (/*step*/ ctx[5] === 2) return create_if_block_1;
+		return create_else_block_1;
+	}
+
+	let current_block_type = select_block_type_2(ctx, -1);
+	let if_block = current_block_type(ctx);
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary");
+			button.disabled = button_disabled_value = /*insufficient*/ ctx[7] || /*wait*/ ctx[6] > 0;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "confirm", /*step*/ ctx[5] === 2);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			if_block.m(button, null);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*proceed*/ ctx[8]);
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (current_block_type === (current_block_type = select_block_type_2(ctx, dirty)) && if_block) {
+				if_block.p(ctx, dirty);
+			} else {
+				if_block.d(1);
+				if_block = current_block_type(ctx);
+
+				if (if_block) {
+					if_block.c();
+					if_block.m(button, null);
+				}
+			}
+
+			if (dirty & /*insufficient, wait*/ 192 && button_disabled_value !== (button_disabled_value = /*insufficient*/ ctx[7] || /*wait*/ ctx[6] > 0)) {
+				button.disabled = button_disabled_value;
+			}
+
+			if (dirty & /*step*/ 32) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "confirm", /*step*/ ctx[5] === 2);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			if_block.d();
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (74:16) {#if insufficient && currency === "RB" && openTopup}
+function create_if_block(ctx) {
+	let button;
+	let mounted;
+	let dispose;
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button.textContent = "Пополнить";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", function () {
+					if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*openTopup*/ ctx[2])) /*openTopup*/ ctx[2].apply(this, arguments);
+				});
+
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (80:24) {:else}
+function create_else_block_1(ctx) {
+	let t_value = (/*data*/ ctx[0].confirmText || "Купить") + "";
+	let t;
+
+	return {
+		c() {
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*data*/ 1 && t_value !== (t_value = (/*data*/ ctx[0].confirmText || "Купить") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t);
+		}
+	};
+}
+
+// (78:24) {#if step === 2}
+function create_if_block_1(ctx) {
+	let t_value = (/*wait*/ ctx[6] > 0
+	? `Точно купить? (${/*wait*/ ctx[6]})`
+	: "Да, купить") + "";
+
+	let t;
+
+	return {
+		c() {
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*wait*/ 64 && t_value !== (t_value = (/*wait*/ ctx[6] > 0
+			? `Точно купить? (${/*wait*/ ctx[6]})`
+			: "Да, купить") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t);
+		}
+	};
+}
+
+// (47:0) <Modal {close} width="calc(var(--u) * 760)">
+function create_default_slot(ctx) {
+	let div7;
+	let div1;
+	let div0;
+	let t0;
+	let img;
+	let t1;
+	let div6;
+	let div2;
+
+	let t2_value = (/*step*/ ctx[5] === 1
+	? "Подтверждение покупки"
+	: "Последний шаг") + "";
+
+	let t2;
+	let t3;
+	let div3;
+	let t4_value = /*data*/ ctx[0].title + "";
+	let t4;
+	let t5;
+	let t6;
+	let t7;
+	let div4;
+	let span;
+	let t9;
+	let price;
+	let t10;
+	let current_block_type_index;
+	let if_block2;
+	let t11;
+	let div5;
+	let button;
+	let t13;
+	let current;
+	let mounted;
+	let dispose;
+
+	img = new _Img_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
+			props: {
+				src: /*data*/ ctx[0].img,
+				alt: /*data*/ ctx[0].title,
+				icon: /*data*/ ctx[0].icon || "image"
+			}
+		});
+
+	let if_block0 = /*data*/ ctx[0].desc && create_if_block_5(ctx);
+	let if_block1 = /*data*/ ctx[0].perks && /*data*/ ctx[0].perks.length && create_if_block_4(ctx);
+
+	price = new _Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				price: /*data*/ ctx[0].price,
+				oldPrice: /*data*/ ctx[0].oldPrice,
+				currency: /*currency*/ ctx[3],
+				size: "lg"
+			}
+		});
+
+	const if_block_creators = [create_if_block_2, create_if_block_3];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*insufficient*/ ctx[7]) return 0;
+		if (/*step*/ ctx[5] === 2) return 1;
+		return -1;
+	}
+
+	if (~(current_block_type_index = select_block_type(ctx, -1))) {
+		if_block2 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	}
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*insufficient*/ ctx[7] && /*currency*/ ctx[3] === "RB" && /*openTopup*/ ctx[2]) return create_if_block;
+		return create_else_block;
+	}
+
+	let current_block_type = select_block_type_1(ctx, -1);
+	let if_block3 = current_block_type(ctx);
+
+	return {
+		c() {
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img.$$.fragment);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Итого";
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button.textContent = "Отмена";
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block3.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-card__glow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-buy__media");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-eyebrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-buy__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-buy__total");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn ghost");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-buy__actions");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-buy__info");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-buy");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "--tone", /*data*/ ctx[0].tone || '255, 45, 85');
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div7, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t5);
+			if (if_block0) if_block0.m(div6, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t6);
+			if (if_block1) if_block1.m(div6, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price, div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t10);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].m(div6, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t13);
+			if_block3.m(div5, null);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", function () {
+					if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*close*/ ctx[1])) /*close*/ ctx[1].apply(this, arguments);
+				});
+
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const img_changes = {};
+			if (dirty & /*data*/ 1) img_changes.src = /*data*/ ctx[0].img;
+			if (dirty & /*data*/ 1) img_changes.alt = /*data*/ ctx[0].title;
+			if (dirty & /*data*/ 1) img_changes.icon = /*data*/ ctx[0].icon || "image";
+			img.$set(img_changes);
+
+			if ((!current || dirty & /*step*/ 32) && t2_value !== (t2_value = (/*step*/ ctx[5] === 1
+			? "Подтверждение покупки"
+			: "Последний шаг") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+
+			if ((!current || dirty & /*data*/ 1) && t4_value !== (t4_value = /*data*/ ctx[0].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+
+			if (/*data*/ ctx[0].desc) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_5(ctx);
+					if_block0.c();
+					if_block0.m(div6, t6);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (/*data*/ ctx[0].perks && /*data*/ ctx[0].perks.length) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+
+					if (dirty & /*data*/ 1) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					}
+				} else {
+					if_block1 = create_if_block_4(ctx);
+					if_block1.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					if_block1.m(div6, t7);
+				}
+			} else if (if_block1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1, 1, 1, () => {
+					if_block1 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			const price_changes = {};
+			if (dirty & /*data*/ 1) price_changes.price = /*data*/ ctx[0].price;
+			if (dirty & /*data*/ 1) price_changes.oldPrice = /*data*/ ctx[0].oldPrice;
+			if (dirty & /*currency*/ 8) price_changes.currency = /*currency*/ ctx[3];
+			price.$set(price_changes);
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if (~current_block_type_index) {
+					if_blocks[current_block_type_index].p(ctx, dirty);
+				}
+			} else {
+				if (if_block2) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+						if_blocks[previous_block_index] = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+
+				if (~current_block_type_index) {
+					if_block2 = if_blocks[current_block_type_index];
+
+					if (!if_block2) {
+						if_block2 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+						if_block2.c();
+					} else {
+						if_block2.p(ctx, dirty);
+					}
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					if_block2.m(div6, t11);
+				} else {
+					if_block2 = null;
+				}
+			}
+
+			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block3) {
+				if_block3.p(ctx, dirty);
+			} else {
+				if_block3.d(1);
+				if_block3 = current_block_type(ctx);
+
+				if (if_block3) {
+					if_block3.c();
+					if_block3.m(div5, null);
+				}
+			}
+
+			if (!current || dirty & /*data*/ 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "--tone", /*data*/ ctx[0].tone || '255, 45, 85');
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img);
+			if (if_block0) if_block0.d();
+			if (if_block1) if_block1.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].d();
+			}
+
+			if_block3.d();
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let modal;
+	let current;
+
+	modal = new _Modal_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				close: /*close*/ ctx[1],
+				width: "calc(var(--u) * 760)",
+				$$slots: { default: [create_default_slot] },
+				$$scope: { ctx }
+			}
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(modal.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(modal, target, anchor);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			const modal_changes = {};
+			if (dirty & /*close*/ 2) modal_changes.close = /*close*/ ctx[1];
+
+			if (dirty & /*$$scope, data, openTopup, insufficient, currency, wait, step, close, balance*/ 65791) {
+				modal_changes.$$scope = { dirty, ctx };
+			}
+
+			modal.$set(modal_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(modal.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(modal.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(modal, detaching);
+		}
+	};
+}
+
+const BIG = 1000;
+
+function instance($$self, $$props, $$invalidate) {
+	let currency;
+	let balance;
+	let insufficient;
+	let isBig;
+	let $accountRedbucks;
+	let $charMoney;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_2__.accountRedbucks, $$value => $$invalidate(9, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_3__.charMoney, $$value => $$invalidate(10, $charMoney = $$value));
+	let { data } = $$props;
+	let { close } = $$props;
+	let { openTopup = null } = $$props;
+	let step = 1;
+	let wait = 0;
+	let timer = null;
+
+	const proceed = () => {
+		if (insufficient) return _toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error(currency === "$"
+		? "Недостаточно денег"
+		: "Недостаточно RB на балансе");
+
+		if (step === 1 && isBig) {
+			$$invalidate(5, step = 2);
+			$$invalidate(6, wait = 2);
+			clearInterval(timer);
+
+			timer = setInterval(
+				() => {
+					if ($$invalidate(6, --wait) <= 0) {
+						$$invalidate(6, wait = 0);
+						clearInterval(timer);
+					}
+				},
+				1000
+			);
+
+			return;
+		}
+
+		if (wait > 0) return;
+		const res = data.onConfirm();
+		if (res === false) return;
+		if (currency === "RB") (0,_toast_js__WEBPACK_IMPORTED_MODULE_8__.trackPurchase)(data.title);
+		_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.info("Запрос на покупку отправлен");
+		close();
+	};
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(() => clearInterval(timer));
+
+	$$self.$$set = $$props => {
+		if ('data' in $$props) $$invalidate(0, data = $$props.data);
+		if ('close' in $$props) $$invalidate(1, close = $$props.close);
+		if ('openTopup' in $$props) $$invalidate(2, openTopup = $$props.openTopup);
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*data*/ 1) {
+			$: $$invalidate(3, currency = data.currency || "RB");
+		}
+
+		if ($$self.$$.dirty & /*currency, $charMoney, $accountRedbucks*/ 1544) {
+			$: $$invalidate(4, balance = currency === "$" ? $charMoney : $accountRedbucks);
+		}
+
+		if ($$self.$$.dirty & /*balance, data*/ 17) {
+			$: $$invalidate(7, insufficient = Number(balance) < Number(data.price));
+		}
+
+		if ($$self.$$.dirty & /*currency, data*/ 9) {
+			$: isBig = currency === "RB" && data.price >= BIG;
+		}
+	};
+
+	return [
+		data,
+		close,
+		openTopup,
+		currency,
+		balance,
+		step,
+		wait,
+		insufficient,
+		proceed,
+		$accountRedbucks,
+		$charMoney
+	];
+}
+
+class BuyModal extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { data: 0, close: 1, openTopup: 2 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (BuyModal);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Coin.svelte":
+/*!*****************************************!*\
+  !*** ./src/views/donate/ui/Coin.svelte ***!
+  \*****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* src/views/donate/ui/Coin.svelte generated by Svelte v3.59.2 */
+
+
+function create_fragment(ctx) {
+	let svg;
+	let defs;
+	let linearGradient;
+	let stop0;
+	let stop1;
+	let circle0;
+	let circle0_fill_value;
+	let circle1;
+	let path;
+	let svg_style_value;
+
+	return {
+		c() {
+			svg = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("svg");
+			defs = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("defs");
+			linearGradient = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("linearGradient");
+			stop0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("stop");
+			stop1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("stop");
+			circle0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("circle");
+			circle1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("circle");
+			path = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("path");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(stop0, "offset", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(stop0, "stop-color", "#ff5a7a");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(stop1, "offset", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(stop1, "stop-color", "#d81b43");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(linearGradient, "id", /*id*/ ctx[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(linearGradient, "x1", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(linearGradient, "y1", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(linearGradient, "x2", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(linearGradient, "y2", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle0, "cx", "12");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle0, "cy", "12");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle0, "r", "11");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle0, "fill", circle0_fill_value = "url(#" + /*id*/ ctx[1] + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "cx", "12");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "cy", "12");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "r", "8.2");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "fill", "none");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "stroke", "rgba(255,255,255,.35)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "stroke-width", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path, "d", "M9.6 16.5V7.5h3.2c1.9 0 3 1 3 2.6 0 1.2-.7 2.1-1.8 2.4l2.1 4h-1.9l-1.9-3.8H11.3v3.8z M11.3 11.3h1.4c.9 0 1.4-.4 1.4-1.2 0-.7-.5-1.1-1.4-1.1h-1.4z");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path, "fill", "#fff");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "class", "ds-coin");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "viewBox", "0 0 24 24");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "style", svg_style_value = /*size*/ ctx[0]
+			? `width:${/*size*/ ctx[0]};height:${/*size*/ ctx[0]}`
+			: "");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "aria-hidden", "true");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, svg, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, defs);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(defs, linearGradient);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(linearGradient, stop0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(linearGradient, stop1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, circle0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, circle1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, path);
+		},
+		p(ctx, [dirty]) {
+			if (dirty & /*size*/ 1 && svg_style_value !== (svg_style_value = /*size*/ ctx[0]
+			? `width:${/*size*/ ctx[0]};height:${/*size*/ ctx[0]}`
+			: "")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "style", svg_style_value);
+			}
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(svg);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { size = null } = $$props;
+	const id = "dsCoin" + Math.random().toString(36).slice(2, 8);
+
+	$$self.$$set = $$props => {
+		if ('size' in $$props) $$invalidate(0, size = $$props.size);
+	};
+
+	return [size, id];
+}
+
+class Coin extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { size: 0 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Coin);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Empty.svelte":
+/*!******************************************!*\
+  !*** ./src/views/donate/ui/Empty.svelte ***!
+  \******************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* src/views/donate/ui/Empty.svelte generated by Svelte v3.59.2 */
+
+
+
+
+function create_if_block(ctx) {
+	let div;
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*text*/ ctx[2]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-empty__text");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*text*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, /*text*/ ctx[2]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div2;
+	let div0;
+	let icon_1;
+	let t0;
+	let div1;
+	let t1;
+	let t2;
+	let t3;
+	let current;
+	icon_1 = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: { name: /*icon*/ ctx[0] } });
+	let if_block = /*text*/ ctx[2] && create_if_block(ctx);
+	const default_slot_template = /*#slots*/ ctx[4].default;
+	const default_slot = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_slot)(default_slot_template, ctx, /*$$scope*/ ctx[3], null);
+
+	return {
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon_1.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*title*/ ctx[1]);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block) if_block.c();
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (default_slot) default_slot.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-empty__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-empty__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-empty");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon_1, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t2);
+			if (if_block) if_block.m(div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
+
+			if (default_slot) {
+				default_slot.m(div2, null);
+			}
+
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			const icon_1_changes = {};
+			if (dirty & /*icon*/ 1) icon_1_changes.name = /*icon*/ ctx[0];
+			icon_1.$set(icon_1_changes);
+			if (!current || dirty & /*title*/ 2) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*title*/ ctx[1]);
+
+			if (/*text*/ ctx[2]) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block(ctx);
+					if_block.c();
+					if_block.m(div2, t3);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+
+			if (default_slot) {
+				if (default_slot.p && (!current || dirty & /*$$scope*/ 8)) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_slot_base)(
+						default_slot,
+						default_slot_template,
+						ctx,
+						/*$$scope*/ ctx[3],
+						!current
+						? (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_all_dirty_from_scope)(/*$$scope*/ ctx[3])
+						: (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_slot_changes)(default_slot_template, /*$$scope*/ ctx[3], dirty, null),
+						null
+					);
+				}
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon_1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(default_slot, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon_1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(default_slot, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon_1);
+			if (if_block) if_block.d();
+			if (default_slot) default_slot.d(detaching);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { $$slots: slots = {}, $$scope } = $$props;
+	let { icon = "box" } = $$props;
+	let { title = "Здесь пока пусто" } = $$props;
+	let { text = "" } = $$props;
+
+	$$self.$$set = $$props => {
+		if ('icon' in $$props) $$invalidate(0, icon = $$props.icon);
+		if ('title' in $$props) $$invalidate(1, title = $$props.title);
+		if ('text' in $$props) $$invalidate(2, text = $$props.text);
+		if ('$$scope' in $$props) $$invalidate(3, $$scope = $$props.$$scope);
+	};
+
+	return [icon, title, text, $$scope, slots];
+}
+
+class Empty extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { icon: 0, title: 1, text: 2 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Empty);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Icon.svelte":
+/*!*****************************************!*\
+  !*** ./src/views/donate/ui/Icon.svelte ***!
+  \*****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* src/views/donate/ui/Icon.svelte generated by Svelte v3.59.2 */
+
+
+function create_fragment(ctx) {
+	let svg;
+	let raw_value = (/*P*/ ctx[2][/*name*/ ctx[0]] || /*P*/ ctx[2].image) + "";
+	let svg_style_value;
+
+	return {
+		c() {
+			svg = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("svg");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "class", "ds-icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "viewBox", "0 0 24 24");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "fill", "none");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "stroke", "currentColor");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "stroke-width", "1.8");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "stroke-linecap", "round");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "stroke-linejoin", "round");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "style", svg_style_value = /*size*/ ctx[1]
+			? `width:${/*size*/ ctx[1]};height:${/*size*/ ctx[1]}`
+			: "");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "aria-hidden", "true");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, svg, anchor);
+			svg.innerHTML = raw_value;
+		},
+		p(ctx, [dirty]) {
+			if (dirty & /*name*/ 1 && raw_value !== (raw_value = (/*P*/ ctx[2][/*name*/ ctx[0]] || /*P*/ ctx[2].image) + "")) svg.innerHTML = raw_value;;
+
+			if (dirty & /*size*/ 2 && svg_style_value !== (svg_style_value = /*size*/ ctx[1]
+			? `width:${/*size*/ ctx[1]};height:${/*size*/ ctx[1]}`
+			: "")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "style", svg_style_value);
+			}
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(svg);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { name = "image" } = $$props;
+	let { size = null } = $$props;
+
+	const P = {
+		home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/>',
+		box: '<path d="M21 8 12 3 3 8v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/>',
+		crown: '<path d="M3 7.5l4.5 4L12 4.5l4.5 7 4.5-4L19 19H5L3 7.5z"/>',
+		gift: '<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8"/><path d="M12 8v13"/><path d="M12 8C10 3.5 6.5 3.5 6.5 6S9 8 12 8zM12 8c2-4.5 5.5-4.5 5.5-2S15 8 12 8z"/>',
+		user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
+		car: '<path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><path d="M3.5 12h17"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/><path d="M6.5 17v2M17.5 17v2"/>',
+		exchange: '<path d="M4 8h14l-3.5-3.5"/><path d="M20 16H6l3.5 3.5"/>',
+		gamepad: '<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="18" cy="14" r=".9"/>',
+		close: '<path d="M6 6l12 12M18 6 6 18"/>',
+		back: '<path d="M15 5l-7 7 7 7"/>',
+		arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+		check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+		plus: '<path d="M12 5v14M5 12h14"/>',
+		info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+		alert: '<circle cx="12" cy="12" r="9"/><path d="M12 7.5V13M12 16.5h.01"/>',
+		image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>',
+		clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+		bag: '<path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>',
+		phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+		sparkle: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',
+		wallet: '<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="15" r=".9"/>',
+		shield: '<path d="M12 3l8 3v6c0 4.5-3.5 8-8 9-4.5-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/>',
+		face: '<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 1.5 3.5 1.5 3.5-1.5 3.5-1.5"/><path d="M9 9.5h.01M15 9.5h.01"/>',
+		idcard: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.7-2 3-2s2.4.6 3 2"/><path d="M14 10h4M14 13h3"/>',
+		ticket: '<path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 7v2M14 11v2M14 15v2"/>',
+		bomb: '<circle cx="11" cy="14" r="7"/><path d="M15.5 8.5 18 6"/><path d="M19 3v2M21 5h-2"/>',
+		lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+		hash: '<path d="M5 9h14M5 15h14M10 4 8 20M16 4l-2 16"/>'
+	};
+
+	$$self.$$set = $$props => {
+		if ('name' in $$props) $$invalidate(0, name = $$props.name);
+		if ('size' in $$props) $$invalidate(1, size = $$props.size);
+	};
+
+	return [name, size, P];
+}
+
+class Icon extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { name: 0, size: 1 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Icon);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Img.svelte":
+/*!****************************************!*\
+  !*** ./src/views/donate/ui/Img.svelte ***!
+  \****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* src/views/donate/ui/Img.svelte generated by Svelte v3.59.2 */
+
+
+
+
+function create_else_block(ctx) {
+	let div;
+	let icon_1;
+	let current;
+	icon_1 = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: { name: /*icon*/ ctx[2] } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon_1.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-ph");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon_1, div, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const icon_1_changes = {};
+			if (dirty & /*icon*/ 4) icon_1_changes.name = /*icon*/ ctx[2];
+			icon_1.$set(icon_1_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon_1);
+		}
+	};
+}
+
+// (15:0) {#if src && !failed}
+function create_if_block(ctx) {
+	let img;
+	let img_src_value;
+	let mounted;
+	let dispose;
+
+	return {
+		c() {
+			img = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("img");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "class", "ds-img");
+			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = /*src*/ ctx[0])) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "alt", /*alt*/ ctx[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(img, "object-fit", /*fit*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "draggable", "false");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(img, "loaded", /*loaded*/ ctx[5]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, img, anchor);
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(img, "error", /*error_handler*/ ctx[6]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(img, "load", /*load_handler*/ ctx[7])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty & /*src*/ 1 && !(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = /*src*/ ctx[0])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
+			}
+
+			if (dirty & /*alt*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "alt", /*alt*/ ctx[1]);
+			}
+
+			if (dirty & /*fit*/ 8) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(img, "object-fit", /*fit*/ ctx[3]);
+			}
+
+			if (dirty & /*loaded*/ 32) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(img, "loaded", /*loaded*/ ctx[5]);
+			}
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(img);
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let current_block_type_index;
+	let if_block;
+	let if_block_anchor;
+	let current;
+	const if_block_creators = [create_if_block, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*src*/ ctx[0] && !/*failed*/ ctx[4]) return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			if_blocks[current_block_type_index].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block.c();
+				} else {
+					if_block.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(if_block_anchor.parentNode, if_block_anchor);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if_blocks[current_block_type_index].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { src = "" } = $$props;
+	let { alt = "" } = $$props;
+	let { icon = "image" } = $$props;
+	let { fit = "contain" } = $$props;
+	let failed = false;
+	let loaded = false;
+
+	const reset = () => {
+		$$invalidate(4, failed = false);
+		$$invalidate(5, loaded = false);
+	};
+
+	const error_handler = () => $$invalidate(4, failed = true);
+	const load_handler = () => $$invalidate(5, loaded = true);
+
+	$$self.$$set = $$props => {
+		if ('src' in $$props) $$invalidate(0, src = $$props.src);
+		if ('alt' in $$props) $$invalidate(1, alt = $$props.alt);
+		if ('icon' in $$props) $$invalidate(2, icon = $$props.icon);
+		if ('fit' in $$props) $$invalidate(3, fit = $$props.fit);
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*src*/ 1) {
+			$: reset(src);
+		}
+	};
+
+	return [src, alt, icon, fit, failed, loaded, error_handler, load_handler];
+}
+
+class Img extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { src: 0, alt: 1, icon: 2, fit: 3 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Img);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Modal.svelte":
+/*!******************************************!*\
+  !*** ./src/views/donate/ui/Modal.svelte ***!
+  \******************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte_transition__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte/transition */ "./node_modules/svelte/transition/index.mjs");
+/* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* src/views/donate/ui/Modal.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+function create_fragment(ctx) {
+	let div1;
+	let div0;
+	let button;
+	let icon;
+	let t;
+	let div0_style_value;
+	let div0_intro;
+	let div0_outro;
+	let div1_transition;
+	let current;
+	let mounted;
+	let dispose;
+	icon = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "close" } });
+	const default_slot_template = /*#slots*/ ctx[3].default;
+	const default_slot = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_slot)(default_slot_template, ctx, /*$$scope*/ ctx[2], null);
+
+	return {
+		c() {
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (default_slot) default_slot.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-iconbtn ds-modal__close");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", "Закрыть (ESC)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-modal");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "style", div0_style_value = /*width*/ ctx[1] ? `width:${/*width*/ ctx[1]}` : "");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-overlay");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t);
+
+			if (default_slot) {
+				default_slot.m(div0, null);
+			}
+
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", function () {
+						if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*close*/ ctx[0])) /*close*/ ctx[0].apply(this, arguments);
+					}),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.self)(function () {
+						if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*close*/ ctx[0])) /*close*/ ctx[0].apply(this, arguments);
+					}))
+				];
+
+				mounted = true;
+			}
+		},
+		p(new_ctx, [dirty]) {
+			ctx = new_ctx;
+
+			if (default_slot) {
+				if (default_slot.p && (!current || dirty & /*$$scope*/ 4)) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_slot_base)(
+						default_slot,
+						default_slot_template,
+						ctx,
+						/*$$scope*/ ctx[2],
+						!current
+						? (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_all_dirty_from_scope)(/*$$scope*/ ctx[2])
+						: (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_slot_changes)(default_slot_template, /*$$scope*/ ctx[2], dirty, null),
+						null
+					);
+				}
+			}
+
+			if (!current || dirty & /*width*/ 2 && div0_style_value !== (div0_style_value = /*width*/ ctx[1] ? `width:${/*width*/ ctx[1]}` : "")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "style", div0_style_value);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(default_slot, local);
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
+				if (!current) return;
+				if (div0_outro) div0_outro.end(1);
+				div0_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div0, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.scale, { start: 0.96, duration: 200 });
+				div0_intro.start();
+			});
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
+				if (!current) return;
+				if (!div1_transition) div1_transition = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_bidirectional_transition)(div1, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fade, { duration: 180 }, true);
+				div1_transition.run(1);
+			});
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(default_slot, local);
+			if (div0_intro) div0_intro.invalidate();
+			div0_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div0, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.scale, { start: 0.98, duration: 140 });
+			if (!div1_transition) div1_transition = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_bidirectional_transition)(div1, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fade, { duration: 180 }, false);
+			div1_transition.run(0);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (default_slot) default_slot.d(detaching);
+			if (detaching && div0_outro) div0_outro.end();
+			if (detaching && div1_transition) div1_transition.end();
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { $$slots: slots = {}, $$scope } = $$props;
+	let { close } = $$props;
+	let { width = "" } = $$props;
+
+	$$self.$$set = $$props => {
+		if ('close' in $$props) $$invalidate(0, close = $$props.close);
+		if ('width' in $$props) $$invalidate(1, width = $$props.width);
+		if ('$$scope' in $$props) $$invalidate(2, $$scope = $$props.$$scope);
+	};
+
+	return [close, width, $$scope, slots];
+}
+
+class Modal extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { close: 0, width: 1 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Modal);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Price.svelte":
+/*!******************************************!*\
+  !*** ./src/views/donate/ui/Price.svelte ***!
+  \******************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
+/* harmony import */ var _Coin_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Coin.svelte */ "./src/views/donate/ui/Coin.svelte");
+/* src/views/donate/ui/Price.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+function create_else_block(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "$";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-price__cur");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (12:4) {#if currency === "RB"}
+function create_if_block_1(ctx) {
+	let coin;
+	let current;
+	coin = new _Coin_svelte__WEBPACK_IMPORTED_MODULE_2__.default({});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(coin.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(coin, target, anchor);
+			current = true;
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(coin.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(coin.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(coin, detaching);
+		}
+	};
+}
+
+// (14:4) {#if oldPrice && oldPrice > price}
+function create_if_block(ctx) {
+	let s;
+	let t_value = /*fmt*/ ctx[4](/*oldPrice*/ ctx[1]) + "";
+	let t;
+
+	return {
+		c() {
+			s = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("s");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(s, "class", "ds-price__old");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, s, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(s, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*oldPrice*/ 2 && t_value !== (t_value = /*fmt*/ ctx[4](/*oldPrice*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(s);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div;
+	let current_block_type_index;
+	let if_block0;
+	let t0;
+	let span;
+	let t1_value = /*fmt*/ ctx[4](/*price*/ ctx[0]) + "";
+	let t1;
+	let t2;
+	let div_class_value;
+	let current;
+	const if_block_creators = [create_if_block_1, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*currency*/ ctx[2] === "RB") return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block0 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	let if_block1 = /*oldPrice*/ ctx[1] && /*oldPrice*/ ctx[1] > /*price*/ ctx[0] && create_if_block(ctx);
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block0.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-price__now");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value = "ds-price " + /*size*/ ctx[3]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			if_blocks[current_block_type_index].m(div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+			if (if_block1) if_block1.m(div, null);
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index !== previous_block_index) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block0 = if_blocks[current_block_type_index];
+
+				if (!if_block0) {
+					if_block0 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block0.c();
+				} else {
+					
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
+				if_block0.m(div, t0);
+			}
+
+			if ((!current || dirty & /*price*/ 1) && t1_value !== (t1_value = /*fmt*/ ctx[4](/*price*/ ctx[0]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (/*oldPrice*/ ctx[1] && /*oldPrice*/ ctx[1] > /*price*/ ctx[0]) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block(ctx);
+					if_block1.c();
+					if_block1.m(div, null);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (!current || dirty & /*size*/ 8 && div_class_value !== (div_class_value = "ds-price " + /*size*/ ctx[3])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if_blocks[current_block_type_index].d();
+			if (if_block1) if_block1.d();
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { price = 0 } = $$props;
+	let { oldPrice = null } = $$props;
+	let { currency = "RB" } = $$props;
+	let { size = "" } = $$props;
+	const fmt = v => (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", Math.round(v || 0)) || "0";
+
+	$$self.$$set = $$props => {
+		if ('price' in $$props) $$invalidate(0, price = $$props.price);
+		if ('oldPrice' in $$props) $$invalidate(1, oldPrice = $$props.oldPrice);
+		if ('currency' in $$props) $$invalidate(2, currency = $$props.currency);
+		if ('size' in $$props) $$invalidate(3, size = $$props.size);
+	};
+
+	return [price, oldPrice, currency, size, fmt];
+}
+
+class Price extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {
+			price: 0,
+			oldPrice: 1,
+			currency: 2,
+			size: 3
+		});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Price);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/ProductCard.svelte":
+/*!************************************************!*\
+  !*** ./src/views/donate/ui/ProductCard.svelte ***!
+  \************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _Img_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Img.svelte */ "./src/views/donate/ui/Img.svelte");
+/* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _Price_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* src/views/donate/ui/ProductCard.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+const get_price_slot_changes = dirty => ({});
+const get_price_slot_context = ctx => ({});
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[24] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[27] = list[i];
+	return child_ctx;
+}
+
+// (34:8) {#if badges && badges.length}
+function create_if_block_5(ctx) {
+	let div;
+	let each_value_1 = /*badges*/ ctx[8];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-badges");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty & /*badges*/ 256) {
+				each_value_1 = /*badges*/ ctx[8];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_1.length;
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (36:16) {#each badges as b}
+function create_each_block_1(ctx) {
+	let span;
+	let t_value = /*b*/ ctx[27].text + "";
+	let t;
+	let span_class_value;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "ds-badge " + (/*b*/ ctx[27].kind || ''));
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*badges*/ 256 && t_value !== (t_value = /*b*/ ctx[27].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty & /*badges*/ 256 && span_class_value !== (span_class_value = "ds-badge " + (/*b*/ ctx[27].kind || ''))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (42:8) {#if desc}
+function create_if_block_4(ctx) {
+	let div;
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*desc*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-card__desc");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*desc*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, /*desc*/ ctx[3]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (43:8) {#if shown.length}
+function create_if_block_2(ctx) {
+	let ul;
+	let t;
+	let current;
+	let each_value = /*shown*/ ctx[15];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
+		each_blocks[i] = null;
+	});
+
+	let if_block = /*rest*/ ctx[16] > 0 && create_if_block_3(ctx);
+
+	return {
+		c() {
+			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block) if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "ds-perks");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(ul, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(ul, t);
+			if (if_block) if_block.m(ul, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty & /*shown*/ 32768) {
+				each_value = /*shown*/ ctx[15];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
+						each_blocks[i].m(ul, t);
+					}
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				for (i = each_value.length; i < each_blocks.length; i += 1) {
+					out(i);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (/*rest*/ ctx[16] > 0) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block_3(ctx);
+					if_block.c();
+					if_block.m(ul, null);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			each_blocks = each_blocks.filter(Boolean);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (if_block) if_block.d();
+		}
+	};
+}
+
+// (45:16) {#each shown as p}
+function create_each_block(ctx) {
+	let li;
+	let icon_1;
+	let span;
+	let t_value = /*p*/ ctx[24] + "";
+	let t;
+	let current;
+	icon_1 = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "check" } });
+
+	return {
+		c() {
+			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon_1.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon_1, li, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if ((!current || dirty & /*shown*/ 32768) && t_value !== (t_value = /*p*/ ctx[24] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon_1);
+		}
+	};
+}
+
+// (46:16) {#if rest > 0}
+function create_if_block_3(ctx) {
+	let li;
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("и ещё ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*rest*/ ctx[16]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", "more");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*rest*/ 65536) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*rest*/ ctx[16]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+		}
+	};
+}
+
+// (56:12) {:else}
+function create_else_block(ctx) {
+	let div;
+	let current;
+	const price_slot_template = /*#slots*/ ctx[21].price;
+	const price_slot = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_slot)(price_slot_template, ctx, /*$$scope*/ ctx[20], get_price_slot_context);
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (price_slot) price_slot.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-card__price");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			if (price_slot) {
+				price_slot.m(div, null);
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (price_slot) {
+				if (price_slot.p && (!current || dirty & /*$$scope*/ 1048576)) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_slot_base)(
+						price_slot,
+						price_slot_template,
+						ctx,
+						/*$$scope*/ ctx[20],
+						!current
+						? (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_all_dirty_from_scope)(/*$$scope*/ ctx[20])
+						: (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_slot_changes)(price_slot_template, /*$$scope*/ ctx[20], dirty, get_price_slot_changes),
+						get_price_slot_context
+					);
+				}
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price_slot, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price_slot, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (price_slot) price_slot.d(detaching);
+		}
+	};
+}
+
+// (51:12) {#if price !== null}
+function create_if_block(ctx) {
+	let div;
+	let t;
+	let price_1;
+	let current;
+	let if_block = /*priceLabel*/ ctx[7] && create_if_block_1(ctx);
+
+	price_1 = new _Price_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: {
+				price: /*price*/ ctx[4],
+				oldPrice: /*oldPrice*/ ctx[5],
+				currency: /*currency*/ ctx[6]
+			}
+		});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block) if_block.c();
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price_1.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-card__price");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			if (if_block) if_block.m(div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price_1, div, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (/*priceLabel*/ ctx[7]) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block_1(ctx);
+					if_block.c();
+					if_block.m(div, t);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+
+			const price_1_changes = {};
+			if (dirty & /*price*/ 16) price_1_changes.price = /*price*/ ctx[4];
+			if (dirty & /*oldPrice*/ 32) price_1_changes.oldPrice = /*oldPrice*/ ctx[5];
+			if (dirty & /*currency*/ 64) price_1_changes.currency = /*currency*/ ctx[6];
+			price_1.$set(price_1_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (if_block) if_block.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price_1);
+		}
+	};
+}
+
+// (53:20) {#if priceLabel}
+function create_if_block_1(ctx) {
+	let span;
+	let t;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*priceLabel*/ ctx[7]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-card__plabel");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*priceLabel*/ 128) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, /*priceLabel*/ ctx[7]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div5;
+	let div1;
+	let div0;
+	let t0;
+	let img_1;
+	let t1;
+	let t2;
+	let div4;
+	let div2;
+	let t3;
+	let t4;
+	let t5;
+	let t6;
+	let t7;
+	let div3;
+	let current_block_type_index;
+	let if_block3;
+	let t8;
+	let button;
+	let t9;
+	let button_class_value;
+	let current;
+	let mounted;
+	let dispose;
+
+	img_1 = new _Img_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+			props: {
+				src: /*img*/ ctx[0],
+				alt: /*title*/ ctx[2],
+				icon: /*icon*/ ctx[1],
+				fit: /*fit*/ ctx[14]
+			}
+		});
+
+	let if_block0 = /*badges*/ ctx[8] && /*badges*/ ctx[8].length && create_if_block_5(ctx);
+	let if_block1 = /*desc*/ ctx[3] && create_if_block_4(ctx);
+	let if_block2 = /*shown*/ ctx[15].length && create_if_block_2(ctx);
+	const default_slot_template = /*#slots*/ ctx[21].default;
+	const default_slot = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_slot)(default_slot_template, ctx, /*$$scope*/ ctx[20], null);
+	const if_block_creators = [create_if_block, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*price*/ ctx[4] !== null) return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block3 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(img_1.$$.fragment);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*title*/ ctx[2]);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (default_slot) default_slot.c();
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block3.c();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*cta*/ ctx[9]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-card__glow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-card__media");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-card__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value = "ds-btn " + /*ctaKind*/ ctx[10]);
+			button.disabled = /*ctaDisabled*/ ctx[11];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-card__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-card__body");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-card");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "--tone", /*tone*/ ctx[12]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*active*/ ctx[13]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div5, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(img_1, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			if (if_block0) if_block0.m(div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t4);
+			if (if_block1) if_block1.m(div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t5);
+			if (if_block2) if_block2.m(div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t6);
+
+			if (default_slot) {
+				default_slot.m(div4, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			if_blocks[current_block_type_index].m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t9);
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.stop_propagation)(/*click_handler*/ ctx[22])),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", /*click_handler_1*/ ctx[23])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, [dirty]) {
+			const img_1_changes = {};
+			if (dirty & /*img*/ 1) img_1_changes.src = /*img*/ ctx[0];
+			if (dirty & /*title*/ 4) img_1_changes.alt = /*title*/ ctx[2];
+			if (dirty & /*icon*/ 2) img_1_changes.icon = /*icon*/ ctx[1];
+			if (dirty & /*fit*/ 16384) img_1_changes.fit = /*fit*/ ctx[14];
+			img_1.$set(img_1_changes);
+
+			if (/*badges*/ ctx[8] && /*badges*/ ctx[8].length) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_5(ctx);
+					if_block0.c();
+					if_block0.m(div1, null);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (!current || dirty & /*title*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*title*/ ctx[2]);
+
+			if (/*desc*/ ctx[3]) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block_4(ctx);
+					if_block1.c();
+					if_block1.m(div4, t5);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (/*shown*/ ctx[15].length) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+
+					if (dirty & /*shown*/ 32768) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					}
+				} else {
+					if_block2 = create_if_block_2(ctx);
+					if_block2.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					if_block2.m(div4, t6);
+				}
+			} else if (if_block2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2, 1, 1, () => {
+					if_block2 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (default_slot) {
+				if (default_slot.p && (!current || dirty & /*$$scope*/ 1048576)) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_slot_base)(
+						default_slot,
+						default_slot_template,
+						ctx,
+						/*$$scope*/ ctx[20],
+						!current
+						? (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_all_dirty_from_scope)(/*$$scope*/ ctx[20])
+						: (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.get_slot_changes)(default_slot_template, /*$$scope*/ ctx[20], dirty, null),
+						null
+					);
+				}
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block3 = if_blocks[current_block_type_index];
+
+				if (!if_block3) {
+					if_block3 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block3.c();
+				} else {
+					if_block3.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
+				if_block3.m(div3, t8);
+			}
+
+			if (!current || dirty & /*cta*/ 512) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, /*cta*/ ctx[9]);
+
+			if (!current || dirty & /*ctaKind*/ 1024 && button_class_value !== (button_class_value = "ds-btn " + /*ctaKind*/ ctx[10])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value);
+			}
+
+			if (!current || dirty & /*ctaDisabled*/ 2048) {
+				button.disabled = /*ctaDisabled*/ ctx[11];
+			}
+
+			if (!current || dirty & /*tone*/ 4096) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "--tone", /*tone*/ ctx[12]);
+			}
+
+			if (!current || dirty & /*active*/ 8192) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*active*/ ctx[13]);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(img_1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(default_slot, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(img_1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(default_slot, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block3);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(img_1);
+			if (if_block0) if_block0.d();
+			if (if_block1) if_block1.d();
+			if (if_block2) if_block2.d();
+			if (default_slot) default_slot.d(detaching);
+			if_blocks[current_block_type_index].d();
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let shown;
+	let rest;
+	let { $$slots: slots = {}, $$scope } = $$props;
+	let { img = "" } = $$props;
+	let { icon = "image" } = $$props;
+	let { title = "" } = $$props;
+	let { desc = "" } = $$props;
+	let { perks = [] } = $$props;
+	let { maxPerks = 4 } = $$props;
+	let { price = null } = $$props;
+	let { oldPrice = null } = $$props;
+	let { currency = "RB" } = $$props;
+	let { priceLabel = "" } = $$props;
+	let { badges = [] } = $$props;
+	let { cta = "Купить" } = $$props;
+	let { ctaKind = "primary" } = $$props;
+	let { ctaDisabled = false } = $$props;
+	let { tone = "255, 45, 85" } = $$props;
+	let { active = false } = $$props;
+	let { fit = "contain" } = $$props;
+	const dispatch = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.createEventDispatcher)();
+	const click_handler = () => dispatch("buy");
+	const click_handler_1 = () => dispatch("open");
+
+	$$self.$$set = $$props => {
+		if ('img' in $$props) $$invalidate(0, img = $$props.img);
+		if ('icon' in $$props) $$invalidate(1, icon = $$props.icon);
+		if ('title' in $$props) $$invalidate(2, title = $$props.title);
+		if ('desc' in $$props) $$invalidate(3, desc = $$props.desc);
+		if ('perks' in $$props) $$invalidate(18, perks = $$props.perks);
+		if ('maxPerks' in $$props) $$invalidate(19, maxPerks = $$props.maxPerks);
+		if ('price' in $$props) $$invalidate(4, price = $$props.price);
+		if ('oldPrice' in $$props) $$invalidate(5, oldPrice = $$props.oldPrice);
+		if ('currency' in $$props) $$invalidate(6, currency = $$props.currency);
+		if ('priceLabel' in $$props) $$invalidate(7, priceLabel = $$props.priceLabel);
+		if ('badges' in $$props) $$invalidate(8, badges = $$props.badges);
+		if ('cta' in $$props) $$invalidate(9, cta = $$props.cta);
+		if ('ctaKind' in $$props) $$invalidate(10, ctaKind = $$props.ctaKind);
+		if ('ctaDisabled' in $$props) $$invalidate(11, ctaDisabled = $$props.ctaDisabled);
+		if ('tone' in $$props) $$invalidate(12, tone = $$props.tone);
+		if ('active' in $$props) $$invalidate(13, active = $$props.active);
+		if ('fit' in $$props) $$invalidate(14, fit = $$props.fit);
+		if ('$$scope' in $$props) $$invalidate(20, $$scope = $$props.$$scope);
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*perks, maxPerks*/ 786432) {
+			$: $$invalidate(15, shown = (perks || []).slice(0, maxPerks));
+		}
+
+		if ($$self.$$.dirty & /*perks, shown*/ 294912) {
+			$: $$invalidate(16, rest = (perks || []).length - shown.length);
+		}
+	};
+
+	return [
+		img,
+		icon,
+		title,
+		desc,
+		price,
+		oldPrice,
+		currency,
+		priceLabel,
+		badges,
+		cta,
+		ctaKind,
+		ctaDisabled,
+		tone,
+		active,
+		fit,
+		shown,
+		rest,
+		dispatch,
+		perks,
+		maxPerks,
+		$$scope,
+		slots,
+		click_handler,
+		click_handler_1
+	];
+}
+
+class ProductCard extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {
+			img: 0,
+			icon: 1,
+			title: 2,
+			desc: 3,
+			perks: 18,
+			maxPerks: 19,
+			price: 4,
+			oldPrice: 5,
+			currency: 6,
+			priceLabel: 7,
+			badges: 8,
+			cta: 9,
+			ctaKind: 10,
+			ctaDisabled: 11,
+			tone: 12,
+			active: 13,
+			fit: 14
+		});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ProductCard);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Skeleton.svelte":
+/*!*********************************************!*\
+  !*** ./src/views/donate/ui/Skeleton.svelte ***!
+  \*********************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* src/views/donate/ui/Skeleton.svelte generated by Svelte v3.59.2 */
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[2] = list[i];
+	return child_ctx;
+}
+
+// (7:4) {#each Array(count) as _}
+function create_each_block(ctx) {
+	let div4;
+
+	return {
+		c() {
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div4.innerHTML = `<div class="ds-skel__media"></div> 
+            <div class="ds-skel__line w60"></div> 
+            <div class="ds-skel__line w90"></div> 
+            <div class="ds-skel__line w40"></div> 
+        `;
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-card ds-skel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "tall", /*tall*/ ctx[1]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*tall*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "tall", /*tall*/ ctx[1]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div;
+	let each_value = Array(/*count*/ ctx[0]);
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-grid");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
+		},
+		p(ctx, [dirty]) {
+			if (dirty & /*tall, count*/ 3) {
+				each_value = Array(/*count*/ ctx[0]);
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value.length;
+			}
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let { count = 6 } = $$props;
+	let { tall = false } = $$props;
+
+	$$self.$$set = $$props => {
+		if ('count' in $$props) $$invalidate(0, count = $$props.count);
+		if ('tall' in $$props) $$invalidate(1, tall = $$props.tall);
+	};
+
+	return [count, tall];
+}
+
+class Skeleton extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { count: 0, tall: 1 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Skeleton);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/Toasts.svelte":
+/*!*******************************************!*\
+  !*** ./src/views/donate/ui/Toasts.svelte ***!
+  \*******************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte_transition__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte/transition */ "./node_modules/svelte/transition/index.mjs");
+/* harmony import */ var svelte_animate__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte/animate */ "./node_modules/svelte/animate/index.mjs");
+/* harmony import */ var _toast_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* src/views/donate/ui/Toasts.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[2] = list[i];
+	return child_ctx;
+}
+
+// (10:4) {#each $toasts as t (t.id)}
+function create_each_block(key_1, ctx) {
+	let div;
+	let span0;
+	let icon;
+	let t0;
+	let span1;
+	let t1_value = /*t*/ ctx[2].text + "";
+	let t1;
+	let t2;
+	let div_class_value;
+	let div_intro;
+	let div_outro;
+	let rect;
+	let stop_animation = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop;
+	let current;
+
+	icon = new _Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
+			props: { name: /*ICON*/ ctx[1][/*t*/ ctx[2].kind] }
+		});
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ds-toast__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value = "ds-toast " + /*t*/ ctx[2].kind);
+			this.first = div;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, span0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+			current = true;
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const icon_changes = {};
+			if (dirty & /*$toasts*/ 1) icon_changes.name = /*ICON*/ ctx[1][/*t*/ ctx[2].kind];
+			icon.$set(icon_changes);
+			if ((!current || dirty & /*$toasts*/ 1) && t1_value !== (t1_value = /*t*/ ctx[2].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (!current || dirty & /*$toasts*/ 1 && div_class_value !== (div_class_value = "ds-toast " + /*t*/ ctx[2].kind)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value);
+			}
+		},
+		r() {
+			rect = div.getBoundingClientRect();
+		},
+		f() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.fix_position)(div);
+			stop_animation();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_transform)(div, rect);
+		},
+		a() {
+			stop_animation();
+			stop_animation = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_animation)(div, rect, svelte_animate__WEBPACK_IMPORTED_MODULE_2__.flip, { duration: 200 });
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
+				if (!current) return;
+				if (div_outro) div_outro.end(1);
+				div_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { y: 24, duration: 220 });
+				div_intro.start();
+			});
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			if (div_intro) div_intro.invalidate();
+			div_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { y: 12, duration: 180 });
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (detaching && div_outro) div_outro.end();
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let current;
+	let each_value = /*$toasts*/ ctx[0];
+	const get_key = ctx => /*t*/ ctx[2].id;
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
+	}
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-toasts");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, [dirty]) {
+			if (dirty & /*$toasts, ICON*/ 3) {
+				each_value = /*$toasts*/ ctx[0];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				for (let i = 0; i < each_blocks.length; i += 1) each_blocks[i].r();
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.fix_and_outro_and_destroy_block, create_each_block, null, get_each_context);
+				for (let i = 0; i < each_blocks.length; i += 1) each_blocks[i].a();
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let $toasts;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _toast_js__WEBPACK_IMPORTED_MODULE_3__.toasts, $$value => $$invalidate(0, $toasts = $$value));
+
+	const ICON = {
+		success: "check",
+		error: "alert",
+		info: "info"
+	};
+
+	return [$toasts, ICON];
+}
+
+class Toasts extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Toasts);
 
 
 /***/ }),
@@ -231616,6 +234372,48 @@ if (false) {}
 
 /***/ }),
 
+/***/ "./node_modules/svelte/animate/index.mjs":
+/*!***********************************************!*\
+  !*** ./node_modules/svelte/animate/index.mjs ***!
+  \***********************************************/
+/***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "flip": () => (/* binding */ flip)
+/* harmony export */ });
+/* harmony import */ var _easing_index_mjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../easing/index.mjs */ "./node_modules/svelte/easing/index.mjs");
+/* harmony import */ var _internal_index_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../internal/index.mjs */ "./node_modules/svelte/internal/index.mjs");
+
+
+
+function flip(node, { from, to }, params = {}) {
+    const style = getComputedStyle(node);
+    const transform = style.transform === 'none' ? '' : style.transform;
+    const [ox, oy] = style.transformOrigin.split(' ').map(parseFloat);
+    const dx = (from.left + from.width * ox / to.width) - (to.left + ox);
+    const dy = (from.top + from.height * oy / to.height) - (to.top + oy);
+    const { delay = 0, duration = (d) => Math.sqrt(d) * 120, easing = _easing_index_mjs__WEBPACK_IMPORTED_MODULE_0__.cubicOut } = params;
+    return {
+        delay,
+        duration: (0,_internal_index_mjs__WEBPACK_IMPORTED_MODULE_1__.is_function)(duration) ? duration(Math.sqrt(dx * dx + dy * dy)) : duration,
+        easing,
+        css: (t, u) => {
+            const x = u * dx;
+            const y = u * dy;
+            const sx = t + u * from.width / to.width;
+            const sy = t + u * from.height / to.height;
+            return `transform: ${transform} translate(${x}px, ${y}px) scale(${sx}, ${sy});`;
+        }
+    };
+}
+
+
+
+
+/***/ }),
+
 /***/ "./node_modules/svelte/easing/index.mjs":
 /*!**********************************************!*\
   !*** ./node_modules/svelte/easing/index.mjs ***!
@@ -243697,7 +246495,7 @@ const getPng = (localItem, iconInfo) => {
                     break;
             }
             pngDirectory += `/${drawableId}_${textureId}`
-            return document.cloud + pngDirectory + '.png';
+            return (document.cloudClothes || document.cloud) + pngDirectory + '.png'; // clothes icons (3 GB) are served over HTTP, not shipped in client_packages
         } else if (localItem.ItemId === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_0__.ItemId.CarCoupon) {
             return document.cloud + "inventoryItems/vehicle" + `/${localItem.Data.toLowerCase()}.png`;
         }
@@ -244294,23 +247092,115 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ "./src/views/donate/main/elements/roulette/state.js":
-/*!**********************************************************!*\
-  !*** ./src/views/donate/main/elements/roulette/state.js ***!
-  \**********************************************************/
+/***/ "./src/views/donate/main/state.js":
+/*!****************************************!*\
+  !*** ./src/views/donate/main/state.js ***!
+  \****************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "CaseData": () => (/* binding */ CaseData),
-/* harmony export */   "selectCase": () => (/* binding */ selectCase)
+/* harmony export */   "selectCase": () => (/* binding */ selectCase),
+/* harmony export */   "caseCategory": () => (/* binding */ caseCategory)
 /* harmony export */ });
 /* harmony import */ var svelte_store__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/store */ "./node_modules/svelte/store/index.mjs");
 
 
 const CaseData = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)([0, 4, 5]);
 const selectCase = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(0);
+const caseCategory = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(0);
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/pricing.js":
+/*!****************************************!*\
+  !*** ./src/views/donate/ui/pricing.js ***!
+  \****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "hasUniqueDiscount": () => (/* binding */ hasUniqueDiscount),
+/* harmony export */   "uniquePrice": () => (/* binding */ uniquePrice),
+/* harmony export */   "TONES": () => (/* binding */ TONES),
+/* harmony export */   "tone": () => (/* binding */ tone)
+/* harmony export */ });
+// Логика скидки «Предложение дня» (-30%) — 1:1 с прежними getPrice() и сервером (Donate.GetPrice)
+const hasUniqueDiscount = (unique, category, index) => {
+    if (!unique || typeof unique !== "string") return false;
+    const d = unique.split("_");
+    return d[0] === category && Number(d[1]) === Number(index) && Number(d[2]) === 0;
+};
+
+const uniquePrice = (price, category, index, unique) =>
+    hasUniqueDiscount(unique, category, index) ? Math.round(price * 0.7) : price;
+
+// Палитра свечения карточек (r, g, b)
+const TONES = [
+    "255, 45, 85",
+    "255, 149, 64",
+    "64, 156, 255",
+    "52, 199, 120",
+    "175, 110, 255",
+    "255, 196, 64",
+    "0, 200, 210",
+];
+const tone = (i) => TONES[Math.abs(i) % TONES.length];
+
+
+/***/ }),
+
+/***/ "./src/views/donate/ui/toast.js":
+/*!**************************************!*\
+  !*** ./src/views/donate/ui/toast.js ***!
+  \**************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "toasts": () => (/* binding */ toasts),
+/* harmony export */   "toast": () => (/* binding */ toast),
+/* harmony export */   "trackPurchase": () => (/* binding */ trackPurchase),
+/* harmony export */   "onBalanceChange": () => (/* binding */ onBalanceChange)
+/* harmony export */ });
+/* harmony import */ var svelte_store__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/store */ "./node_modules/svelte/store/index.mjs");
+
+
+// Тосты донат-магазина (снизу по центру)
+const toasts = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)([]);
+let seq = 0;
+
+const push = (kind, text, ttl = 3200) => {
+    const id = ++seq;
+    toasts.update(list => [...list.slice(-3), { id, kind, text }]);
+    setTimeout(() => toasts.update(list => list.filter(t => t.id !== id)), ttl);
+};
+
+const toast = {
+    success: (text, ttl) => push("success", text, ttl),
+    error: (text, ttl) => push("error", text, ttl),
+    info: (text, ttl) => push("info", text, ttl),
+};
+
+// Отслеживание покупки: если после отправки запроса баланс RB уменьшился — показываем успех.
+let pending = null;
+const trackPurchase = (title) => {
+    pending = { title, until: Date.now() + 10000 };
+};
+const onBalanceChange = (prev, next) => {
+    if (!pending) return;
+    if (Date.now() > pending.until) { pending = null; return; }
+    if (typeof prev === "number" && typeof next === "number" && next < prev) {
+        toast.success(`Покупка совершена: ${pending.title}`);
+        pending = null;
+    }
+};
+
 
 /***/ }),
 
@@ -244714,7 +247604,7 @@ const getPng = (type, image) => {
                     break;
             }
             pngDirectory += `/${drawableId}_${textureId}`
-            return document.cloud + pngDirectory + '.png';
+            return (document.cloudClothes || document.cloud) + pngDirectory + '.png'; // clothes icons (3 GB) are served over HTTP, not shipped in client_packages
         } else if (localItem.ItemId === ItemId.CarCoupon) {
             return document.cloud + "inventoryItems/vehicle" + `/${localItem.Data.toLowerCase()}.png`;
         }
@@ -249405,7 +252295,7 @@ const getPng = (localItem, iconInfo) => {
                     break;
             }
             pngDirectory += `/${drawableId}_${textureId}`
-            return document.cloud + pngDirectory + '.png';
+            return (document.cloudClothes || document.cloud) + pngDirectory + '.png'; // clothes icons (3 GB) are served over HTTP, not shipped in client_packages
         } else if (localItem.ItemId === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_0__.ItemId.CarCoupon) {
             return document.cloud + "inventoryItems/vehicle" + `/${localItem.Data.toLowerCase()}.png`;
         }
