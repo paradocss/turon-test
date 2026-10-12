@@ -363,8 +363,12 @@ namespace NeptuneEvo.Players.Phone.Taxi.Orders
             BattlePass.Repository.UpdateReward(player, 2);
             BattlePass.Repository.UpdateReward(player, 159);
             
-            MoneySystem.Wallet.Change(player, price);
-            MoneySystem.Wallet.Change(target, -price);
+            // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+            using (Persistence.PersistenceService.Atomic())
+            {
+                if (MoneySystem.Wallet.Change(target, -price))
+                    MoneySystem.Wallet.Change(player, price);
+            }
             GameLog.Money($"player({targetCharacterData.UUID})", $"player({characterData.UUID})", price, $"taxiPay");
             
 

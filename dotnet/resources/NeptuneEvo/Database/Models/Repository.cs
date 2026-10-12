@@ -1,4 +1,4 @@
-﻿namespace NeptuneEvo.Database.Models
+namespace NeptuneEvo.Database.Models
 {
     public class Repository
     {
@@ -8,9 +8,9 @@
             Business.Start();
             Bank.Start();
             GameLog.Start();
-            Items.Start();
             Phone.Start();
-            Money.Start();
+            // Деньги, банк, RedBucks, предметы, владельцы домов/гаражей/бизнесов/авто - единый write-behind с транзакцией
+            Persistence.PersistenceService.Start();
             Members.Start();
         }
     }

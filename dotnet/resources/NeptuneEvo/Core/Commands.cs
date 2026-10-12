@@ -6632,16 +6632,24 @@ namespace NeptuneEvo.Core
                         if (number1 > number2) // Выиграл target
                         {
                             GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", price, $"diceWin");
-                            Wallet.Change(target, price);
-                            Wallet.Change(player, -price);
+                            // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+                            using (Persistence.PersistenceService.Atomic())
+                            {
+                                if (Wallet.Change(player, -price))
+                                    Wallet.Change(target, price);
+                            }
                             Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DiceWin, MoneySystem.Wallet.Format(price)), 5000);
                             Notify.Send(player, NotifyType.Warning, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DiceLose, MoneySystem.Wallet.Format(price)), 5000);
                         }
                         else if (number2 > number1) // Выиграл player
                         {
                             GameLog.Money($"player({targetCharacterData.UUID})", $"player({characterData.UUID})", price, $"diceWin");
-                            Wallet.Change(player, price);
-                            Wallet.Change(target, -price);
+                            // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+                            using (Persistence.PersistenceService.Atomic())
+                            {
+                                if (Wallet.Change(target, -price))
+                                    Wallet.Change(player, price);
+                            }
                             Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DiceWin, MoneySystem.Wallet.Format(price)), 5000);
                             Notify.Send(target, NotifyType.Warning, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DiceLose, MoneySystem.Wallet.Format(price)), 5000);
                         }

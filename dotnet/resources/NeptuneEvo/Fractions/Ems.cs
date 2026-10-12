@@ -669,8 +669,12 @@ namespace NeptuneEvo.Fractions
                             Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SomeoneHealYou, target.Value), 4000);
                             Trigger.ClientEvent(player, "stopScreenEffect", "PPFilter");
                             NAPI.Player.SetPlayerHealth(player, 100);
-                            MoneySystem.Wallet.Change(player, -price);
-                            MoneySystem.Wallet.Change(target, price);
+                            // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+                            using (Persistence.PersistenceService.Atomic())
+                            {
+                                if (MoneySystem.Wallet.Change(player, -price))
+                                    MoneySystem.Wallet.Change(target, price);
+                            }
                             GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", price, $"payHeal");
                             targetSessionData.SellItemData = new SellItemData();
                             sessionData.SellItemData = new SellItemData();
@@ -693,8 +697,12 @@ namespace NeptuneEvo.Fractions
                     Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SomeoneHealYou, target.Value), 4000);
                     target.AddTableScore(TableTaskId.Item20);
                     NAPI.Player.SetPlayerHealth(player, 100);
-                    MoneySystem.Wallet.Change(player, -price);
-                    MoneySystem.Wallet.Change(target, price);
+                    // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+                    using (Persistence.PersistenceService.Atomic())
+                    {
+                        if (MoneySystem.Wallet.Change(player, -price))
+                            MoneySystem.Wallet.Change(target, price);
+                    }
                     GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", price, $"payHeal");
                     Trigger.ClientEvent(player, "stopScreenEffect", "PPFilter");
                     targetSessionData.SellItemData = new SellItemData();

@@ -339,6 +339,10 @@ namespace NeptuneEvo.Players.Disconnect
                     {
                         try
                         {
+                            // Сначала фиксируем ожидающие изменения (в т.ч. списание у второй стороны сделки),
+                            // чтобы полная запись вышедшего игрока не опередила её (анти-дюп).
+                            await Persistence.PersistenceService.FlushAsync();
+
                             await using var db = new ServerBD("MainDB"); //В отдельном потоке
 
                             await Accounts.Save.Repository.SaveSql(db, player);

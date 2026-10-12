@@ -2586,15 +2586,20 @@ namespace NeptuneEvo
                                     sessionData.SellItemData = new SellItemData();
                                     return;
                                 }
-                                if (!MoneySystem.Wallet.Change(player, -price))
+                                // Анти-дюп: деньги покупателя, продавца и владелец авто - в одной транзакции write-behind
+                                using (Persistence.PersistenceService.Atomic())
                                 {
-                                    sellerSessionData.SellItemData = new SellItemData();
-                                    sessionData.SellItemData = new SellItemData();
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoMoney), 3000);
-                                    break;
+                                    if (!MoneySystem.Wallet.Change(player, -price))
+                                    {
+                                        sellerSessionData.SellItemData = new SellItemData();
+                                        sessionData.SellItemData = new SellItemData();
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoMoney), 3000);
+                                        break;
+                                    }
+                                    vehicleData.Holder = player.Name;
+                                    MoneySystem.Wallet.Change(seller, price);
+                                    VehicleManager.SaveHolder(vehicleData.Number);
                                 }
-                                vehicleData.Holder = player.Name;
-                                MoneySystem.Wallet.Change(seller, price);
                                 GameLog.Money($"player({characterData.UUID})", $"player({sellerCharacterData.UUID})", price, $"buyCar({vehicleData.Model}, {number})");
                                 House sellerhouse = HouseManager.GetHouse(seller);
                                 var sellerGarage = sellerhouse?.GetGarageData();
@@ -2604,11 +2609,15 @@ namespace NeptuneEvo
                                 var garage = house?.GetGarageData();
                                 garage?.SpawnCarToPos(number, house);
 
-                                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы купили {vehicleData.Model} ({number}) за {MoneySystem.Wallet.Format(price)}$ у {seller.Name}", 3000);
-                                Notify.Send(seller, NotifyType.Success, NotifyPosition.BottomCenter, $"{player.Name} купил у Вас {vehicleData.Model} ({number}) за {MoneySystem.Wallet.Format(price)}$", 3000);
+                                var buyMsg = $"Вы купили {vehicleData.Model} ({number}) за {MoneySystem.Wallet.Format(price)}$ у {seller.Name}";
+                                var sellMsg = $"{player.Name} купил у Вас {vehicleData.Model} ({number}) за {MoneySystem.Wallet.Format(price)}$";
+                                Persistence.PersistenceService.CommitThen(() =>
+                                {
+                                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, buyMsg, 3000);
+                                    Notify.Send(seller, NotifyType.Success, NotifyPosition.BottomCenter, sellMsg, 3000);
+                                });
                                 sellerSessionData.SellItemData = new SellItemData();
                                 sessionData.SellItemData = new SellItemData();
-                                VehicleManager.SaveHolder(vehicleData.Number);
                                 break;
                             }
                         case "REMOVE_SNUM":

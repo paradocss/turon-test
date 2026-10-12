@@ -362,6 +362,9 @@ namespace NeptuneEvo.Core
                         await Players.Phone.Tinder.Repository.Saves(db);
                         //
                         Ban.Delete();
+
+                        // Дома/бизнесы, помеченные выше, + все ожидающие деньги/банк/предметы
+                        await Persistence.PersistenceService.FlushAllAsync();
                         
                         Log.Write("Database was saved");
                     }
@@ -444,6 +447,9 @@ namespace NeptuneEvo.Core
                     await Main.SaveDoorsControl(db);
 
                     await Players.Phone.Tinder.Repository.Saves(db);
+
+                    // Деньги/банк/RedBucks/предметы/дома/бизнесы - сбросить очередь write-behind полностью
+                    await Persistence.PersistenceService.FlushAllAsync();
 
                     //Log.Write($"[{DateTime.Now - speedSave}] Save property", nLog.Type.Success);
                     

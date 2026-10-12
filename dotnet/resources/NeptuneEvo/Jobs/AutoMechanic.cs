@@ -171,8 +171,12 @@ namespace NeptuneEvo.Jobs
                 VehicleManager.RepairCar((ExtVehicle) player.Vehicle);
                 NAPI.Entity.SetEntityPosition(player.Vehicle, player.Vehicle.Position + new Vector3(0, 0, 0.5f));
                 NAPI.Entity.SetEntityRotation(player.Vehicle, new Vector3(0, 0, player.Vehicle.Rotation.Z));
-                MoneySystem.Wallet.Change(player, -price);
-                MoneySystem.Wallet.Change(driver, price);
+                // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    if (MoneySystem.Wallet.Change(player, -price))
+                        MoneySystem.Wallet.Change(driver, price);
+                }
                 GameLog.Money($"player({characterData.UUID})", $"player({driverCharacterData.UUID})", price, $"mechanicRepair");
                 Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RepairPayed), 3000);
                 Notify.Send(driver, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.PlayerPayedRepair, player.Value), 3000);
@@ -438,8 +442,12 @@ namespace NeptuneEvo.Jobs
                         return;
                     }
                     sessionData.WorkData.Player = null;
-                    MoneySystem.Wallet.Change(player, -price);
-                    MoneySystem.Wallet.Change(driver, price);
+                    // Анти-дюп: списание -> зачисление, обе стороны в одной транзакции write-behind
+                    using (Persistence.PersistenceService.Atomic())
+                    {
+                        if (MoneySystem.Wallet.Change(player, -price))
+                            MoneySystem.Wallet.Change(driver, price);
+                    }
                     GameLog.Money($"player({characterData.UUID})", $"player({driverCharacterData.UUID})", price, $"mechanicFuel");
                     Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouPayFillRepairVeh), 3000);
                     Notify.Send(driver, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.PlayerPayedFillVeh, player.Value), 3000);

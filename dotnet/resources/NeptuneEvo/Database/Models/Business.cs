@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Linq;
 using System.Threading;
 using Database;
@@ -23,19 +23,13 @@ namespace NeptuneEvo.Database.Models
             {
                 try
                 {
-                    var businessId = Core.BusinessManager.BizList
-                        .Where(b => b.Value.IsSave)
-                        .Select(b => b.Key)
-                        .ToList();
-                
-                    if (Businesses.History.Repository.IsCountInsertHistory() || businessId.Count > 0)
+                    // Сами бизнесы (владелец, продукты и т.п.) теперь пишет Persistence.PersistenceService (~3 сек).
+                    // Здесь остаётся только история покупок.
+                    if (Businesses.History.Repository.IsCountInsertHistory())
                     {
                         await using var db = new ServerBD("MainDB"); //В отдельном потоке
 
                         await Businesses.History.Repository.InsertHistory(db);
-
-                        foreach (var id in businessId)
-                            await Core.BusinessManager.BizList[id].Save(db);
                     }
                 }
                 catch (Exception e)

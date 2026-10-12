@@ -3027,16 +3027,30 @@ namespace NeptuneEvo.Houses
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.AdminTransferRestricted), 3000);
                     return;
                 }
-                MoneySystem.Wallet.Change(player, -price);
-                CheckAndKick(seller);
-                MoneySystem.Wallet.Change(seller, price);
-                if (house.Type == 7) GameLog.Money($"player({characterData.UUID})", $"player({sellerCharacterData.UUID})", price, $"parkSell({house.ID})");
-                else GameLog.Money($"player({characterData.UUID})", $"player({sellerCharacterData.UUID})", price, $"houseSell({house.ID})");
-                house.ClearOwner(false, false);
-                house.PetName = characterData.PetName;
-                house.SetOwner(player.Name);
-                Notify.Send(seller, NotifyType.Info, NotifyPosition.BottomCenter, $"Игрок ({player.Value}) купил у Вас недвижимость", 3000);
-                Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, $"Вы купили недвижимость у игрока ({seller.Value})", 3000);
+                // Анти-дюп: деньги обеих сторон и владелец дома - в одной транзакции write-behind
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    if (!MoneySystem.Wallet.Change(player, -price))
+                    {
+                        sellerSessionData.SellItemData = new SellItemData();
+                        sessionData.SellItemData = new SellItemData();
+                        return;
+                    }
+                    CheckAndKick(seller);
+                    MoneySystem.Wallet.Change(seller, price);
+                    if (house.Type == 7) GameLog.Money($"player({characterData.UUID})", $"player({sellerCharacterData.UUID})", price, $"parkSell({house.ID})");
+                    else GameLog.Money($"player({characterData.UUID})", $"player({sellerCharacterData.UUID})", price, $"houseSell({house.ID})");
+                    house.ClearOwner(false, false);
+                    house.PetName = characterData.PetName;
+                    house.SetOwner(player.Name);
+                }
+                var buyerValue = player.Value;
+                var sellerValue = seller.Value;
+                Persistence.PersistenceService.CommitThen(() =>
+                {
+                    Notify.Send(seller, NotifyType.Info, NotifyPosition.BottomCenter, $"Игрок ({buyerValue}) купил у Вас недвижимость", 3000);
+                    Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, $"Вы купили недвижимость у игрока ({sellerValue})", 3000);
+                });
                 //Chars.Repository.PlayerStats(seller);
                 //Chars.Repository.PlayerStats(player);
                 sellerSessionData.SellItemData = new SellItemData();

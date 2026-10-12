@@ -4071,6 +4071,8 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 string locationName = $"warehouse_{uuid}";
                 string Location = "warehouse";
 
+                await Persistence.PersistenceService.FlushAsync();
+
                 await using var db = new ServerBD("MainDB");//В отдельном потоке
 
                 int itemSqlID = await db.InsertWithInt32IdentityAsync(new ItemsData
@@ -4139,6 +4141,9 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
         {
             try
             {
+                // Анти-дюп: сначала фиксируем в БД все ожидающие изменения предметов (уменьшение исходной пачки при split,
+                // удаление выброшенного предмета и т.п.), и только потом вставляем новую строку.
+                await Persistence.PersistenceService.FlushAsync();
 
                 await using var db = new ServerBD("MainDB");//В отдельном потоке
 
@@ -7717,6 +7722,9 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                     return;
                 }*/
 
+                // Анти-дюп: все предметы и деньги обеих сторон обмена попадают в один flush (одну транзакцию)
+                using (Persistence.PersistenceService.Atomic())
+                {
                 string locationName = GetLocationName(player, "trade");
 
                 if (ItemsData.ContainsKey(locationName) && ItemsData[locationName].ContainsKey("trade") && ItemsData[locationName]["trade"].Count > 0)
@@ -7781,7 +7789,7 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                     //     targetSessionData.LastCashOperationSum = TradeData.Money;
                     // }
                 }
-                Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DealSuccess), 3000);
+                // DealSuccess для target отправляется после записи в БД (см. CommitThen ниже)
 
                 locationName = GetLocationName(target, "trade");
                 TradeData = targetSessionData.ItemsTrade;
@@ -7849,11 +7857,19 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                     //     targetSessionData.LastCashOperationSum = TradeData.Money;
                     // }
                 }
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DealSuccess), 3000);
+                // Уведомление об успешной сделке - только после записи обеих сторон в БД
+                var dealPlayer = player;
+                var dealTarget = target;
+                Persistence.PersistenceService.CommitThen(() =>
+                {
+                    Notify.Send(dealTarget, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DealSuccess), 3000);
+                    Notify.Send(dealPlayer, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.DealSuccess), 3000);
+                });
                 BattlePass.Repository.UpdateReward(player, 72);
                 BattlePass.Repository.UpdateReward(target, 72);
                 ItemsClose(player, true);
                 ItemsClose(target, true);
+                } // Atomic
             }
             catch (Exception e)
             {
@@ -8179,19 +8195,24 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
 
                 //GameLog.Money($"player({characterData.UUID})", $"tent({index})", price, "itemTent");
 
-                MoneySystem.Wallet.Change(player, -price);
+                // Анти-дюп: деньги обеих сторон и перемещение предмета - в одной транзакции write-behind
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    if (!MoneySystem.Wallet.Change(player, -price))
+                        return;
 
-                MoneySystem.Wallet.Change(target, +price);
+                    MoneySystem.Wallet.Change(target, +price);
 
-                GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", price, $"itemTent");
+                    GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", price, $"itemTent");
 
-                //Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouItemBuyed, ItemsInfo[Item.ItemId].Name, price), 10000);
-                
-                Players.Phone.Messages.Repository.AddSystemMessage(target, (int)DefaultNumber.Tent, LangFunc.GetText(LangType.Ru, DataName.YouItemBuyed, ItemsInfo[Item.ItemId].Name, price), DateTime.Now);  
+                    //Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouItemBuyed, ItemsInfo[Item.ItemId].Name, price), 10000);
+                    
+                    Players.Phone.Messages.Repository.AddSystemMessage(target, (int)DefaultNumber.Tent, LangFunc.GetText(LangType.Ru, DataName.YouItemBuyed, ItemsInfo[Item.ItemId].Name, price), DateTime.Now);  
 
-                BattlePass.Repository.UpdateReward(player, 48);
-                
-                ItemStack(player, ArrayName, Index, 2, Value, isBuy: true);
+                    BattlePass.Repository.UpdateReward(player, 48);
+                    
+                    ItemStack(player, ArrayName, Index, 2, Value, isBuy: true);
+                }
             }
         }
         public static void ItemStack(ExtPlayer player, string ArrayName, int Index, int Id, int Value, bool isBuy = false)

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Linq;
 using System.Threading;
 using Database;
@@ -29,32 +29,16 @@ namespace NeptuneEvo.Database.Models
             {
                 try
                 {
-                    var houses = HouseManager.Houses
-                        .Where(h => h.IsSave)
-                        .ToList();
-                    
-                    var garages = GarageManager.Garages
-                        .Select(g => g.Value)
-                        .Where(g => g.IsSave)
-                        .ToList();
-                    
+                    // Дома и гаражи (владелец и т.п.) теперь пишет Persistence.PersistenceService (~3 сек, в общей транзакции).
+                    // Здесь остаётся только мебель.
                     var houseFurnitures = HouseManager.Houses
-                        .Where(h => h.IsFurnitureSave)
+                        .ToList()
+                        .Where(h => h != null && h.IsFurnitureSave)
                         .ToList();
                     
-                    if (houses.Count > 0 || garages.Count > 0 || houseFurnitures.Count > 0)
+                    if (houseFurnitures.Count > 0)
                     {
                         await using var db = new ServerBD("MainDB");//В отдельном потоке 
-                        
-                        foreach (var house in houses)
-                            await house.Save(db);   
-                        
-                        //
-                        
-                        foreach (var garage in garages)
-                            await garage.Save(db);
-                        
-                        //
 
                         foreach (var house in houseFurnitures)
                         {
@@ -62,7 +46,6 @@ namespace NeptuneEvo.Database.Models
                             
                             await FurnitureManager.Save(db, house.ID);
                         }
-
                     }
                 }
                 catch (Exception e)

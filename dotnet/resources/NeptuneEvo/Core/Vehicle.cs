@@ -916,26 +916,9 @@ namespace NeptuneEvo.Core
         }
         public static void SaveHolder(string number)
         {
-            Trigger.SetTask(async () =>
-            {
-                try
-                {
-                    var vehicleData = GetVehicleToNumber(number);
-                    if (vehicleData == null) 
-                        return;
-                
-                    await using var db = new ServerBD("MainDB");//В отдельном потоке
-
-                    await db.Vehicles
-                        .Where(v => v.AutoId == vehicleData.SqlId)
-                        .Set(v => v.Holder, vehicleData.Holder) 
-                        .UpdateAsync();
-                }
-                catch (Exception e)
-                {
-                    Debugs.Repository.Exception(e);
-                }
-            });
+            // Владелец авто пишется в общей транзакции write-behind (вместе с деньгами сделки), flush немедленно.
+            Persistence.PersistenceService.MarkVehicleHolder(number);
+            Persistence.PersistenceService.RequestFlush();
         }
         /// <summary>
         /// 

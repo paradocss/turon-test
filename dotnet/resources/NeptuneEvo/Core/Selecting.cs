@@ -1913,15 +1913,26 @@ namespace NeptuneEvo.Core
                     return;
                 }
                 sessionData.TimingsData.NextTransfer = DateTime.Now.AddSeconds(15);
-                Notify.Send(target, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.PlayerGivesYouMoney, player.Value, amount), 3000);
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouGivePlayerMoney, target.Value, amount), 3000);
+                // Анти-дюп: сначала списание, затем зачисление; обе стороны - в одной транзакции write-behind
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    if (!MoneySystem.Wallet.Change(player, -amount))
+                        return;
+                    MoneySystem.Wallet.Change(target, amount);
+                }
+                var giverValue = player.Value;
+                var targetValue = target.Value;
+                // Уведомления - только после записи в БД
+                Persistence.PersistenceService.CommitThen(() =>
+                {
+                    Notify.Send(target, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.PlayerGivesYouMoney, giverValue, amount), 3000);
+                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouGivePlayerMoney, targetValue, amount), 3000);
+                });
                 Trigger.PlayAnimation(player, "mp_common", "givetake1_a", 50);
                 Timers.StartOnce(3000, () => {
                     Trigger.StopAnimation(player);
                 });
                 BattlePass.Repository.UpdateReward(player, 14);
-                MoneySystem.Wallet.Change(target, amount);
-                MoneySystem.Wallet.Change(player, -amount);
                 GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", amount, $"transfer");
                 Commands.RPChat("sme", player, $"передал" + (characterData.Gender ? "" : "а") + $" {MoneySystem.Wallet.Format(amount)}$ " + "{name}", target);
 

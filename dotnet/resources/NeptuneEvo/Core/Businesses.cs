@@ -3395,19 +3395,34 @@ namespace NeptuneEvo.Core
                     return;
                 }
                 
-                characterData.BizIDs.Add(biz.ID);
-                Character.Save.Repository.SaveBiz(player);
-                
-                targetCharacterData.BizIDs.Remove(biz.ID);
-                Character.Save.Repository.SaveBiz(target);
-                
-                biz.SetOwner(player.Name);
-                
-                Wallet.Change(player, -price);
-                Wallet.Change(target, price);
+                // Анти-дюп: сначала списание; деньги обеих сторон и владелец бизнеса - в одной транзакции write-behind
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    if (!Wallet.Change(player, -price))
+                    {
+                        sessionData.SellItemData = new SellItemData();
+                        targetSessionData.SellItemData = new SellItemData();
+                        return;
+                    }
+
+                    characterData.BizIDs.Add(biz.ID);
+                    Character.Save.Repository.SaveBiz(player);
+                    
+                    targetCharacterData.BizIDs.Remove(biz.ID);
+                    Character.Save.Repository.SaveBiz(target);
+                    
+                    biz.SetOwner(player.Name);
+                    
+                    Wallet.Change(target, price);
+                }
                 GameLog.Money($"player({characterData.UUID})", $"player({targetCharacterData.UUID})", price, $"buyBiz({biz.ID})");
-                Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, $"Вы купили у {target.Name.Replace('_', ' ')} {BusinessTypeNames[biz.Type]} за {MoneySystem.Wallet.Format(price)}$", 3000);
-                Notify.Send(target, NotifyType.Info, NotifyPosition.BottomCenter, $"{player.Name.Replace('_', ' ')} купил у Вас {BusinessTypeNames[biz.Type]} за {MoneySystem.Wallet.Format(price)}$", 3000);
+                var buyBizMsg = $"Вы купили у {target.Name.Replace('_', ' ')} {BusinessTypeNames[biz.Type]} за {MoneySystem.Wallet.Format(price)}$";
+                var sellBizMsg = $"{player.Name.Replace('_', ' ')} купил у Вас {BusinessTypeNames[biz.Type]} за {MoneySystem.Wallet.Format(price)}$";
+                Persistence.PersistenceService.CommitThen(() =>
+                {
+                    Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, buyBizMsg, 3000);
+                    Notify.Send(target, NotifyType.Info, NotifyPosition.BottomCenter, sellBizMsg, 3000);
+                });
                 //Chars.Repository.PlayerStats(player);
                 //Chars.Repository.PlayerStats(seller);
                 sessionData.SellItemData = new SellItemData();

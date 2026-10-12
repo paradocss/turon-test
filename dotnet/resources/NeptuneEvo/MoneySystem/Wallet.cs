@@ -28,7 +28,8 @@ namespace NeptuneEvo.MoneySystem
                 if (amount < 0 && Admin.IsServerStoping) return false;
                 characterData.Money = temp;
                 
-                if (amount >= 10_000 || amount <= -10_000) 
+                // Любое изменение наличных -> write-behind (~3 сек, одной транзакцией). Раньше только |amount| >= 10 000.
+                if (amount != 0)
                     Database.Models.Money.AddMoneyUpdate(characterData.UUID, characterData.Money);
                 
                 if (amount >= 1) characterData.EarnedMoney += (ulong)amount;

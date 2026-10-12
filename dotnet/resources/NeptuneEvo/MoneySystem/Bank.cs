@@ -92,9 +92,8 @@ namespace NeptuneEvo.MoneySystem
                 
                 bank.Balance += amount;
 
-                if (bank.Type == 1 && amount >= 10000)
-                    bank.IsSave = true;
-                else if (bank.Type != 1)
+                // Любое изменение баланса любого типа счёта -> write-behind (~3 сек). Раньше личные счета только при +10 000.
+                if (amount != 0)
                     bank.IsSave = true;
 
                 if (bank.Type == 1)
@@ -131,6 +130,8 @@ namespace NeptuneEvo.MoneySystem
                     Log.Write($"Account ID error [{firstAccID}->{lastAccID}]", nLog.Type.Error);
                     return false;
                 }
+                if (!Accounts.ContainsKey(firstAccID))
+                    return false;
                 Data firstAcc = Accounts[firstAccID];
                 if (!Accounts.ContainsKey(lastAccID))
                 {
@@ -139,14 +140,18 @@ namespace NeptuneEvo.MoneySystem
                     Log.Write($"Transfer with error. Account does not exist! [{firstAccID.ToString()}->{lastAccID.ToString()}:{amount.ToString()}]", nLog.Type.Warn);
                     return false;
                 }
-                if (!Change(firstAccID, -amount))
+                // Списание и зачисление попадают в один flush/транзакцию (анти-дюп)
+                using (Persistence.PersistenceService.Atomic())
                 {
-                    if (firstAcc.Type == 1)
-                        BankNotify((ExtPlayer) NAPI.Player.GetPlayerFromName(firstAcc.Holder), BankNotifyType.PayError, "Недостаточно средств!");
-                    Log.Write($"Transfer with error. Insufficient funds! [{firstAccID.ToString()}->{lastAccID.ToString()}:{amount.ToString()}]", nLog.Type.Warn);
-                    return false;
+                    if (!Change(firstAccID, -amount))
+                    {
+                        if (firstAcc.Type == 1)
+                            BankNotify((ExtPlayer) NAPI.Player.GetPlayerFromName(firstAcc.Holder), BankNotifyType.PayError, "Недостаточно средств!");
+                        Log.Write($"Transfer with error. Insufficient funds! [{firstAccID.ToString()}->{lastAccID.ToString()}:{amount.ToString()}]", nLog.Type.Warn);
+                        return false;
+                    }
+                    Change(lastAccID, amount);
                 }
-                Change(lastAccID, amount);
                 ExtPlayer target = (ExtPlayer) NAPI.Player.GetPlayerFromName(Accounts[lastAccID].Holder);
                 if (target != null) target.Eval($"mp.game.audio.playSoundFrontend(-1, \"LOCAL_PLYR_CASH_COUNTER_COMPLETE\", \"DLC_HEISTS_GENERAL_FRONTEND_SOUNDS\", true);");
                 

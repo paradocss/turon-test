@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading;
@@ -25,28 +25,23 @@ namespace NeptuneEvo.Database.Models
             {
                 try
                 {
-                    var banks = MoneySystem.Bank.Accounts
-                        .Where(b => b.Value.IsSave)
-                        .Select(b => b.Key)
-                        .ToList();
+                    // Балансы счетов теперь пишет Persistence.PersistenceService (~3 сек, одной транзакцией).
+                    // Здесь остаётся только удаление счетов.
+                    List<int> dellList;
+                    lock (DellList)
+                    {
+                        dellList = DellList.ToList();
+                        DellList.Clear();
+                    }
 
-                    var dellList = DellList.ToList();
-                    DellList.Clear();
-
-                    if (banks.Count > 0 || dellList.Count > 0)
+                    if (dellList.Count > 0)
                     {
                         await using var db = new ServerBD("MainDB");//В отдельном потоке 
 
-                        foreach (var bankId in banks)
-                            await MoneySystem.Bank.Save(db, bankId);
-
-                        //
-                    
                         foreach (var bankId in dellList)
                             await db.Money
                                 .Where(m => m.Id == bankId)
                                 .DeleteAsync();
-                    
                     }
                 }
                 catch (Exception e)
@@ -61,7 +56,11 @@ namespace NeptuneEvo.Database.Models
         //Dell
         private static List<int> DellList = new List<int>();
 
-        public static void OnDell(int id) => DellList.Add(id);
+        public static void OnDell(int id)
+        {
+            lock (DellList)
+                DellList.Add(id);
+        }
 
     }
 }
