@@ -88,7 +88,7 @@ export const getPng = (type, image) => {
                     break;
             }
             pngDirectory += `/${drawableId}_${textureId}`
-            return document.cloud + pngDirectory + '.png';
+            return (document.cloudClothes || document.cloud) + pngDirectory + '.png'; // clothes icons (3 GB) are served over HTTP, not shipped in client_packages
         } else if (localItem.ItemId === ItemId.CarCoupon) {
             return document.cloud + "inventoryItems/vehicle" + `/${localItem.Data.toLowerCase()}.png`;
         }

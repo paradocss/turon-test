@@ -6,7 +6,10 @@
 	<link rel="stylesheet" type="text/css" href="build/bundle.css">
 </head>
 <body>
-	<script>document.cloud = "package://interface/cloud/"</script>
+	<script>document.cloud = "package://interface/cloud/";
+		// clothing icons (~3 GB) are served by the server PC over HTTP instead of client_packages.
+		// For players outside this PC replace 127.0.0.1 with the server's public IP/domain (port 22012).
+		document.cloudClothes = "http://127.0.0.1:22012/cloud/";</script>
 	<script type="application/javascript" src="build/bundle.js"></script>
 </body>
 </html>
