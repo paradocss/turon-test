@@ -30,7 +30,7 @@
         {
             name: "Vitaliy Zdobich",
             text: "Продам автомобиль Bugatti Chiron 10.000.000$",
-            url: "https://sun9-14.userapi.com/impg/UtgEdz-aGEqiiissDBfPvjBrCXgni84GR7fBYg/DB_tRyCZ4SI.jpg?size=700x500&quality=96&sign=dd1141adfae475aa4c23f6499b4d0d58&type=album",
+            url: "",
             price: "50000",
             categorie: "cars"
         },
@@ -45,7 +45,7 @@
             name: "Art Zdobich",
             text: "Продам мать",
             price: null,
-            url: "https://sun7-6.userapi.com/impg/1SSbALSIKg8VEvpIpqYKYHICXfkOCQ-dBNEzGw/1yMunuNp4Pw.jpg?size=1080x1080&quality=96&sign=ed2017528daac94a8fc4238bc5daaf1d&type=album",
+            url: "",
             categorie: "other"
         },
     ]
@@ -168,7 +168,7 @@
                         <div class="newphone__ads_gray">Добавить фото+</div>
                     {/if}
                     {#if true}
-                        <div class="newphone__ads_addimg" style="background-image: url('https://sun9-4.userapi.com/impg/hGdlzARcuXX56OtsDm-6Wpc1U8uT6XgsMOoU1g/CDInqyh-Md4.jpg?size=784x449&quality=96&sign=53215729fafd6ec37e6d10a7fc184864&type=album')"></div>
+                        <div class="newphone__ads_addimg" style="background-image: url('')"></div>
                         <div class="box-column">
                             <span class="phoneicons-reload violet"></span>
                             <span class="phoneicons-trash violet"></span>

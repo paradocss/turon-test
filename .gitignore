@@ -5,3 +5,5 @@ obj/
 *.user
 src_cef/build/
 .DS_Store
+client_packages/interface/cloud/
+client_packages/interface/_mirror/

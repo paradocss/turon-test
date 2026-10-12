@@ -1,11 +1,11 @@
-const url = "https://cloud.redage.net/lang";
+// Тексты берутся только из локального ru.json (раньше был вариант загрузки с cloud.redage.net).
 
 /*
 import { writable } from "svelte/store";
 export const langText = writable({});
 
 const getData = async (lang) => {
-    const response = await fetch(`${url}/${lang}.json`);
+    const response = await fetch(`${lang}.json`);
     const ajax = await response.json();
     langText.set(ajax);
 }
@@ -31,11 +31,6 @@ import test from './ru.json'
 let lang = test;
 
 
-const getData = async (value) => {
-    const response = await fetch(`${url}/${value}.json`);
-    const ajax = await response.json();
-    //lang = ajax;
-}
 
 export const currentLang = writable('ru');
 currentLang.subscribe(value => {
