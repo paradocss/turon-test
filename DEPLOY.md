@@ -41,3 +41,9 @@ makes the first download several GB larger. If that is too much, the biggest fol
 
 If a new build of the CDN content is ever needed, never point the code back at the third-party host —
 mirror again and ship locally.
+
+## Clothing icons (HTTP, port 22012)
+`cloud/inventoryItems/clothes` (~3.1 GB, 25k files) is NOT shipped in client_packages. It lives in `D:\redage\cdn\cloud\...`
+and is served by `scripts/cdn-server.js` (`node D:\redage\cdn-server.js D:\redage\cdn 22012`, firewall rule "RedAge CDN 22012/tcp").
+`client_packages/interface/local.html` sets `document.cloudClothes`; for remote players replace 127.0.0.1 with the public IP/domain.
+The server does not autostart after a PC reboot — start it again (or add it to Task Scheduler).
