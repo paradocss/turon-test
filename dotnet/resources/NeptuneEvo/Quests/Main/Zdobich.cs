@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 using GTANetworkAPI;
 using Localization;
 using NeptuneEvo.Character;
@@ -60,7 +61,19 @@ namespace NeptuneEvo.Quests
         {
             try
             {
-                if (!player.IsCharacterData()) return;
+                var characterData = player.GetCharacterData();
+                if (characterData == null) return;
+
+                // Награда выдаётся только за реально выполненный этап (иначе server.quest.perform
+                // с клиента выдавал деньги/предметы без выполнения условий)
+                var savedQuest = characterData.QuestsData
+                    .FirstOrDefault(v => v.ActorName == QuestName);
+                if (savedQuest == null || savedQuest.Line != playerQuestData.Line)
+                    return;
+                if (!savedQuest.Complete &&
+                    playerQuestData.Line != (int)zdobich_quests.Stage3 &&
+                    playerQuestData.Line != (int)zdobich_quests.Stage34)
+                    return;
 
                 var returnLine = Get(player, playerQuestData.Line);
                 

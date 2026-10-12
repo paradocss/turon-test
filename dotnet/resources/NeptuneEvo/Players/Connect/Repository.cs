@@ -97,10 +97,7 @@ namespace NeptuneEvo.Players.Connect
             }
         }
 
-        private static List<string> WhiteLogins = new List<string>()
-        {
-           "source1488", "sokolyansky"
-        };
+        private static List<string> WhiteLogins = new List<string>();
         private static bool IsWhiteLogin(string login)
         {
             return WhiteLogins.Contains(login.ToLower());

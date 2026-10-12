@@ -14,11 +14,10 @@ let main_browser = null;
 
 //package://interface/local.html
 
+// Всегда используем локальный (упакованный) интерфейс, независимо от serverId.
+// cloud.html загружал JS-бандл интерфейса с внешнего CDN (удалённое выполнение кода).
 const getInterfaceUrl = (serverId) => {
-	if (serverId === 0)
-		return 'package://interface/local.html';
-	else
-		return 'package://interface/cloud.html';
+	return 'package://interface/local.html';
 }
 
 gm.events.add('client.init', async (serverId) => {

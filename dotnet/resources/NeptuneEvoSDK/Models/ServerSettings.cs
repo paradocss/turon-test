@@ -11,7 +11,7 @@ namespace Redage.SDK.Models
         /// <summary>
         /// Номер сервера - 0 - тестовый
         /// </summary>
-        public byte ServerId = 0;
+        public byte ServerId = 1;
         /// <summary>
         /// Множетель зарплат
         /// </summary>
@@ -63,7 +63,7 @@ namespace Redage.SDK.Models
         /// <summary>
         /// 
         /// </summary>
-        public string SiteUrl = "https://redage.net/"; // UA-XXXXXXXXX-XX
+        public string SiteUrl = "";
         /// <summary>
         /// 
         /// </summary>
@@ -85,6 +85,10 @@ namespace Redage.SDK.Models
         public bool IsHeliCrash = true;
         //
         public bool IsAcceptExit = true;
+        /// <summary>
+        /// Логины аккаунтов с доступом к командам директора (LoginAccess). По умолчанию пусто.
+        /// </summary>
+        public string[] DirectorLogins = new string[0];
         
     }
 }

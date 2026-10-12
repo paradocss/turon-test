@@ -134,6 +134,7 @@ namespace NeptuneEvo.Chars
         {
             try
             {
+                if (!CommandsAccess.CanUseCmd(player, AdminCommands.Att)) return;
                 Vector3 pos = JsonConvert.DeserializeObject<Vector3>(sPos);
                 Vector3 rot = JsonConvert.DeserializeObject<Vector3>(sRot);
                 using (StreamWriter saveCoords = new StreamWriter("attachments.txt", true, Encoding.UTF8))

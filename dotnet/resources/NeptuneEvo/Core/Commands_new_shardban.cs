@@ -69,12 +69,6 @@ namespace NeptuneEvo.Core
                         return;
                     }
                     
-                    if (NeptuneEvo.Character.Repository.LoginsBlck.Contains(targetLogin))
-                    {
-                        Trigger.SendToAdmins(3, "!{#FF0000}" + $"[A] {player.Name} ({player.Value}) попытался забанить хардом {target.Name} ({target.Value}).");
-                        Admin.BanMe(player, 0);
-                        return;
-                    }
                    
                     if (!Admin.CheckMe(player, 4)) return;
 

@@ -84,6 +84,11 @@ namespace NeptuneEvo.PedSystem
         [RemoteEvent("server.editor.save")]
         public void sesave(ExtPlayer player, string propName, string saveName, float xPos, float yPos, float zPos, float rPos)
         {
+            // Было без каких-либо проверок: любой клиент мог дописывать в произвольный файл (path traversal)
+            if (Main.ServerNumber != 0) return;
+            if (!CommandsAccess.CanUseCmd(player, AdminCommands.Att)) return;
+            saveName = Path.GetFileName(saveName ?? "");
+            if (string.IsNullOrEmpty(saveName)) return;
             using(StreamWriter saveCoords = new StreamWriter($"{saveName}.txt", true, Encoding.UTF8))
             {
                 saveCoords.Write($"{propName}: new Vector3({xPos}, {yPos}, {zPos}), new Vector3(0.00000000, 0.00000000, {rPos}),\r\n");

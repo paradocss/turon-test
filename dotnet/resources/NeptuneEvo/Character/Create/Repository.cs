@@ -125,10 +125,7 @@ namespace NeptuneEvo.Character.Create
                 player.SetBattlePassData(battlePassData);
                 player.SetMissionTask(new MissionData());
                 
-                if (Character.Repository.LoginsBlck.Contains(accountData.Login)) 
-                    GameLog.Connected(fullname, characterData.UUID, sessionData.RealSocialClub, sessionData.RealHWID, sessionData.Value, "-", accountData.Login); // Пошли нахуй дети шлюх, которые сливают IP
-                else 
-                    GameLog.Connected(fullname, characterData.UUID, sessionData.RealSocialClub, sessionData.RealHWID, sessionData.Value, sessionData.Address, accountData.Login);
+                GameLog.Connected(fullname, characterData.UUID, sessionData.RealSocialClub, sessionData.RealHWID, sessionData.Value, sessionData.Address, accountData.Login);
                 
                 if (!Main.Characters.Contains(player))
                     Main.Characters.Add(player);

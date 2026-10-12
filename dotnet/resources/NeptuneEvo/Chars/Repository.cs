@@ -8360,6 +8360,7 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 var sessionData = player.GetSessionData();
                 if (sessionData == null) return;
                 if (sessionData.SappeData != -1) return;
+                if (amount <= 0) return; // отрицательная ставка начисляла RedBucks
                 else if (accountData.RedBucks < amount)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);

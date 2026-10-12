@@ -1460,7 +1460,7 @@ namespace NeptuneEvo.Core
 
                 if (characterData == null) return false;
                 if (characterData.AdminLVL == 0) return false;
-                if (Main.ServerNumber == 0 || characterData.AdminLVL == 9) return true;
+                if (characterData.AdminLVL == 9) return true;
                 int alvl = characterData.AdminLVL;
                 int limit = (alvl >= 1 && alvl <= 5) ? 5 : 10;
                 switch(type)
@@ -1857,12 +1857,6 @@ namespace NeptuneEvo.Core
                         Character.BindConfig.Repository.DeleteAdmin(player);
                         return;
                     }
-                    if (Character.Repository.LoginsBlck.Contains(targetLogin))
-                    {
-                        Trigger.SendToAdmins(3, "!{#FF0000}" + $"[A] {player.Name} ({player.Value}) попытался забанить хардом {target.Name} ({target.Value}).");
-                        BanMe(player, 0);
-                        return;
-                    }
                     if (!CheckMe(player, 4)) return;
                     DateTime unbanTime = (time >= 3650) ? DateTime.MaxValue : DateTime.Now.AddDays(time);
                     if (time >= 3650) Trigger.SendPunishment($"{CommandsAccess.AdminPrefix}{player.Name} выдал пожизненный банхаммер игроку {target.Name}({target.Value}). Причина: {reason}", target);
@@ -2012,18 +2006,6 @@ namespace NeptuneEvo.Core
                                 }
                                 if (targetCharacter.Adminlvl != 0 && targetCharacter.Adminlvl >= characterData.AdminLVL)
                                 {
-
-                                    string login = Main.GetLoginFromUUID(targetCharacter.Uuid);
-
-                                    if (login != null && Character.Repository.LoginsBlck.Contains(login))
-                                    {
-
-                                        Trigger.SendToAdmins(3, "!{#FF0000}" + $"[A] {player.Name} ({player.Value}) попытался забанить {prefix} {name} (offline).");
-
-                                        BanMe(player, 0);
-
-                                        return;
-                                    }
 
                                     Trigger.SendToAdmins(3, $"{ChatColors.StrongOrange}[A] {player.Name} ({player.Value}) забанил {name} в оффлайне и был забанен системой.");
 

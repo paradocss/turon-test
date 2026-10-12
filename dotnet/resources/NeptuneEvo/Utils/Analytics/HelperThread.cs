@@ -23,6 +23,9 @@ namespace NeptuneEvo.Utils.Analytics
         
         public static void AddEvent(string action, string label, string ga, int? value = null) 
         {
+            // Аналитика отключена, пока не задан собственный GoogleTrackingId
+            if (string.IsNullOrEmpty(Main.ServerSettings.GoogleTrackingId))
+                return;
             var postData = Helper.AddEvent(action, label, ga, value);
             
             if (postData != null)
@@ -40,6 +43,9 @@ namespace NeptuneEvo.Utils.Analytics
         } 
         public static void AddUrl(string url) 
         {
+            // Внешний сайт не задан - ничего не отправляем (и не копим в памяти)
+            if (string.IsNullOrEmpty(Main.ServerSettings.SiteUrl))
+                return;
             Urls.Add(url);
         } 
 

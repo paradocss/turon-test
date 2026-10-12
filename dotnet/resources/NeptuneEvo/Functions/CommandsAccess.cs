@@ -594,7 +594,7 @@ namespace NeptuneEvo.Functions
             AdminCommands.Stt
         };
         
-        public static string[] LoginsDirector = new string[3] { "source1488", "sokolyansky", "qwelpy" };
+        public static string[] LoginsDirector => Main.ServerSettings.DirectorLogins ?? new string[0];
 
         [ServerEvent(Event.ResourceStart)]
         public void Event_ResourceStart()
@@ -691,7 +691,7 @@ namespace NeptuneEvo.Functions
 
             if (AdminAccess.ContainsKey(cmd) && characterData.AdminLVL >= AdminAccess[cmd]) return true;
             if (VipAccess.ContainsKey(cmd) && accountData.VipLvl >= VipAccess[cmd]) return true;
-            if (LoginAccess.Contains(cmd) && (LoginsDirector.Contains(accountData.Login) || Main.ServerNumber == 0)) return true;
+            if (LoginAccess.Contains(cmd) && LoginsDirector.Contains(accountData.Login)) return true;
 
             Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Недостаточно прав", 3000);
             return false;

@@ -17,9 +17,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="client.pfx">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
     <None Update="Database\Config\Config.tt">
       <LastGenOutput>Config.generated.cs</LastGenOutput>
       <Generator>TextTemplatingFileGenerator</Generator>
