@@ -33,7 +33,7 @@ gm.events.add(clientName + "mainInit", (_leaderData, _membersOnlineStats, _stats
 
 gm.events.add(clientName + "inputFocus", (toggled) => {
     global.tableInFocus = toggled;
-    global.menuOpen(!inFocus);
+    global.menuOpen(!toggled);
 });
 
 rpc.register(rpcName + "getLeader", () => {

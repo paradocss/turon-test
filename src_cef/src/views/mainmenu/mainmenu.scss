@@ -55,11 +55,10 @@
         > * + * { margin-left: r(0.75); }
     }
     .mm-brand {
-        font-family: var(--font-display);
-        font-size: r(1);
-        font-weight: 800;
-        letter-spacing: 0.06em;
-        white-space: nowrap;
+        display: block;
+        height: r(2.75);
+        width: auto;
+        flex-shrink: 0;
         margin-right: r(0.75);
     }
     .mm-tabs {

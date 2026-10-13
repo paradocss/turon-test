@@ -4684,302 +4684,302 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 @media (max-width: 799px) {
   #fadecontainer .box-logo {
-    width: 62.1px;
+    width: 82.8px;
   }
 }
 @media (min-width: 800px) and (max-width: 999px) {
   #fadecontainer .box-logo {
-    width: 69px;
+    width: 92px;
   }
 }
 @media (min-width: 1000px) and (max-width: 1151px) {
   #fadecontainer .box-logo {
-    width: 89.01px;
+    width: 118.68px;
   }
 }
 @media (min-width: 1152px) and (max-width: 1259px) {
   #fadecontainer .box-logo {
-    width: 94.53px;
+    width: 126.04px;
   }
 }
 @media (min-width: 1260px) and (max-width: 1349px) {
-  #fadecontainer .box-logo {
-    width: 103.5px;
-  }
-}
-@media (min-width: 1350px) and (max-width: 1429px) {
-  #fadecontainer .box-logo {
-    width: 96.6px;
-  }
-}
-@media (min-width: 1430px) and (max-width: 1589px) {
-  #fadecontainer .box-logo {
-    width: 117.3px;
-  }
-}
-@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
-  #fadecontainer .box-logo {
-    width: 110.4px;
-  }
-}
-@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
-  #fadecontainer .box-logo {
-    width: 131.1px;
-  }
-}
-@media (min-width: 1900px) and (max-width: 2199px) {
   #fadecontainer .box-logo {
     width: 138px;
   }
 }
-@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
-  #fadecontainer .box-logo {
-    width: 138px;
-  }
-}
-@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
-  #fadecontainer .box-logo {
-    width: 172.5px;
-  }
-}
-@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
-  #fadecontainer .box-logo {
-    width: 186.3px;
-  }
-}
-@media (min-width: 2600px) and (max-width: 3499px) {
-  #fadecontainer .box-logo {
-    width: 179.4px;
-  }
-}
-@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
-  #fadecontainer .box-logo {
-    width: 172.5px;
-  }
-}
-@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
-  #fadecontainer .box-logo {
-    width: 227.7px;
-  }
-}
-@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
-  #fadecontainer .box-logo {
-    width: 276px;
-  }
-}
-@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
-  #fadecontainer .box-logo {
-    width: 227.7px;
-  }
-}
-@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
-  #fadecontainer .box-logo {
-    width: 310.5px;
-  }
-}
-@media (min-width: 6000px) {
-  #fadecontainer .box-logo {
-    width: 434.7px;
-  }
-}
-@media (max-width: 799px) {
-  #fadecontainer .box-logo {
-    height: 11.7px;
-  }
-}
-@media (min-width: 800px) and (max-width: 999px) {
-  #fadecontainer .box-logo {
-    height: 13px;
-  }
-}
-@media (min-width: 1000px) and (max-width: 1151px) {
-  #fadecontainer .box-logo {
-    height: 16.77px;
-  }
-}
-@media (min-width: 1152px) and (max-width: 1259px) {
-  #fadecontainer .box-logo {
-    height: 17.81px;
-  }
-}
-@media (min-width: 1260px) and (max-width: 1349px) {
-  #fadecontainer .box-logo {
-    height: 19.5px;
-  }
-}
 @media (min-width: 1350px) and (max-width: 1429px) {
   #fadecontainer .box-logo {
-    height: 18.2px;
+    width: 128.8px;
   }
 }
 @media (min-width: 1430px) and (max-width: 1589px) {
   #fadecontainer .box-logo {
-    height: 22.1px;
+    width: 156.4px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
   #fadecontainer .box-logo {
-    height: 20.8px;
+    width: 147.2px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
   #fadecontainer .box-logo {
-    height: 24.7px;
+    width: 174.8px;
   }
 }
 @media (min-width: 1900px) and (max-width: 2199px) {
   #fadecontainer .box-logo {
-    height: 26px;
+    width: 184px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
   #fadecontainer .box-logo {
-    height: 26px;
+    width: 184px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
   #fadecontainer .box-logo {
-    height: 32.5px;
+    width: 230px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
   #fadecontainer .box-logo {
-    height: 35.1px;
+    width: 248.4px;
   }
 }
 @media (min-width: 2600px) and (max-width: 3499px) {
   #fadecontainer .box-logo {
-    height: 33.8px;
+    width: 239.2px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
   #fadecontainer .box-logo {
-    height: 32.5px;
+    width: 230px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
   #fadecontainer .box-logo {
-    height: 42.9px;
+    width: 303.6px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
   #fadecontainer .box-logo {
-    height: 52px;
+    width: 368px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
   #fadecontainer .box-logo {
-    height: 42.9px;
+    width: 303.6px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
   #fadecontainer .box-logo {
-    height: 58.5px;
+    width: 414px;
   }
 }
 @media (min-width: 6000px) {
   #fadecontainer .box-logo {
-    height: 81.9px;
+    width: 579.6px;
   }
 }
 @media (max-width: 799px) {
   #fadecontainer .box-logo {
-    top: 22.5px;
+    height: 36px;
   }
 }
 @media (min-width: 800px) and (max-width: 999px) {
   #fadecontainer .box-logo {
-    top: 25px;
+    height: 40px;
   }
 }
 @media (min-width: 1000px) and (max-width: 1151px) {
   #fadecontainer .box-logo {
-    top: 32.25px;
+    height: 51.6px;
   }
 }
 @media (min-width: 1152px) and (max-width: 1259px) {
   #fadecontainer .box-logo {
-    top: 34.25px;
+    height: 54.8px;
   }
 }
 @media (min-width: 1260px) and (max-width: 1349px) {
   #fadecontainer .box-logo {
-    top: 37.5px;
+    height: 60px;
   }
 }
 @media (min-width: 1350px) and (max-width: 1429px) {
   #fadecontainer .box-logo {
-    top: 35px;
+    height: 56px;
   }
 }
 @media (min-width: 1430px) and (max-width: 1589px) {
   #fadecontainer .box-logo {
-    top: 42.5px;
+    height: 68px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+  #fadecontainer .box-logo {
+    height: 64px;
+  }
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+  #fadecontainer .box-logo {
+    height: 76px;
+  }
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
+  #fadecontainer .box-logo {
+    height: 80px;
+  }
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
+  #fadecontainer .box-logo {
+    height: 80px;
+  }
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
+  #fadecontainer .box-logo {
+    height: 100px;
+  }
+}
+@media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
+  #fadecontainer .box-logo {
+    height: 108px;
+  }
+}
+@media (min-width: 2600px) and (max-width: 3499px) {
+  #fadecontainer .box-logo {
+    height: 104px;
+  }
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
+  #fadecontainer .box-logo {
+    height: 100px;
+  }
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
+  #fadecontainer .box-logo {
+    height: 132px;
+  }
+}
+@media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
+  #fadecontainer .box-logo {
+    height: 160px;
+  }
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
+  #fadecontainer .box-logo {
+    height: 132px;
+  }
+}
+@media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
+  #fadecontainer .box-logo {
+    height: 180px;
+  }
+}
+@media (min-width: 6000px) {
+  #fadecontainer .box-logo {
+    height: 252px;
+  }
+}
+@media (max-width: 799px) {
+  #fadecontainer .box-logo {
+    top: 18px;
+  }
+}
+@media (min-width: 800px) and (max-width: 999px) {
+  #fadecontainer .box-logo {
+    top: 20px;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1151px) {
+  #fadecontainer .box-logo {
+    top: 25.8px;
+  }
+}
+@media (min-width: 1152px) and (max-width: 1259px) {
+  #fadecontainer .box-logo {
+    top: 27.4px;
+  }
+}
+@media (min-width: 1260px) and (max-width: 1349px) {
+  #fadecontainer .box-logo {
+    top: 30px;
+  }
+}
+@media (min-width: 1350px) and (max-width: 1429px) {
+  #fadecontainer .box-logo {
+    top: 28px;
+  }
+}
+@media (min-width: 1430px) and (max-width: 1589px) {
+  #fadecontainer .box-logo {
+    top: 34px;
+  }
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
+  #fadecontainer .box-logo {
+    top: 32px;
+  }
+}
+@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
+  #fadecontainer .box-logo {
+    top: 38px;
+  }
+}
+@media (min-width: 1900px) and (max-width: 2199px) {
   #fadecontainer .box-logo {
     top: 40px;
   }
 }
-@media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
-  #fadecontainer .box-logo {
-    top: 47.5px;
-  }
-}
-@media (min-width: 1900px) and (max-width: 2199px) {
-  #fadecontainer .box-logo {
-    top: 50px;
-  }
-}
 @media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
   #fadecontainer .box-logo {
-    top: 50px;
+    top: 40px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
   #fadecontainer .box-logo {
-    top: 62.5px;
+    top: 50px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
   #fadecontainer .box-logo {
-    top: 67.5px;
+    top: 54px;
   }
 }
 @media (min-width: 2600px) and (max-width: 3499px) {
   #fadecontainer .box-logo {
-    top: 65px;
+    top: 52px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
   #fadecontainer .box-logo {
-    top: 62.5px;
+    top: 50px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
   #fadecontainer .box-logo {
-    top: 82.5px;
+    top: 66px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
   #fadecontainer .box-logo {
-    top: 100px;
+    top: 80px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
   #fadecontainer .box-logo {
-    top: 82.5px;
+    top: 66px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
   #fadecontainer .box-logo {
-    top: 112.5px;
+    top: 90px;
   }
 }
 @media (min-width: 6000px) {
   #fadecontainer .box-logo {
-    top: 157.5px;
+    top: 126px;
   }
 }
 @media (max-width: 799px) {
@@ -5083,9 +5083,10 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   }
 }
 #fadecontainer .box-logo {
-  background-image: url(/src/components/fadecontainer/logo.png);
+  background-image: url(/src/ui/ds/brand/logo.svg);
   background-position: center;
-  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 @media (max-width: 799px) {
   #fadecontainer .pointBlock__circle {
@@ -53326,206 +53327,206 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 @media (max-width: 799px) {
   #newauthentication .header .header__logo {
-    width: 112.5px;
+    width: 54px;
   }
 }
 @media (min-width: 800px) and (max-width: 999px) {
   #newauthentication .header .header__logo {
-    width: 125px;
+    width: 60px;
   }
 }
 @media (min-width: 1000px) and (max-width: 1151px) {
   #newauthentication .header .header__logo {
-    width: 161.25px;
+    width: 77.4px;
   }
 }
 @media (min-width: 1152px) and (max-width: 1259px) {
   #newauthentication .header .header__logo {
-    width: 171.25px;
+    width: 82.2px;
   }
 }
 @media (min-width: 1260px) and (max-width: 1349px) {
   #newauthentication .header .header__logo {
-    width: 187.5px;
+    width: 90px;
   }
 }
 @media (min-width: 1350px) and (max-width: 1429px) {
   #newauthentication .header .header__logo {
-    width: 175px;
+    width: 84px;
   }
 }
 @media (min-width: 1430px) and (max-width: 1589px) {
   #newauthentication .header .header__logo {
-    width: 212.5px;
+    width: 102px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
   #newauthentication .header .header__logo {
-    width: 200px;
+    width: 96px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
   #newauthentication .header .header__logo {
-    width: 237.5px;
+    width: 114px;
   }
 }
 @media (min-width: 1900px) and (max-width: 2199px) {
   #newauthentication .header .header__logo {
-    width: 250px;
+    width: 120px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
   #newauthentication .header .header__logo {
-    width: 250px;
+    width: 120px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
   #newauthentication .header .header__logo {
-    width: 312.5px;
+    width: 150px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
   #newauthentication .header .header__logo {
-    width: 337.5px;
+    width: 162px;
   }
 }
 @media (min-width: 2600px) and (max-width: 3499px) {
   #newauthentication .header .header__logo {
-    width: 325px;
+    width: 156px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
   #newauthentication .header .header__logo {
-    width: 312.5px;
+    width: 150px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
   #newauthentication .header .header__logo {
-    width: 412.5px;
+    width: 198px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
   #newauthentication .header .header__logo {
-    width: 500px;
+    width: 240px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
   #newauthentication .header .header__logo {
-    width: 412.5px;
+    width: 198px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
   #newauthentication .header .header__logo {
-    width: 562.5px;
+    width: 270px;
   }
 }
 @media (min-width: 6000px) {
   #newauthentication .header .header__logo {
-    width: 787.5px;
+    width: 378px;
   }
 }
 @media (max-width: 799px) {
   #newauthentication .header .header__logo {
-    height: 11.7px;
+    height: 23.4px;
   }
 }
 @media (min-width: 800px) and (max-width: 999px) {
   #newauthentication .header .header__logo {
-    height: 13px;
+    height: 26px;
   }
 }
 @media (min-width: 1000px) and (max-width: 1151px) {
   #newauthentication .header .header__logo {
-    height: 16.77px;
+    height: 33.54px;
   }
 }
 @media (min-width: 1152px) and (max-width: 1259px) {
   #newauthentication .header .header__logo {
-    height: 17.81px;
+    height: 35.62px;
   }
 }
 @media (min-width: 1260px) and (max-width: 1349px) {
   #newauthentication .header .header__logo {
-    height: 19.5px;
+    height: 39px;
   }
 }
 @media (min-width: 1350px) and (max-width: 1429px) {
   #newauthentication .header .header__logo {
-    height: 18.2px;
+    height: 36.4px;
   }
 }
 @media (min-width: 1430px) and (max-width: 1589px) {
   #newauthentication .header .header__logo {
-    height: 22.1px;
+    height: 44.2px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
   #newauthentication .header .header__logo {
-    height: 20.8px;
+    height: 41.6px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
   #newauthentication .header .header__logo {
-    height: 24.7px;
+    height: 49.4px;
   }
 }
 @media (min-width: 1900px) and (max-width: 2199px) {
   #newauthentication .header .header__logo {
-    height: 26px;
+    height: 52px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
   #newauthentication .header .header__logo {
-    height: 26px;
+    height: 52px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
   #newauthentication .header .header__logo {
-    height: 32.5px;
+    height: 65px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
   #newauthentication .header .header__logo {
-    height: 35.1px;
+    height: 70.2px;
   }
 }
 @media (min-width: 2600px) and (max-width: 3499px) {
   #newauthentication .header .header__logo {
-    height: 33.8px;
+    height: 67.6px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
   #newauthentication .header .header__logo {
-    height: 32.5px;
+    height: 65px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
   #newauthentication .header .header__logo {
-    height: 42.9px;
+    height: 85.8px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
   #newauthentication .header .header__logo {
-    height: 52px;
+    height: 104px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
   #newauthentication .header .header__logo {
-    height: 42.9px;
+    height: 85.8px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
   #newauthentication .header .header__logo {
-    height: 58.5px;
+    height: 117px;
   }
 }
 @media (min-width: 6000px) {
   #newauthentication .header .header__logo {
-    height: 81.9px;
+    height: 163.8px;
   }
 }
 #newauthentication .header .header__logo {
-  background-image: url(/src/views/player/newauthentication/images/logo.png);
+  background-image: url(/src/ui/ds/brand/logo.svg);
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
@@ -331957,7 +331958,11 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   }
 }
 #hudevo .hudevo__playerinfo .hudevo__playerinfo_logo {
-  background: #DA2640;
+  background-image: url(/src/ui/ds/brand/logo-mark.svg);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 22%;
 }
 @media (max-width: 799px) {
   #hudevo .hudevo__playerinfo .hudevo__playerinfo_logo {
@@ -332275,6 +332280,9 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 #hudevo .hudevo__playerinfo .hudevo__playerinfo_logo.zdobich .hudevo__playerinfo_icon {
   opacity: 0;
+}
+#hudevo .hudevo__playerinfo .hudevo__playerinfo_logo .hudevo__playerinfo_icon {
+  display: none;
 }
 @media (max-width: 799px) {
   #hudevo .hudevo__playerinfo .hudevo__playerinfo_logo .hudevo__playerinfo_icon {
@@ -544901,11 +544909,10 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   margin-left: calc(0.75 * var(--srv-rem));
 }
 .srv-ui .mm-brand {
-  font-family: var(--font-display);
-  font-size: calc(1 * var(--srv-rem));
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  white-space: nowrap;
+  display: block;
+  height: calc(2.75 * var(--srv-rem));
+  width: auto;
+  flex-shrink: 0;
   margin-right: calc(0.75 * var(--srv-rem));
 }
 .srv-ui .mm-tabs {
