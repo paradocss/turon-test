@@ -24,7 +24,7 @@ export const READY = {
     "char/main": true, "char/stats": true, "cases/list": true, "cases/mine": true, "cases/wins": true,
     "shop/home": true, "shop/packs": true, "shop/premium": true, "shop/numbers": true, "shop/services": true,
     "shop/currency": true, "shop/topup": true, "mini/": true,
-    "rewards/bp": true,
+    "rewards/bp": true, "rewards/daily": true, "rewards/donate": true,
 };
 
 // Подраздел меню «Магазин» -> раздел донат-магазина (views/donate/main/sections)

@@ -17,6 +17,8 @@
     import CharStats from './screens/CharStats.svelte';
     import Shop from './screens/Shop.svelte';
     import RewardsBP from './screens/rewards/RewardsBP.svelte';
+    import RewardsDaily from './screens/rewards/RewardsDaily.svelte';
+    import RewardsDonate from './screens/rewards/RewardsDonate.svelte';
     import CasesRoot from '../cases/CasesRoot.svelte';
     import { view as casesView, go as casesGo, handleEsc as casesEsc } from '../cases/nav.js';
 
@@ -90,7 +92,7 @@
             on:tab={(e) => setTab(e.detail)} on:sub={(e) => setSub(e.detail)}
             on:topup={openTopup} on:close={close} />
 
-        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini" || (tab === "rewards" && sub === "bp")}>
+        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini" || (tab === "rewards" && (sub === "bp" || sub === "daily" || sub === "donate"))}>
             {#if withRail}<CharRail p={$profile} />{/if}
 
             {#if tab === "char" && sub === "main"}
@@ -101,6 +103,10 @@
                 <div class="mm-scroll mm-cases"><CasesRoot /></div>
             {:else if tab === "rewards" && sub === "bp"}
                 <RewardsBP bind:this={screen} />
+            {:else if tab === "rewards" && sub === "daily"}
+                <RewardsDaily />
+            {:else if tab === "rewards" && sub === "donate"}
+                <RewardsDonate onTopup={openTopup} />
             {:else if (tab === "shop" || tab === "mini") && ready}
                 <Shop bind:this={shop} section={shopSection} on:go={(e) => shopGo(e.detail)} on:case={(e) => shopCase(e.detail)} />
             {:else}
