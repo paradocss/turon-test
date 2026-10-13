@@ -10,17 +10,18 @@
     import Price from './parts/Price.svelte';
     import DropFeed from './parts/DropFeed.svelte';
 
-    const FILTERS = [
-        { id: "all", label: "Все" },
-        { id: "mine", label: "Есть у меня" },
-        { id: "paid", label: "За RB" },
-        { id: "free", label: "Бесплатные" },
-    ];
+    // Категории приходят с сервера (casesConfig.json → Categories); пустые не показываем
     let filter = "all";
 
     $: cases = ($state && $state.cases) || [];
+    $: categories = (($state && $state.categories) || [])
+        .map(c => ({ id: "cat:" + c.id, label: c.name, ids: c.cases || [] }))
+        .filter(c => cases.some(x => c.ids.indexOf(x.id) !== -1));
+    $: FILTERS = [{ id: "all", label: "Все" }, ...categories, { id: "mine", label: "Есть у меня" }];
+    $: if (!FILTERS.find(f => f.id === filter)) filter = "all";
+    $: active = FILTERS.find(f => f.id === filter);
     $: shown = cases.filter(c => filter === "all" || (filter === "mine" && c.owned > 0)
-        || (filter === "paid" && c.price > 0) || (filter === "free" && c.price <= 0));
+        || (active && active.ids && active.ids.indexOf(c.id) !== -1));
 
 
     $: pityCase = cases.find(c => c.pityEvery > 0);

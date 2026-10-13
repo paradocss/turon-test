@@ -43,6 +43,23 @@ namespace NeptuneEvo.Cases
         public int FeedSize = 30;
         /// <summary>С какой редкости выпадение рассылается всем онлайн</summary>
         public int FeedBroadcastMinRank = (int) RouletteColor.Pink;
+        /// <summary>Категории витрины кейсов (вкладки). Кейс может быть в нескольких категориях.</summary>
+        public List<CaseCategory> Categories = new List<CaseCategory>
+        {
+            new CaseCategory { Id = "free", Name = "Бесплатные", Cases = new[] { 0, 1, 2 } },
+            new CaseCategory { Id = "standard", Name = "Стандартные", Cases = new[] { 3, 4, 5, 6, 7 } },
+            new CaseCategory { Id = "cars", Name = "Автомобили", Cases = new[] { 10, 12, 13, 14 } },
+            new CaseCategory { Id = "clothes", Name = "Одежда", Cases = new[] { 8, 9, 11 } },
+            new CaseCategory { Id = "battlepass", Name = "Battle Pass", Cases = new[] { 16, 17, 18, 19, 20, 21 } },
+            new CaseCategory { Id = "exclusive", Name = "Эксклюзив", Cases = new[] { 15 } },
+        };
+    }
+
+    public class CaseCategory
+    {
+        public string Id;
+        public string Name;
+        public int[] Cases = new int[0];
     }
 
     public class PityConfig
@@ -614,6 +631,7 @@ namespace NeptuneEvo.Cases
                 playtime = state.Playtime,
                 playtimeEvery = Config.PlaytimeMinutes,
                 playtimeCase = Config.PlaytimeCaseId,
+                categories = Config.Categories.Select(c => new { id = c.Id, name = c.Name, cases = c.Cases }),
                 x10Discount = Config.X10Discount
             }));
         }
