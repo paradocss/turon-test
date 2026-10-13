@@ -1,4 +1,4 @@
-﻿using System; 
+using System; 
 using System.Collections.Generic; 
 using GTANetworkAPI; 
 using NeptuneEvo.Core; 
@@ -40,7 +40,7 @@ namespace NeptuneEvo.Fractions
         //private static Vector3 JobPosition1 = new Vector3(727.5652, 132.56389, 80.956436);
         // private static Vector3 JobPosition2 = new Vector3(901.8491, -174.96883, 74.047905); 
         //private static Vector3 JobPosition3 = new Vector3(133.08955, 96.42902, 83.50762); 
-        private static Vector3 JobPosition4 = new Vector3(-116.56201, -604.71436, 36.28072);
+        public static Vector3 JobPosition4 = new Vector3(-116.56201, -604.71436, 36.28072);
         //private static Vector3 JobPosition5 = new Vector3(-1331.7507, 44.325035, 53.5806);
         //private static Vector3 JobPosition6 = new Vector3(324.63855, 3425.9546, 36.49877); 
         //  private static Vector3 JobPosition7 = new Vector3(-1464.0969, -500.23605, 32.961685); 
