@@ -18,9 +18,9 @@
     import ShopHome from './shop/ShopHome.svelte';
     import ShopPacks from './shop/ShopPacks.svelte';
     import ShopCurrency from './shop/ShopCurrency.svelte';
+    import ShopNumbers from './shop/ShopNumbers.svelte';
     import Premium from '../../donate/main/sections/Premium.svelte';
     import Services from '../../donate/main/sections/Services.svelte';
-    import Numbers from '../../donate/main/sections/Numbers.svelte';
     import Games from '../../donate/main/sections/Games.svelte';
 
     export let section = "home";
@@ -28,8 +28,8 @@
     export let topup = false;
 
     const dispatch = createEventDispatcher();
-    const NEW = { home: ShopHome, packs: ShopPacks, exchange: ShopCurrency };
-    const OLD = { premium: Premium, services: Services, numbers: Numbers, games: Games };
+    const NEW = { home: ShopHome, packs: ShopPacks, exchange: ShopCurrency, numbers: ShopNumbers };
+    const OLD = { premium: Premium, services: Services, games: Games };
 
     // modal: { type: "buy", data } | { type: "topup" }
     let modal = null;
@@ -56,8 +56,10 @@
 
     setContext("donate", { go, openBuy, openTopup, openCase, buyPack });
 
-    // Esc в меню: сначала закрывается окно покупки
+    // Esc в меню: сначала окно самого экрана (если у него есть handleEsc), потом окно покупки
+    let screen;
     export const handleEsc = () => {
+        if (screen && typeof screen.handleEsc === "function" && screen.handleEsc()) return true;
         if (!modal) return false;
         closeModal();
         return true;
@@ -79,7 +81,7 @@
 
 <div class="mm-scr mm-shop">
     {#if NEW[section]}
-        {#key section}<svelte:component this={NEW[section]} />{/key}
+        {#key section}<svelte:component this={NEW[section]} bind:this={screen} />{/key}
     {:else}
         <div class="ds-root ds-embed">
             <section class="ds-content">
