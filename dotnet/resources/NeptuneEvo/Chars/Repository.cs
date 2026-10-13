@@ -1,4 +1,4 @@
-﻿using GTANetworkAPI;
+using GTANetworkAPI;
 using NeptuneEvo.Handles;
 using Redage.SDK;
 using System;
@@ -56,7 +56,6 @@ namespace NeptuneEvo.Chars
         {
             try
             {
-                RouletteClose(player);
                 ChangeAutoNumberClear(player);
             }
             catch (Exception e)
@@ -1175,15 +1174,6 @@ namespace NeptuneEvo.Chars
 
         }
         
-        [RemoteEvent("server.donate.roulette.loadCase")]
-        public void LoadCase(ExtPlayer player, int caseId)
-        {
-            if (!player.IsCharacterData()) return;
-            
-            Trigger.ClientEvent(player, "client.donate.roulette.initCase", JsonConvert.SerializeObject(RouletteCasesDataJson[caseId]));
-        }
-
-        
         private static string RouletteItemColorByCase(RouletteColor Color)
         {
             try
@@ -1208,133 +1198,6 @@ namespace NeptuneEvo.Chars
                 return "!{#d4d4d4}";
             }
         }
-        public static string RouletteToItemsText(ExtPlayer player, string Name, int Amount, int Price, bool BtnTake)
-        {
-            try
-            {
-                var characterData = player.GetCharacterData();
-                if (characterData == null) return "";
-
-                var accountData = player.GetAccountData();
-
-                if (accountData == null) return "";
-
-                string returnText = "";
-                switch (Name)
-                {
-                    case "VIP Silver":
-                    case "VIP Gold":
-                    case "VIP Platinum":
-                    case "VIP Diamond":
-                        int rank = 0;
-                        switch (Name)
-                        {
-                            case "VIP Silver":
-                                rank = 1;
-                                break;
-                            case "VIP Gold":
-                                rank = 2;
-                                break;
-                            case "VIP Platinum":
-                                rank = 3;
-                                break;
-                            case "VIP Diamond":
-                                rank = 4;
-                                break;
-                            default:
-                                // Not supposed to end up here. 
-                                break;
-                        }
-                        if (accountData.VipLvl > 0 && accountData.VipLvl < rank)//Если выйгранная выше нынешнеей
-                        {
-                            returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinVip, Group.GroupNames[rank], Amount, Group.GroupNames[accountData.VipLvl]);
-                        }
-                        else if (accountData.VipLvl > 0 && accountData.VipLvl > rank)//Если нынешняя випка выше выйграной
-                        {
-                            returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinVipHueviy, Group.GroupNames[rank], Amount);
-                        }
-                        else returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinVipNoVip, Group.GroupNames[rank], Amount);//если нет випки
-                        break;
-                    case "Игровая валюта":
-                        returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinMoney, Wallet.Format(Amount));
-                        break;
-                    case "EXP":
-                        returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinExp, Amount);
-                        break;
-                    case "RedBucks":
-                        returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinRB, Wallet.Format(Amount));
-                        break;
-                    case "Маска":
-                        returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinMask);
-                        break;
-                    case "Лицензия на вертолёт":
-                        if (characterData.Licenses[4]) returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinFlylicEst);
-                        else returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinFlylic);
-                        break;
-                    case "Лицензия на самолёт":
-                        if (characterData.Licenses[5]) returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinSamoletEst);
-                        else returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinSamolet);
-                        break;
-                    case "Лицензия парамедика":
-                        if (characterData.Licenses[8]) returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinParamedic);
-                        else returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinParamedicEst);
-                        break;
-                    case "Сим-карта":
-                        if (characterData.Sim != -1) returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinSimCard, Amount);
-                        else returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinSimCard, Amount);
-                        break;
-                    case "Чай":
-                        returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinTea, Amount);
-                        break;
-                    default:
-                        returnText = LangFunc.GetText(LangType.Ru, DataName.CaseWinItem, Name);
-                        break;
-                }
-
-                if (Price > 0)
-                {
-                    returnText += LangFunc.GetText(LangType.Ru, DataName.CaseSellRB, Price);
-                    if (BtnTake) returnText += LangFunc.GetText(LangType.Ru, DataName.CaseOstavitPriz);
-                }
-                else if (BtnTake) returnText += LangFunc.GetText(LangType.Ru, DataName.CaseGetPrize);
-                return returnText;
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RouletteToItemsText Exception: {e.ToString()}");
-                return LangFunc.GetText(LangType.Ru, DataName.CaseWinItem, Name);
-            }
-        }
-
-        public static bool RouletteGetWallet(ExtPlayer player, int amount, bool typeCurrency)
-        {
-            try
-            {
-                var characterData = player.GetCharacterData();
-                if (characterData == null) return false;
-
-                var accountData = player.GetAccountData();
-
-                if (accountData == null) return false;
-                else if (!typeCurrency && accountData.RedBucks < amount)
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
-                    return false;
-                }
-                else if (typeCurrency && characterData.Money < (amount * Convert.ToInt32(100 * Main.DonateSettings.Convert)))
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoMoney), 3000);
-                    return false;
-                }
-                return true;
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RouletteGetWallet Exception: {e.ToString()}");
-                return false;
-            }
-        }
-
         public static void RouletteUpdateWallet(ExtPlayer player, int amount, bool typeCurrency, int caseid = -1)
         {
             try
@@ -1359,297 +1222,6 @@ namespace NeptuneEvo.Chars
                 Log.Write($"RouletteUpdateWallet Exception: {e.ToString()}");
             }
         }
-        public static void RouletteBuyCase(ExtPlayer player, int caseid, int count)
-        {
-            var characterData = player.GetCharacterData();
-            if (characterData == null) return;
-
-            var sessionData = player.GetSessionData();
-            if (sessionData == null) return;
-
-            var accountData = player.GetAccountData();
-            if (accountData == null) return;
-            if (caseid >= RouletteCasesData.Count)
-            {
-                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.CaseNeDostupen), 3000);
-                return;
-            }
-            RouletteCaseData caseData = RouletteCasesData[caseid];
-            if (caseData.Price == 0) return;
-            else if (!RouletteGetWallet(player, Donate.GetPrice(accountData.Unique, "cases", caseid, RouletteCasesData[caseid].Price * count), false)) return;
-
-            RouletteUpdateWallet(player, -(caseData.Price * count), false, caseid);
-
-            if (isFreeSlots(player, caseData.ItemId, count, send: false) != 0)
-            {
-                Chars.Repository.AddNewItemWarehouse(player, caseData.ItemId, count);
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.CaseGetSklad), 3000);
-                return;
-            }     
-
-            AddNewItem(player, $"char_{characterData.UUID}", "inventory", caseData.ItemId, count);
-            Notify.Send(player, NotifyType.Success, NotifyPosition.Top, LangFunc.GetText(LangType.Ru, DataName.CaseGetInventory), 2000);
-        }
-        public static void RouletteOpenCase(ExtPlayer player, int caseid, int count, bool typeCurrency = false)
-        {
-            try
-            {
-                if (!FunctionsAccess.IsWorking("opencase"))
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.FunctionOffByAdmins), 3000);
-                    return;
-                }
-                var characterData = player.GetCharacterData();
-                if (characterData == null) return;
-
-                var sessionData = player.GetSessionData();
-                if (sessionData == null) return;
-
-                var accountData = player.GetAccountData();
-                if (accountData == null) return;
-                else if (caseid >= RouletteCasesData.Count)
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.CaseNeDostupen), 3000);
-                    return;
-                }
-                /*else if (caseid == 0 && accountData.FreeCase[0] == 0)
-                {
-                    if (characterData.Time.TodayTime < 180) Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Вы должны отыграть 3 часа за сегодня, чтобы открыть кейс.", 3000);
-                    else Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Вы уже открывали этот кейс сегодня, приходите завтра!", 3000);
-                    return;
-                }
-                else if (caseid == 1 && accountData.FreeCase[1] == 0)
-                {
-                    if (characterData.Time.TodayTime < 300) Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Вы должны отыграть 5 часов за сегодня, чтобы открыть кейс.", 3000);
-                    else Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Вы уже открывали этот кейс сегодня, приходите завтра!", 3000);
-                    return;
-                }
-                else if (caseid == 2 && accountData.FreeCase[2] == 0)
-                {
-                    if (characterData.Time.TodayTime < 480) Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Вы должны отыграть 8 часов за сегодня, чтобы открыть кейс.", 3000);
-                    else Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Вы уже открывали этот кейс сегодня, приходите завтра!", 3000);
-                    return;
-                }
-                else if (!RouletteGetWallet(player, Donate.GetPrice(accountData.Unique, "cases", caseid, RouletteCasesData[caseid].Price * count), typeCurrency)) return;*/
-
-                RouletteCaseData caseData = RouletteCasesData[caseid];
-
-                ItemStruct aItem = Repository.isItem(player, "inventory", caseData.ItemId);
-                if (aItem == null)
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouHaveNoCase), 3000);
-                    return;
-                }
-                else if (count > aItem.Item.Count)
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter,LangFunc.GetText(LangType.Ru, DataName.YouHaveCases, aItem.Item.Count), 3000);
-                    return;
-                }
-
-
-                int itemIndex = -1;
-                if (sessionData.CaseWin != 255 && sessionData.CaseWin == caseid)
-                {
-                    sessionData.CaseWin = 255;
-                    itemIndex = sessionData.CaseItemWin;
-                    sessionData.CaseItemWin = 255;
-                }
-
-                List<RouletteData> returnPlayerData = RouletteCreate(player, caseid, caseData, itemIndex, count, typeCurrency);
-                if (returnPlayerData == null) return;
-                /*if (caseid == 0)
-                {
-                    accountData.FreeCase[0] -= 1;
-                    Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, $"У Вас осталось {accountData.FreeCase[0]} Free Common Case для открытия.", 3000);
-                    if (!characterData.Achievements[19])
-                    {
-                        characterData.Achievements[19] = true;
-                        Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, "Следующий раз получить этот кейс можно будет только завтра, отыграв 3 часа!", 3000);
-                    }
-                }
-                else if (caseid == 1)
-                {
-                    accountData.FreeCase[1] -= 1;
-                    Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, $"У Вас осталось {accountData.FreeCase[1]} Free Weapon Case для открытия.", 3000);
-                    if (!characterData.Achievements[25])
-                    {
-                        characterData.Achievements[25] = true;
-                        Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, "Следующий раз получить этот кейс можно будет только завтра, отыграв 5 часов!", 3000);
-                    }
-                }
-                else if (caseid == 2)
-                {
-                    accountData.FreeCase[2] -= 1;
-                    Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, $"У Вас осталось {accountData.FreeCase[2]} Free Vehicle Case для открытия.", 3000);
-                    if (!characterData.Achievements[26])
-                    {
-                        characterData.Achievements[26] = true;
-                        Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, "Следующий раз получить этот кейс можно будет только завтра, отыграв 8 часов!", 3000);
-                    }
-                }*/
-                Repository.RemoveIndex(player, aItem.Location, aItem.Index, count);
-
-                Trigger.ClientEvent(player, "client.roullete.start", JsonConvert.SerializeObject(returnPlayerData));
-                
-                BattlePass.Repository.UpdateReward(player, 50);
-                
-                //if (caseData.Price > 0) RouletteUpdateWallet(player, -(caseData.Price * count), typeCurrency, caseid);
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RouletteOpenCase Exception: {e.ToString()}");
-            }
-        }
-        public static List<RouletteData> RouletteCreate(ExtPlayer player, int caseid, RouletteCaseData caseData, int indexItem, int count = 1, bool typeCurrency = false)
-        {
-            try
-            {
-                var characterData = player.GetCharacterData();
-                if (characterData == null) return null;
-
-                var accountData = player.GetAccountData();
-                if (accountData == null) return null;
-
-                var sessionData = player.GetSessionData();
-                if (sessionData == null) return null;
-
-                if (sessionData.RouletteData.Count > 0)
-                {
-                    if (sessionData.RouletteData[0].CreateTime < DateTime.Now) Events.RoulleteConfirm(player, false, -1);
-                    else
-                    {
-                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.WaitTillNextTry), 3000);
-                        return null;
-                    }
-                }
-
-                List<RouletteData> _RoulettePlayerDatas = new List<RouletteData>();
-                Random rand = new Random();
-
-
-                for(int i = 0; i < count; i++)
-                {
-                    RouletteItemData randomItem = null;
-                    var itemIndex = 0;
-                    if (indexItem == -1/* || !caseData.RouletteItemsData.Contains(indexItem)*/)
-                    {
-
-                        int maxCount = 0;
-                        foreach (RouletteItemData items in caseData.RouletteItemsData)
-                        {
-                            maxCount += items.Count;
-                        }
-
-                        int idItem = rand.Next(0, maxCount);
-
-                        maxCount = 0;
-                        foreach (RouletteItemData items in caseData.RouletteItemsData)
-                        {
-                            maxCount += items.Count;
-                            if (maxCount >= idItem)
-                            {
-                                randomItem = items;
-                                break;
-                            }
-
-                            itemIndex++;
-                        }
-                    }
-                    else
-                    {
-                        randomItem = caseData.RouletteItemsData[indexItem];
-                        indexItem = -1;
-                    }
-
-                    int randomAmount = randomItem.ValueMax == 0 ? randomItem.ValueMin : rand.Next(randomItem.ValueMin, randomItem.ValueMax);
-                    int price = randomItem.ReturnRB;
-                    bool btnTake = true;
-                    switch (randomItem.Name)
-                    {
-                        case "Сим-карта":
-                            price = randomItem.ReturnRB;
-                            var number = Players.Phone.Sim.Repository.GenerateSimCard(randomItem.ValueMin, randomItem.ValueMax);
-                            Players.Phone.Sim.Repository.Add(number);
-                            randomAmount = number;
-                            break;
-                        case "VIP Silver":
-                        case "VIP Gold":
-                        case "VIP Platinum":
-                        case "VIP Diamond":
-                            price = randomItem.ReturnRB;
-                            int rank = 0;
-                            switch (randomItem.Name)
-                            {
-                                case "VIP Silver":
-                                    rank = 1;
-                                    break;
-                                case "VIP Gold":
-                                    rank = 2;
-                                    break;
-                                case "VIP Platinum":
-                                    rank = 3;
-                                    break;
-                                case "VIP Diamond":
-                                    rank = 4;
-                                    break;
-                                default:
-                                    // Not supposed to end up here. 
-                                    break;
-                            }
-                            if (accountData.VipLvl > rank) btnTake = false;
-                            break;
-                        case "Лицензия на вертолёт":
-                            if (characterData.Licenses[4]) btnTake = false;
-                            break;
-                        case "Лицензия на самолёт":
-                            if (characterData.Licenses[5]) btnTake = false;
-                            break;
-                        case "Лицензия парамедика":
-                            if (characterData.Licenses[8]) btnTake = false;
-                            break;
-                        default:
-                            // Not supposed to end up here. 
-                            break;
-                            /*default:
-                                bool success = false;
-                                foreach (KeyValuePair<ItemId, ItemsInfo> itemData in ItemsInfo)
-                                {
-                                    if (itemData.Value.Name == randomItem.Name)
-                                    {
-                                        ItemId nameWeapon = itemData.Key;
-                                        if (btnTake && nameWeapon == ItemId.BodyArmor && isItem(player, "inventory", ItemId.BodyArmor) != null) btnTake = false;
-                                        if (btnTake && isFreeSlots(player, nameWeapon, send: false) != 0) btnTake = false;
-                                        success = true;
-                                        break;
-                                    }
-                                }
-                                if (!success && BusinessManager.ProductsOrderPrice.ContainsKey(randomItem.Name))
-                                {
-                                    int mycars = VehicleManager.getAllPlayerVehicles(player.Name).Count;
-                                    var house = HouseManager.GetHouse(player, true);
-                                    if (house != null)
-                                    {
-                                        var garage = house.GetGarageData();
-                                        if (mycars >= GarageManager.GarageTypes[garage.Type].MaxCars) btnTake = false;
-                                    }
-                                    else if (mycars >= GarageManager.MaxGarageCars) btnTake = false;
-                                }
-                                break;*/
-                    }
-                    RouletteData _ReturnPlayerData = new RouletteData(randomItem, itemIndex, rand.Next(10, 40), randomAmount, price, RouletteToItemsText(player, randomItem.Name, randomAmount, price, btnTake), btnTake, typeCurrency, DateTime.Now.AddSeconds(20), caseid, (byte)rand.Next(100));
-                    _ReturnPlayerData.IndexList = i;
-                    _RoulettePlayerDatas.Add(_ReturnPlayerData);
-                }
-                sessionData.RouletteData = _RoulettePlayerDatas;
-                return _RoulettePlayerDatas;
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RouletteCreate Exception: {e.ToString()}");
-                return null;
-            }
-        }
-
         private static List<int> freeOpenCaseToPer = new List<int>()
         {
             3,
@@ -1774,46 +1346,9 @@ namespace NeptuneEvo.Chars
             }
         }
 
-        public static void RouletteConfirmCase(ExtPlayer player, bool type, int listIndex)
-        {
-            try
-            {
-                var characterData = player.GetCharacterData();
-                if (characterData == null) return;
-                var accountData = player.GetAccountData();
-                if (accountData == null) return;
-                var sessionData = player.GetSessionData();
-                if (sessionData == null || sessionData.RouletteData.Count == 0) return;
-                else if (listIndex < 0 || sessionData.RouletteData.Count <= listIndex) return;
-                else if (sessionData.RouletteData[listIndex].Done) return;
-                RouletteData returnPlayerData = sessionData.RouletteData[listIndex];
-                returnPlayerData.Done = true;
-                bool isAllDone = true;
-                foreach (RouletteData playerData in sessionData.RouletteData)
-                {
-                    if (!playerData.Done)
-                        isAllDone = false;
-                }
-                if (isAllDone) sessionData.RouletteData.Clear();
-                // Выигрыш новой системы кейсов: уже лежит в «Мои выигрыши», забираем / продаём оттуда
-                if (returnPlayerData.WinId != null)
-                {
-                    if (type) Cases.CaseService.Sell(player, returnPlayerData.WinId, true);
-                    else Cases.CaseService.Take(player, returnPlayerData.WinId);
-                    return;
-                }
-                RouletteWinAnnounce(player, returnPlayerData.CaseID, returnPlayerData.Item, returnPlayerData.Amount, type, returnPlayerData.FreeCaseBonus);
-                RouletteGrant(player, returnPlayerData, type);
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RouletteConfirmCase Exception: {e.ToString()}");
-            }
-        }
-
         /// <summary>
         /// Выдать выигрыш кейса (type = false) или продать его за RedBucks (type = true).
-        /// Используется старой рулеткой и новой системой кейсов (NeptuneEvo.Cases).
+        /// Используется системой кейсов (NeptuneEvo.Cases).
         /// </summary>
         public static void RouletteGrant(ExtPlayer player, RouletteData returnPlayerData, bool type)
         {
@@ -2075,19 +1610,6 @@ namespace NeptuneEvo.Chars
             catch (Exception e)
             {
                 Log.Write($"UpdateVipStatus Exception: {e.ToString()}");
-            }
-        }
-        public static void RouletteClose(ExtPlayer player)
-        {
-            try
-            {
-                var sessionData = player.GetSessionData();
-                if (sessionData != null && sessionData.RouletteData.Count > 0)
-                    Events.RoulleteConfirm(player, false, -1);
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RouletteClose Exception: {e.ToString()}");
             }
         }
 
@@ -5306,6 +4828,10 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 if (Item.ItemId == ItemId.Debug) return;
                 ItemsInfo ItemInfo = ItemsInfo[Item.ItemId];
                 string Name = ItemInfo.Name;
+
+                // Кейс-предмет старой системы: переносим в «Мои кейсы» (Cases/CaseService.cs)
+                if (ItemInfo.functionType == newItemType.Cases && Cases.CaseService.UseCaseItem(player, ArrayName, Index, Item))
+                    return;
 
                 if (ArrayName == "accessories")
                 {

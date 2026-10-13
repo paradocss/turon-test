@@ -281,6 +281,126 @@ namespace NeptuneEvo.Cases
 
         #endregion
 
+        #region Кейсы-предметы старой системы → «Мои кейсы»
+
+        private static void AddOwned(CaseAccountState state, int caseId, int count)
+        {
+            state.Owned.TryGetValue(caseId, out var owned);
+            state.Owned[caseId] = owned + count;
+            MarkOwned(state, caseId);
+        }
+
+        /// <summary>
+        /// Использование кейса-предмета из инвентаря: предмет удаляется, кейс(ы) кладутся в «Мои кейсы».
+        /// true - предмет обработан (в т.ч. с ошибкой), false - это не наш случай, обрабатывать как раньше.
+        /// </summary>
+        public static bool UseCaseItem(ExtPlayer player, string arrayName, int index, InventoryItemData item)
+        {
+            if (item == null || item.ItemId < ItemId.Case0 || item.Count <= 0) return false;
+            var caseId = GetCaseIdByItem(item.ItemId);
+            if (caseId < 0) return false;
+
+            var characterData = player.GetCharacterData();
+            var sessionData = player.GetSessionData();
+            if (characterData == null || sessionData == null) return true;
+
+            // Из чужих хранилищ (багажник, дом и т.п.) - как раньше, сначала забрать в инвентарь
+            if (arrayName == "accessories") return false;
+            if (arrayName == "other" && sessionData.InventoryOtherLocationName != $"warehouse_{characterData.UUID}") return false;
+
+            var state = GetOrNotify(player);
+            if (state == null) return true;
+
+            var locationName = CharsRepository.GetLocationName(player, arrayName);
+            var location = arrayName == "other" ? "warehouse" : arrayName;
+            if (string.IsNullOrEmpty(locationName) || !CharsRepository.ItemsData.TryGetValue(locationName, out var locations)
+                || !locations.TryGetValue(location, out var slots) || !slots.TryGetValue(index, out var stored)
+                || stored.SqlId != item.SqlId || stored.ItemId != item.ItemId)
+                return true;
+
+            var count = stored.Count;
+            CharsRepository.RemoveFix(player, locationName, new List<ItemStruct> { new ItemStruct(location, index, stored) });
+            AddOwned(state, caseId, count);
+            PersistenceService.RequestFlush();
+            Log.Write($"UseCaseItem: {state.Login} item {item.ItemId} x{count} ({locationName}/{location}) -> case {caseId}");
+
+            Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, "Кейс перенесён в «Мои кейсы»", 3000);
+            SendState(player);
+            return true;
+        }
+
+        /// <summary>
+        /// Миграция при входе: все кейсы-предметы из инвентаря, быстрых слотов, надетого рюкзака и склада персонажа
+        /// переносятся в «Мои кейсы». Идемпотентно - перенесённые предметы удаляются.
+        /// Ждёт загрузки состояния кейсов аккаунта, чтобы ничего не потерять.
+        /// </summary>
+        public static void MigrateInventoryCases(ExtPlayer player, int attempt = 0)
+        {
+            try
+            {
+                var characterData = player.GetCharacterData();
+                if (characterData == null) return;
+
+                var locationNames = new List<string> { $"char_{characterData.UUID}", $"warehouse_{characterData.UUID}" };
+                var bagSqlId = CharsRepository.isBackpackItemsData(player);
+                if (bagSqlId > 0) locationNames.Add($"backpack_{bagSqlId}");
+
+                var found = new List<(string LocationName, ItemStruct Item, int CaseId)>();
+                foreach (var locationName in locationNames)
+                {
+                    if (!CharsRepository.ItemsData.TryGetValue(locationName, out var locations)) continue;
+                    foreach (var location in locations)
+                    {
+                        if (location.Key == "accessories") continue;
+                        foreach (var slot in location.Value)
+                        {
+                            var item = slot.Value;
+                            if (item == null || item.ItemId < ItemId.Case0 || item.Count <= 0) continue;
+                            var caseId = GetCaseIdByItem(item.ItemId);
+                            if (caseId < 0) continue;
+                            found.Add((locationName, new ItemStruct(location.Key, slot.Key, item), caseId));
+                        }
+                    }
+                }
+                if (found.Count == 0) return;
+
+                var state = Get(player);
+                if (state == null)
+                {
+                    if (attempt >= 60)
+                    {
+                        Log.Write($"MigrateInventoryCases: state of {player.GetLogin()} not loaded, will retry on next login", nLog.Type.Error);
+                        return;
+                    }
+                    Timers.StartOnce(1000, () => { if (player.IsCharacterData()) MigrateInventoryCases(player, attempt + 1); }, true);
+                    return;
+                }
+
+                var total = 0;
+                foreach (var group in found.GroupBy(f => f.LocationName))
+                {
+                    foreach (var f in group)
+                    {
+                        var count = f.Item.Item.Count;
+                        CharsRepository.RemoveFix(player, group.Key, new List<ItemStruct> { f.Item });
+                        AddOwned(state, f.CaseId, count);
+                        total += count;
+                        Log.Write($"MigrateInventoryCases: {state.Login} {f.Item.Item.ItemId} x{count} ({group.Key}/{f.Item.Location}) -> case {f.CaseId}");
+                    }
+                }
+                PersistenceService.RequestFlush();
+
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Кейсы из инвентаря и склада (×{total}) перенесены в «Мои кейсы»", 5000);
+                SendState(player);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"MigrateInventoryCases Exception: {e}");
+            }
+        }
+
+        #endregion
+
         #region Покупка / открытие
 
         public static void Buy(ExtPlayer player, int caseId, int count)

@@ -130,58 +130,6 @@ namespace NeptuneEvo.Chars
                 Log.Write($"TryTrade Exception: {e.ToString()}");
             }
         }
-        [RemoteEvent("server.roullete.buy")]
-        public void RoulleteBuy(ExtPlayer player, int caseid, int count)
-        {
-            try
-            {
-                Cases.CaseService.Buy(player, caseid, count); // новая система кейсов (Cases/CaseService.cs)
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RoulleteOpen Exception: {e.ToString()}");
-            }
-        }
-        [RemoteEvent("server.roullete.open")]
-        public void RoulleteOpen(ExtPlayer player, int caseid, int count)
-        {
-            try
-            {
-                Cases.CaseService.Open(player, caseid, count);
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RoulleteOpen Exception: {e.ToString()}");
-            }
-        }
-        [RemoteEvent("server.roullete.confirm")]
-        public static void RoulleteConfirm(ExtPlayer player, bool type, int IndexList)
-        {
-            try
-            {
-                if (IndexList == -1)
-                {
-                    var sessionData = player.GetSessionData();
-                    if (sessionData == null) return;
-
-                    List<int> _DoneListId = new List<int>();
-                    foreach (RouletteData playerData in sessionData.RouletteData)
-                    {
-                        if (!playerData.Done)
-                            _DoneListId.Add(playerData.IndexList);
-                    }
-                    foreach(int index in _DoneListId)
-                    {
-                        Repository.RouletteConfirmCase(player, type, index);
-                    }
-                }
-                else Repository.RouletteConfirmCase(player, type, IndexList);
-            }
-            catch (Exception e)
-            {
-                Log.Write($"RoulleteConfirm Exception: {e.ToString()}");
-            }
-        }
         [RemoteEvent("server.gamemenu.inventory.move")]
         public void InventoryMove(ExtPlayer player, string selectArrayName, int selectIndex, string hoverArrayName, int hoverIndex)
         {

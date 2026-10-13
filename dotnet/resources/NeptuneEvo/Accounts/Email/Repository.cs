@@ -153,7 +153,6 @@ namespace NeptuneEvo.Accounts.Email
                 });
             }
 
-            //Trigger.ClientEvent(foreachPlayer, "client.roullete.updateCase", 2);
 
         }
     }

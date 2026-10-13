@@ -111,12 +111,8 @@ namespace NeptuneEvo.Character.Spawn
                 //
                 
           
-                if (characterData.Time.TodayTime >= 300)
-                    Trigger.ClientEvent(player, "client.roullete.updateCase", 2);
-                else if (characterData.Time.TodayTime >= 180)
-                    Trigger.ClientEvent(player, "client.roullete.updateCase", 1);
-                else
-                    Trigger.ClientEvent(player, "client.roullete.updateCase", 0);
+                // Кейсы-предметы старой системы (инвентарь / склад) → «Мои кейсы»
+                Cases.CaseService.MigrateInventoryCases(player);
          
                     
                 //

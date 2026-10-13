@@ -4,7 +4,7 @@
     import { charGender, charMoney } from 'store/chars'
     import { executeClient } from 'api/rage'
     import { ItemType, ItemId, itemsInfo } from 'json/itemsInfo.js'
-    import { clothesData, ItemToWeaponHash, WeaponHashToItem, stageItem, clearSlot, defaulSelectItem, defaulHoverItem, maxSlots, otherName, otherType, clothes, clothesId, clothesName, itemIdCaseToId } from './functions.js';
+    import { clothesData, ItemToWeaponHash, WeaponHashToItem, stageItem, clearSlot, defaulSelectItem, defaulHoverItem, maxSlots, otherName, otherType, clothes, clothesId, clothesName } from './functions.js';
     import { format } from 'api/formatter'
     import wComponents from './wComponents.js';
     import wMaxHP from './wMaxHP.js';
@@ -471,8 +471,6 @@
                 }
                 if (MaxStakcItems > 0) executeClient ("client.gamemenu.inventory.stack", arrayName, index, 2, MaxStakcItems);
                 else executeClient ("client.gamemenu.inventory.stack", arrayName, index, 2, _sItem.Count);
-            } else if (_sInfoItem.functionType === ItemType.Cases && itemIdCaseToId [Number (_sItem.ItemId)] !== undefined) {
-                window.router.setPopUp("PopupRoulette", itemIdCaseToId [Number (_sItem.ItemId)]);
             } else if (OtherSqlId && Number (OtherSqlId) === Number (_sItem.SqlId)) {
                 closeOther ();
                 executeClient ("client.gamemenu.inventory.use", arrayName, index);                
@@ -733,9 +731,7 @@
             const Item = getItemToIndex(selectIndex, selectArrayName);
             const InfoItem = window.getItem (Item.ItemId);
 
-            if (InfoItem.functionType === ItemType.Cases && itemIdCaseToId [Number (Item.ItemId)] !== undefined) {
-                window.router.setPopUp("PopupRoulette", itemIdCaseToId [Number (Item.ItemId)] );
-            } else if (OtherSqlId && Number (OtherSqlId) === Number (Item.SqlId)) {
+            if (OtherSqlId && Number (OtherSqlId) === Number (Item.SqlId)) {
                 closeOther ();
             } else {
                 executeClient ("client.gamemenu.inventory.use", selectArrayName, selectIndex);

@@ -4,6 +4,7 @@ using Newtonsoft.Json;
 
 namespace NeptuneEvo.Players.Models
 {
+    /// <summary>Выигрыш кейса для выдачи/продажи через Chars.Repository.RouletteGrant (собирается в Cases.CaseService)</summary>
     public class RouletteData
     {
         public bool Done { get; set; }
@@ -20,8 +21,6 @@ namespace NeptuneEvo.Players.Models
         public DateTime CreateTime { get; set; } = DateTime.Now;
         public int CaseID { get; set; }
         public byte FreeCaseBonus { get; set; }
-        /// <summary>Id выигрыша новой системы кейсов (Cases.CaseService); null - старая рулетка</summary>
-        public string WinId { get; set; }
         public RouletteData(RouletteItemData Item, int ItemIndex, int Index, int Amount, int Price, string Text, bool BtnTake, bool TypeCurrency, DateTime CreateTime, int CaseID, byte BonusCase)
         {
             this.Item = Item;

@@ -97,7 +97,6 @@ namespace NeptuneEvo.Players.Models
         public DateTime StreetRaceTime { get; set; } = DateTime.Now;
         public int ArmorHealth { get; set; } = -1;
         public TradePropertyData TradePropertyData { get; set; } = null;
-        public List<RouletteData> RouletteData { get; set; } = new List<RouletteData>();
         public ChangeAutoNumber ChangeAutoNumber { get; set; } = null;
         public int SappeData { get; set; } = -1;
         public SapperGameData SapperGame { get; set; } = null;

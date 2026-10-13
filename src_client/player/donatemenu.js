@@ -106,30 +106,6 @@ gm.events.add('donbuy', (id, data, surname) => {
     }
 });
 
-gm.events.add('client.roullete.updateCase', (caseid) => {
-    mp.gui.emmit(`window.updateCase(${caseid});`);
-});
-
-gm.events.add('client.roullete.open', (caseid, count) => {
-    if (!global.loggedin || global.cuffed || global.isDeath == true) return;
-    mp.events.callRemote('server.roullete.open', caseid, count);
-});
-
-gm.events.add('client.roullete.buy', (caseid, count) => {
-    if (!global.loggedin || global.cuffed || global.isDeath == true) return;
-    mp.events.callRemote('server.roullete.buy', caseid, count);
-    gm.discord(translateText("Покупает кейсы"));
-});
-
-gm.events.add('client.roullete.confirm', (type, IndexList) => {
-    mp.events.callRemote('server.roullete.confirm', type, IndexList);
-});
-
-gm.events.add('client.roullete.start', (value) => {
-    mp.gui.emmit(`window.events.callEvent("cef.roullete.confirm", ${value})`);
-    gm.discord(translateText("Крутит кейсы"));
-});
-
 // Сапёр: поле и выигрыш считает сервер, клиент только пересылает действия и результаты
 gm.events.add('client.sapper.start', (bet) => {
     mp.events.callRemote('server.sapper.start', Number(bet));
@@ -156,6 +132,7 @@ gm.events.add('client.sapper.end', (result, win, mines, row, col) => {
     mp.gui.emmit(`window.events.callEvent("cef.sapper.end", ${Number(result)}, ${Number(win)}, ${JSON.stringify(String(mines))}, ${Number(row)}, ${Number(col)})`);
 });
 
+// HUD-баннер редкого выигрыша из кейса (Chars.Repository.SupperWin, используется новой системой кейсов)
 gm.events.add('client.roullete.updateWin', (_title, _name, _image, _desc) => {
     mp.gui.emmit(`window.updateWin('${_title}', '${_name}', '${_image}', '${_desc}');`);
 });
@@ -237,10 +214,6 @@ gm.events.add('client.donatepack.close', () => {
 
 
 
-gm.events.add('client.donate.roulette.load', () => {
-    mp.events.callRemote('server.donate.roulette.load');
-});
-
 
 
 let rouletteCategoryList = [];
@@ -281,33 +254,12 @@ const getCasesData = (item) => {
     return returnItem;
 }
 
+// Список кейсов для «Предложения дня» на главной донат-магазина (views/donate/main/sections/Home.svelte)
 rpc.register("rpc.donate.roulette.getList", () => {
     return JSON.stringify({
         shopList: rouletteCategoryList,
         caseData: rouletteCasesData
     });
-});
-
-rpc.register("rpc.donate.roulette.getCase", (caseId) => {
-    return JSON.stringify(rouletteCasesData.find(c => c.index === caseId));
-});
-
-//
-
-
-gm.events.add('client.donate.roulette.loadCase', (caseId) => {
-    mp.events.callRemote('server.donate.roulette.loadCase', caseId);
-});
-
-let selectCase = {}
-gm.events.add('client.donate.roulette.initCase', (jsonCase) => {
-    selectCase = getCasesData(JSON.parse(jsonCase))
-    mp.gui.emmit(`window.listernEvent ('donate.roulette.initCase');`);
-});
-
-
-rpc.register("rpc.donate.roulette.getCaseOne", () => {
-    return JSON.stringify(selectCase);
 });
 
 

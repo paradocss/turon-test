@@ -216,7 +216,6 @@ namespace NeptuneEvo.Players.Disconnect
                     
                     CarRoom.timer_exitVehicle(player, true);
                     TankRoyale.PlayerExitFromTR(player, true, true, checkwinner: true);
-                    Chars.Repository.RouletteClose(player);
                     Chars.Repository.ChangeAutoNumberClear(player);
                     ReportSys.OnAdminDisconnect(player);
                     LsNewsSystem.OnDisconnect(player);

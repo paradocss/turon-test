@@ -35,7 +35,6 @@
     import Killist from './elements/killlist.svelte'
     import Radio from './elements/radio.svelte'
     import Speedometr from './elements/speedometr.svelte'
-    import Gift from './elements/gift.svelte'
     import Enter from './elements/enter.svelte'
     import Restart from './elements/restart.svelte'
     import QuestComplite from './elements/questcomplite.svelte'
@@ -192,7 +191,6 @@
     </div>
     <div class="hudevo__right">
         <div class="box-flex flex-start justify-start">
-            <Gift {SafeSone}/>
             <Quest />
             <PlayerInfo {SafeSone}/>
         </div>

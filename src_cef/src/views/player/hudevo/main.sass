@@ -125,42 +125,6 @@ $circleTransitionDelay: 185ms
         @include fluid("border", 2, "solid")
         border-image-source: linear-gradient(43.64deg, rgba(248, 40, 71, 0) -1.83%, #F82847 73.21%) !important
         border-image-slice: 1 !important
-    .gift
-        display: flex
-        flex-direction: column
-        align-items: center
-        @include fluid("width", 200)
-        @include fluid("height", 170)
-        background-image: url(./images/case.png)
-        background-size: contain
-        background-position: center
-        background-repeat: no-repeat
-        @include fluid("padding-left", 5)
-        position: absolute
-        @include fluid("left", -60)
-        top: 0
-        .gift__image
-            @include fluid("margin-top", 8)
-            @include fluid("width", 100)    
-            @include fluid("height", 100)
-            background-image: url(./images/money.png)
-            background-size: contain
-            background-position: center
-            background-repeat: no-repeat
-            @include fluid("margin-bottom", 5)
-        .gift__text
-            @include fluid("max-width", 100)
-            font-weight: 600
-            @include fluid("font-size", 14)
-            @include fluid("line-height", 14)
-            text-align: center
-        .gift__subtitle
-            @include fluid("margin-top", 5)
-            color: gray
-            font-weight: 600
-            @include fluid("font-size", 14)
-            @include fluid("line-height", 14)
-
 
     .buttonsinfo
         display: flex

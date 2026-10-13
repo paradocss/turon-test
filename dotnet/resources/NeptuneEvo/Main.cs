@@ -3755,7 +3755,6 @@ namespace NeptuneEvo
                                 break;
                             case 300:
                                 Chars.Repository.AddNewItemWarehouse(foreachPlayer, ItemId.Case1, 1);
-                                Trigger.ClientEvent(foreachPlayer, "client.roullete.updateCase", 2);
                                 if (!foreachCharacterData.Achievements[23])
                                 {
                                     foreachCharacterData.Achievements[23] = true;
@@ -4224,7 +4223,6 @@ namespace NeptuneEvo
                                     {
                                         successText += $" Бесплатная прокрутка;";
                                         Chars.Repository.AddNewItemWarehouse(target, ItemId.Case0, 1);
-                                        Trigger.ClientEvent(target, "client.roullete.updateCase", 1);
                                     }
                                     if (refferalData.Money > 0)
                                     {
