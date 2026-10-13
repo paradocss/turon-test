@@ -722,6 +722,14 @@ const ShowSpeed = (vehicle) => {
 		mp.gui.emmit(`window.hudStore.inVehicle (true)`);	
 
 		mp.gui.emmit(`window.vehicleState.maxSpeed(${(mp.game.vehicle.getVehicleModelMaxSpeed(vehicle.model) * 3.6).toFixed()})`);
+		// Шапка спидометра (новый HUD): название модели из игры и номер
+		try {
+			const label = mp.game.vehicle.getDisplayNameFromVehicleModel(vehicle.model);
+			let name = label ? mp.game.ui.getLabelText(label) : "";
+			if (!name || name === "NULL") name = label || "";
+			const plate = String(vehicle.getNumberPlateText() || "").trim();
+			mp.gui.emmit(`window.vehicleState.info && window.vehicleState.info(${JSON.stringify(name)}, ${JSON.stringify(plate)})`);
+		} catch (e) {}
 
 		global.hudstatus.invehicle = true;
 		

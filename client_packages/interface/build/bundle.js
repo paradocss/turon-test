@@ -194684,89 +194684,79 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[5] = list[i];
-	child_ctx[7] = i;
+	child_ctx[8] = list[i];
+	child_ctx[10] = i;
 	return child_ctx;
 }
 
-// (43:0) {#if notifications.length > 0}
+// (44:0) {#if notifications.length > 0}
 function create_if_block(ctx) {
-	let div1;
-	let div0;
-	let current;
-
-	let each_value = new Array(/*$storeSettings*/ ctx[2].notifCount <= 1
-		? 1
-		: /*$storeSettings*/ ctx[2].notifCount);
-
+	let div;
 	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let t;
+	let current;
+	let each_value = /*notifications*/ ctx[1].slice(0, /*limit*/ ctx[2]);
+	const get_key = ctx => /*index*/ ctx[10];
 
 	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
 	}
 
-	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
-		each_blocks[i] = null;
-	});
+	let if_block = /*more*/ ctx[3] > 0 && create_if_block_1(ctx);
 
 	return {
 		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newhud__notification_list");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newhud__notification list");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "night", /*night*/ ctx[0]);
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block) if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "srv-ui hd hd-nts");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "aria-live", "polite");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "night", /*night*/ ctx[0]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(div0, null);
+					each_blocks[i].m(div, null);
 				}
 			}
 
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+			if (if_block) if_block.m(div, null);
 			current = true;
 		},
 		p(ctx, dirty) {
-			if (dirty & /*notifications, onDelete, $storeSettings*/ 14) {
-				each_value = new Array(/*$storeSettings*/ ctx[2].notifCount <= 1
-					? 1
-					: /*$storeSettings*/ ctx[2].notifCount);
-
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
-						each_blocks[i].m(div0, null);
-					}
-				}
-
+			if (dirty & /*kind, notifications, limit*/ 22) {
+				each_value = /*notifications*/ ctx[1].slice(0, /*limit*/ ctx[2]);
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
-
-				for (i = each_value.length; i < each_blocks.length; i += 1) {
-					out(i);
-				}
-
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, t, get_each_context);
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
+			if (/*more*/ ctx[3] > 0) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block_1(ctx);
+					if_block.c();
+					if_block.m(div, null);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+
 			if (!current || dirty & /*night*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "night", /*night*/ ctx[0]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "night", /*night*/ ctx[0]);
 			}
 		},
 		i(local) {
@@ -194779,8 +194769,6 @@ function create_if_block(ctx) {
 			current = true;
 		},
 		o(local) {
-			each_blocks = each_blocks.filter(Boolean);
-
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
 			}
@@ -194788,84 +194776,88 @@ function create_if_block(ctx) {
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+
+			if (if_block) if_block.d();
 		}
 	};
 }
 
-// (47:16) {#if notifications[index]}
-function create_if_block_1(ctx) {
-	let div3;
+// (46:8) {#each notifications.slice(0, limit) as n, index (index)}
+function create_each_block(key_1, ctx) {
 	let div1;
-	let div0;
-	let div0_class_value;
-	let div0_style_value;
+	let span0;
+	let i0;
+	let i0_class_value;
 	let t0;
-	let div2;
-	let raw_value = /*notifications*/ ctx[1][/*index*/ ctx[7]].elements + "";
+	let div0;
+	let raw_value = /*n*/ ctx[8].elements + "";
 	let t1;
-	let div3_class_value;
-	let div3_intro;
-	let div3_outro;
+	let span1;
+	let i1;
+	let div1_intro;
+	let div1_outro;
 	let current;
-	let mounted;
-	let dispose;
-
-	function click_handler() {
-		return /*click_handler*/ ctx[4](/*index*/ ctx[7]);
-	}
 
 	return {
+		key: key_1,
+		first: null,
 		c() {
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", div0_class_value = "activeline " + /*notifications*/ ctx[1][/*index*/ ctx[7]].type);
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "style", div0_style_value = `width: ${/*notifications*/ ctx[1][/*index*/ ctx[7]].percent}%;` + `transition-duration:${/*notifications*/ ctx[1][/*index*/ ctx[7]].percent === 0
-			? /*notifications*/ ctx[1][/*index*/ ctx[7]].timeout
-			: 0}ms;`);
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "hudevo__notification_count");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "hudevo__notification_text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", div3_class_value = "hudevo__notification " + /*notifications*/ ctx[1][/*index*/ ctx[7]].type);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-sm ic-" + /*kind*/ ctx[4](/*n*/ ctx[8].type)[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "nt__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "nt__x");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "width", /*n*/ ctx[8].percent + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "transition-duration", (/*n*/ ctx[8].percent === 0 ? /*n*/ ctx[8].timeout : 0) + "ms");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "nt__bar");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl nt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "--nc", /*kind*/ ctx[4](/*n*/ ctx[8].type)[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "role", "status");
+			this.first = div1;
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, i0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			div2.innerHTML = raw_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t1);
+			div0.innerHTML = raw_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i1);
 			current = true;
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div3, "click", click_handler);
-				mounted = true;
-			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (!current || dirty & /*notifications*/ 2 && div0_class_value !== (div0_class_value = "activeline " + /*notifications*/ ctx[1][/*index*/ ctx[7]].type)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", div0_class_value);
+			if (!current || dirty & /*notifications, limit*/ 6 && i0_class_value !== (i0_class_value = "ic ic-sm ic-" + /*kind*/ ctx[4](/*n*/ ctx[8].type)[1])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value);
 			}
 
-			if (!current || dirty & /*notifications*/ 2 && div0_style_value !== (div0_style_value = `width: ${/*notifications*/ ctx[1][/*index*/ ctx[7]].percent}%;` + `transition-duration:${/*notifications*/ ctx[1][/*index*/ ctx[7]].percent === 0
-			? /*notifications*/ ctx[1][/*index*/ ctx[7]].timeout
-			: 0}ms;`)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "style", div0_style_value);
+			if ((!current || dirty & /*notifications, limit*/ 6) && raw_value !== (raw_value = /*n*/ ctx[8].elements + "")) div0.innerHTML = raw_value;;
+
+			if (!current || dirty & /*notifications, limit*/ 6) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "width", /*n*/ ctx[8].percent + "%");
 			}
 
-			if ((!current || dirty & /*notifications*/ 2) && raw_value !== (raw_value = /*notifications*/ ctx[1][/*index*/ ctx[7]].elements + "")) div2.innerHTML = raw_value;;
+			if (!current || dirty & /*notifications, limit*/ 6) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "transition-duration", (/*n*/ ctx[8].percent === 0 ? /*n*/ ctx[8].timeout : 0) + "ms");
+			}
 
-			if (!current || dirty & /*notifications*/ 2 && div3_class_value !== (div3_class_value = "hudevo__notification " + /*notifications*/ ctx[1][/*index*/ ctx[7]].type)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", div3_class_value);
+			if (!current || dirty & /*notifications, limit*/ 6) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "--nc", /*kind*/ ctx[4](/*n*/ ctx[8].type)[0]);
 			}
 		},
 		i(local) {
@@ -194873,79 +194865,48 @@ function create_if_block_1(ctx) {
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
 				if (!current) return;
-				if (div3_outro) div3_outro.end(1);
-				div3_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div3, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { y: 50, duration: 350 });
-				div3_intro.start();
+				if (div1_outro) div1_outro.end(1);
+				div1_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div1, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { x: 50, duration: 350 });
+				div1_intro.start();
 			});
 
 			current = true;
 		},
 		o(local) {
-			if (div3_intro) div3_intro.invalidate();
-			div3_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div3, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { y: 50, duration: 350 });
+			if (div1_intro) div1_intro.invalidate();
+			div1_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div1, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { x: 50, duration: 250 });
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
-			if (detaching && div3_outro) div3_outro.end();
-			mounted = false;
-			dispose();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if (detaching && div1_outro) div1_outro.end();
 		}
 	};
 }
 
-// (46:12) {#each new Array($storeSettings.notifCount <= 1 ? 1 : $storeSettings.notifCount) as _, index}
-function create_each_block(ctx) {
-	let if_block_anchor;
-	let current;
-	let if_block = /*notifications*/ ctx[1][/*index*/ ctx[7]] && create_if_block_1(ctx);
+// (53:8) {#if more > 0}
+function create_if_block_1(ctx) {
+	let span;
+	let t0;
+	let t1;
 
 	return {
 		c() {
-			if (if_block) if_block.c();
-			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("ещё ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*more*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "more");
 		},
 		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
-			current = true;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
 		},
 		p(ctx, dirty) {
-			if (/*notifications*/ ctx[1][/*index*/ ctx[7]]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-
-					if (dirty & /*notifications*/ 2) {
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
-					}
-				} else {
-					if_block = create_if_block_1(ctx);
-					if_block.c();
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
-					if_block.m(if_block_anchor.parentNode, if_block_anchor);
-				}
-			} else if (if_block) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block, 1, 1, () => {
-					if_block = null;
-				});
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
-			}
-		},
-		i(local) {
-			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
-			current = true;
-		},
-		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
-			current = false;
+			if (dirty & /*more*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*more*/ ctx[3]);
 		},
 		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
 		}
 	};
 }
@@ -195006,18 +194967,12 @@ function create_fragment(ctx) {
 }
 
 function instance($$self, $$props, $$invalidate) {
+	let limit;
+	let more;
 	let $storeSettings;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_settings__WEBPACK_IMPORTED_MODULE_4__.storeSettings, $$value => $$invalidate(2, $storeSettings = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_settings__WEBPACK_IMPORTED_MODULE_4__.storeSettings, $$value => $$invalidate(5, $storeSettings = $$value));
 	let notifications = [];
 
-	/*     let notifications = [{
-        type: "black",
-		title: "ЕTitle",
-		elements: "ХУй",
-		timeout: 12,
-		endtime: -1,
-		percent: 100,
-    }]; */
 	window.notification = json => {
 		if (json) {
 			json = JSON.parse(json);
@@ -195027,7 +194982,7 @@ function instance($$self, $$props, $$invalidate) {
 			}
 		}
 
-		$$invalidate(1, notifications = json);
+		$$invalidate(1, notifications = json || []);
 	};
 
 	window.notificationAdd = (type, _, msg, time) => {
@@ -195039,13 +194994,30 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	let { night } = $$props;
-	const click_handler = index => onDelete(index);
+
+	const KIND = {
+		success: ["var(--success)", "circle-check"],
+		error: ["var(--danger)", "triangle-alert"],
+		information: ["var(--info)", "info"]
+	};
+
+	const kind = t => KIND[t] || KIND.information;
 
 	$$self.$$set = $$props => {
 		if ('night' in $$props) $$invalidate(0, night = $$props.night);
 	};
 
-	return [night, notifications, $storeSettings, onDelete, click_handler];
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$storeSettings*/ 32) {
+			$: $$invalidate(2, limit = Math.max(1, Math.min(5, Number($storeSettings.notifCount) || 2)));
+		}
+
+		if ($$self.$$.dirty & /*notifications, limit*/ 6) {
+			$: $$invalidate(3, more = Math.max(0, notifications.length - limit));
+		}
+	};
+
+	return [night, notifications, limit, more, kind, $storeSettings];
 }
 
 class Notification extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
@@ -198305,11 +198277,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var svelte_transition__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte/transition */ "./node_modules/svelte/transition/index.mjs");
-/* harmony import */ var store_hud__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/hud */ "./src/store/hud.js");
-/* harmony import */ var store_keys__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/keys */ "./src/store/keys.js");
-/* harmony import */ var json_keys_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! json/keys.js */ "./src/json/keys.js");
+/* harmony import */ var svelte_transition__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte/transition */ "./node_modules/svelte/transition/index.mjs");
+/* harmony import */ var store_hud__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/hud */ "./src/store/hud.js");
+/* harmony import */ var store_keys__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/keys */ "./src/store/keys.js");
+/* harmony import */ var _keyLabel_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../keyLabel.js */ "./src/views/player/hudevo/keyLabel.js");
+/* harmony import */ var _plates_Plate_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../plates/Plate.svelte */ "./src/views/plates/Plate.svelte");
 /* src\views\player\hudevo\elements\speedometr.svelte generated by Svelte v3.59.2 */
 
 
@@ -198319,253 +198291,658 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[25] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[28] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_2(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[31] = list[i];
+	return child_ctx;
+}
+
+// (65:0) {#if $inVehicle && isToggledVehicleHud}
 function create_if_block(ctx) {
-	let div24;
-	let div1;
+	let div8;
+	let div7;
 	let div0;
-	let span;
+	let i0;
 	let t0;
+	let span0;
+	let t1_value = (/*model*/ ctx[4] || "Транспорт") + "";
 	let t1;
 	let t2;
-	let div23;
-	let div20;
-	let div2;
-	let t3;
-	let t4;
-	let div7;
-	let div5;
-	let div3;
+	let span1;
+	let i1;
+	let i2;
 	let t5;
-	let div4;
 	let t6;
-	let div6;
+	let div4;
+	let svg;
+	let path0;
+	let path1;
+	let path1_stroke_value;
+	let path1_stroke_dasharray_value;
+	let path2;
+	let t7;
 	let t8;
-	let div10;
-	let div8;
+	let div3;
+	let div1;
 	let t9;
-	let div9;
-	let t10_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[10][38]] + "";
-	let t10;
+	let div2;
 	let t11;
-	let div13;
-	let div11;
+	let div5;
+	let i3;
+	let span2;
+	let i4;
+	let span3;
+	let t12_value = Math.round(/*fuel*/ ctx[0]) + "";
 	let t12;
-	let div12;
-	let t13_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[10][28]] + "";
 	let t13;
 	let t14;
-	let div16;
-	let div14;
 	let t15;
-	let div15;
-	let t16_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[10][39]] + "";
-	let t16;
-	let t17;
-	let div19;
-	let div17;
-	let t18;
-	let div18;
-	let t20;
-	let div22;
-	let div21;
-	let div24_intro;
-	let div24_outro;
+	let div6;
+	let div8_intro;
+	let div8_outro;
 	let current;
+	let if_block0 = /*plate*/ ctx[5] && create_if_block_3(ctx);
+	let each_value_2 = /*labels*/ ctx[14];
+	let each_blocks_2 = [];
+
+	for (let i = 0; i < each_value_2.length; i += 1) {
+		each_blocks_2[i] = create_each_block_2(get_each_context_2(ctx, each_value_2, i));
+	}
+
+	let if_block1 = !/*engine*/ ctx[1] && create_if_block_2(ctx);
+	let each_value_1 = /*warns*/ ctx[10];
+	let each_blocks_1 = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks_1[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	let each_value = /*ind*/ ctx[9];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
 
 	return {
 		c() {
-			div24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*FuelProcent*/ ctx[2]);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*speed*/ ctx[0]);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player2', 'км/ч')}`;
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			i1.textContent = "◀";
+			i2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			i2.textContent = "▶";
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			svg = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("svg");
+			path0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("path");
+			path1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("path");
+			path2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.svg_element)("path");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+
+			for (let i = 0; i < each_blocks_2.length; i += 1) {
+				each_blocks_2[i].c();
+			}
+
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*shown*/ ctx[3]);
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2.textContent = "КМ/Ч";
+			if (if_block1) if_block1.c();
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t13_value);
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			i3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t12_value);
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" л");
 			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks_1.length; i += 1) {
+				each_blocks_1[i].c();
+			}
+
 			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div18.textContent = "G";
-			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "hudevoicon-fuel");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "hudevo__speedometr_bottom");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "hudevo__speedometr_title");
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "color", /*engine*/ ctx[7]
-			? /*getSpeedColor*/ ctx[11](/*speed*/ ctx[0], /*maxSpeed*/ ctx[1])
-			: 'rgba(255, 255, 255, 0.3)');
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "hudevoicon-left");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*leftIL*/ ctx[5]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "hudevoicon-right");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*rightIL*/ ctx[4]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "hudevo__speedometr_gray");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "hudevoicon-engine hudevo__speedometr_icon");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*engine*/ ctx[7]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "hudevo__speedometr_text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "hud__icon-cruisecontrol hudevo__speedometr_icon");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "hudevo__speedometr_text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "hudevoicon-key hudevo__speedometr_icon");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div14, "active", !/*doors*/ ctx[6]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "hudevo__speedometr_text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "hudevoicon-bel hudevo__speedometr_icon");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div17, "active", /*belt*/ ctx[3]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div18, "class", "hudevo__speedometr_text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div19, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div20, "class", "box-between");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div21, "class", "filled");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div21, "width", /*FuelProcent*/ ctx[2] + "%");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div22, "class", "hudevo__speedometr_fuel");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div23, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div24, "class", "hudevo__speedometr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-sm ic-car");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i0, "color", "var(--accent)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ell");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "arw");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(i1, "on", /*leftIL*/ ctx[7]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "class", "arw");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(i2, "on", /*rightIL*/ ctx[6]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "sp__lr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "sp__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path0, "d", "M44.95 175.05 A92 92 0 1 1 175.05 175.05");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path0, "fill", "none");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path0, "stroke", "rgba(255,255,255,0.12)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path0, "stroke-width", "10");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path0, "stroke-linecap", "round");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "d", "M44.95 175.05 A92 92 0 1 1 175.05 175.05");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "fill", "none");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "stroke", path1_stroke_value = /*fast*/ ctx[12] ? "var(--danger)" : "var(--accent)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "stroke-width", "10");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "stroke-linecap", "round");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "pathLength", "100");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "stroke-dasharray", path1_stroke_dasharray_value = "" + (/*arc*/ ctx[13].toFixed(1) + " 100"));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path2, "d", "M54.85 165.15 A78 78 0 1 1 165.15 165.15");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path2, "fill", "none");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path2, "stroke", "rgba(255,255,255,0.35)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path2, "stroke-width", "6");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path2, "pathLength", "240");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path2, "stroke-dasharray", "1 19");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "viewBox", "0 0 220 220");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "gg__v num");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "is-off", !/*engine*/ ctx[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "gg__u");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "gg__c");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "gg");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i3, "class", "ic ic-sm ic-fuel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i3, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i3, "color", /*fuelColor*/ ctx[11]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i4, "width", /*fuelPct*/ ctx[2] + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i4, "background", /*fuelColor*/ ctx[11]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "fuel__t");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "num");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "color", /*fuelColor*/ ctx[11]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "fuel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "title", "Топливо");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ind");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "pl sp");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "aria-label", "Спидометр");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "srv-ui hd hd-sp");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div24, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div24, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div8, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, i0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div24, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div24, div23);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, div20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t5);
+			if (if_block0) if_block0.m(div0, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, svg);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, path0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, path1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(svg, path2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t7);
+
+			for (let i = 0; i < each_blocks_2.length; i += 1) {
+				if (each_blocks_2[i]) {
+					each_blocks_2[i].m(div4, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			if (if_block1) if_block1.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, i3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, i4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t14);
+
+			for (let i = 0; i < each_blocks_1.length; i += 1) {
+				if (each_blocks_1[i]) {
+					each_blocks_1[i].m(div7, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t15);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, t20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, div22);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, div21);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div6, null);
+				}
+			}
+
 			current = true;
 		},
 		p(ctx, dirty) {
-			if (!current || dirty & /*FuelProcent*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*FuelProcent*/ ctx[2]);
-			if (!current || dirty & /*speed*/ 1) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*speed*/ ctx[0]);
+			if ((!current || dirty[0] & /*model*/ 16) && t1_value !== (t1_value = (/*model*/ ctx[4] || "Транспорт") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (!current || dirty & /*engine, speed, maxSpeed*/ 131) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "color", /*engine*/ ctx[7]
-				? /*getSpeedColor*/ ctx[11](/*speed*/ ctx[0], /*maxSpeed*/ ctx[1])
-				: 'rgba(255, 255, 255, 0.3)');
+			if (!current || dirty[0] & /*leftIL*/ 128) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(i1, "on", /*leftIL*/ ctx[7]);
 			}
 
-			if (!current || dirty & /*leftIL*/ 32) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*leftIL*/ ctx[5]);
+			if (!current || dirty[0] & /*rightIL*/ 64) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(i2, "on", /*rightIL*/ ctx[6]);
 			}
 
-			if (!current || dirty & /*rightIL*/ 16) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*rightIL*/ ctx[4]);
+			if (/*plate*/ ctx[5]) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+
+					if (dirty[0] & /*plate*/ 32) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
+					}
+				} else {
+					if_block0 = create_if_block_3(ctx);
+					if_block0.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
+					if_block0.m(div0, null);
+				}
+			} else if (if_block0) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0, 1, 1, () => {
+					if_block0 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (!current || dirty & /*engine*/ 128) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*engine*/ ctx[7]);
+			if (!current || dirty[0] & /*fast*/ 4096 && path1_stroke_value !== (path1_stroke_value = /*fast*/ ctx[12] ? "var(--danger)" : "var(--accent)")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "stroke", path1_stroke_value);
 			}
 
-			if ((!current || dirty & /*$keys*/ 1024) && t10_value !== (t10_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[10][38]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
-			if ((!current || dirty & /*$keys*/ 1024) && t13_value !== (t13_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[10][28]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, t13_value);
-
-			if (!current || dirty & /*doors*/ 64) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div14, "active", !/*doors*/ ctx[6]);
+			if (!current || dirty[0] & /*arc*/ 8192 && path1_stroke_dasharray_value !== (path1_stroke_dasharray_value = "" + (/*arc*/ ctx[13].toFixed(1) + " 100"))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path1, "stroke-dasharray", path1_stroke_dasharray_value);
 			}
 
-			if ((!current || dirty & /*$keys*/ 1024) && t16_value !== (t16_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[10][39]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
+			if (dirty[0] & /*labels*/ 16384) {
+				each_value_2 = /*labels*/ ctx[14];
+				let i;
 
-			if (!current || dirty & /*belt*/ 8) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div17, "active", /*belt*/ ctx[3]);
+				for (i = 0; i < each_value_2.length; i += 1) {
+					const child_ctx = get_each_context_2(ctx, each_value_2, i);
+
+					if (each_blocks_2[i]) {
+						each_blocks_2[i].p(child_ctx, dirty);
+					} else {
+						each_blocks_2[i] = create_each_block_2(child_ctx);
+						each_blocks_2[i].c();
+						each_blocks_2[i].m(div4, t8);
+					}
+				}
+
+				for (; i < each_blocks_2.length; i += 1) {
+					each_blocks_2[i].d(1);
+				}
+
+				each_blocks_2.length = each_value_2.length;
 			}
 
-			if (!current || dirty & /*FuelProcent*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div21, "width", /*FuelProcent*/ ctx[2] + "%");
+			if (!current || dirty[0] & /*shown*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, /*shown*/ ctx[3]);
+
+			if (!current || dirty[0] & /*engine*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "is-off", !/*engine*/ ctx[1]);
+			}
+
+			if (!/*engine*/ ctx[1]) {
+				if (if_block1) {
+					
+				} else {
+					if_block1 = create_if_block_2(ctx);
+					if_block1.c();
+					if_block1.m(div3, null);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (!current || dirty[0] & /*fuelColor*/ 2048) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i3, "color", /*fuelColor*/ ctx[11]);
+			}
+
+			if (!current || dirty[0] & /*fuelPct*/ 4) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i4, "width", /*fuelPct*/ ctx[2] + "%");
+			}
+
+			if (!current || dirty[0] & /*fuelColor*/ 2048) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i4, "background", /*fuelColor*/ ctx[11]);
+			}
+
+			if ((!current || dirty[0] & /*fuel*/ 1) && t12_value !== (t12_value = Math.round(/*fuel*/ ctx[0]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t12, t12_value);
+
+			if (!current || dirty[0] & /*fuelColor*/ 2048) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "color", /*fuelColor*/ ctx[11]);
+			}
+
+			if (dirty[0] & /*warns*/ 1024) {
+				each_value_1 = /*warns*/ ctx[10];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks_1[i]) {
+						each_blocks_1[i].p(child_ctx, dirty);
+					} else {
+						each_blocks_1[i] = create_each_block_1(child_ctx);
+						each_blocks_1[i].c();
+						each_blocks_1[i].m(div7, t15);
+					}
+				}
+
+				for (; i < each_blocks_1.length; i += 1) {
+					each_blocks_1[i].d(1);
+				}
+
+				each_blocks_1.length = each_value_1.length;
+			}
+
+			if (dirty[0] & /*ind*/ 512) {
+				each_value = /*ind*/ ctx[9];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div6, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value.length;
 			}
 		},
 		i(local) {
 			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0);
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => {
 				if (!current) return;
-				if (div24_outro) div24_outro.end(1);
-				div24_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div24, svelte_transition__WEBPACK_IMPORTED_MODULE_2__.fly, { x: 50, duration: 500 });
-				div24_intro.start();
+				if (div8_outro) div8_outro.end(1);
+				div8_intro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_in_transition)(div8, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { x: 50, duration: 500 });
+				div8_intro.start();
 			});
 
 			current = true;
 		},
 		o(local) {
-			if (div24_intro) div24_intro.invalidate();
-			div24_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div24, svelte_transition__WEBPACK_IMPORTED_MODULE_2__.fly, { x: 50, duration: 250 });
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0);
+			if (div8_intro) div8_intro.invalidate();
+			div8_outro = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_out_transition)(div8, svelte_transition__WEBPACK_IMPORTED_MODULE_1__.fly, { x: 50, duration: 250 });
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div24);
-			if (detaching && div24_outro) div24_outro.end();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div8);
+			if (if_block0) if_block0.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_2, detaching);
+			if (if_block1) if_block1.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (detaching && div8_outro) div8_outro.end();
+		}
+	};
+}
+
+// (72:16) {#if plate}
+function create_if_block_3(ctx) {
+	let plate_1;
+	let current;
+
+	plate_1 = new _plates_Plate_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
+			props: { number: /*plate*/ ctx[5], size: "s" }
+		});
+
+	return {
+		c() {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate_1.$$.fragment);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate_1, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const plate_1_changes = {};
+			if (dirty[0] & /*plate*/ 32) plate_1_changes.number = /*plate*/ ctx[5];
+			plate_1.$set(plate_1_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate_1.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate_1.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate_1, detaching);
+		}
+	};
+}
+
+// (80:16) {#each labels as t}
+function create_each_block_2(ctx) {
+	let span;
+	let t_value = /*t*/ ctx[31].v + "";
+	let t;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "gg__l");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "left", "calc(var(--u) * " + /*t*/ ctx[31].x.toFixed(1) + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "top", "calc(var(--u) * " + /*t*/ ctx[31].y.toFixed(1) + ")");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*labels*/ 16384 && t_value !== (t_value = /*t*/ ctx[31].v + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty[0] & /*labels*/ 16384) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "left", "calc(var(--u) * " + /*t*/ ctx[31].x.toFixed(1) + ")");
+			}
+
+			if (dirty[0] & /*labels*/ 16384) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "top", "calc(var(--u) * " + /*t*/ ctx[31].y.toFixed(1) + ")");
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (81:123) {#if !engine}
+function create_if_block_2(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.textContent = "Двигатель заглушён";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "gg__w");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (84:12) {#each warns as x}
+function create_each_block_1(ctx) {
+	let div;
+	let i;
+	let i_class_value;
+	let span;
+	let t_value = /*x*/ ctx[28].t + "";
+	let t;
+	let div_class_value;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*x*/ ctx[28].icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value = "warn " + /*x*/ ctx[28].cls);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*warns*/ 1024 && i_class_value !== (i_class_value = "ic ic-sm ic-" + /*x*/ ctx[28].icon)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value);
+			}
+
+			if (dirty[0] & /*warns*/ 1024 && t_value !== (t_value = /*x*/ ctx[28].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty[0] & /*warns*/ 1024 && div_class_value !== (div_class_value = "warn " + /*x*/ ctx[28].cls)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (86:170) {#if d.key}
+function create_if_block_1(ctx) {
+	let span;
+	let t_value = /*d*/ ctx[25].key + "";
+	let t;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "k indb__k");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*ind*/ 512 && t_value !== (t_value = /*d*/ ctx[25].key + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (86:16) {#each ind as d}
+function create_each_block(ctx) {
+	let span1;
+	let i;
+	let i_class_value;
+	let span0;
+	let t_value = /*d*/ ctx[25].label + "";
+	let t;
+	let if_block = /*d*/ ctx[25].key && create_if_block_1(ctx);
+
+	return {
+		c() {
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			if (if_block) if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*d*/ ctx[25].icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "indb");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "is-on", /*d*/ ctx[25].on);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "is-warn", /*d*/ ctx[25].warn);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t);
+			if (if_block) if_block.m(span1, null);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*ind*/ 512 && i_class_value !== (i_class_value = "ic ic-sm ic-" + /*d*/ ctx[25].icon)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value);
+			}
+
+			if (dirty[0] & /*ind*/ 512 && t_value !== (t_value = /*d*/ ctx[25].label + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (/*d*/ ctx[25].key) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block_1(ctx);
+					if_block.c();
+					if_block.m(span1, null);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+
+			if (dirty[0] & /*ind*/ 512) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "is-on", /*d*/ ctx[25].on);
+			}
+
+			if (dirty[0] & /*ind*/ 512) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "is-warn", /*d*/ ctx[25].warn);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
+			if (if_block) if_block.d();
 		}
 	};
 }
@@ -198573,7 +198950,7 @@ function create_if_block(ctx) {
 function create_fragment(ctx) {
 	let if_block_anchor;
 	let current;
-	let if_block = /*$inVehicle*/ ctx[9] && /*isToggledVehicleHud*/ ctx[8] && create_if_block(ctx);
+	let if_block = /*$inVehicle*/ ctx[15] && /*isToggledVehicleHud*/ ctx[8] && create_if_block(ctx);
 
 	return {
 		c() {
@@ -198585,12 +198962,12 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
 			current = true;
 		},
-		p(ctx, [dirty]) {
-			if (/*$inVehicle*/ ctx[9] && /*isToggledVehicleHud*/ ctx[8]) {
+		p(ctx, dirty) {
+			if (/*$inVehicle*/ ctx[15] && /*isToggledVehicleHud*/ ctx[8]) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 
-					if (dirty & /*$inVehicle, isToggledVehicleHud*/ 768) {
+					if (dirty[0] & /*$inVehicle, isToggledVehicleHud*/ 33024) {
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
 					}
 				} else {
@@ -198625,113 +199002,192 @@ function create_fragment(ctx) {
 	};
 }
 
-let speedDeg = 0;
-let fuelDeg = 0;
-const maxFuel = 500;
-
 function instance($$self, $$props, $$invalidate) {
-	let $inVehicle;
+	let scaleMax;
+	let labels;
+	let shown;
+	let arc;
+	let fast;
+	let fuelPct;
+	let fuelColor;
+	let warns;
+	let ind;
 	let $keys;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_hud__WEBPACK_IMPORTED_MODULE_3__.inVehicle, $$value => $$invalidate(9, $inVehicle = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_keys__WEBPACK_IMPORTED_MODULE_4__.default, $$value => $$invalidate(10, $keys = $$value));
-	let speed = 10;
-	let maxSpeed = 100;
+	let $inVehicle;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_keys__WEBPACK_IMPORTED_MODULE_3__.default, $$value => $$invalidate(23, $keys = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_hud__WEBPACK_IMPORTED_MODULE_2__.inVehicle, $$value => $$invalidate(15, $inVehicle = $$value));
+	let speed = 0;
+	let maxSpeed = 200;
 	let fuel = 0;
-	let speedometerTest;
-	let fuelTest;
-
-	const GetCircle = (element, r, maxWidth = 160) => {
-		if (!element) return r;
-		element = element.getBoundingClientRect();
-		return r / 100 * (element.width * 100 / maxWidth);
-	};
-
-	let FuelProcent = 0;
+	let vClass = 0;
+	let model = "", plate = "";
 	window.vehicleState = {};
+	window.vehicleState.speed = value => $$invalidate(16, speed = Math.max(0, Math.round(Number(value) || 0)));
+	window.vehicleState.maxSpeed = value => $$invalidate(17, maxSpeed = Math.max(60, Number(value) * 1.15 || 200));
 
-	window.vehicleState.speed = value => {
-		$$invalidate(0, speed = value);
-	}; //speedDeg = !(speed > maxSpeed) ? (speed * 185 / maxSpeed) : (maxSpeed * 185 / maxSpeed);
-
-	window.vehicleState.maxSpeed = value => {
-		$$invalidate(1, maxSpeed = value * 1.15);
-	}; //speedDeg = !(speed > maxSpeed) ? (speed * 185 / maxSpeed) : (maxSpeed * 185 / maxSpeed);
-
-	window.vehicleState.fuel = value => {
-		fuel = value;
-
-		//fuelDeg = !(fuel > maxFuel) ? (fuel * 62 / maxFuel) : (maxFuel * 62 / maxFuel);
-		$$invalidate(2, FuelProcent = value);
+	window.vehicleState.fuel = (value, cls) => {
+		$$invalidate(0, fuel = Math.max(0, Number(value) || 0));
+		vClass = Number(cls) || 0;
 	};
 
-	// Simple color interpolator for Speed.
-	const InterpolateColor = (start, end, steps, count) => {
-		var s = start, e = end, final = s + (e - s) / steps * count;
-		return Math.floor(final);
-	};
-
-	const Color = (_r, _g, _b) => {
-		return { r: _r, g: _g, b: _b };
-	};
-
-	const getSpeedColor = (value, max) => {
-		let speed_percent = Math.floor(value / max * 100);
-		if (speed_percent > 100) speed_percent = 100;
-		let start = Color(255, 255, 255), end = Color(225, 228, 66);
-
-		if (speed_percent > 50) {
-			speed_percent = speed_percent % 51;
-			start = Color(225, 228, 66);
-			end = Color(228, 66, 66);
-		}
-
-		const start_colors = start;
-		const end_colors = end;
-
-		const r = InterpolateColor(start_colors.r, end_colors.r, 50, speed_percent),
-			g = InterpolateColor(start_colors.g, end_colors.g, 50, speed_percent),
-			b = InterpolateColor(start_colors.b, end_colors.b, 50, speed_percent);
-
-		return `rgb(${r}, ${g}, ${b})`;
+	window.vehicleState.info = (name, num) => {
+		$$invalidate(4, model = String(name || ""));
+		$$invalidate(5, plate = String(num || ""));
 	};
 
 	let autoPilot = false;
-	window.vehicleState.autoPilot = value => autoPilot = value;
+	window.vehicleState.autoPilot = value => $$invalidate(18, autoPilot = value);
 	let belt = false;
-	window.vehicleState.belt = value => $$invalidate(3, belt = value);
+	window.vehicleState.belt = value => $$invalidate(19, belt = value);
 	let cruiseControl = false;
-	window.vehicleState.cruiseControl = value => cruiseControl = value;
+	window.vehicleState.cruiseControl = value => $$invalidate(20, cruiseControl = value);
 	let rightIL = false;
-	window.vehicleState.rightIL = value => $$invalidate(4, rightIL = value);
+	window.vehicleState.rightIL = value => $$invalidate(6, rightIL = value);
 	let leftIL = false;
-	window.vehicleState.leftIL = value => $$invalidate(5, leftIL = value);
-	let doors = false;
-	window.vehicleState.doors = value => $$invalidate(6, doors = value);
+	window.vehicleState.leftIL = value => $$invalidate(7, leftIL = value);
+	let doors = false; // true — открыта (vehiclesync.js: vLock → doors(false))
+	window.vehicleState.doors = value => $$invalidate(21, doors = value);
 	let engine = false;
-	window.vehicleState.engine = value => $$invalidate(7, engine = value);
+	window.vehicleState.engine = value => $$invalidate(1, engine = value);
 	let isToggledVehicleHud = true;
 	window.vehicleState.isToggledVehicleHud = value => $$invalidate(8, isToggledVehicleHud = value);
 
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty[0] & /*maxSpeed*/ 131072) {
+			// Шкала: максимум модели вверх до 20, метки через 1/6
+			$: $$invalidate(22, scaleMax = Math.ceil(maxSpeed / 60) * 60); // кратно 60 — 7 ровных меток через scaleMax/6
+		}
+
+		if ($$self.$$.dirty[0] & /*scaleMax*/ 4194304) {
+			$: $$invalidate(14, labels = Array.from({ length: 7 }, (_, i) => {
+				const v = scaleMax / 6 * i;
+				const a = (135 + 270 * i / 6) * Math.PI / 180;
+
+				return {
+					v,
+					x: 95 + 62 * Math.cos(a) * 190 / 220,
+					y: 95 + 62 * Math.sin(a) * 190 / 220
+				};
+			}));
+		}
+
+		if ($$self.$$.dirty[0] & /*engine, speed*/ 65538) {
+			$: $$invalidate(3, shown = engine ? speed : 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*shown, scaleMax*/ 4194312) {
+			$: $$invalidate(13, arc = Math.min(100, shown / scaleMax * 100));
+		}
+
+		if ($$self.$$.dirty[0] & /*shown, scaleMax*/ 4194312) {
+			$: $$invalidate(12, fast = shown > scaleMax * 0.8);
+		}
+
+		if ($$self.$$.dirty[0] & /*fuel*/ 1) {
+			// Бак: топливо приходит в литрах; 100 — полный бак у большинства машин RedAge
+			$: $$invalidate(2, fuelPct = Math.min(100, fuel));
+		}
+
+		if ($$self.$$.dirty[0] & /*fuelPct*/ 4) {
+			$: $$invalidate(11, fuelColor = fuelPct < 15
+			? "var(--danger)"
+			: fuelPct < 30 ? "var(--warning)" : "var(--accent)");
+		}
+
+		if ($$self.$$.dirty[0] & /*fuel, fuelPct, belt, engine, speed*/ 589831) {
+			$: $$invalidate(10, warns = [
+				...fuel <= 0
+				? [
+						{
+							cls: "",
+							icon: "triangle-alert",
+							t: "Нет топлива — заправьтесь на АЗС"
+						}
+					]
+				: fuelPct < 15
+					? [
+							{
+								cls: "is-amber",
+								icon: "fuel",
+								t: "Мало топлива"
+							}
+						]
+					: [],
+				...!belt && engine && speed > 5
+				? [
+						{
+							cls: "is-amber",
+							icon: "shield-alert",
+							t: "Пристегните ремень"
+						}
+					]
+				: []
+			]);
+		}
+
+		if ($$self.$$.dirty[0] & /*belt, engine, $keys, cruiseControl, autoPilot, doors*/ 12320770) {
+			$: $$invalidate(9, ind = [
+				{
+					icon: "shield-check",
+					label: "Ремень",
+					on: belt,
+					warn: !belt,
+					key: ""
+				},
+				{
+					icon: "settings",
+					label: "Мотор",
+					on: engine,
+					key: (0,_keyLabel_js__WEBPACK_IMPORTED_MODULE_4__.keyLabel)($keys[38])
+				},
+				{
+					icon: "navigation",
+					label: "Круиз",
+					on: cruiseControl || autoPilot,
+					key: (0,_keyLabel_js__WEBPACK_IMPORTED_MODULE_4__.keyLabel)($keys[28])
+				},
+				{
+					icon: "lock",
+					label: "Замки",
+					on: !doors,
+					key: (0,_keyLabel_js__WEBPACK_IMPORTED_MODULE_4__.keyLabel)($keys[39])
+				}
+			]);
+		}
+	};
+
 	return [
-		speed,
-		maxSpeed,
-		FuelProcent,
-		belt,
+		fuel,
+		engine,
+		fuelPct,
+		shown,
+		model,
+		plate,
 		rightIL,
 		leftIL,
-		doors,
-		engine,
 		isToggledVehicleHud,
+		ind,
+		warns,
+		fuelColor,
+		fast,
+		arc,
+		labels,
 		$inVehicle,
-		$keys,
-		getSpeedColor
+		speed,
+		maxSpeed,
+		autoPilot,
+		belt,
+		cruiseControl,
+		doors,
+		scaleMax,
+		$keys
 	];
 }
 
 class Speedometr extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {}, null, [-1, -1]);
 	}
 }
 

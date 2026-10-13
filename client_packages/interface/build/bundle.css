@@ -373825,6 +373825,282 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 #hudevo .hd .num, #hudevo .hd .k {
   font-family: var(--font-display);
 }
+
+.hd.hd-sp {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hd .sp {
+  width: calc(var(--u) * 300);
+  box-sizing: border-box;
+  padding: calc(var(--u) * 12) calc(var(--u) * 14) calc(var(--u) * 14);
+  border-radius: calc(var(--u) * 16);
+}
+
+.hd .sp__h {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 8);
+  font-size: calc(var(--u) * 13);
+  font-weight: 700;
+}
+
+.hd .sp__h > .ell {
+  flex: 1;
+  min-width: 0;
+  color: var(--text-secondary);
+}
+
+.hd .sp__lr {
+  display: flex;
+  gap: calc(var(--u) * 2);
+}
+
+.hd .arw {
+  font-style: normal;
+  font-size: calc(var(--u) * 11);
+  color: rgba(255, 255, 255, 0.18);
+}
+
+.hd .arw.on {
+  color: var(--success);
+}
+
+.hd .gg {
+  position: relative;
+  width: calc(var(--u) * 190);
+  height: calc(var(--u) * 178);
+  margin: calc(var(--u) * 6) auto 0;
+}
+
+.hd .gg svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--u) * 190);
+  height: calc(var(--u) * 190);
+}
+
+.hd .gg__l {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-display);
+  font-size: calc(var(--u) * 10);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-shadow: none;
+}
+
+.hd .gg__c {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--u) * 56);
+  text-align: center;
+}
+
+.hd .gg__v {
+  font-size: calc(var(--u) * 52);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.hd .gg__v.is-off {
+  color: var(--text-disabled);
+}
+
+.hd .gg__u {
+  font-size: calc(var(--u) * 12);
+  color: var(--text-muted);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.hd .gg__w {
+  margin-top: 2px;
+  font-size: calc(var(--u) * 11);
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.hd .fuel {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 8);
+  margin-top: 2px;
+  font-size: calc(var(--u) * 12);
+  font-weight: 700;
+}
+
+.hd .fuel__t {
+  flex: 1;
+  height: calc(var(--u) * 6);
+  border-radius: calc(var(--u) * 3);
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.hd .fuel__t i {
+  display: block;
+  height: 100%;
+  border-radius: calc(var(--u) * 3);
+}
+
+.hd .fuel .num {
+  min-width: calc(var(--u) * 40);
+  text-align: right;
+}
+
+.hd .warn {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 6);
+  margin-top: calc(var(--u) * 8);
+  padding: calc(var(--u) * 5) calc(var(--u) * 8);
+  border-radius: calc(var(--u) * 8);
+  background: rgba(255, 99, 105, 0.14);
+  border: 1px solid rgba(255, 99, 105, 0.45);
+  color: #ffc2c4;
+  font-size: calc(var(--u) * 12);
+  font-weight: 700;
+}
+
+.hd .warn .ic {
+  color: var(--danger);
+}
+
+.hd .warn.is-amber {
+  background: rgba(255, 181, 71, 0.12);
+  border-color: rgba(255, 181, 71, 0.45);
+  color: #ffe2b0;
+}
+
+.hd .warn.is-amber .ic {
+  color: var(--warning);
+}
+
+.hd .ind {
+  display: flex;
+  justify-content: space-between;
+  margin-top: calc(var(--u) * 10);
+}
+
+.hd .indb {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--u) * 3);
+  width: calc(var(--u) * 58);
+  padding: calc(var(--u) * 5) 0 calc(var(--u) * 4);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: calc(var(--u) * 8);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-disabled);
+  font-size: calc(var(--u) * 9);
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.hd .indb.is-on {
+  color: var(--success);
+  border-color: rgba(61, 220, 151, 0.35);
+}
+
+.hd .indb.is-warn {
+  color: var(--danger);
+  border-color: rgba(255, 99, 105, 0.45);
+  background: rgba(255, 99, 105, 0.1);
+}
+
+.hd .indb > span {
+  color: var(--text-muted);
+}
+
+.hd .indb .indb__k {
+  position: absolute;
+  top: calc(var(--u) * -8);
+  right: calc(var(--u) * -4);
+  min-width: calc(var(--u) * 18);
+  height: calc(var(--u) * 16);
+  padding: 0 calc(var(--u) * 3);
+  font-size: calc(var(--u) * 9);
+  background: #1a2133;
+  color: #fff;
+}
+
+.srv-ui.hd.hd-nts {
+  position: fixed;
+  right: calc(var(--u) * 32);
+  top: calc(var(--u) * 430);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: calc(var(--u) * 8);
+  width: calc(var(--u) * 340);
+}
+
+.hd .nt {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--u) * 10);
+  padding: calc(var(--u) * 10) calc(var(--u) * 12) calc(var(--u) * 12);
+  box-sizing: border-box;
+  border-left: calc(var(--u) * 3) solid var(--nc);
+  overflow: hidden;
+}
+
+.hd .nt__i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: calc(var(--u) * 30);
+  height: calc(var(--u) * 30);
+  border-radius: calc(var(--u) * 8);
+  color: var(--nc);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hd .nt__x {
+  min-width: 0;
+  font-size: calc(var(--u) * 13);
+  color: var(--text-primary);
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.hd .nt__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hd .nt__bar i {
+  display: block;
+  height: 100%;
+  background: var(--nc);
+  transition-property: width;
+  transition-timing-function: linear;
+}
+
+.hd .more {
+  align-self: flex-end;
+  padding: calc(var(--u) * 3) calc(var(--u) * 10);
+  border-radius: 999px;
+  background: rgba(10, 14, 28, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: calc(var(--u) * 12);
+  font-weight: 700;
+  color: var(--text-secondary);
+}
 @charset "UTF-8";
 /* Иконки HUD — СГЕНЕРИРОВАНО gen_hud_icons.mjs из views/mainmenu/menu.gen.css. Не править руками. */
 .hd .ic {
