@@ -76,6 +76,37 @@ namespace NeptuneEvo.Accounts.Save
                 Log.Write($"SaveSql Exception: {e.ToString()}");
             }
         }
+        /// <summary>Сразу сохранить VIP и подписку (после покупки), не дожидаясь общего сохранения</summary>
+        public static void SaveVip(ExtPlayer player)
+        {
+            var accountData = player.GetAccountData();
+            if (accountData == null) return;
+            var login = accountData.Login;
+            var vipLvl = accountData.VipLvl;
+            var vipDate = accountData.VipDate;
+            var isSubscribe = accountData.isSubscribe;
+            var subEnd = accountData.SubscribeEndTime;
+            var subTime = accountData.SubscribeTime;
+            Trigger.SetTask(async () =>
+            {
+                try
+                {
+                    await using var db = new ServerBD("MainDB");//В отдельном потоке
+                    await db.Accounts
+                        .Where(v => v.Login == login)
+                        .Set(v => v.Viplvl, vipLvl)
+                        .Set(v => v.Vipdate, vipDate)
+                        .Set(v => v.IsSubscribe, isSubscribe)
+                        .Set(v => v.SubscribeEndTime, subEnd)
+                        .Set(v => v.SubscribeTime, subTime)
+                        .UpdateAsync();
+                }
+                catch (Exception e)
+                {
+                    Debugs.Repository.Exception(e);
+                }
+            });
+        }
         public static void SaveReceived(ExtPlayer player)
         {
             Trigger.SetTask(async () =>

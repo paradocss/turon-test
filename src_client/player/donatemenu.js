@@ -487,3 +487,11 @@ rpc.register("rpc.donate.vipLists", () => {
 gm.events.add('client.donate.status', () => {
     mp.events.callRemote("server.donate.status");
 });
+
+// VIP: покупка / продление / апгрейд на 30 или 90 дней (сервер: Chars/VipShop.cs)
+gm.events.add('client.donate.buy.vip', (level, days) => {
+    mp.events.callRemote('server.donate.buy.vip', Number(level), Number(days));
+});
+gm.events.add('client.donate.vipOffers', (json) => {
+    mp.gui.emmit(`window.events.callEvent("cef.donate.vipOffers", ${JSON.stringify(String(json))})`);
+});

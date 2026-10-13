@@ -88236,11 +88236,13 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[32] = list[i];
+	child_ctx[42] = list[i];
+	const constants_0 = /*cardProps*/ child_ctx[20](/*item*/ child_ctx[42], /*days*/ child_ctx[9], /*vipData*/ child_ctx[8]);
+	child_ctx[43] = constants_0;
 	return child_ctx;
 }
 
-// (120:0) {:else}
+// (175:0) {:else}
 function create_else_block(ctx) {
 	let div0;
 	let t1;
@@ -88264,38 +88266,52 @@ function create_else_block(ctx) {
 	let t9;
 	let t10;
 	let div10;
-	let t12;
+	let t11;
+	let span;
+	let button0;
+	let t13;
+	let button1;
+	let t14;
+
+	let t15_value = (/*vipData*/ ctx[8]
+	? ` · −${Math.round(/*vipData*/ ctx[8].discount90 * 100)}%`
+	: "") + "";
+
+	let t15;
+	let t16;
 	let div11;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
 	let current;
+	let mounted;
+	let dispose;
 	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: { name: "crown" } });
 
 	function select_block_type_1(ctx, dirty) {
-		if (/*vipActive*/ ctx[13]) return create_if_block_8;
-		return create_else_block_4;
+		if (/*vipActive*/ ctx[16]) return create_if_block_8;
+		return create_else_block_5;
 	}
 
 	let current_block_type = select_block_type_1(ctx, [-1, -1]);
 	let if_block0 = current_block_type(ctx);
 	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: { name: "clock" } });
 
-	function select_block_type_2(ctx, dirty) {
+	function select_block_type_3(ctx, dirty) {
 		if (/*subActive*/ ctx[1]) return create_if_block_5;
 		return create_else_block_3;
 	}
 
-	let current_block_type_1 = select_block_type_2(ctx, [-1, -1]);
+	let current_block_type_1 = select_block_type_3(ctx, [-1, -1]);
 	let if_block1 = current_block_type_1(ctx);
-	let if_block2 = /*sub*/ ctx[10] && create_if_block_2(ctx);
-	let each_value = /*vips*/ ctx[9];
-	let each_blocks = [];
+	let if_block2 = /*sub*/ ctx[13] && create_if_block_2(ctx);
+	let each_value = /*vips*/ ctx[12];
+	const get_key = ctx => /*item*/ ctx[42].id;
 
 	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
 	}
-
-	const out = i => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i], 1, 1, () => {
-		each_blocks[i] = null;
-	});
 
 	return {
 		c() {
@@ -88326,8 +88342,15 @@ function create_else_block(ctx) {
 			if (if_block2) if_block2.c();
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10.textContent = "VIP-статусы";
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("VIP-статусы\n        ");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button0.textContent = "30 дней";
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("90 дней");
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t15_value);
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
@@ -88340,17 +88363,25 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-status__body");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-status__card");
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "style", div4_style_value = /*vipActive*/ ctx[13] && /*vipItem*/ ctx[12]
-			? `--tone:${/*TONE*/ ctx[16][/*vipItem*/ ctx[12].img]}`
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "style", div4_style_value = /*vipActive*/ ctx[16] && /*vipItem*/ ctx[15]
+			? `--tone:${/*TONE*/ ctx[19][/*vipItem*/ ctx[15].img]}`
 			: "");
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*vipActive*/ ctx[13]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*vipActive*/ ctx[16]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-status__icon");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-status__label");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-status__body");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "ds-status__card");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*subActive*/ ctx[1]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "ds-status");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ds-count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button0, "active", /*days*/ ctx[9] === 30);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ds-count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button1, "active", /*days*/ ctx[9] === 90);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-counts");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "display", "inline-flex");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "margin-left", "12px");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "vertical-align", "middle");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "ds-section-title");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "ds-grid");
 		},
@@ -88379,7 +88410,14 @@ function create_else_block(ctx) {
 			if (if_block2) if_block2.m(target, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t10, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div10, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t12, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t16, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div11, anchor);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
@@ -88389,6 +88427,15 @@ function create_else_block(ctx) {
 			}
 
 			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler*/ ctx[28]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*click_handler_1*/ ctx[29])
+				];
+
+				mounted = true;
+			}
 		},
 		p(ctx, dirty) {
 			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block0) {
@@ -88403,17 +88450,17 @@ function create_else_block(ctx) {
 				}
 			}
 
-			if (!current || dirty[0] & /*vipActive, vipItem*/ 12288 && div4_style_value !== (div4_style_value = /*vipActive*/ ctx[13] && /*vipItem*/ ctx[12]
-			? `--tone:${/*TONE*/ ctx[16][/*vipItem*/ ctx[12].img]}`
+			if (!current || dirty[0] & /*vipActive, vipItem*/ 98304 && div4_style_value !== (div4_style_value = /*vipActive*/ ctx[16] && /*vipItem*/ ctx[15]
+			? `--tone:${/*TONE*/ ctx[19][/*vipItem*/ ctx[15].img]}`
 			: "")) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "style", div4_style_value);
 			}
 
-			if (!current || dirty[0] & /*vipActive*/ 8192) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*vipActive*/ ctx[13]);
+			if (!current || dirty[0] & /*vipActive*/ 65536) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*vipActive*/ ctx[16]);
 			}
 
-			if (current_block_type_1 === (current_block_type_1 = select_block_type_2(ctx, dirty)) && if_block1) {
+			if (current_block_type_1 === (current_block_type_1 = select_block_type_3(ctx, dirty)) && if_block1) {
 				if_block1.p(ctx, dirty);
 			} else {
 				if_block1.d(1);
@@ -88429,11 +88476,11 @@ function create_else_block(ctx) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*subActive*/ ctx[1]);
 			}
 
-			if (/*sub*/ ctx[10]) {
+			if (/*sub*/ ctx[13]) {
 				if (if_block2) {
 					if_block2.p(ctx, dirty);
 
-					if (dirty[0] & /*sub*/ 1024) {
+					if (dirty[0] & /*sub*/ 8192) {
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
 					}
 				} else {
@@ -88452,30 +88499,22 @@ function create_else_block(ctx) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (dirty[0] & /*imgOf, vips, TONE, showPopup*/ 229888) {
-				each_value = /*vips*/ ctx[9];
-				let i;
+			if (!current || dirty[0] & /*days*/ 512) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button0, "active", /*days*/ ctx[9] === 30);
+			}
 
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
+			if ((!current || dirty[0] & /*vipData*/ 256) && t15_value !== (t15_value = (/*vipData*/ ctx[8]
+			? ` · −${Math.round(/*vipData*/ ctx[8].discount90 * 100)}%`
+			: "") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t15, t15_value);
 
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
-						each_blocks[i].m(div11, null);
-					}
-				}
+			if (!current || dirty[0] & /*days*/ 512) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button1, "active", /*days*/ ctx[9] === 90);
+			}
 
+			if (dirty[0] & /*imgOf, vips, cardProps, days, vipData, TONE, buyVip*/ 3937024) {
+				each_value = /*vips*/ ctx[12];
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
-
-				for (i = each_value.length; i < each_blocks.length; i += 1) {
-					out(i);
-				}
-
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div11, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, null, get_each_context);
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 		},
@@ -88495,7 +88534,6 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
-			each_blocks = each_blocks.filter(Boolean);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
@@ -88515,14 +88553,20 @@ function create_else_block(ctx) {
 			if (if_block2) if_block2.d(detaching);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t10);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div10);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t12);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t16);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
-// (118:27) 
+// (173:27) 
 function create_if_block_1(ctx) {
 	let empty_1;
 	let current;
@@ -88558,7 +88602,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (116:0) {#if !isLoad}
+// (171:0) {#if !isLoad}
 function create_if_block(ctx) {
 	let skeleton;
 	let current;
@@ -88588,8 +88632,8 @@ function create_if_block(ctx) {
 	};
 }
 
-// (130:16) {:else}
-function create_else_block_4(ctx) {
+// (189:16) {:else}
+function create_else_block_5(ctx) {
 	let div0;
 	let t1;
 	let div1;
@@ -88618,77 +88662,138 @@ function create_else_block_4(ctx) {
 	};
 }
 
-// (127:16) {#if vipActive}
+// (182:16) {#if vipActive}
 function create_if_block_8(ctx) {
-	let div0;
+	let div;
 	let t0;
 
-	let t1_value = (/*vipItem*/ ctx[12]
-	? /*vipItem*/ ctx[12].name
-	: /*$accountVip*/ ctx[5]) + "";
+	let t1_value = (/*vipItem*/ ctx[15]
+	? /*vipItem*/ ctx[15].name
+	: /*$accountVip*/ ctx[6]) + "";
 
 	let t1;
 	let t2;
-	let div1;
-	let t3;
-	let b;
-	let t4_value = /*fmtDate*/ ctx[19](/*$accountVipDate*/ ctx[6]) + "";
-	let t4;
-	let t5;
-	let t6;
-	let t7;
-	let t8_value = /*dayWord*/ ctx[20](/*vipLeft*/ ctx[2]) + "";
-	let t8;
+	let if_block_anchor;
+
+	function select_block_type_2(ctx, dirty) {
+		if (/*isMedia*/ ctx[2]) return create_if_block_9;
+		return create_else_block_4;
+	}
+
+	let current_block_type = select_block_type_2(ctx, [-1, -1]);
+	let if_block = current_block_type(ctx);
 
 	return {
 		c() {
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("VIP ");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("до ");
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*vipLeft*/ ctx[2]);
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-status__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__sub");
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-status__title");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t8);
+			if_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*vipItem, $accountVip*/ 4128 && t1_value !== (t1_value = (/*vipItem*/ ctx[12]
-			? /*vipItem*/ ctx[12].name
-			: /*$accountVip*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*vipItem, $accountVip*/ 32832 && t1_value !== (t1_value = (/*vipItem*/ ctx[15]
+			? /*vipItem*/ ctx[15].name
+			: /*$accountVip*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (dirty[0] & /*$accountVipDate*/ 64 && t4_value !== (t4_value = /*fmtDate*/ ctx[19](/*$accountVipDate*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
-			if (dirty[0] & /*vipLeft*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, /*vipLeft*/ ctx[2]);
-			if (dirty[0] & /*vipLeft*/ 4 && t8_value !== (t8_value = /*dayWord*/ ctx[20](/*vipLeft*/ ctx[2]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+			if (current_block_type === (current_block_type = select_block_type_2(ctx, dirty)) && if_block) {
+				if_block.p(ctx, dirty);
+			} else {
+				if_block.d(1);
+				if_block = current_block_type(ctx);
+
+				if (if_block) {
+					if_block.c();
+					if_block.m(if_block_anchor.parentNode, if_block_anchor);
+				}
+			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if_block.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
 		}
 	};
 }
 
-// (146:16) {:else}
+// (186:20) {:else}
+function create_else_block_4(ctx) {
+	let div;
+	let t0;
+	let b;
+	let t1_value = /*fmtDate*/ ctx[24](/*$accountVipDate*/ ctx[7]) + "";
+	let t1;
+	let t2;
+	let t3;
+	let t4;
+	let t5_value = /*dayWord*/ ctx[25](/*vipLeft*/ ctx[3]) + "";
+	let t5;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("до ");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*vipLeft*/ ctx[3]);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-status__sub");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t5);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*$accountVipDate*/ 128 && t1_value !== (t1_value = /*fmtDate*/ ctx[24](/*$accountVipDate*/ ctx[7]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*vipLeft*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*vipLeft*/ ctx[3]);
+			if (dirty[0] & /*vipLeft*/ 8 && t5_value !== (t5_value = /*dayWord*/ ctx[25](/*vipLeft*/ ctx[3]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (184:20) {#if isMedia}
+function create_if_block_9(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `ещё <b>999</b> дней`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-status__sub");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (205:16) {:else}
 function create_else_block_3(ctx) {
 	let div0;
 	let t1;
@@ -88718,20 +88823,20 @@ function create_else_block_3(ctx) {
 	};
 }
 
-// (140:16) {#if subActive}
+// (199:16) {#if subActive}
 function create_if_block_5(ctx) {
 	let div0;
 	let t1;
 	let div1;
 	let t2;
-	let if_block0 = /*$accountSubscribeEnd*/ ctx[4] && create_if_block_7(ctx);
+	let if_block0 = /*$accountSubscribeEnd*/ ctx[5] && create_if_block_7(ctx);
 
-	function select_block_type_3(ctx, dirty) {
-		if (/*unixTime*/ ctx[7] > 0) return create_if_block_6;
+	function select_block_type_4(ctx, dirty) {
+		if (/*unixTime*/ ctx[10] > 0) return create_if_block_6;
 		return create_else_block_2;
 	}
 
-	let current_block_type = select_block_type_3(ctx, [-1, -1]);
+	let current_block_type = select_block_type_4(ctx, [-1, -1]);
 	let if_block1 = current_block_type(ctx);
 
 	return {
@@ -88755,7 +88860,7 @@ function create_if_block_5(ctx) {
 			if_block1.m(div1, null);
 		},
 		p(ctx, dirty) {
-			if (/*$accountSubscribeEnd*/ ctx[4]) {
+			if (/*$accountSubscribeEnd*/ ctx[5]) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
@@ -88768,7 +88873,7 @@ function create_if_block_5(ctx) {
 				if_block0 = null;
 			}
 
-			if (current_block_type === (current_block_type = select_block_type_3(ctx, dirty)) && if_block1) {
+			if (current_block_type === (current_block_type = select_block_type_4(ctx, dirty)) && if_block1) {
 				if_block1.p(ctx, dirty);
 			} else {
 				if_block1.d(1);
@@ -88790,16 +88895,16 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (143:24) {#if $accountSubscribeEnd}
+// (202:24) {#if $accountSubscribeEnd}
 function create_if_block_7(ctx) {
 	let t0;
 	let b;
-	let t1_value = /*fmtDate*/ ctx[19](/*$accountSubscribeEnd*/ ctx[4]) + "";
+	let t1_value = /*fmtDate*/ ctx[24](/*$accountSubscribeEnd*/ ctx[5]) + "";
 	let t1;
 	let t2;
 	let t3;
 	let t4;
-	let t5_value = /*dayWord*/ ctx[20](/*subLeft*/ ctx[11]) + "";
+	let t5_value = /*dayWord*/ ctx[25](/*subLeft*/ ctx[14]) + "";
 	let t5;
 	let t6;
 
@@ -88809,7 +88914,7 @@ function create_if_block_7(ctx) {
 			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*subLeft*/ ctx[11]);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*subLeft*/ ctx[14]);
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" ·");
@@ -88825,9 +88930,9 @@ function create_if_block_7(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t6, anchor);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*$accountSubscribeEnd*/ 16 && t1_value !== (t1_value = /*fmtDate*/ ctx[19](/*$accountSubscribeEnd*/ ctx[4]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty[0] & /*subLeft*/ 2048) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*subLeft*/ ctx[11]);
-			if (dirty[0] & /*subLeft*/ 2048 && t5_value !== (t5_value = /*dayWord*/ ctx[20](/*subLeft*/ ctx[11]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+			if (dirty[0] & /*$accountSubscribeEnd*/ 32 && t1_value !== (t1_value = /*fmtDate*/ ctx[24](/*$accountSubscribeEnd*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*subLeft*/ 16384) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*subLeft*/ ctx[14]);
+			if (dirty[0] & /*subLeft*/ 16384 && t5_value !== (t5_value = /*dayWord*/ ctx[25](/*subLeft*/ ctx[14]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
@@ -88841,7 +88946,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (144:101) {:else}
+// (203:101) {:else}
 function create_else_block_2(ctx) {
 	let span;
 
@@ -88861,11 +88966,11 @@ function create_else_block_2(ctx) {
 	};
 }
 
-// (144:24) {#if unixTime > 0}
+// (203:24) {#if unixTime > 0}
 function create_if_block_6(ctx) {
 	let t0;
 	let b;
-	let t1_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm") + "";
+	let t1_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[10]).format("HH:mm") + "";
 	let t1;
 
 	return {
@@ -88880,7 +88985,7 @@ function create_if_block_6(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*unixTime*/ 128 && t1_value !== (t1_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*unixTime*/ 1024 && t1_value !== (t1_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[10]).format("HH:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
@@ -88889,7 +88994,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (154:4) {#if sub}
+// (213:4) {#if sub}
 function create_if_block_2(ctx) {
 	let div0;
 	let t1;
@@ -88901,15 +89006,15 @@ function create_if_block_2(ctx) {
 	const if_block_creators = [create_if_block_3, create_if_block_4, create_else_block_1];
 	const if_blocks = [];
 
-	function select_block_type_4(ctx, dirty) {
-		if (dirty[0] & /*$accountSubscribe*/ 8) show_if = null;
-		if (show_if == null) show_if = !!/*Bool*/ ctx[14](/*$accountSubscribe*/ ctx[3]);
+	function select_block_type_5(ctx, dirty) {
+		if (dirty[0] & /*$accountSubscribe*/ 16) show_if = null;
+		if (show_if == null) show_if = !!/*Bool*/ ctx[17](/*$accountSubscribe*/ ctx[4]);
 		if (show_if) return 0;
-		if (/*unixTime*/ ctx[7] > 0) return 1;
+		if (/*unixTime*/ ctx[10] > 0) return 1;
 		return 2;
 	}
 
-	current_block_type_index = select_block_type_4(ctx, [-1, -1]);
+	current_block_type_index = select_block_type_5(ctx, [-1, -1]);
 	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
 
 	return {
@@ -88931,7 +89036,7 @@ function create_if_block_2(ctx) {
 		},
 		p(ctx, dirty) {
 			let previous_block_index = current_block_type_index;
-			current_block_type_index = select_block_type_4(ctx, dirty);
+			current_block_type_index = select_block_type_5(ctx, dirty);
 
 			if (current_block_type_index === previous_block_index) {
 				if_blocks[current_block_type_index].p(ctx, dirty);
@@ -88974,19 +89079,19 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (170:12) {:else}
+// (229:12) {:else}
 function create_else_block_1(ctx) {
 	let productcard;
 	let current;
 
 	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[15](/*sub*/ ctx[10]),
+				img: /*imgOf*/ ctx[18](/*sub*/ ctx[13]),
 				icon: "crown",
-				title: /*sub*/ ctx[10].name,
-				perks: /*sub*/ ctx[10].list,
+				title: /*sub*/ ctx[13].name,
+				perks: /*sub*/ ctx[13].list,
 				maxPerks: 6,
-				tone: /*TONE*/ ctx[16][/*sub*/ ctx[10].img],
+				tone: /*TONE*/ ctx[19][/*sub*/ ctx[13].img],
 				active: true,
 				badges: [{ text: "Награда готова", kind: "ok" }],
 				cta: "Забрать награду",
@@ -88995,8 +89100,8 @@ function create_else_block_1(ctx) {
 			}
 		});
 
-	productcard.$on("buy", /*onReward*/ ctx[18]);
-	productcard.$on("open", /*onReward*/ ctx[18]);
+	productcard.$on("buy", /*onReward*/ ctx[23]);
+	productcard.$on("open", /*onReward*/ ctx[23]);
 
 	return {
 		c() {
@@ -89008,12 +89113,12 @@ function create_else_block_1(ctx) {
 		},
 		p(ctx, dirty) {
 			const productcard_changes = {};
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.img = /*imgOf*/ ctx[15](/*sub*/ ctx[10]);
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.title = /*sub*/ ctx[10].name;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.perks = /*sub*/ ctx[10].list;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.tone = /*TONE*/ ctx[16][/*sub*/ ctx[10].img];
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.img = /*imgOf*/ ctx[18](/*sub*/ ctx[13]);
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.title = /*sub*/ ctx[13].name;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.perks = /*sub*/ ctx[13].list;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.tone = /*TONE*/ ctx[19][/*sub*/ ctx[13].img];
 
-			if (dirty[1] & /*$$scope*/ 16) {
+			if (dirty[1] & /*$$scope*/ 32768) {
 				productcard_changes.$$scope = { dirty, ctx };
 			}
 
@@ -89034,22 +89139,22 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (162:35) 
+// (221:35) 
 function create_if_block_4(ctx) {
 	let productcard;
 	let current;
 
 	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[15](/*sub*/ ctx[10]),
+				img: /*imgOf*/ ctx[18](/*sub*/ ctx[13]),
 				icon: "crown",
-				title: /*sub*/ ctx[10].name,
-				perks: /*sub*/ ctx[10].list,
+				title: /*sub*/ ctx[13].name,
+				perks: /*sub*/ ctx[13].list,
 				maxPerks: 6,
-				tone: /*TONE*/ ctx[16][/*sub*/ ctx[10].img],
+				tone: /*TONE*/ ctx[19][/*sub*/ ctx[13].img],
 				active: true,
 				badges: [{ text: "Активна", kind: "ok" }],
-				cta: `Награда через ${moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm")}`,
+				cta: `Награда через ${moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[10]).format("HH:mm")}`,
 				ctaKind: "ghost",
 				ctaDisabled: true,
 				$$slots: { price: [create_price_slot] },
@@ -89057,7 +89162,7 @@ function create_if_block_4(ctx) {
 			}
 		});
 
-	productcard.$on("buy", /*onReward*/ ctx[18]);
+	productcard.$on("buy", /*onReward*/ ctx[23]);
 
 	return {
 		c() {
@@ -89069,13 +89174,13 @@ function create_if_block_4(ctx) {
 		},
 		p(ctx, dirty) {
 			const productcard_changes = {};
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.img = /*imgOf*/ ctx[15](/*sub*/ ctx[10]);
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.title = /*sub*/ ctx[10].name;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.perks = /*sub*/ ctx[10].list;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.tone = /*TONE*/ ctx[16][/*sub*/ ctx[10].img];
-			if (dirty[0] & /*unixTime*/ 128) productcard_changes.cta = `Награда через ${moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm")}`;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.img = /*imgOf*/ ctx[18](/*sub*/ ctx[13]);
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.title = /*sub*/ ctx[13].name;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.perks = /*sub*/ ctx[13].list;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.tone = /*TONE*/ ctx[19][/*sub*/ ctx[13].img];
+			if (dirty[0] & /*unixTime*/ 1024) productcard_changes.cta = `Награда через ${moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[10]).format("HH:mm")}`;
 
-			if (dirty[1] & /*$$scope*/ 16) {
+			if (dirty[1] & /*$$scope*/ 32768) {
 				productcard_changes.$$scope = { dirty, ctx };
 			}
 
@@ -89096,27 +89201,27 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (157:12) {#if Bool($accountSubscribe)}
+// (216:12) {#if Bool($accountSubscribe)}
 function create_if_block_3(ctx) {
 	let productcard;
 	let current;
 
 	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[15](/*sub*/ ctx[10]),
+				img: /*imgOf*/ ctx[18](/*sub*/ ctx[13]),
 				icon: "crown",
-				title: /*sub*/ ctx[10].name,
-				perks: /*sub*/ ctx[10].list,
+				title: /*sub*/ ctx[13].name,
+				perks: /*sub*/ ctx[13].list,
 				maxPerks: 6,
-				price: /*sub*/ ctx[10].price,
+				price: /*sub*/ ctx[13].price,
 				priceLabel: "30 дней",
-				tone: /*TONE*/ ctx[16][/*sub*/ ctx[10].img],
+				tone: /*TONE*/ ctx[19][/*sub*/ ctx[13].img],
 				badges: [{ text: "Ежедневные награды", kind: "hot" }]
 			}
 		});
 
-	productcard.$on("open", /*open_handler*/ ctx[21]);
-	productcard.$on("buy", /*buy_handler*/ ctx[22]);
+	productcard.$on("open", /*open_handler*/ ctx[26]);
+	productcard.$on("buy", /*buy_handler*/ ctx[27]);
 
 	return {
 		c() {
@@ -89128,11 +89233,11 @@ function create_if_block_3(ctx) {
 		},
 		p(ctx, dirty) {
 			const productcard_changes = {};
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.img = /*imgOf*/ ctx[15](/*sub*/ ctx[10]);
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.title = /*sub*/ ctx[10].name;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.perks = /*sub*/ ctx[10].list;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.price = /*sub*/ ctx[10].price;
-			if (dirty[0] & /*sub*/ 1024) productcard_changes.tone = /*TONE*/ ctx[16][/*sub*/ ctx[10].img];
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.img = /*imgOf*/ ctx[18](/*sub*/ ctx[13]);
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.title = /*sub*/ ctx[13].name;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.perks = /*sub*/ ctx[13].list;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.price = /*sub*/ ctx[13].price;
+			if (dirty[0] & /*sub*/ 8192) productcard_changes.tone = /*TONE*/ ctx[19][/*sub*/ ctx[13].img];
 			productcard.$set(productcard_changes);
 		},
 		i(local) {
@@ -89150,7 +89255,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (175:20) 
+// (234:20) 
 function create_price_slot_1(ctx) {
 	let span;
 
@@ -89171,7 +89276,7 @@ function create_price_slot_1(ctx) {
 	};
 }
 
-// (168:20) 
+// (227:20) 
 function create_price_slot(ctx) {
 	let span;
 
@@ -89192,28 +89297,34 @@ function create_price_slot(ctx) {
 	};
 }
 
-// (183:8) {#each vips as item}
-function create_each_block(ctx) {
+// (247:8) {#each vips as item (item.id)}
+function create_each_block(key_1, ctx) {
+	let first;
 	let productcard;
 	let current;
 
 	function open_handler_1() {
-		return /*open_handler_1*/ ctx[23](/*item*/ ctx[32]);
+		return /*open_handler_1*/ ctx[30](/*item*/ ctx[42]);
 	}
 
 	function buy_handler_1() {
-		return /*buy_handler_1*/ ctx[24](/*item*/ ctx[32]);
+		return /*buy_handler_1*/ ctx[31](/*item*/ ctx[42]);
 	}
 
 	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[15](/*item*/ ctx[32]),
+				img: /*imgOf*/ ctx[18](/*item*/ ctx[42]),
 				icon: "crown",
-				title: `VIP ${/*item*/ ctx[32].name}`,
-				perks: /*item*/ ctx[32].list,
+				title: `VIP ${/*item*/ ctx[42].name}`,
+				perks: /*item*/ ctx[42].list,
 				maxPerks: 7,
-				price: /*item*/ ctx[32].price,
-				tone: /*TONE*/ ctx[16][/*item*/ ctx[32].img]
+				price: /*cp*/ ctx[43].price,
+				oldPrice: /*cp*/ ctx[43].oldPrice,
+				tone: /*TONE*/ ctx[19][/*item*/ ctx[42].img],
+				priceLabel: `${/*days*/ ctx[9]} дней`,
+				badges: /*cp*/ ctx[43].badges,
+				cta: /*cp*/ ctx[43].cta,
+				ctaDisabled: /*cp*/ ctx[43].ctaDisabled
 			}
 		});
 
@@ -89221,21 +89332,31 @@ function create_each_block(ctx) {
 	productcard.$on("buy", buy_handler_1);
 
 	return {
+		key: key_1,
+		first: null,
 		c() {
+			first = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(productcard.$$.fragment);
+			this.first = first;
 		},
 		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, first, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(productcard, target, anchor);
 			current = true;
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 			const productcard_changes = {};
-			if (dirty[0] & /*vips*/ 512) productcard_changes.img = /*imgOf*/ ctx[15](/*item*/ ctx[32]);
-			if (dirty[0] & /*vips*/ 512) productcard_changes.title = `VIP ${/*item*/ ctx[32].name}`;
-			if (dirty[0] & /*vips*/ 512) productcard_changes.perks = /*item*/ ctx[32].list;
-			if (dirty[0] & /*vips*/ 512) productcard_changes.price = /*item*/ ctx[32].price;
-			if (dirty[0] & /*vips*/ 512) productcard_changes.tone = /*TONE*/ ctx[16][/*item*/ ctx[32].img];
+			if (dirty[0] & /*vips*/ 4096) productcard_changes.img = /*imgOf*/ ctx[18](/*item*/ ctx[42]);
+			if (dirty[0] & /*vips*/ 4096) productcard_changes.title = `VIP ${/*item*/ ctx[42].name}`;
+			if (dirty[0] & /*vips*/ 4096) productcard_changes.perks = /*item*/ ctx[42].list;
+			if (dirty[0] & /*vips, days, vipData*/ 4864) productcard_changes.price = /*cp*/ ctx[43].price;
+			if (dirty[0] & /*vips, days, vipData*/ 4864) productcard_changes.oldPrice = /*cp*/ ctx[43].oldPrice;
+			if (dirty[0] & /*vips*/ 4096) productcard_changes.tone = /*TONE*/ ctx[19][/*item*/ ctx[42].img];
+			if (dirty[0] & /*days*/ 512) productcard_changes.priceLabel = `${/*days*/ ctx[9]} дней`;
+			if (dirty[0] & /*vips, days, vipData*/ 4864) productcard_changes.badges = /*cp*/ ctx[43].badges;
+			if (dirty[0] & /*vips, days, vipData*/ 4864) productcard_changes.cta = /*cp*/ ctx[43].cta;
+			if (dirty[0] & /*vips, days, vipData*/ 4864) productcard_changes.ctaDisabled = /*cp*/ ctx[43].ctaDisabled;
 			productcard.$set(productcard_changes);
 		},
 		i(local) {
@@ -89248,6 +89369,7 @@ function create_each_block(ctx) {
 			current = false;
 		},
 		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(first);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(productcard, detaching);
 		}
 	};
@@ -89262,7 +89384,7 @@ function create_fragment(ctx) {
 	const if_blocks = [];
 
 	function select_block_type(ctx, dirty) {
-		if (!/*isLoad*/ ctx[8]) return 0;
+		if (!/*isLoad*/ ctx[11]) return 0;
 		if (!/*vipLists*/ ctx[0].length) return 1;
 		return 2;
 	}
@@ -89324,6 +89446,7 @@ function create_fragment(ctx) {
 }
 
 function instance($$self, $$props, $$invalidate) {
+	let isMedia;
 	let vipLeft;
 	let vipActive;
 	let vipItem;
@@ -89336,11 +89459,11 @@ function instance($$self, $$props, $$invalidate) {
 	let $accountVip;
 	let $accountVipDate;
 	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe, $$value => $$invalidate(3, $accountSubscribe = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribeEnd, $$value => $$invalidate(4, $accountSubscribeEnd = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountVip, $$value => $$invalidate(5, $accountVip = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountVipDate, $$value => $$invalidate(6, $accountVipDate = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(26, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe, $$value => $$invalidate(4, $accountSubscribe = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribeEnd, $$value => $$invalidate(5, $accountSubscribeEnd = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountVip, $$value => $$invalidate(6, $accountVip = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountVipDate, $$value => $$invalidate(7, $accountVipDate = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(33, $accountRedbucks = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 
 	// "false" (строкой) — подписки нет
@@ -89361,6 +89484,114 @@ function instance($$self, $$props, $$invalidate) {
 
 	// Скидка из прежнего popup премиума (сохранена 1:1)
 	const getPrice = (price, index, unique) => !unique && index === 0 ? Math.round(price * 0.7) : price;
+
+	// Предложения VIP с сервера: тип (buy / extend / upgrade / lower / max), цены 30 и 90 дней, зачёт
+	let vipData = null;
+
+	let days = 30;
+
+	const onVipOffers = json => {
+		try {
+			$$invalidate(8, vipData = typeof json === "string" ? JSON.parse(json) : json);
+		} catch(e) {
+			
+		}
+	};
+
+	window.events.addEvent("cef.donate.vipOffers", onVipOffers);
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(() => window.events.removeEvent("cef.donate.vipOffers", onVipOffers));
+
+	const offerOf = level => vipData && vipData.offers
+	? vipData.offers.find(o => o.level === level)
+	: null;
+
+	const CTA = {
+		buy: "Купить",
+		extend: "Продлить",
+		upgrade: "Повысить"
+	};
+
+	const cardProps = (item, d, data) => {
+		const o = offerOf(item.id);
+
+		if (!o) return {
+			price: item.price,
+			oldPrice: null,
+			cta: "Купить",
+			ctaDisabled: false,
+			badges: []
+		};
+
+		const price = d === 90 ? o.price90 : o.price30;
+		const full = d === 90 ? o.full90 : o.full30;
+
+		if (o.type === "lower") return {
+			price: full,
+			oldPrice: null,
+			cta: "Ниже вашего статуса",
+			ctaDisabled: true,
+			badges: []
+		};
+
+		if (o.type === "max") return {
+			price: full,
+			oldPrice: null,
+			cta: "У вас Media VIP",
+			ctaDisabled: true,
+			badges: []
+		};
+
+		const badges = [];
+		if (o.type === "extend") badges.push({ text: "Ваш статус", kind: "ok" });
+		if (o.type === "upgrade") badges.push({ text: `Зачёт ${o.credit}`, kind: "sale" });
+
+		if (d === 90 && data) badges.push({
+			text: `90 дней −${Math.round(data.discount90 * 100)}%`,
+			kind: "hot"
+		});
+
+		return {
+			price,
+			oldPrice: price < full ? full : null,
+			cta: CTA[o.type] || "Купить",
+			ctaDisabled: false,
+			badges
+		};
+	};
+
+	const buyVip = item => {
+		const o = offerOf(item.id);
+		if (!o) return showPopup(item);
+		if (o.type === "lower" || o.type === "max") return;
+		const price = days === 90 ? o.price90 : o.price30;
+		const full = days === 90 ? o.full90 : o.full30;
+		if ($accountRedbucks < price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно RB на балансе");
+
+		const what = o.type === "extend"
+		? `Продление VIP ${item.name} на ${days} дней`
+		: o.type === "upgrade"
+			? `Повышение до VIP ${item.name} на ${days} дней`
+			: `VIP ${item.name} на ${days} дней`;
+
+		const perks = [...item.list];
+		if (o.type === "upgrade") perks.unshift(`Цена ${full} − зачёт ${o.credit} за оставшиеся дни текущего VIP. Срок станет ${days} дней.`);
+		if (o.type === "extend") perks.unshift(`${days} дней добавятся к текущему сроку.`);
+
+		ds.openBuy({
+			title: what,
+			img: imgOf(item),
+			icon: "crown",
+			tone: TONE[item.img],
+			perks,
+			price,
+			oldPrice: price < full ? full : null,
+			confirmText: CTA[o.type] || "Купить",
+			onConfirm: () => {
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buy.vip", item.id, days);
+				refreshStatus();
+			}
+		});
+	};
 
 	const showPopup = item => {
 		if (item.id === 0) {
@@ -89414,16 +89645,16 @@ function instance($$self, $$props, $$invalidate) {
 
 	const unsub = store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe.subscribe(value => {
 		if (Bool(value)) return;
-		$$invalidate(7, unixTime = value !== false ? (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)(value).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()) : 0);
-		if (unixTime > 86500 - 1000 * 60) $$invalidate(7, unixTime -= 1000 * 60);
+		$$invalidate(10, unixTime = value !== false ? (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)(value).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()) : 0);
+		if (unixTime > 86500 - 1000 * 60) $$invalidate(10, unixTime -= 1000 * 60);
 	});
 
 	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onMount)(() => {
 		unixInterval = setInterval(
 			() => {
 				if (unixTime > 0) {
-					$$invalidate(7, unixTime = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)($accountSubscribe).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()));
-					if (unixTime > 86500 - 1000 * 60) $$invalidate(7, unixTime -= 1000 * 60);
+					$$invalidate(10, unixTime = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)($accountSubscribe).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()));
+					if (unixTime > 86500 - 1000 * 60) $$invalidate(10, unixTime -= 1000 * 60);
 				}
 			},
 			1000
@@ -89441,55 +89672,66 @@ function instance($$self, $$props, $$invalidate) {
 	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.vipLists").then(result => {
 		if (result && typeof result === "string") {
 			$$invalidate(0, vipLists = JSON.parse(result));
-			$$invalidate(8, isLoad = true);
+			$$invalidate(11, isLoad = true);
 		}
 	});
 
 	const open_handler = () => showPopup(sub);
 	const buy_handler = () => showPopup(sub);
-	const open_handler_1 = item => showPopup(item);
-	const buy_handler_1 = item => showPopup(item);
+	const click_handler = () => $$invalidate(9, days = 30);
+	const click_handler_1 = () => $$invalidate(9, days = 90);
+	const open_handler_1 = item => buyVip(item);
+	const buy_handler_1 = item => buyVip(item);
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty[0] & /*$accountVip, $accountVipDate*/ 96) {
-			$: $$invalidate(2, vipLeft = $accountVip > 0 ? daysLeft($accountVipDate) : 0);
+		if ($$self.$$.dirty[0] & /*$accountVip*/ 64) {
+			$: $$invalidate(2, isMedia = Number($accountVip) === 5);
 		}
 
-		if ($$self.$$.dirty[0] & /*$accountVip, vipLeft*/ 36) {
-			$: $$invalidate(13, vipActive = $accountVip > 0 && vipLeft > 0);
+		if ($$self.$$.dirty[0] & /*isMedia, $accountVip, $accountVipDate*/ 196) {
+			$: $$invalidate(3, vipLeft = isMedia
+			? 999
+			: $accountVip > 0 ? daysLeft($accountVipDate) : 0);
 		}
 
-		if ($$self.$$.dirty[0] & /*vipLists, $accountVip*/ 33) {
-			$: $$invalidate(12, vipItem = vipLists.find(v => v.id === Number($accountVip)));
+		if ($$self.$$.dirty[0] & /*$accountVip, vipLeft*/ 72) {
+			$: $$invalidate(16, vipActive = $accountVip > 0 && vipLeft > 0);
 		}
 
-		if ($$self.$$.dirty[0] & /*$accountSubscribe*/ 8) {
+		if ($$self.$$.dirty[0] & /*vipLists, isMedia, $accountVip*/ 69) {
+			$: $$invalidate(15, vipItem = vipLists.find(v => v.id === (isMedia ? 4 : Number($accountVip))));
+		}
+
+		if ($$self.$$.dirty[0] & /*$accountSubscribe*/ 16) {
 			$: $$invalidate(1, subActive = !Bool($accountSubscribe));
 		}
 
-		if ($$self.$$.dirty[0] & /*subActive, $accountSubscribeEnd*/ 18) {
-			$: $$invalidate(11, subLeft = subActive && $accountSubscribeEnd
+		if ($$self.$$.dirty[0] & /*subActive, $accountSubscribeEnd*/ 34) {
+			$: $$invalidate(14, subLeft = subActive && $accountSubscribeEnd
 			? daysLeft($accountSubscribeEnd)
 			: 0);
 		}
 
 		if ($$self.$$.dirty[0] & /*vipLists*/ 1) {
-			$: $$invalidate(10, sub = vipLists.find(v => v.id === 0));
+			$: $$invalidate(13, sub = vipLists.find(v => v.id === 0));
 		}
 
 		if ($$self.$$.dirty[0] & /*vipLists*/ 1) {
-			$: $$invalidate(9, vips = vipLists.filter(v => v.id !== 0));
+			$: $$invalidate(12, vips = vipLists.filter(v => v.id !== 0));
 		}
 	};
 
 	return [
 		vipLists,
 		subActive,
+		isMedia,
 		vipLeft,
 		$accountSubscribe,
 		$accountSubscribeEnd,
 		$accountVip,
 		$accountVipDate,
+		vipData,
+		days,
 		unixTime,
 		isLoad,
 		vips,
@@ -89500,12 +89742,16 @@ function instance($$self, $$props, $$invalidate) {
 		Bool,
 		imgOf,
 		TONE,
+		cardProps,
+		buyVip,
 		showPopup,
 		onReward,
 		fmtDate,
 		dayWord,
 		open_handler,
 		buy_handler,
+		click_handler,
+		click_handler_1,
 		open_handler_1,
 		buy_handler_1
 	];
@@ -122693,7 +122939,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function create_if_block_12(ctx) {
+function create_if_block_13(ctx) {
 	let span0;
 	let t;
 	let span1;
@@ -122727,7 +122973,7 @@ function create_if_block_12(ctx) {
 }
 
 // (67:104) {#if p.bankAccount}
-function create_if_block_11(ctx) {
+function create_if_block_12(ctx) {
 	let t0;
 	let t1_value = /*p*/ ctx[0].bankAccount + "";
 	let t1;
@@ -122752,7 +122998,7 @@ function create_if_block_11(ctx) {
 }
 
 // (97:95) {:else}
-function create_else_block_5(ctx) {
+function create_else_block_6(ctx) {
 	let span;
 
 	return {
@@ -122772,7 +123018,7 @@ function create_else_block_5(ctx) {
 }
 
 // (97:60) {#if p.sim > 0}
-function create_if_block_10(ctx) {
+function create_if_block_11(ctx) {
 	let span;
 	let t_value = /*p*/ ctx[0].sim + "";
 	let t;
@@ -122796,7 +123042,7 @@ function create_if_block_10(ctx) {
 }
 
 // (98:98) {:else}
-function create_else_block_4(ctx) {
+function create_else_block_5(ctx) {
 	let span;
 
 	return {
@@ -122816,7 +123062,7 @@ function create_else_block_4(ctx) {
 }
 
 // (98:57) {#if p.wedding}
-function create_if_block_9(ctx) {
+function create_if_block_10(ctx) {
 	let span;
 	let t0;
 	let t1_value = /*p*/ ctx[0].wedding + "";
@@ -122843,7 +123089,7 @@ function create_if_block_9(ctx) {
 }
 
 // (104:12) {#if p.fraction}
-function create_if_block_8(ctx) {
+function create_if_block_9(ctx) {
 	let div2;
 	let div0;
 	let t0_value = /*p*/ ctx[0].fraction + "";
@@ -122883,7 +123129,7 @@ function create_if_block_8(ctx) {
 }
 
 // (110:12) {#if p.orgId > 0}
-function create_if_block_7(ctx) {
+function create_if_block_8(ctx) {
 	let div2;
 	let div0;
 	let t0;
@@ -122926,7 +123172,7 @@ function create_if_block_7(ctx) {
 }
 
 // (116:12) {#if !p.fraction && !(p.orgId > 0)}
-function create_if_block_6(ctx) {
+function create_if_block_7(ctx) {
 	let div2;
 
 	return {
@@ -122946,7 +123192,7 @@ function create_if_block_6(ctx) {
 }
 
 // (131:12) {:else}
-function create_else_block_3(ctx) {
+function create_else_block_4(ctx) {
 	let div0;
 	let t1;
 	let div1;
@@ -122982,12 +123228,14 @@ function create_if_block_5(ctx) {
 	let t0;
 	let t1;
 	let div1;
-	let t2;
-	let t3_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.fmtDate)(/*p*/ ctx[0].vipDate) + "";
-	let t3;
-	let t4;
-	let t5_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysWord)(/*vipLeft*/ ctx[1]) + "";
-	let t5;
+
+	function select_block_type_3(ctx, dirty) {
+		if (/*p*/ ctx[0].vipMedia) return create_if_block_6;
+		return create_else_block_3;
+	}
+
+	let current_block_type = select_block_type_3(ctx, -1);
+	let if_block = current_block_type(ctx);
 
 	return {
 		c() {
@@ -122995,10 +123243,7 @@ function create_if_block_5(ctx) {
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("до ");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			if_block.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "mm-big");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "t-secondary mm-small");
 		},
@@ -123007,20 +123252,86 @@ function create_if_block_5(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
+			if_block.m(div1, null);
 		},
 		p(ctx, dirty) {
 			if (dirty & /*p*/ 1 && t0_value !== (t0_value = /*p*/ ctx[0].vipName + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty & /*p*/ 1 && t3_value !== (t3_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.fmtDate)(/*p*/ ctx[0].vipDate) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-			if (dirty & /*vipLeft*/ 2 && t5_value !== (t5_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysWord)(/*vipLeft*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+
+			if (current_block_type === (current_block_type = select_block_type_3(ctx, dirty)) && if_block) {
+				if_block.p(ctx, dirty);
+			} else {
+				if_block.d(1);
+				if_block = current_block_type(ctx);
+
+				if (if_block) {
+					if_block.c();
+					if_block.m(div1, null);
+				}
+			}
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if_block.d();
+		}
+	};
+}
+
+// (130:85) {:else}
+function create_else_block_3(ctx) {
+	let t0;
+	let t1_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.fmtDate)(/*p*/ ctx[0].vipDate) + "";
+	let t1;
+	let t2;
+	let t3_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysWord)(/*vipLeft*/ ctx[1]) + "";
+	let t3;
+
+	return {
+		c() {
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("до ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t3, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*p*/ 1 && t1_value !== (t1_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.fmtDate)(/*p*/ ctx[0].vipDate) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty & /*vipLeft*/ 2 && t3_value !== (t3_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysWord)(/*vipLeft*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t3);
+		}
+	};
+}
+
+// (130:50) {#if p.vipMedia}
+function create_if_block_6(ctx) {
+	let t0;
+	let t1_value = (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysWord)(999) + "";
+	let t1;
+
+	return {
+		c() {
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("ещё ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
 		}
 	};
 }
@@ -123052,12 +123363,12 @@ function create_if_block_2(ctx) {
 	let t1;
 	let if_block0 = /*subLeft*/ ctx[7] && create_if_block_4(ctx);
 
-	function select_block_type_4(ctx, dirty) {
+	function select_block_type_5(ctx, dirty) {
 		if (/*subReady*/ ctx[6]) return create_if_block_3;
 		return create_else_block_1;
 	}
 
-	let current_block_type = select_block_type_4(ctx, -1);
+	let current_block_type = select_block_type_5(ctx, -1);
 	let if_block1 = current_block_type(ctx);
 
 	return {
@@ -123090,7 +123401,7 @@ function create_if_block_2(ctx) {
 				if_block0 = null;
 			}
 
-			if (current_block_type === (current_block_type = select_block_type_4(ctx, dirty)) && if_block1) {
+			if (current_block_type === (current_block_type = select_block_type_5(ctx, dirty)) && if_block1) {
 				if_block1.p(ctx, dirty);
 			} else {
 				if_block1.d(1);
@@ -123396,8 +123707,8 @@ function create_fragment(ctx) {
 	let mounted;
 	let dispose;
 	icon0 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "wallet" } });
-	let if_block0 = /*total*/ ctx[2] > 0 && create_if_block_12(ctx);
-	let if_block1 = /*p*/ ctx[0].bankAccount && create_if_block_11(ctx);
+	let if_block0 = /*total*/ ctx[2] > 0 && create_if_block_13(ctx);
+	let if_block1 = /*p*/ ctx[0].bankAccount && create_if_block_12(ctx);
 
 	icon1 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -123415,49 +123726,49 @@ function create_fragment(ctx) {
 		});
 
 	function select_block_type(ctx, dirty) {
-		if (/*p*/ ctx[0].sim > 0) return create_if_block_10;
-		return create_else_block_5;
+		if (/*p*/ ctx[0].sim > 0) return create_if_block_11;
+		return create_else_block_6;
 	}
 
 	let current_block_type = select_block_type(ctx, -1);
 	let if_block2 = current_block_type(ctx);
 
 	function select_block_type_1(ctx, dirty) {
-		if (/*p*/ ctx[0].wedding) return create_if_block_9;
-		return create_else_block_4;
+		if (/*p*/ ctx[0].wedding) return create_if_block_10;
+		return create_else_block_5;
 	}
 
 	let current_block_type_1 = select_block_type_1(ctx, -1);
 	let if_block3 = current_block_type_1(ctx);
 	icon5 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "building-2" } });
-	let if_block4 = /*p*/ ctx[0].fraction && create_if_block_8(ctx);
-	let if_block5 = /*p*/ ctx[0].orgId > 0 && create_if_block_7(ctx);
-	let if_block6 = !/*p*/ ctx[0].fraction && !(/*p*/ ctx[0].orgId > 0) && create_if_block_6(ctx);
+	let if_block4 = /*p*/ ctx[0].fraction && create_if_block_9(ctx);
+	let if_block5 = /*p*/ ctx[0].orgId > 0 && create_if_block_8(ctx);
+	let if_block6 = !/*p*/ ctx[0].fraction && !(/*p*/ ctx[0].orgId > 0) && create_if_block_7(ctx);
 	icon6 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_3__.default({ props: { name: "crown" } });
 
 	function select_block_type_2(ctx, dirty) {
 		if (/*vipActive*/ ctx[8]) return create_if_block_5;
-		return create_else_block_3;
+		return create_else_block_4;
 	}
 
 	let current_block_type_2 = select_block_type_2(ctx, -1);
 	let if_block7 = current_block_type_2(ctx);
 
-	function select_block_type_3(ctx, dirty) {
+	function select_block_type_4(ctx, dirty) {
 		if (/*p*/ ctx[0].subActive) return create_if_block_2;
 		return create_else_block_2;
 	}
 
-	let current_block_type_3 = select_block_type_3(ctx, -1);
+	let current_block_type_3 = select_block_type_4(ctx, -1);
 	let if_block8 = current_block_type_3(ctx);
 
-	function select_block_type_5(ctx, dirty) {
+	function select_block_type_6(ctx, dirty) {
 		if (/*p*/ ctx[0].subActive && /*subReady*/ ctx[6]) return create_if_block;
 		if (!/*vipActive*/ ctx[8]) return create_if_block_1;
 		return create_else_block;
 	}
 
-	let current_block_type_4 = select_block_type_5(ctx, -1);
+	let current_block_type_4 = select_block_type_6(ctx, -1);
 	let if_block9 = current_block_type_4(ctx);
 
 	return {
@@ -123774,7 +124085,7 @@ function create_fragment(ctx) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
-					if_block0 = create_if_block_12(ctx);
+					if_block0 = create_if_block_13(ctx);
 					if_block0.c();
 					if_block0.m(div2, null);
 				}
@@ -123789,7 +124100,7 @@ function create_fragment(ctx) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
-					if_block1 = create_if_block_11(ctx);
+					if_block1 = create_if_block_12(ctx);
 					if_block1.c();
 					if_block1.m(div6, null);
 				}
@@ -123842,7 +124153,7 @@ function create_fragment(ctx) {
 				if (if_block4) {
 					if_block4.p(ctx, dirty);
 				} else {
-					if_block4 = create_if_block_8(ctx);
+					if_block4 = create_if_block_9(ctx);
 					if_block4.c();
 					if_block4.m(div28, t51);
 				}
@@ -123855,7 +124166,7 @@ function create_fragment(ctx) {
 				if (if_block5) {
 					if_block5.p(ctx, dirty);
 				} else {
-					if_block5 = create_if_block_7(ctx);
+					if_block5 = create_if_block_8(ctx);
 					if_block5.c();
 					if_block5.m(div28, t52);
 				}
@@ -123868,7 +124179,7 @@ function create_fragment(ctx) {
 				if (if_block6) {
 					
 				} else {
-					if_block6 = create_if_block_6(ctx);
+					if_block6 = create_if_block_7(ctx);
 					if_block6.c();
 					if_block6.m(div28, null);
 				}
@@ -123889,7 +124200,7 @@ function create_fragment(ctx) {
 				}
 			}
 
-			if (current_block_type_3 === (current_block_type_3 = select_block_type_3(ctx, dirty)) && if_block8) {
+			if (current_block_type_3 === (current_block_type_3 = select_block_type_4(ctx, dirty)) && if_block8) {
 				if_block8.p(ctx, dirty);
 			} else {
 				if_block8.d(1);
@@ -123901,7 +124212,7 @@ function create_fragment(ctx) {
 				}
 			}
 
-			if (current_block_type_4 === (current_block_type_4 = select_block_type_5(ctx, dirty)) && if_block9) {
+			if (current_block_type_4 === (current_block_type_4 = select_block_type_6(ctx, dirty)) && if_block9) {
 				if_block9.p(ctx, dirty);
 			} else {
 				if_block9.d(1);
@@ -124054,7 +124365,9 @@ function instance($$self, $$props, $$invalidate) {
 
 		if ($$self.$$.dirty & /*p*/ 1) {
 			// ── VIP и подписка ──
-			$: $$invalidate(1, vipLeft = p.vipLvl > 0 ? (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysLeft)(p.vipDate) : 0);
+			$: $$invalidate(1, vipLeft = p.vipMedia
+			? 999
+			: p.vipLvl > 0 ? (0,_util_js__WEBPACK_IMPORTED_MODULE_7__.daysLeft)(p.vipDate) : 0);
 		}
 
 		if ($$self.$$.dirty & /*p, vipLeft*/ 3) {
@@ -232131,9 +232444,11 @@ function create_if_block(ctx) {
 	let t7;
 	let span1;
 
-	let t8_value = (/*selectCharData*/ ctx[0].VipLvl > 0
-	? `${json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]} (До ${moment__WEBPACK_IMPORTED_MODULE_5___default()(/*selectCharData*/ ctx[0].VipDate).format('DD.MM.YYYY')})`
-	: json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]) + "";
+	let t8_value = (/*selectCharData*/ ctx[0].VipLvl == 5
+	? `${json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[4]} (ещё 999 дней)`
+	: /*selectCharData*/ ctx[0].VipLvl > 0
+		? `${json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]} (До ${moment__WEBPACK_IMPORTED_MODULE_5___default()(/*selectCharData*/ ctx[0].VipDate).format('DD.MM.YYYY')})`
+		: json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]) + "";
 
 	let t8;
 	let t9;
@@ -232966,9 +233281,11 @@ function create_if_block(ctx) {
 		p(ctx, dirty) {
 			if (dirty & /*selectCharData*/ 1 && t1_value !== (t1_value = /*selectCharData*/ ctx[0].Login + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (dirty & /*selectCharData*/ 1 && t8_value !== (t8_value = (/*selectCharData*/ ctx[0].VipLvl > 0
-			? `${json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]} (До ${moment__WEBPACK_IMPORTED_MODULE_5___default()(/*selectCharData*/ ctx[0].VipDate).format('DD.MM.YYYY')})`
-			: json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+			if (dirty & /*selectCharData*/ 1 && t8_value !== (t8_value = (/*selectCharData*/ ctx[0].VipLvl == 5
+			? `${json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[4]} (ещё 999 дней)`
+			: /*selectCharData*/ ctx[0].VipLvl > 0
+				? `${json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]} (До ${moment__WEBPACK_IMPORTED_MODULE_5___default()(/*selectCharData*/ ctx[0].VipDate).format('DD.MM.YYYY')})`
+				: json_vipinfo_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectCharData*/ ctx[0].VipLvl]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
 
 			if (dirty & /*selectCharData*/ 1 && t13_value !== (t13_value = (/*selectCharData*/ ctx[0].Warns > 0
 			? `${/*selectCharData*/ ctx[0].Warns} до ${moment__WEBPACK_IMPORTED_MODULE_5___default()(/*selectCharData*/ ctx[0].Unwarn).format('DD.MM.YYYY HH:mm')}`
@@ -266229,8 +266546,10 @@ const profile = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.derived)(
             fractionRank: fractionId > 0 ? (isText(d.FractionLVL) ? d.FractionLVL : isText(fracLvl) ? fracLvl : "") : "",
             orgId: orgIdN,
             orgRank: orgIdN > 0 && isText(d.OrganizationLVL) ? d.OrganizationLVL : "",
-            vipLvl,
-            vipName: vipLvl > 0 ? (json_vipinfo_js__WEBPACK_IMPORTED_MODULE_5__.default[vipLvl] || `VIP ${vipLvl}`) : "",
+            // Media VIP (5) показывается как Diamond VIP с 999 днями
+            vipMedia: vipLvl === 5,
+            vipLvl: vipLvl === 5 ? 4 : vipLvl,
+            vipName: vipLvl > 0 ? (json_vipinfo_js__WEBPACK_IMPORTED_MODULE_5__.default[vipLvl === 5 ? 4 : vipLvl] || `VIP ${vipLvl}`) : "",
             vipDate: vipLvl > 0 ? vipDate : "",
             // "false" — подписки нет; иначе дата следующей награды (как в донат-магазине, Premium.svelte)
             subActive: String(sub).toLowerCase() !== "false" && !!sub,

@@ -57,8 +57,10 @@ export const profile = derived(
             fractionRank: fractionId > 0 ? (isText(d.FractionLVL) ? d.FractionLVL : isText(fracLvl) ? fracLvl : "") : "",
             orgId: orgIdN,
             orgRank: orgIdN > 0 && isText(d.OrganizationLVL) ? d.OrganizationLVL : "",
-            vipLvl,
-            vipName: vipLvl > 0 ? (vipinfo[vipLvl] || `VIP ${vipLvl}`) : "",
+            // Media VIP (5) показывается как Diamond VIP с 999 днями
+            vipMedia: vipLvl === 5,
+            vipLvl: vipLvl === 5 ? 4 : vipLvl,
+            vipName: vipLvl > 0 ? (vipinfo[vipLvl === 5 ? 4 : vipLvl] || `VIP ${vipLvl}`) : "",
             vipDate: vipLvl > 0 ? vipDate : "",
             // "false" — подписки нет; иначе дата следующей награды (как в донат-магазине, Premium.svelte)
             subActive: String(sub).toLowerCase() !== "false" && !!sub,

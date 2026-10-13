@@ -135,6 +135,8 @@ namespace NeptuneEvo.Chars
 
         public static int AddPayment(int id)
         {
+            if (id == VipShop.MediaVip)
+                id = 4; // Media VIP = Diamond
             if (id == 0 || id >= DonatesPremiumData.Length)
                 return 0;
 
@@ -189,143 +191,16 @@ namespace NeptuneEvo.Chars
                         RewardSubscribe(player);
 
                         Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouBoughtSub), 3000);
+                        Accounts.Save.Repository.SaveVip(player);
 
                         break;
 
-                    case 1:// Type.SilverVIP:
-
-                        if (accountData.VipLvl >= 1)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.AlreadyBoughtVIP), 3000);
-
-                            return;
-
-                        }
-
-                        if (accountData.RedBucks < DonatesPremiumData[1].Price)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
-
-                            return;
-
-                        }
-
-                        UpdateData.RedBucks(player, -DonatesPremiumData[1].Price, msg: LangFunc.GetText(LangType.Ru, DataName.BoughtSilverVIP));
-
-                        accountData.VipLvl = 1;
-
-                        accountData.VipDate = DateTime.Now.AddDays(30);
-
-                        //Repository.PlayerStats(player);
-
-                        Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.BuySilverVIP), 3000);
-
-                        break;
-
-                    case 2:// Type.GoldVIP:
-
-                        if (accountData.VipLvl >= 1)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.AlreadyBoughtVIP), 3000);
-
-                            return;
-
-                        }
-
-                        if (accountData.RedBucks < DonatesPremiumData[2].Price)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
-
-                            return;
-
-                        }
-
-                        UpdateData.RedBucks(player, -DonatesPremiumData[2].Price, msg: LangFunc.GetText(LangType.Ru, DataName.BoughtGoldVIP));
-
-                        accountData.VipLvl = 2;
-
-                        accountData.VipDate = DateTime.Now.AddDays(30);
-
-                        //Repository.PlayerStats(player);
-
-                        Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.BuyGoldVIP), 3000);
-
-                        break;
-
-                    case 3:// Type.PlatinumVIP:
-
-                        if (accountData.VipLvl >= 1)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.AlreadyBoughtVIP), 3000);
-
-                            return;
-
-                        }
-
-                        if (accountData.RedBucks < DonatesPremiumData[3].Price)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
-
-                            return;
-
-                        }
-
-                        UpdateData.RedBucks(player, -DonatesPremiumData[3].Price, msg: LangFunc.GetText(LangType.Ru, DataName.BoughtPlatinumVIP));
-
-                        accountData.VipLvl = 3;
-
-                        accountData.VipDate = DateTime.Now.AddDays(30);
-
-                        //Repository.PlayerStats(player);
-
-                        Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.BuyPlatinumVIP), 3000);
-
-                        break;
-
-                    case 4:// Type.DiamondVIP:
-
-                        if (accountData.VipLvl >= 1)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.AlreadyBoughtVIP), 3000);
-
-                            return;
-
-                        }
-
-                        if (accountData.RedBucks < DonatesPremiumData[4].Price)
-
-                        {
-
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
-
-                            return;
-
-                        }
-
-                        UpdateData.RedBucks(player, -DonatesPremiumData[4].Price, LangFunc.GetText(LangType.Ru, DataName.BoughtDiamondVIP));
-
-                        accountData.VipLvl = 4;
-
-                        accountData.VipDate = DateTime.Now.AddDays(30);
-
-                        //Repository.PlayerStats(player);
-
-                        Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.BuyDiamondVIP), 3000);
-
+                    case 1:
+                    case 2:
+                    case 3:
+                    case 4:
+                        // VIP: покупка / продление / апгрейд — Chars/VipShop.cs (старая кнопка = 30 дней)
+                        VipShop.Buy(player, id, 30);
                         break;
                 }
 
@@ -403,9 +278,17 @@ namespace NeptuneEvo.Chars
             }
         }
 
+        [RemoteEvent("server.donate.buy.vip")]
+        public void BuyVip(ExtPlayer player, int level, int days)
+        {
+            VipShop.Buy(player, level, days);
+        }
+
         /// <summary>Текущий VIP и подписка - для блока «Ваш статус» в донат-магазине</summary>
         [RemoteEvent("server.donate.status")]
-        public void SendStatus(ExtPlayer player)
+        public void SendStatus(ExtPlayer player) => SendStatusTo(player);
+
+        public static void SendStatusTo(ExtPlayer player)
         {
             try
             {
@@ -419,6 +302,7 @@ namespace NeptuneEvo.Chars
                     accountData.isSubscribe ? JsonConvert.SerializeObject(accountData.SubscribeTime) : "false");
                 Trigger.ClientEvent(player, "client.accountStore.SubscribeEnd",
                     JsonConvert.SerializeObject(accountData.isSubscribe ? accountData.SubscribeEndTime.ToString("s") : ""));
+                Trigger.ClientEvent(player, "client.donate.vipOffers", VipShop.OffersJson(accountData));
             }
             catch (Exception e)
             {

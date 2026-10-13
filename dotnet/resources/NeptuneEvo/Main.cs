@@ -3383,6 +3383,7 @@ namespace NeptuneEvo
                 Chars.Repository.InitItems();
                 Chars.Repository.InitRoulette();
                 Cases.CaseService.Init();
+                Chars.VipShop.Init();
 
                 BattlePass.Repository.Init();
                 

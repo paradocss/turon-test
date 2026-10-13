@@ -30,7 +30,7 @@
     $: payPct = payLeft === null ? 0 : Math.round((3600 - payLeft) / 36);
 
     // ── VIP и подписка ──
-    $: vipLeft = p.vipLvl > 0 ? daysLeft(p.vipDate) : 0;
+    $: vipLeft = p.vipMedia ? 999 : (p.vipLvl > 0 ? daysLeft(p.vipDate) : 0);
     $: vipActive = p.vipLvl > 0 && vipLeft > 0;
     $: subLeft = p.subActive && p.subEnd ? daysLeft(p.subEnd) : 0;
     $: subMs = p.subActive && p.subNext && moment(p.subNext).isValid() ? moment(p.subNext).diff(moment(now)) : 0;
@@ -127,7 +127,7 @@
         <div class="mm-stack mm-tile--flex" style="flex: 1; margin-top: calc(0.75 * var(--srv-rem));">
             {#if vipActive}
                 <div class="mm-big">{p.vipName}</div>
-                <div class="t-secondary mm-small">до {fmtDate(p.vipDate)} · ещё {daysWord(vipLeft)}</div>
+                <div class="t-secondary mm-small">{#if p.vipMedia}ещё {daysWord(999)}{:else}до {fmtDate(p.vipDate)} · ещё {daysWord(vipLeft)}{/if}</div>
             {:else}
                 <div class="mm-big t-secondary">Нет VIP</div>
                 <div class="t-muted mm-small">VIP-статус и подписка оформляются в магазине.</div>

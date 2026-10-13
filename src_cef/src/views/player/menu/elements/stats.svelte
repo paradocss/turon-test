@@ -54,7 +54,7 @@
             <div class="info-box">
                 <span class="right">{translateText('player2', 'Премиум аккаунт')}</span>
                 <div class="info-line" />
-                <span class="white">{selectCharData.VipLvl > 0 ? `${vipinfo[selectCharData.VipLvl]} (До ${moment(selectCharData.VipDate).format('DD.MM.YYYY')})` : vipinfo[selectCharData.VipLvl]}</span>
+                <span class="white">{selectCharData.VipLvl == 5 ? `${vipinfo[4]} (ещё 999 дней)` : selectCharData.VipLvl > 0 ? `${vipinfo[selectCharData.VipLvl]} (До ${moment(selectCharData.VipDate).format('DD.MM.YYYY')})` : vipinfo[selectCharData.VipLvl]}</span>
             </div>
             <div class="info-box margin-top-18">
                 <span class="right">{translateText('player2', 'Варны')}</span>
