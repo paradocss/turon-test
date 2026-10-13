@@ -27,9 +27,9 @@ export const READY = {
 };
 
 // Подраздел меню «Магазин» -> раздел донат-магазина (views/donate/main/sections)
-export const SHOP_SECTION = { home: "home", packs: "packs", premium: "premium", numbers: "numbers", services: "services", currency: "exchange", topup: "home" };
-// Обратно: go(id) из разделов доната -> [вкладка, подраздел]
+export const SHOP_SECTION = { home: "home", packs: "packs", premium: "premium", numbers: "numbers", services: "services", currency: "exchange", topup: "topup" };
+// Обратно: go(id) из экранов магазина -> [вкладка, подраздел]
 export const DONATE_TO_MENU = {
     home: ["shop", "home"], packs: ["shop", "packs"], premium: ["shop", "premium"], numbers: ["shop", "numbers"],
-    services: ["shop", "services"], exchange: ["shop", "currency"], games: ["mini", ""], cases: ["cases", "list"],
+    services: ["shop", "services"], exchange: ["shop", "currency"], topup: ["shop", "topup"], games: ["mini", ""], cases: ["cases", "list"],
 };

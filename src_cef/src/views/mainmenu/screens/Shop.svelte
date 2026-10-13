@@ -1,45 +1,38 @@
 <script>
-    // Магазин внутри главного меню. Экраны по макетам Claude Design — screens/shop/*; разделы, которые ещё не
-    // перенесены, временно показываются из донат-магазина (views/donate/main/sections) внутри .ds-embed.
-    // Контекст "donate" (go / openBuy / openTopup / openCase / buyPack) общий для тех и других, покупка — client.donate.*.
-    // section — id раздела: home | packs | premium | services | numbers | exchange | games.
+    // Магазин и мини-игры внутри главного меню — экраны по макетам Claude Design (screens/shop/*).
+    // Контекст "donate" (go / openBuy / openTopup / openCase / buyPack) общий для экранов; покупка — события client.donate.*.
+    // section — id экрана: home | packs | premium | services | numbers | exchange | topup | games.
     import '../menu.gen.css';
     import '../screens.gen.css';
-    import '../../donate/ui/donate.scss';
     import { setContext, onDestroy, createEventDispatcher } from 'svelte';
     import { accountRedbucks, accountUnique } from 'store/account';
     import { executeClient } from 'api/rage';
     import { addListernEvent } from 'api/functions';
-    import { onBalanceChange } from '../../donate/ui/toast.js';
-    import Toasts from '../../donate/ui/Toasts.svelte';
+    import { fmt } from '@/ui/ds/fmt.js';
+    import { DONATE } from '@/ui/ds/currency.js';
     import { uniquePrice, hasUniqueDiscount } from '../../donate/ui/pricing.js';
-    import TopupModal from '../../donate/main/TopupModal.svelte';
     import ShopBuyModal from './shop/ShopBuyModal.svelte';
     import ShopHome from './shop/ShopHome.svelte';
     import ShopPacks from './shop/ShopPacks.svelte';
-    import ShopCurrency from './shop/ShopCurrency.svelte';
+    import ShopPremium from './shop/ShopPremium.svelte';
     import ShopNumbers from './shop/ShopNumbers.svelte';
-    import Premium from '../../donate/main/sections/Premium.svelte';
-    import Services from '../../donate/main/sections/Services.svelte';
-    import Games from '../../donate/main/sections/Games.svelte';
+    import ShopServices from './shop/ShopServices.svelte';
+    import ShopCurrency from './shop/ShopCurrency.svelte';
+    import ShopTopup from './shop/ShopTopup.svelte';
+    import MiniGames from './shop/MiniGames.svelte';
 
     export let section = "home";
-    // topup: открыть окно пополнения сразу (подраздел «Пополнить» или «+» у баланса)
-    export let topup = false;
 
     const dispatch = createEventDispatcher();
-    const NEW = { home: ShopHome, packs: ShopPacks, exchange: ShopCurrency, numbers: ShopNumbers };
-    const OLD = { premium: Premium, services: Services, games: Games };
+    const SCREENS = { home: ShopHome, packs: ShopPacks, premium: ShopPremium, numbers: ShopNumbers, services: ShopServices,
+        exchange: ShopCurrency, topup: ShopTopup, games: MiniGames };
 
-    // modal: { type: "buy", data } | { type: "topup" }
     let modal = null;
     const closeModal = () => modal = null;
-    const openBuy = (data) => modal = { type: "buy", data };
-    const openTopup = () => modal = { type: "topup" };
-    $: if (topup) { openTopup(); topup = false; }
-
-    // Переходы из разделов (кнопки «Все кейсы», «Наборы» и т. п.) — меню само решает, какая вкладка
-    const go = (id) => dispatch("go", id);
+    const openBuy = (data) => modal = data;
+    // Переходы из экранов («Все кейсы», «Пополнить», «Наборы»…) — меню само решает, какая вкладка
+    const go = (id) => { modal = null; dispatch("go", id); };
+    const openTopup = () => go("topup");
     const openCase = (index) => dispatch("case", index);
 
     const buyPack = (item) => {
@@ -66,41 +59,37 @@
     };
 
     // Тост «Покупка совершена» по факту списания UZC
+    let toasts = [];
     let prevBalance = null;
     const unsubBalance = accountRedbucks.subscribe((value) => {
-        onBalanceChange(prevBalance, value);
+        if (prevBalance !== null && value < prevBalance) {
+            const t = { id: Date.now(), text: `Списано ${fmt(prevBalance - value)} ${DONATE}` };
+            toasts = toasts.concat([t]).slice(-3);
+            setTimeout(() => toasts = toasts.filter((x) => x.id !== t.id), 3500);
+        }
         prevBalance = value;
     });
     onDestroy(unsubBalance);
 
     // Данные донат-магазина (VIP, наборы, кейсы) — сервер шлёт client.donate.init → donate.init
-    let isLoad = false;
     executeClient("client.donate.load");
-    addListernEvent("donate.init", () => isLoad = true);
+    addListernEvent("donate.init", () => {});
 </script>
 
 <div class="mm-scr mm-shop">
-    {#if NEW[section]}
-        {#key section}<svelte:component this={NEW[section]} bind:this={screen} />{/key}
-    {:else}
-        <div class="ds-root ds-embed">
-            <section class="ds-content">
-                {#if isLoad}
-                    {#key section}<div class="ds-page"><svelte:component this={OLD[section] || Premium} /></div>{/key}
-                {:else}
-                    <div class="ds-loading"><span class="ds-spinner"></span>Загружаем магазин…</div>
-                {/if}
-            </section>
+    {#key section}<svelte:component this={SCREENS[section] || ShopHome} bind:this={screen} />{/key}
+
+    {#if modal}
+        <ShopBuyModal data={modal} close={closeModal} {openTopup} />
+    {/if}
+
+    {#if toasts.length}
+        <div class="atoasts" style="top: auto; bottom: calc(7.5 * var(--srv-rem)); right: calc(12.5 * var(--srv-rem));">
+            {#each toasts as n (n.id)}
+                <div class="ui-toast ui-toast--success" role="status"><div class="ui-toast__icon"><i class="ic ic-sm ic-circle-check" aria-hidden="true"></i></div><div class="ui-toast__main"><div class="ui-toast__title">Покупка совершена</div><div class="ui-toast__text">{n.text}</div></div></div>
+            {/each}
         </div>
     {/if}
-
-    {#if modal && modal.type === "buy"}
-        <ShopBuyModal data={modal.data} close={closeModal} {openTopup} />
-    {:else if modal && modal.type === "topup"}
-        <div class="ds-root" style="z-index: 1000;"><TopupModal close={closeModal} /></div>
-    {/if}
-
-    <div class="ds-root" style="pointer-events: none; z-index: 1001;"><Toasts /></div>
 </div>
 
 <style>

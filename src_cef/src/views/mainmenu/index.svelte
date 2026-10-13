@@ -39,11 +39,10 @@
 
     const close = () => executeClient("client.mainmenu.close");
 
-    // Магазин живёт в этом меню (screens/Shop.svelte); «+» у баланса — окно пополнения
+    // Магазин живёт в этом меню (screens/Shop.svelte); «+» у баланса — Магазин → Пополнить
     let shop;
-    let shopTopup = false;
     const openShop = () => { tab = "shop"; sub = "home"; };
-    const openTopup = () => { tab = "shop"; sub = "home"; shopTopup = true; };
+    const openTopup = () => { tab = "shop"; sub = "topup"; };
     const shopGo = (id) => {
         const target = DONATE_TO_MENU[id];
         if (!target) return;
@@ -55,7 +54,6 @@
         tab = "cases";
         casesGo("case", index);
     };
-    $: if (tab === "shop" && sub === "topup") { sub = "home"; shopTopup = true; }
     $: shopSection = tab === "mini" ? "games" : (SHOP_SECTION[sub] || "home");
 
     $: tabTitle = (TABS.find(t => t.id === tab) || {}).label || "";
@@ -99,7 +97,7 @@
             {:else if tab === "cases"}
                 <div class="mm-scroll mm-cases"><CasesRoot /></div>
             {:else if (tab === "shop" || tab === "mini") && ready}
-                <Shop bind:this={shop} section={shopSection} bind:topup={shopTopup} on:go={(e) => shopGo(e.detail)} on:case={(e) => shopCase(e.detail)} />
+                <Shop bind:this={shop} section={shopSection} on:go={(e) => shopGo(e.detail)} on:case={(e) => shopCase(e.detail)} />
             {:else}
                 <div class="mm-center">
                     <SrvEmptyState icon="construction" title="Раздел в разработке"

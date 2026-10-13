@@ -66,9 +66,15 @@ function scope(text, root) {
     return out.join('\n');
 }
 
+// Иконки, которых нет в menu.css макета, но они нужны экранам (Lucide 0.4xx, ISC)
+const EXTRA_ICONS = {
+    bomb: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="9"/><path d="M14.35 4.65 16.3 2.7a2.41 2.41 0 0 1 3.4 0l1.6 1.6a2.4 2.4 0 0 1 0 3.4l-1.95 1.95"/><path d="m22 2-1.5 1.5"/></svg>',
+};
+const extraCss = Object.entries(EXTRA_ICONS).map(([n, svg]) => `.mm-scr .ic-${n}{--i:${dataUri(svgOf(n) || svg)}}`).join('\n');
+
 const header = (what) => `/* ${what} — СГЕНЕРИРОВАНО src_cef/src/views/mainmenu/gen_menu.mjs из макета Claude Design «Главное меню игрока». Не править руками. */\n`;
 const menuCss = fs.readFileSync(path.join(projDir, 'menu.css'), 'utf8');
-fs.writeFileSync(path.join(here, 'menu.gen.css'), header('menu.css') + units(icons(scope(menuCss, '.mm-scr'))) + '\n');
+fs.writeFileSync(path.join(here, 'menu.gen.css'), header('menu.css') + units(icons(scope(menuCss, '.mm-scr'))) + '\n' + extraCss + '\n');
 
 let screensCss = header('стили экранов (<helmet>)');
 for (const s of screens) {
