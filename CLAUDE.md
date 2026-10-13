@@ -57,6 +57,15 @@ UZC/RB, предметы, имущество, склады фракций/орг
   автономеров» у Mission Row PD за $ (`Core/PlateShop.cs`, `views/plates`), номера юрлиц в донат-магазине за UZC,
   номер — предмет `ItemId.VehicleNumber`, безопасная смена `VehicleManager.RenameNumber`. Проверить позицию NPC в игре.
 
+Сделано 13.10 вечером (в git, выкладка — `scripts/deploy-full.ps1 -Migrate`, его запускает владелец: авто-режим не даёт
+Claude останавливать живой сервер):
+- Логотип TURON UZ RP (артефакт https://claude.ai/artifact/ERB4GrdPdkw15v4dCwbQrJ) → `src_cef/src/ui/ds/brand/` (загрузка,
+  авторизация, HUD, главное меню, админка).
+- JS-ошибки CEF пишутся в `ra3_mainlogs.client_tc` с path `cef` (перехват в `interface/local.html` → `utils/cef.js`).
+  Жалоба «окна не открываются по клавишам» — причина не найдена, смотреть `client_tc` после захода.
+- Номера телефонов РУз: `Players/Phone/Sim/Repository.cs` + `src_cef/src/api/phone.js` (формат, «красота» номера для цены
+  доната — правила в двух местах синхронно), 24/7 — выбор оператора, вайп `database/migrations/2026-10-phones.sql`.
+
 Открытые вопросы:
 - Иконки одежды с `http://127.0.0.1:22012` блокируются браузером игры (Private Network Access) — нужно перенести их в
   `client_packages` или отдавать с публичного адреса.

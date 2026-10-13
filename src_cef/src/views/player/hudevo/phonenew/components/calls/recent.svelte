@@ -1,4 +1,5 @@
 <script>
+    import { parsePhone } from 'api/phone';
     import { translateText } from 'lang'
     import { executeClientToGroup, executeClientAsyncToGroup } from 'api/rage'
     import { TimeFormat } from 'api/moment'
@@ -16,7 +17,7 @@
 
     const onCall = (number) => {
 
-        number = Number (number);
+        number = parsePhone (number);
 
         let check;
 

@@ -138,7 +138,7 @@ namespace Redage.SDK.Models
             new DonatePriceTier(2099, "UZC", "Люкс"),        // 15 000 RB
             new DonatePriceTier(4899, "UZC", "Люкс"),        // 35 000 RB
         };
-        /// <summary>SIM-номер: индекс = длина номера − 1 (1..9 цифр)</summary>
+        /// <summary>SIM-номер: индекс = Sim.Repository.BeautyTier (0 — все цифры одинаковые … 8 — обычный)</summary>
         public DonatePriceTier[] SimNumbers =
         {
             new DonatePriceTier(7699, "UZC", "Люкс"),        // 55 000 RB

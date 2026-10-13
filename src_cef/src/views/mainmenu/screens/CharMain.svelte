@@ -4,6 +4,7 @@
     import moment from 'moment';
     import Icon from '@/ui/ds/Icon.svelte';
     import { fmt } from '@/ui/ds/fmt.js';
+    import { formatPhone } from 'api/phone';
     import { serverDateTime } from 'store/server';
     import { executeClient } from 'api/rage';
     import { fmtDate, daysLeft, daysWord } from '../util.js';
@@ -94,7 +95,7 @@
         <div class="mm-kv mm-kv--tight"><span>Пол</span><span>{genderText}</span></div>
         <div class="mm-kv mm-kv--tight"><span>Регистрация</span><span>{fmtDate(p.createDate)}</span></div>
         <div class="mm-kv mm-kv--tight"><span>ID-карта</span><span>{p.uuid ? "№ " + p.uuid : "—"}</span></div>
-        <div class="mm-kv mm-kv--tight"><span>Телефон</span>{#if p.sim > 0}<span>{p.sim}</span>{:else}<span class="mm-kv__muted">нет сим-карты</span>{/if}</div>
+        <div class="mm-kv mm-kv--tight"><span>Телефон</span>{#if p.sim > 0}<span>{formatPhone(p.sim)}</span>{:else}<span class="mm-kv__muted">нет сим-карты</span>{/if}</div>
         <div class="mm-kv mm-kv--tight"><span>Брак</span>{#if p.wedding}<span>с {p.wedding}</span>{:else}<span class="mm-kv__muted">нет</span>{/if}</div>
     </section>
 

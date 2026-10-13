@@ -3453,6 +3453,8 @@ namespace NeptuneEvo.Core
 
         #region Menus
 
+        private const int SimOperatorIdStep = 1000;
+
         public static void OpenBizShopMenu(ExtPlayer player)
         {
             try
@@ -3468,7 +3470,13 @@ namespace NeptuneEvo.Core
                 {
                     var busProductData = BusProductsData[p.Name];
                     if (busProductData.ItemId != ItemId.Debug) jsonData.Add(new Fractions.Manager.FracMatsData(index, Chars.Repository.ItemsInfo[busProductData.ItemId].Name, Chars.Repository.ItemsInfo[busProductData.ItemId].Icon, $"{p.Price}$", (int)busProductData.ItemId));
-                    else if (p.Name == "Сим-карта") jsonData.Add(new Fractions.Manager.FracMatsData(index, "Сим-карта", "sm-icon-sim", $"{p.Price}$"));
+                    else if (p.Name == "Сим-карта")
+                    {
+                        // одна позиция на оператора: Id = индекс товара + SimOperatorIdStep * (номер оператора + 1)
+                        var ops = Players.Phone.Sim.Repository.Operators;
+                        for (var o = 0; o < ops.Length; o++)
+                            jsonData.Add(new Fractions.Manager.FracMatsData(index + SimOperatorIdStep * (o + 1), $"Сим-карта {ops[o].Name} ({ops[o].Code})", "sm-icon-sim", $"{p.Price}$"));
+                    }
                     else if (p.Name == "Лотерейный билет") jsonData.Add(new Fractions.Manager.FracMatsData(index, "Лотерейный билет", "sm-icon-lotary", $"{p.Price}$"));
                     index++;
                 }
@@ -3490,12 +3498,17 @@ namespace NeptuneEvo.Core
                 if (characterData == null) return;
                 if (sessionData.BizID == -1 || !BizList.ContainsKey(sessionData.BizID)) return;
                 var biz = BizList[sessionData.BizID];
+                var simOperator = index / SimOperatorIdStep - 1;
+                index %= SimOperatorIdStep;
+                if (index < 0 || index >= biz.Products.Count) return;
                 var prod = biz.Products[index];
-                
+
                 if (UpdateData.CanIChange(player, prod.Price, true) != 255) return;
-                
+
                 if (prod.Name == "Сим-карта")
                 {
+                    var ops = Players.Phone.Sim.Repository.Operators;
+                    if (simOperator < 0 || simOperator >= ops.Length) return;
                     if (Chars.Repository.isFreeSlots(player, ItemId.SimCard) != 0) return;
                     
                     if (!takeProd(biz.ID, 1, prod.Name, prod.Price))
@@ -3504,11 +3517,11 @@ namespace NeptuneEvo.Core
                         return;
                     }
 
-                    var number = Players.Phone.Sim.Repository.GenerateSimCard();
-                    
+                    var number = Players.Phone.Sim.Repository.GenerateSimCard(ops[simOperator].Code);
+
                     Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.SimCard, 1, number.ToString());
 
-                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы купили сим-карту с номером {number}. Она добавлена вам в инвентарь", 3000);
+                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы купили сим-карту {ops[simOperator].Name} с номером {Players.Phone.Sim.Repository.Format(number)}. Она добавлена вам в инвентарь", 3000);
                     //Chars.Repository.PlayerStats(player);
                     biz.BuyItemBusiness(characterData.UUID, "Сим-карта", prod.Price);
                     Wallet.Change(player, -prod.Price);

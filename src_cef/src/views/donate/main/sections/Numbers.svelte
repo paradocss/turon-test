@@ -7,6 +7,7 @@
     import PlateEditor from '../../../plates/PlateEditor.svelte';
     import { executeClient } from 'api/rage';
     import { validate } from 'api/validation';
+    import { formatPhone, simBeautyTier, SIM_DONATE_CODES } from 'api/phone';
     import { accountRedbucks } from 'store/account';
     import { charMoney } from 'store/chars';
     import { serverDonatePrices } from 'store/server';
@@ -58,26 +59,28 @@
     const onPlateSpin = () => { plateSetBusy(); executeClient("client.donate.plate.spin"); };
     const onPlateSave = () => { plateSetBusy(); executeClient("client.donate.plate.save"); };
 
-    // ---- Номер SIM: цены по длине номера из settings/donatePrices.json (SimNumbers[len-1]) — те же, что списывает сервер ----
+    // ---- Номер SIM: донатный код (99/88/77/66/55) + 7 цифр; цена по «красоте» — SimNumbers[simBeautyTier] из
+    // settings/donatePrices.json, тот же расчёт делает сервер (Sim.Repository.BeautyTier) ----
+    let simCode = SIM_DONATE_CODES[0];
     let sim = "";
-    const getSimPrice = (text, prices) => {
-        const length = String(Number(text) || "").length;
+    const getSimPrice = (code, text, prices) => {
         const tiers = (prices && prices.SimNumbers) || [];
-        if (!length || !tiers.length) return [0, DONATE, "—"];
-        const tier = tiers[Math.min(length, tiers.length) - 1];
+        if (String(text).length !== 7 || !tiers.length) return [0, DONATE, "—"];
+        const tier = tiers[Math.min(simBeautyTier(Number(text)), tiers.length - 1)];
         return [Number(tier.Price) || 0, tier.Currency || DONATE, tier.Rarity || ""];
     };
-    $: simData = getSimPrice(sim, $serverDonatePrices);
+    $: simData = getSimPrice(simCode, sim, $serverDonatePrices);
 
     const onBuySim = () => {
-        const number = Number(sim);
+        if (String(sim).length !== 7) return toast.error("Введите 7 цифр номера");
+        const number = Number(String(simCode) + sim);
         const check = validate("phonenumber", number);
         if (!check.valid) return toast.error(check.text);
-        const data = getSimPrice(number, $serverDonatePrices);
+        const data = getSimPrice(simCode, sim, $serverDonatePrices);
         if (!data[0]) return toast.error("Цены ещё не загружены");
         if (isDonateCurrency(data[1]) && $accountRedbucks < data[0]) return toast.error(`Недостаточно ${DONATE} на балансе`);
         ds.openBuy({
-            title: `SIM-номер ${number}`,
+            title: `SIM-номер ${formatPhone(number)}`,
             icon: "phone",
             tone: "52, 199, 120",
             desc: "Номер телефона выдаётся как предмет в инвентарь.",
@@ -113,21 +116,32 @@
             <div class="ds-tile__icon"><Icon name="phone" /></div>
             <div>
                 <div class="ds-panel__title">Номер SIM-карты</div>
-                <div class="ds-panel__sub">Чем короче номер — тем он эксклюзивнее</div>
+                <div class="ds-panel__sub">Премиум-код и 7 цифр на выбор. Чем красивее цифры — тем выше редкость</div>
             </div>
         </div>
+        <div class="sim-codes">
+            {#each SIM_DONATE_CODES as code}
+                <button class="ds-btn sim-code" class:primary={code === simCode} on:click={() => simCode = code}>{code}</button>
+            {/each}
+        </div>
         <div class="ds-plate phone">
-            <span class="ds-plate__tag"><Icon name="phone" /></span>
-            <input class="ds-plate__input" type="text" placeholder="777" bind:value={sim} maxlength="9" spellcheck="false"
-                on:input={() => sim = String(sim).replace(/\D+/g, "")} />
+            <span class="ds-plate__tag sim-tag">+998 {simCode}</span>
+            <input class="ds-plate__input" type="text" placeholder="7777777" bind:value={sim} maxlength="7" spellcheck="false"
+                on:input={() => sim = String(sim).replace(/\D+/g, "").slice(0, 7)} />
         </div>
         <div class="ds-panel__meta">
-            {#if sim}<span class="ds-badge {RARITY[simData[2]]}">{simData[2]}</span>{/if}
-            <span class="ds-muted">Номер не должен начинаться с 0</span>
+            {#if sim.length === 7}<span class="ds-badge {RARITY[simData[2]]}">{simData[2]}</span>{/if}
+            <span class="ds-muted">{sim.length === 7 ? formatPhone(Number(String(simCode) + sim)) : "Например: 777-77-77, 123-45-67, ххх-12-12"}</span>
         </div>
         <div class="ds-card__foot">
-            {#if sim}<Price price={simData[0]} currency={simData[1]} size="lg" />{:else}<span class="ds-muted">Введите номер, чтобы узнать цену</span>{/if}
-            <button class="ds-btn primary" disabled={!sim} on:click={onBuySim}>Купить</button>
+            {#if sim.length === 7}<Price price={simData[0]} currency={simData[1]} size="lg" />{:else}<span class="ds-muted">Введите 7 цифр, чтобы узнать цену</span>{/if}
+            <button class="ds-btn primary" disabled={sim.length !== 7} on:click={onBuySim}>Купить</button>
         </div>
     </div>
 </div>
+
+<style>
+    .sim-codes { display: flex; flex-wrap: wrap; margin: 0 -0.25em 0.75em; }
+    .sim-code { margin: 0 0.25em 0.5em; min-width: 3.5em; }
+    .sim-tag { white-space: nowrap; width: auto; padding: 0 0.75em; }
+</style>

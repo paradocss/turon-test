@@ -495,7 +495,7 @@ namespace NeptuneEvo.Cases
                     var amount = item.ValueMax <= item.ValueMin ? item.ValueMin : Rand.Next(item.ValueMin, item.ValueMax);
                     if (item.Name == "Сим-карта")
                     {
-                        amount = Players.Phone.Sim.Repository.GenerateSimCard(item.ValueMin, item.ValueMax);
+                        amount = Players.Phone.Sim.Repository.GenerateDonateSimCard();
                         Players.Phone.Sim.Repository.Add(amount);
                     }
 

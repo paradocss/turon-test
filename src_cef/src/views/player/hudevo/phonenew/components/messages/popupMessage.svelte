@@ -1,5 +1,6 @@
 
 <script>
+    import { parsePhone } from 'api/phone';
     import { translateText } from 'lang'
 
     import {validate} from "api/validation";
@@ -18,7 +19,7 @@
 
         let check;
 
-        const number = Number (numberValue);
+        const number = parsePhone (numberValue);
         check = validate("phonenumber", number);
         if(!check.valid) {
             window.notificationAdd(4, 9, check.text, 3000);

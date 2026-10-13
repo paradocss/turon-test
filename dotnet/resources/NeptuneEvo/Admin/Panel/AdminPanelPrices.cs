@@ -44,7 +44,7 @@ namespace NeptuneEvo.AdminPanel
             ["CharSlot"] = "Доп. слот персонажа",
             ["RefCodeCreate"] = "Создание реф-кода",
             ["VehicleNumbers"] = "Номер авто (уровень редкости)",
-            ["SimNumbers"] = "SIM-номер (по длине: 1..9 цифр)",
+            ["SimNumbers"] = "SIM-номер (по красоте: 0 — 777-77-77 … 8 — обычный)",
             ["BattlePassPremium"] = "Battle Pass: премиум",
             ["BattlePassPremiumPayment"] = "Battle Pass: прямой платёж за премиум",
             ["BattlePassLevels"] = "Battle Pass: пакет уровней",
