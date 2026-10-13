@@ -1,6 +1,6 @@
 <script>
-    // Главное меню игрока (новая дизайн-система, фаза 1). Отдельный view 'MainMenu' — старое меню (M, PlayerGameMenu) не заменяет.
-    // Открытие в игре: событие клиента 'client.mainmenu.open' (src_client/player/mainmenu.js), к клавише не привязано.
+    // Главное меню игрока (новая дизайн-система). Отдельный view 'MainMenu' — старое меню (Esc, PlayerGameMenu) пока не заменяет.
+    // Открытие в игре: F9 → вкладка «Магазин»; событие клиента 'client.mainmenu.open' (src_client/player/mainmenu.js).
     // viewData: { tab, sub } — стартовый раздел (по умолчанию Персонаж → Основное).
     import '@/ui/ds/tokens.css';
     import '@/ui/ds/bundle.css';
@@ -10,11 +10,12 @@
     import { executeClient } from 'api/rage';
     import SrvEmptyState from '@/ui/ds/SrvEmptyState.svelte';
     import { profile } from './data.js';
-    import { TABS, READY, firstSub } from './nav.js';
+    import { TABS, READY, firstSub, SHOP_SECTION, DONATE_TO_MENU } from './nav.js';
     import Header from './parts/Header.svelte';
     import CharRail from './parts/CharRail.svelte';
     import CharMain from './screens/CharMain.svelte';
     import CharStats from './screens/CharStats.svelte';
+    import Shop from './screens/Shop.svelte';
     import CasesRoot from '../cases/CasesRoot.svelte';
     import { view as casesView, go as casesGo, handleEsc as casesEsc } from '../cases/nav.js';
 
@@ -37,8 +38,25 @@
     };
 
     const close = () => executeClient("client.mainmenu.close");
-    // Пока магазин в новом меню не готов — «+» и ссылки на магазин открывают действующий донат-магазин
-    const openShop = () => executeClient("client.mainmenu.openDonate");
+
+    // Магазин живёт в этом меню (screens/Shop.svelte); «+» у баланса — окно пополнения
+    let shop;
+    let shopTopup = false;
+    const openShop = () => { tab = "shop"; sub = "home"; };
+    const openTopup = () => { tab = "shop"; sub = "home"; shopTopup = true; };
+    const shopGo = (id) => {
+        const target = DONATE_TO_MENU[id];
+        if (!target) return;
+        if (target[0] === "cases") { setTab("cases"); return; }
+        tab = target[0];
+        sub = target[1];
+    };
+    const shopCase = (index) => {
+        tab = "cases";
+        casesGo("case", index);
+    };
+    $: if (tab === "shop" && sub === "topup") { sub = "home"; shopTopup = true; }
+    $: shopSection = tab === "mini" ? "games" : (SHOP_SECTION[sub] || "home");
 
     $: tabTitle = (TABS.find(t => t.id === tab) || {}).label || "";
     $: subTitle = (((TABS.find(t => t.id === tab) || {}).chips || []).find(c => c.id === sub) || {}).label || "";
@@ -50,6 +68,7 @@
         if (tag === "INPUT" || tag === "TEXTAREA") return;
         if (e.keyCode === 27) {
             if (tab === "cases" && casesEsc()) return;
+            if (shop && shop.handleEsc()) return;
             close();
         } else if (e.keyCode === 37 || e.keyCode === 39) {
             const i = TABS.findIndex(t => t.id === tab);
@@ -68,7 +87,7 @@
     <div class="mm-win" role="dialog" aria-label="Главное меню">
         <Header {tab} {sub} money={$profile.money} rb={$profile.rb}
             on:tab={(e) => setTab(e.detail)} on:sub={(e) => setSub(e.detail)}
-            on:topup={openShop} on:close={close} />
+            on:topup={openTopup} on:close={close} />
 
         <div class="mm-body">
             {#if withRail}<CharRail p={$profile} />{/if}
@@ -79,12 +98,8 @@
                 <CharStats p={$profile} />
             {:else if tab === "cases"}
                 <div class="mm-scroll mm-cases"><CasesRoot /></div>
-            {:else if tab === "shop" && !ready}
-                <div class="mm-center">
-                    <SrvEmptyState icon="construction" title="Раздел в разработке"
-                        text="Магазин переезжает в это меню. Пока покупки доступны в донат-магазине."
-                        action="Открыть донат-магазин" actionKind="primary" on:action={openShop} />
-                </div>
+            {:else if (tab === "shop" || tab === "mini") && ready}
+                <Shop bind:this={shop} section={shopSection} bind:topup={shopTopup} on:go={(e) => shopGo(e.detail)} on:case={(e) => shopCase(e.detail)} />
             {:else}
                 <div class="mm-center">
                     <SrvEmptyState icon="construction" title="Раздел в разработке"

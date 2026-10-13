@@ -1,20 +1,10 @@
-var donateOpened = false;
+var donateOpened = false; // старое окно DonateMain больше не открывается; флаг оставлен для client.donate.close
 
-global.binderFunctions.o_donate = () => {// F9
-    if (!global.loggedin || global.chatActive ) return;
-
-    if (global.menuCheck()) {
-        if (donateOpened) {
-            global.menuClose();
-            mp.gui.emmit(`window.router.setHud();`);
-            donateOpened = false;
-        }
-	} else {
-        global.menuOpen();
-        donateOpened = true;
-        mp.gui.emmit(`window.router.setView('DonateMain')`);
-        gm.discord(translateText("Изучает донат-меню"));
-	}
+// F9 — магазин переехал в главное меню (views/mainmenu, вкладка «Магазин»)
+global.binderFunctions.o_donate = () => {
+    if (!global.loggedin || global.chatActive) return;
+    global.toggleMainMenu("shop", "home");
+    gm.discord(translateText("Изучает донат-меню"));
 };
 
 // Номера для транспорта: client.donate.plate.* — см. vehicle/plates.js

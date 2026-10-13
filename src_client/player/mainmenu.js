@@ -1,6 +1,6 @@
-// Новое главное меню игрока (CEF view 'MainMenu', src_cef/src/views/mainmenu) — фаза 1.
-// Старое меню (PlayerGameMenu) не трогаем; новое к клавише не привязано, открывается только событием
-// 'client.mainmenu.open' (для разработки: mp.events.call('client.mainmenu.open') или Trigger.ClientEvent с сервера).
+// Новое главное меню игрока (CEF view 'MainMenu', src_cef/src/views/mainmenu).
+// Старое меню (PlayerGameMenu на Esc) пока не трогаем. F9 (o_donate) открывает это меню на вкладке «Магазин»
+// (global.toggleMainMenu); с сервера или для разработки — событие 'client.mainmenu.open' (tab, sub).
 // Данные — те же, что у старого меню: server.gamemenu.updatestats → client.inventory.stats → charStore.
 
 let mainMenuOpened = false;
@@ -40,12 +40,8 @@ gm.events.add('client.mainmenu.stats', () => {
     mp.events.callRemote('server.gamemenu.updatestats');
 });
 
-// «+» у баланса RB и ссылки на магазин: пока магазин не переехал в новое меню — закрываем его и открываем донат-магазин (F9)
-gm.events.add('client.mainmenu.openDonate', () => {
-    try {
-        if (!closeMainMenu()) return;
-        if (global.binderFunctions && global.binderFunctions.o_donate) global.binderFunctions.o_donate();
-    } catch (e) {
-        mp.events.callRemote("client_trycatch", "player/mainmenu", "client.mainmenu.openDonate", e.toString());
-    }
-});
+// Клавиша (F9 — магазин): открыть меню на нужной вкладке или закрыть, если оно уже открыто
+global.toggleMainMenu = (tab = "char", sub = "") => {
+    if (mainMenuOpened) closeMainMenu();
+    else mp.events.call('client.mainmenu.open', tab, sub);
+};

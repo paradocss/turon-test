@@ -154,8 +154,9 @@
         window.events.removeEvent("cef.sapper.end", onEnd);
     });
 
+    // Назад — во вкладку «Мини-игры» главного меню (меню на клиенте остаётся открытым)
     const onExit = () => {
-        window.router.setView('DonateMain');
+        window.router.setView('MainMenu', { tab: "mini", sub: "" });
     }
 </script>
 
