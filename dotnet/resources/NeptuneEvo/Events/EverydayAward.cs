@@ -360,12 +360,29 @@ namespace NeptuneEvo.Events
                 return;
             
             var characterData = player.GetCharacterData();
-            if (characterData == null) 
+            if (characterData == null)
                 return;
-            
+
+            // Только сегодняшний день (6 ч сегодня) или недельный бонус (70 ч за неделю) — как показывает OnRewardsList
+            if (slotId < 0 || slotId > WeekBonusSlotId)
+                return;
+            characterData.Time = Main.GetCurrencyTime(player, characterData.Time);
+            if (Main.WeekInfo != accountData.ReceivedAwardWeek)
+            {
+                OnRewardsList(player);
+                return;
+            }
+            var isToday = slotId == WeekToInt[InitDayOfWeek];
+            var isWeekBonus = slotId == WeekBonusSlotId;
+            if (!isToday && !isWeekBonus)
+            {
+                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Эту награду сейчас забрать нельзя", 3000);
+                return;
+            }
+
             if (!Convert.ToBoolean(accountData.ReceivedAward[slotId]))
             {
-                if (characterData.Time.TodayTime >= GameTime)
+                if (isToday ? characterData.Time.TodayTime >= GameTime : characterData.Time.WeekTime >= WeekGameTime)
                 {
                     accountData.ReceivedAward[slotId] = 1;
                     GiveBonus(player, slotId);
@@ -453,7 +470,8 @@ namespace NeptuneEvo.Events
             if (accountData == null) 
                 return;
 
-            var donateData = DonateToBonus[slotId];
+            if (!DonateToBonus.TryGetValue(slotId, out var donateData))
+                return;
             if (!Convert.ToBoolean(accountData.ReceivedAward[slotId]))
             {
                 if (accountData.ReceivedAwardDonate >= donateData)
