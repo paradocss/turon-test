@@ -3374,6 +3374,7 @@ namespace NeptuneEvo
 
                 Chars.Repository.InitItems();
                 Chars.Repository.InitRoulette();
+                Cases.CaseService.Init();
 
                 BattlePass.Repository.Init();
                 
@@ -3732,6 +3733,7 @@ namespace NeptuneEvo
                     foreachPlayer.UpdateOrganizationTime();
 
                     BattlePass.Repository.UpdateTime(foreachPlayer);
+                    Cases.CaseService.OnMinute(foreachPlayer);
 
                     if (foreachCharacterData.DemorganTime <= 0)
                     {
@@ -3739,15 +3741,6 @@ namespace NeptuneEvo
                         {
                             case 120:
                                 OnlineReward(foreachPlayer, 2, 1);
-                                break;
-                            case 180:
-                                Chars.Repository.AddNewItemWarehouse(foreachPlayer, ItemId.Case0, 1);
-                                Trigger.ClientEvent(foreachPlayer, "client.roullete.updateCase", 1);
-                                if (!foreachCharacterData.Achievements[17])
-                                {
-                                    foreachCharacterData.Achievements[17] = true;
-                                    Notify.SendToKey(foreachPlayer, NotifyType.Alert, NotifyPosition.BottomCenter, $"В донат-меню в разделе Рулетка Вам стал доступен Бесплатный Ежедневный кейс. Бесплатно открыть его можно 1 раз в день, отыграв 3 часа.", 30000, 21);
-                                }
                                 break;
                             case 240:
                                 OnlineReward(foreachPlayer, 4, 2);

@@ -57,11 +57,16 @@ namespace NeptuneEvo.Persistence
             public List<Houses.Garage> Garages = new List<Houses.Garage>();
             public List<Core.Business> Businesses = new List<Core.Business>();
             public List<BankSnapshot> Banks = new List<BankSnapshot>();
+            public List<KeyValuePair<(string, int), int>> CaseOwned = new List<KeyValuePair<(string, int), int>>();
+            public List<KeyValuePair<string, (int, string)>> CaseStates = new List<KeyValuePair<string, (int, string)>>();
+            public List<KeyValuePair<string, CaseWins>> CaseWinInserts = new List<KeyValuePair<string, CaseWins>>();
+            public List<string> CaseWinDeletes = new List<string>();
 
             public bool IsEmpty =>
                 Money.Count == 0 && RedBucks.Count == 0 && ItemUpdates.Count == 0 && ItemDeletes.Count == 0 &&
                 VehicleHolders.Count == 0 && Houses.Count == 0 && Garages.Count == 0 && Businesses.Count == 0 &&
-                Banks.Count == 0;
+                Banks.Count == 0 && CaseOwned.Count == 0 && CaseStates.Count == 0 &&
+                CaseWinInserts.Count == 0 && CaseWinDeletes.Count == 0;
         }
 
         // Грязные наборы. Значение - последнее известное состояние (коалесинг: много изменений -> одна запись).
@@ -70,6 +75,11 @@ namespace NeptuneEvo.Persistence
         private static readonly ConcurrentDictionary<int, ItemUpdateData> DirtyItemUpdates = new ConcurrentDictionary<int, ItemUpdateData>();
         private static readonly ConcurrentDictionary<int, byte> DirtyItemDeletes = new ConcurrentDictionary<int, byte>();
         private static readonly ConcurrentDictionary<string, byte> DirtyVehicleHolders = new ConcurrentDictionary<string, byte>();
+        // Кейсы (NeptuneEvo.Cases)
+        private static readonly ConcurrentDictionary<(string, int), int> DirtyCaseOwned = new ConcurrentDictionary<(string, int), int>();
+        private static readonly ConcurrentDictionary<string, (int, string)> DirtyCaseStates = new ConcurrentDictionary<string, (int, string)>();
+        private static readonly ConcurrentDictionary<string, CaseWins> DirtyCaseWinInserts = new ConcurrentDictionary<string, CaseWins>();
+        private static readonly ConcurrentDictionary<string, byte> DirtyCaseWinDeletes = new ConcurrentDictionary<string, byte>();
 
         // Atomic(): main-поток берёт read-lock на время передачи, flush берёт write-lock только на время "снимка" (микросекунды).
         private static readonly ReaderWriterLockSlim BatchLock = new ReaderWriterLockSlim(LockRecursionPolicy.SupportsRecursion);
@@ -156,6 +166,35 @@ namespace NeptuneEvo.Persistence
         {
             if (string.IsNullOrEmpty(number)) return;
             DirtyVehicleHolders[number] = 0;
+        }
+
+        public static void MarkCaseOwned(string login, int caseId, int count)
+        {
+            if (string.IsNullOrEmpty(login)) return;
+            DirtyCaseOwned[(login, caseId)] = count;
+        }
+
+        public static void MarkCaseState(string login, int playtime, string pity)
+        {
+            if (string.IsNullOrEmpty(login)) return;
+            DirtyCaseStates[login] = (playtime, pity);
+        }
+
+        public static void MarkCaseWinInsert(string login, Cases.CaseWin win)
+        {
+            if (string.IsNullOrEmpty(login)) return;
+            DirtyCaseWinInserts[win.Id] = new CaseWins
+            {
+                Id = win.Id, Login = login, CaseId = win.CaseId, ItemIndex = win.ItemIndex, Name = win.Name,
+                Amount = win.Amount, Price = win.Price, Created = win.Created
+            };
+        }
+
+        public static void MarkCaseWinDelete(string id)
+        {
+            // Выигрыш ещё не записан - просто не записываем его. DELETE всё равно отправим (строка могла уже уйти в БД в текущем flush).
+            DirtyCaseWinInserts.TryRemove(id, out _);
+            DirtyCaseWinDeletes[id] = 0;
         }
 
         /// <summary>Разбудить поток сохранения немедленно (не ждать 3 секунды).</summary>
@@ -270,6 +309,7 @@ namespace NeptuneEvo.Persistence
         {
             return !DirtyMoney.IsEmpty || !DirtyRedBucks.IsEmpty || !DirtyItemUpdates.IsEmpty ||
                    !DirtyItemDeletes.IsEmpty || !DirtyVehicleHolders.IsEmpty ||
+                   !DirtyCaseOwned.IsEmpty || !DirtyCaseStates.IsEmpty || !DirtyCaseWinInserts.IsEmpty || !DirtyCaseWinDeletes.IsEmpty ||
                    MoneySystem.Bank.Accounts.Values.Any(b => b.IsSave) ||
                    NeptuneEvo.Houses.HouseManager.Houses.ToList().Any(h => h != null && h.IsSave) ||
                    NeptuneEvo.Houses.GarageManager.Garages.Values.ToList().Any(g => g != null && g.IsSave) ||
@@ -330,6 +370,10 @@ namespace NeptuneEvo.Persistence
                 batch.ItemUpdates = Drain(DirtyItemUpdates);
                 batch.ItemDeletes = Drain(DirtyItemDeletes).Select(kv => kv.Key).ToList();
                 batch.VehicleHolders = Drain(DirtyVehicleHolders).Select(kv => kv.Key).ToList();
+                batch.CaseOwned = Drain(DirtyCaseOwned);
+                batch.CaseStates = Drain(DirtyCaseStates);
+                batch.CaseWinInserts = Drain(DirtyCaseWinInserts);
+                batch.CaseWinDeletes = Drain(DirtyCaseWinDeletes).Select(kv => kv.Key).ToList();
 
                 foreach (var house in houses)
                 {
@@ -450,6 +494,29 @@ namespace NeptuneEvo.Persistence
                         .UpdateAsync();
                 }
 
+                foreach (var kv in batch.CaseOwned)
+                {
+                    await db.InsertOrReplaceAsync(new CaseOwned { Login = kv.Key.Item1, CaseId = kv.Key.Item2, Count = kv.Value });
+                }
+
+                foreach (var kv in batch.CaseStates)
+                {
+                    await db.InsertOrReplaceAsync(new CaseState { Login = kv.Key, Playtime = kv.Value.Item1, Pity = kv.Value.Item2 });
+                }
+
+                foreach (var kv in batch.CaseWinInserts)
+                {
+                    await db.InsertOrReplaceAsync(kv.Value);
+                }
+
+                foreach (var id in batch.CaseWinDeletes)
+                {
+                    var winId = id;
+                    await db.CaseWins
+                        .Where(v => v.Id == winId)
+                        .DeleteAsync();
+                }
+
                 // Save() этих сущностей сами ловят исключения и сбрасывают IsSave - вызываем как есть.
                 foreach (var house in batch.Houses)
                     await house.Save(db);
@@ -492,6 +559,17 @@ namespace NeptuneEvo.Persistence
                 DirtyItemDeletes.TryAdd(id, 0);
             foreach (var number in batch.VehicleHolders)
                 DirtyVehicleHolders.TryAdd(number, 0);
+            foreach (var kv in batch.CaseOwned)
+                DirtyCaseOwned.TryAdd(kv.Key, kv.Value);
+            foreach (var kv in batch.CaseStates)
+                DirtyCaseStates.TryAdd(kv.Key, kv.Value);
+            foreach (var id in batch.CaseWinDeletes)
+                DirtyCaseWinDeletes.TryAdd(id, 0);
+            foreach (var kv in batch.CaseWinInserts)
+            {
+                if (!DirtyCaseWinDeletes.ContainsKey(kv.Key))
+                    DirtyCaseWinInserts.TryAdd(kv.Key, kv.Value);
+            }
             foreach (var house in batch.Houses)
                 house.IsSave = true;
             foreach (var garage in batch.Garages)

@@ -135,7 +135,7 @@ namespace NeptuneEvo.Chars
         {
             try
             {
-                Repository.RouletteBuyCase(player, caseid, count);
+                Cases.CaseService.Buy(player, caseid, count); // новая система кейсов (Cases/CaseService.cs)
             }
             catch (Exception e)
             {
@@ -147,7 +147,7 @@ namespace NeptuneEvo.Chars
         {
             try
             {
-                Repository.RouletteOpenCase(player, caseid, count);
+                Cases.CaseService.Open(player, caseid, count);
             }
             catch (Exception e)
             {

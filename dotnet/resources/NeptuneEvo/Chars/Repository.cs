@@ -1681,7 +1681,7 @@ namespace NeptuneEvo.Chars
             5,
             5
         };
-        private static void RouletteWinAnnounce(ExtPlayer player, int caseid, RouletteItemData RouletteItem, int amount, bool type, byte bonuscase)
+        internal static void RouletteWinAnnounce(ExtPlayer player, int caseid, RouletteItemData RouletteItem, int amount, bool type, byte bonuscase)
         {
             try
             {
@@ -1796,6 +1796,26 @@ namespace NeptuneEvo.Chars
                 }
                 if (isAllDone) sessionData.RouletteData.Clear();
                 RouletteWinAnnounce(player, returnPlayerData.CaseID, returnPlayerData.Item, returnPlayerData.Amount, type, returnPlayerData.FreeCaseBonus);
+                RouletteGrant(player, returnPlayerData, type);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"RouletteConfirmCase Exception: {e.ToString()}");
+            }
+        }
+
+        /// <summary>
+        /// Выдать выигрыш кейса (type = false) или продать его за RedBucks (type = true).
+        /// Используется старой рулеткой и новой системой кейсов (NeptuneEvo.Cases).
+        /// </summary>
+        public static void RouletteGrant(ExtPlayer player, RouletteData returnPlayerData, bool type)
+        {
+            try
+            {
+                var characterData = player.GetCharacterData();
+                if (characterData == null) return;
+                var accountData = player.GetAccountData();
+                if (accountData == null) return;
                 if (type)
                 {
                     switch (returnPlayerData.Item.Name)
@@ -1998,7 +2018,7 @@ namespace NeptuneEvo.Chars
             }
             catch (Exception e)
             {
-                Log.Write($"RouletteConfirmCase Exception: {e.ToString()}");
+                Log.Write($"RouletteGrant Exception: {e.ToString()}");
             }
         }
         public static void UpdateVipStatus(ExtPlayer player, int rank, int days, bool force = false, bool logWrite = false, string logMessagePrefix = "RefVIP")
@@ -3902,6 +3922,9 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
             try
             {
                 if (player != null && !player.IsCharacterData()) return -1;
+                // Кейсы не лежат в инвентаре - сразу в «Мои кейсы»
+                if (player != null && (Location == "inventory" || Location == "warehouse") && Cases.CaseService.TryGiveCaseItem(player, ItemId, count))
+                    return 0;
                 int success = -1;
                 AddInventoryArray(locationName, Location);
 
@@ -4031,6 +4054,10 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
             try
             {
                 if (player == null)
+                    return;
+
+                // Кейсы не лежат на складе - сразу в «Мои кейсы»
+                if (Cases.CaseService.TryGiveCaseItem(player, ItemId, count))
                     return;
                 
                 var uuid = player.GetUUID();
