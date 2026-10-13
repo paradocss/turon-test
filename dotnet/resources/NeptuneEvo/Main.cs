@@ -2752,28 +2752,7 @@ namespace NeptuneEvo
                                     }
                                     if (Fractions.Ticket.IsVehicleTickets(vehicleData.SqlId))
                                         return;
-                                    int price = 0;
-                                    if (BusinessManager.BusProductsData.ContainsKey(vehicleData.Model))
-                                    {
-                                        switch (accountData.VipLvl)
-                                        {
-                                            case 0: // None
-                                            case 1: // Bronze
-                                            case 2: // Silver
-                                                price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.4);
-                                                break;
-                                            case 3: // Gold
-                                                price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.5);
-                                                break;
-                                            case 4: // Platinum
-                                            case 5: // Media Platinum
-                                                price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.6);
-                                                break;
-                                            default:
-                                                price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.4);
-                                                break;
-                                        }
-                                    }
+                                    int price = Houses.HouseManager.GetCarGovSellPrice(accountData.VipLvl, vehicleData.Model);
                                     MoneySystem.Wallet.Change(player, price);
                                     GameLog.Money($"server", $"player({characterData.UUID})", price, $"carSell({vehicleData.Model}, {number})");
                                     //Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouSellCar, vehicleData.Model, number, MoneySystem.Wallet.Format(price)), 3000);

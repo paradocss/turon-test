@@ -40,6 +40,42 @@ gm.events.add('client.mainmenu.stats', () => {
     mp.events.callRemote('server.gamemenu.updatestats');
 });
 
+// Персонаж → Транспорт: список с сервера (Players/Phone/Cars/MenuCars.cs) + название и ходовые модели из игры
+gm.events.add('client.mainmenu.carsLoad', () => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.mainmenu.cars');
+});
+
+const modelInfo = (model) => {
+    const hash = mp.game.joaat(String(model || "").toLowerCase());
+    const info = { name: "", speed: 0, accel: 0, brake: 0, grip: 0 };
+    try {
+        const label = mp.game.vehicle.getDisplayNameFromVehicleModel(hash);
+        const text = label ? mp.game.ui.getLabelText(label) : "";
+        info.name = text && text !== "NULL" ? text : "";
+    } catch (e) {}
+    try { info.speed = Math.round(mp.game.vehicle.getVehicleModelMaxSpeed(hash) * 3.6); } catch (e) {}
+    try { info.accel = mp.game.vehicle.getVehicleModelAcceleration(hash); } catch (e) {}
+    try { info.brake = mp.game.vehicle.getVehicleModelMaxBraking(hash); } catch (e) {}
+    try { info.grip = mp.game.vehicle.getVehicleModelMaxTraction(hash); } catch (e) {}
+    return info;
+};
+
+gm.events.add('client.mainmenu.cars', (json) => {
+    try {
+        const data = JSON.parse(json);
+        (data.cars || []).forEach((c) => { c.info = modelInfo(c.m); });
+        mp.gui.emmit(`window.listernEvent('mm.cars', ${JSON.stringify(JSON.stringify(data))})`);
+    } catch (e) {
+        mp.events.callRemote("client_trycatch", "player/mainmenu", "client.mainmenu.cars", e.toString());
+    }
+});
+
+// Метка на карте из экранов меню (работы, имущество, штрафстоянка)
+gm.events.add('client.mainmenu.waypoint', (x, y) => {
+    try { mp.game.ui.setNewWaypoint(Number(x) || 0, Number(y) || 0); } catch (e) {}
+});
+
 // Клавиша (F9 — магазин): открыть меню на нужной вкладке или закрыть, если оно уже открыто
 global.toggleMainMenu = (tab = "char", sub = "") => {
     if (mainMenuOpened) closeMainMenu();

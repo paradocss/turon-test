@@ -15,6 +15,9 @@
     import CharRail from './parts/CharRail.svelte';
     import CharMain from './screens/CharMain.svelte';
     import CharStats from './screens/CharStats.svelte';
+    import CharVehicles from './screens/char/CharVehicles.svelte';
+    import CharSkills from './screens/char/CharSkills.svelte';
+    import CharJobs from './screens/char/CharJobs.svelte';
     import Shop from './screens/Shop.svelte';
     import RewardsBP from './screens/rewards/RewardsBP.svelte';
     import RewardsDaily from './screens/rewards/RewardsDaily.svelte';
@@ -66,7 +69,7 @@
     $: tabTitle = (TABS.find(t => t.id === tab) || {}).label || "";
     $: subTitle = (((TABS.find(t => t.id === tab) || {}).chips || []).find(c => c.id === sub) || {}).label || "";
     $: ready = READY[`${tab}/${sub}`];
-    $: withRail = tab === "char";
+    $: withRail = tab === "char" && (sub === "main" || sub === "stats");
 
     const onKey = (e) => {
         const tag = (e.target && e.target.tagName) || "";
@@ -95,13 +98,19 @@
             on:tab={(e) => setTab(e.detail)} on:sub={(e) => setSub(e.detail)}
             on:topup={openTopup} on:close={close} />
 
-        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini" || (tab === "rewards" && (sub === "bp" || sub === "daily" || sub === "donate")) || ((tab === "faction" || tab === "support" || tab === "settings") && ready)}>
+        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini" || (tab === "rewards" && (sub === "bp" || sub === "daily" || sub === "donate")) || ((tab === "faction" || tab === "support" || tab === "settings" || (tab === "char" && !withRail)) && ready)}>
             {#if withRail}<CharRail p={$profile} />{/if}
 
             {#if tab === "char" && sub === "main"}
                 <CharMain p={$profile} on:go={(e) => sub = e.detail} on:shop={openShop} />
             {:else if tab === "char" && sub === "stats"}
                 <CharStats p={$profile} />
+            {:else if tab === "char" && sub === "veh"}
+                <CharVehicles bind:this={screen} />
+            {:else if tab === "char" && sub === "skills"}
+                <CharSkills />
+            {:else if tab === "char" && sub === "jobs"}
+                <CharJobs />
             {:else if tab === "cases"}
                 <div class="mm-scroll mm-cases"><CasesRoot /></div>
             {:else if tab === "rewards" && sub === "bp"}

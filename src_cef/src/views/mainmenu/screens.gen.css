@@ -746,3 +746,6 @@
 
 /* CharJobs */
 .mm-scr--CharJobs .lvl-tag{flex:none;width:calc(3.25 * var(--srv-rem));text-align:center;font-size:calc(0.6875 * var(--srv-rem));font-weight:700;letter-spacing:0.08em;color:var(--text-muted);text-transform:uppercase}
+
+/* CharVehicles */
+

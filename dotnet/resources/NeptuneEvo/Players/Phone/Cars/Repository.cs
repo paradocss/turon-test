@@ -130,13 +130,8 @@ namespace NeptuneEvo.Players.Phone.Cars
 
                     if (vehicleData.Holder == sessionData.Name)//sell
                     {
-                        var price = 0;
-
-                        if (BusinessManager.BusProductsData.ContainsKey(vehicleData.Model))
-                            price = MoneySystem.Wallet.GetPriceToVip(player,
-                                BusinessManager.BusProductsData[vehicleData.Model].Price);
-
-                        carData.Add(price); 
+                        var accountData = player.GetAccountData();
+                        carData.Add(HouseManager.GetCarGovSellPrice(accountData?.VipLvl ?? 0, vehicleData.Model)); // столько же заплатит CAR_SELL_TOGOV
                     }
 
                     if (ownerName == vehicleData.Holder)

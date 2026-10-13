@@ -21,7 +21,7 @@ export const firstSub = (tabId) => {
 
 // Готовые экраны; остальное — заглушка «Раздел в разработке»
 export const READY = {
-    "char/main": true, "char/stats": true, "cases/list": true, "cases/mine": true, "cases/wins": true,
+    "char/main": true, "char/stats": true, "char/veh": true, "char/skills": true, "char/jobs": true, "cases/list": true, "cases/mine": true, "cases/wins": true,
     "shop/home": true, "shop/packs": true, "shop/premium": true, "shop/numbers": true, "shop/services": true,
     "shop/currency": true, "shop/topup": true, "mini/": true,
     "rewards/bp": true, "rewards/daily": true, "rewards/donate": true,
