@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using GTANetworkAPI;
@@ -1178,7 +1178,7 @@ namespace NeptuneEvo.Fractions
                     if (targetSessionData != null)
                     {
                         targetSessionData.Following = null;
-                        Trigger.ClientEvent(target, "follow", false);
+                        Trigger.ClientEvent(target, "setFollow", false); // было "follow" — такого события на клиенте нет
                     }
                 }
             }

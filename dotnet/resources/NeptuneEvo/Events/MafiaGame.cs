@@ -657,7 +657,7 @@ namespace NeptuneEvo.Core
                                 if (MafiaPlayer.IsCharacterData() && foreachSessionData != null)
                                 {
                                     Notify.Send(MafiaPlayer, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoPlayersMafia), 3000);
-                                    Trigger.ClientEvent(MafiaPlayer, "mafiaLobbyFunctions_client", 2);
+                                    Trigger.ClientEvent(MafiaPlayer, "airsoft_lobbyMenuHandler", 2); // закрыть окно ожидания (обработчика mafiaLobbyFunctions_client на клиенте нет)
                                     Wallet.Change(MafiaPlayer, +Math.Abs(LobbyList[index].LobbyPrice));
                                     foreachSessionData.InMafiaLobby = -1;
                                 }
