@@ -1,0 +1,164 @@
+/* SERVER NAME — токены дизайн-системы. СГЕНЕРИРОВАНО из tokens.json (artifact VobG8EtTd4atESvwxeYe9n).
+   Все переменные живут в .srv-ui (а не в :root), чтобы не задеть старые экраны.
+   Масштаб: вместо html { font-size: clamp(...) } используется --srv-rem — тот же clamp, заданный на корне .srv-ui.
+   Все размеры «N rem» из дизайн-системы записаны как calc(N * var(--srv-rem)): 1 --srv-rem = 16px на 1080p,
+   интерфейс пропорционально масштабируется от 1280×720 до 2560×1440 и не зависит от font-size у html. */
+
+@font-face { font-family: 'Tektur'; src: url('./fonts/Tektur-Variable.woff2') format('woff2'); font-weight: 400 900; font-stretch: 75% 100%; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Onest'; src: url('./fonts/Onest-Variable.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+
+.srv-ui {
+  --srv-rem: clamp(10.67px, calc(100vh / 67.5), 21.33px);
+  /* color */
+  --bg: #07090e;
+  --bg-elevated: #0c1018;
+  --surface-1: #111723;
+  --surface-2: #171f2e;
+  --surface-3: #1f293b;
+  --overlay: rgba(4, 6, 10, 0.72);
+  --glass-bg: rgba(15, 20, 31, 0.9);
+  --glass-bg-light: rgba(15, 20, 31, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.05);
+  --border: #263044;
+  --border-control: #66728c;
+  --text-primary: #f3f5f9;
+  --text-secondary: #b6bfcf;
+  --text-muted: #8a95aa;
+  --text-disabled: #59637a;
+  --text-on-accent: #041219;
+  --text-on-strong: #ffffff;
+  --accent: #35d0f0;
+  --accent-hover: #6adff7;
+  --accent-pressed: #1fb3d3;
+  --accent-soft: rgba(53, 208, 240, 0.14);
+  --success: #3ddc97;
+  --success-soft: rgba(61, 220, 151, 0.14);
+  --warning: #ffb547;
+  --warning-soft: rgba(255, 181, 71, 0.14);
+  --danger: #ff6369;
+  --danger-fill: #d93a40;
+  --danger-soft: rgba(255, 99, 105, 0.14);
+  --info: #6aa9ff;
+  --info-soft: rgba(106, 169, 255, 0.14);
+  --money: #72d572;
+  --money-soft: rgba(114, 213, 114, 0.14);
+  --donate: #ff4f96;
+  --donate-soft: rgba(255, 79, 150, 0.14);
+  --donate-fill: #e0206c;
+  --donate-fill-end: #d1351f;
+  --rarity-common: #9fb0c8;
+  --rarity-common-glow: rgba(159, 176, 200, 0.4);
+  --rarity-common-deep: #2a3445;
+  --rarity-uncommon: #5a9bff;
+  --rarity-uncommon-glow: rgba(90, 155, 255, 0.5);
+  --rarity-uncommon-deep: #15305e;
+  --rarity-rare: #b385ff;
+  --rarity-rare-glow: rgba(179, 133, 255, 0.5);
+  --rarity-rare-deep: #33196a;
+  --rarity-epic: #ff5a63;
+  --rarity-epic-glow: rgba(255, 90, 99, 0.5);
+  --rarity-epic-deep: #5c1520;
+  --rarity-legendary: #ffc53d;
+  --rarity-legendary-glow: rgba(255, 197, 61, 0.55);
+  --rarity-legendary-deep: #5a3d0c;
+  --focus: #35d0f0;
+  --skeleton: #1c2536;
+  --skeleton-shine: #273248;
+  /* type */
+  --font-display: Tektur, "Arial Narrow", sans-serif;
+  --font-text: Onest, "Segoe UI", Arial, sans-serif;
+  /* spacing */
+  --space-1: calc(0.25 * var(--srv-rem));
+  --space-2: calc(0.5 * var(--srv-rem));
+  --space-3: calc(0.75 * var(--srv-rem));
+  --space-4: calc(1 * var(--srv-rem));
+  --space-6: calc(1.5 * var(--srv-rem));
+  --space-8: calc(2 * var(--srv-rem));
+  --space-12: calc(3 * var(--srv-rem));
+  /* radius */
+  --radius-sm: calc(0.375 * var(--srv-rem));
+  --radius-md: calc(0.625 * var(--srv-rem));
+  --radius-lg: calc(1 * var(--srv-rem));
+  --radius-pill: 9999px;
+  /* shadow */
+  --elevation-1: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.25);
+  --elevation-2: 0 4px 12px rgba(0, 0, 0, 0.45), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --elevation-3: 0 24px 64px rgba(0, 0, 0, 0.6), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
+  --focus-ring: 0 0 0 2px #07090e, 0 0 0 4px #35d0f0;
+  --glow-accent: 0 0 0 1px rgba(53, 208, 240, 0.5), 0 0 24px rgba(53, 208, 240, 0.35);
+  --glow-donate: 0 0 0 1px rgba(255, 79, 150, 0.55), 0 6px 28px rgba(224, 32, 108, 0.45);
+  --glow-common: 0 0 0 1px rgba(159, 176, 200, 0.35), 0 0 20px rgba(159, 176, 200, 0.2);
+  --glow-uncommon: 0 0 0 1px rgba(90, 155, 255, 0.5), 0 0 24px rgba(90, 155, 255, 0.35);
+  --glow-rare: 0 0 0 1px rgba(179, 133, 255, 0.5), 0 0 28px rgba(179, 133, 255, 0.4);
+  --glow-epic: 0 0 0 1px rgba(255, 90, 99, 0.55), 0 0 32px rgba(255, 90, 99, 0.45);
+  --glow-legendary: 0 0 0 1px rgba(255, 197, 61, 0.6), 0 0 40px rgba(255, 197, 61, 0.5);
+  /* blur */
+  --blur-sm: 8px;
+  --blur-md: 16px;
+  --blur-lg: 24px;
+  /* gradient */
+  --gradient-common: linear-gradient(180deg, #2a3445 0%, #111723 100%);
+  --gradient-uncommon: linear-gradient(180deg, #15305e 0%, #111723 100%);
+  --gradient-rare: linear-gradient(180deg, #33196a 0%, #111723 100%);
+  --gradient-epic: linear-gradient(180deg, #5c1520 0%, #111723 100%);
+  --gradient-legendary: linear-gradient(180deg, #5a3d0c 0%, #111723 100%);
+  --gradient-donate: linear-gradient(135deg, #e0206c 0%, #d1351f 100%);
+  /* duration */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 400ms;
+  --duration-reel: 6000ms;
+  /* easing */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-reel: cubic-bezier(0.08, 0.82, 0.17, 1);
+  /* zIndex */
+  --z-hud: 10;
+  --z-menu: 100;
+  --z-overlay: 900;
+  --z-modal: 1000;
+  --z-toast: 1100;
+  --z-tooltip: 1200;
+}
+
+/* Стили текста */
+.srv-ui .t-display { font-family: var(--font-display); font-size: calc(3 * var(--srv-rem)); line-height: 1.05; font-weight: 800; letter-spacing: -0.01em; }
+.srv-ui .t-h1 { font-family: var(--font-display); font-size: calc(2 * var(--srv-rem)); line-height: 1.15; font-weight: 700; letter-spacing: 0; }
+.srv-ui .t-h2 { font-family: var(--font-display); font-size: calc(1.5 * var(--srv-rem)); line-height: 1.2; font-weight: 700; letter-spacing: 0; }
+.srv-ui .t-num-display { font-family: var(--font-display); font-size: calc(2.25 * var(--srv-rem)); line-height: 1.1; font-weight: 700; letter-spacing: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.srv-ui .t-h3 { font-family: var(--font-text); font-size: calc(1.125 * var(--srv-rem)); line-height: 1.35; font-weight: 700; letter-spacing: 0; }
+.srv-ui .t-body { font-family: var(--font-text); font-size: calc(0.9375 * var(--srv-rem)); line-height: 1.5; font-weight: 400; letter-spacing: 0; }
+.srv-ui .t-body-small { font-family: var(--font-text); font-size: calc(0.8125 * var(--srv-rem)); line-height: 1.45; font-weight: 400; letter-spacing: 0; }
+.srv-ui .t-caption { font-family: var(--font-text); font-size: calc(0.75 * var(--srv-rem)); line-height: 1.35; font-weight: 500; letter-spacing: 0.01em; }
+.srv-ui .t-overline { font-family: var(--font-text); font-size: calc(0.6875 * var(--srv-rem)); line-height: 1.3; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+.srv-ui .t-label { font-family: var(--font-text); font-size: calc(0.875 * var(--srv-rem)); line-height: 1.2; font-weight: 600; letter-spacing: 0.01em; }
+.srv-ui .t-num { font-family: var(--font-text); font-size: calc(1 * var(--srv-rem)); line-height: 1.25; font-weight: 700; letter-spacing: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.srv-ui .t-num-small { font-family: var(--font-text); font-size: calc(0.8125 * var(--srv-rem)); line-height: 1.25; font-weight: 600; letter-spacing: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* 4 игровые редкости (канвас «Главное меню игрока», v4): синяя < жёлтая < розовая < красная.
+   Цвета common…legendary из tokens.json сведены к ним: common/uncommon → синяя, rare → жёлтая, epic → розовая, legendary → красная.
+   В разметке кейсов — классы r-blue / r-yellow / r-pink / r-red (индекс цвета с сервера 0…3). */
+.srv-ui {
+  --rarity-blue: #4f8dff; --rarity-yellow: #ffc53d; --rarity-pink: #ff5ab4; --rarity-red: #ff4848;
+  --rarity-common: #4f8dff; --rarity-common-glow: rgba(79, 141, 255, 0.5); --rarity-common-deep: #15305e;
+  --gradient-common: linear-gradient(180deg, #15305e 0%, #111723 100%);
+  --glow-common: 0 0 0 1px rgba(79, 141, 255, 0.5), 0 0 24px rgba(79, 141, 255, 0.35);
+  --rarity-uncommon: #4f8dff; --rarity-uncommon-glow: rgba(79, 141, 255, 0.5); --rarity-uncommon-deep: #15305e;
+  --gradient-uncommon: linear-gradient(180deg, #15305e 0%, #111723 100%);
+  --glow-uncommon: 0 0 0 1px rgba(79, 141, 255, 0.5), 0 0 24px rgba(79, 141, 255, 0.35);
+  --rarity-rare: #ffc53d; --rarity-rare-glow: rgba(255, 197, 61, 0.5); --rarity-rare-deep: #5a3d0c;
+  --gradient-rare: linear-gradient(180deg, #5a3d0c 0%, #111723 100%);
+  --glow-rare: 0 0 0 1px rgba(255, 197, 61, 0.55), 0 0 28px rgba(255, 197, 61, 0.4);
+  --rarity-epic: #ff5ab4; --rarity-epic-glow: rgba(255, 90, 180, 0.5); --rarity-epic-deep: #5c1545;
+  --gradient-epic: linear-gradient(180deg, #5c1545 0%, #111723 100%);
+  --glow-epic: 0 0 0 1px rgba(255, 90, 180, 0.55), 0 0 32px rgba(255, 90, 180, 0.45);
+  --rarity-legendary: #ff4848; --rarity-legendary-glow: rgba(255, 72, 72, 0.55); --rarity-legendary-deep: #5c1416;
+  --gradient-legendary: linear-gradient(180deg, #5c1416 0%, #111723 100%);
+  --glow-legendary: 0 0 0 1px rgba(255, 72, 72, 0.6), 0 0 40px rgba(255, 72, 72, 0.5);
+}
+.srv-ui .r-blue   { --r: var(--rarity-common);    --r-glow: var(--glow-common);    --r-grad: var(--gradient-common);    --r-c: var(--rarity-common-glow); }
+.srv-ui .r-yellow { --r: var(--rarity-rare);      --r-glow: var(--glow-rare);      --r-grad: var(--gradient-rare);      --r-c: var(--rarity-rare-glow); }
+.srv-ui .r-pink   { --r: var(--rarity-epic);      --r-glow: var(--glow-epic);      --r-grad: var(--gradient-epic);      --r-c: var(--rarity-epic-glow); }
+.srv-ui .r-red    { --r: var(--rarity-legendary); --r-glow: var(--glow-legendary); --r-grad: var(--gradient-legendary); --r-c: var(--rarity-legendary-glow); }

@@ -15,14 +15,13 @@
     import BuyModal from '../ui/BuyModal.svelte';
     import { onBalanceChange } from '../ui/toast.js';
     import { uniquePrice, hasUniqueDiscount } from '../ui/pricing.js';
-    import { selectCase } from './state.js';
+    import CasesRoot from '../../cases/CasesRoot.svelte';
+    import { go as casesGo, handleEsc as casesEsc } from '../../cases/nav.js';
     import TopupModal from './TopupModal.svelte';
 
     import Home from './sections/Home.svelte';
     import Packs from './sections/Packs.svelte';
     import Premium from './sections/Premium.svelte';
-    import Cases from './sections/Cases.svelte';
-    import CaseView from './sections/CaseView.svelte';
     import Services from './sections/Services.svelte';
     import Numbers from './sections/Numbers.svelte';
     import Exchange from './sections/Exchange.svelte';
@@ -32,16 +31,15 @@
         { id: "home", label: "Главная", icon: "home", title: "Главная", sub: "Предложения дня и новинки магазина", view: Home },
         { id: "packs", label: "Наборы", icon: "box", title: "Наборы", sub: "Готовые пакеты: деньги, транспорт, VIP и кейсы", view: Packs },
         { id: "premium", label: "VIP и подписка", icon: "crown", title: "VIP и подписка", sub: "Бонусы к зарплате, опыту и ежедневные награды", view: Premium },
-        { id: "cases", label: "Кейсы", icon: "gift", title: "Кейсы", sub: "Автомобили, одежда, оружие и редкие предметы", view: Cases },
+        { id: "cases", label: "Кейсы", icon: "gift", title: "Кейсы", sub: "Автомобили, одежда, оружие и редкие предметы", view: CasesRoot },
         { id: "services", label: "Персонаж", icon: "user", title: "Услуги персонажа", sub: "Имя, внешность и снятие предупреждений", view: Services },
         { id: "numbers", label: "Номера", icon: "car", title: "Номера", sub: "Уникальные номера для транспорта и телефона", view: Numbers },
         { id: "exchange", label: "Обмен валюты", icon: "exchange", title: "Обмен валюты", sub: "Конвертация RB в игровые деньги", view: Exchange },
         { id: "games", label: "Мини-игры", icon: "gamepad", title: "Мини-игры", sub: "Испытайте удачу на RB", view: Games },
     ];
-    const CASE_PAGE = { id: "case", nav: "cases", title: "Кейс", sub: "Содержимое и покупка", view: CaseView };
 
     let section = "home";
-    $: page = section === "case" ? CASE_PAGE : (NAV.find(n => n.id === section) || NAV[0]);
+    $: page = NAV.find(n => n.id === section) || NAV[0];
     $: navActive = page.nav || page.id;
 
     let content;
@@ -56,9 +54,14 @@
     const openBuy = (data) => modal = { type: "buy", data };
     const openTopup = () => modal = { type: "topup" };
 
+    // Раздел «Кейсы» — новый экран views/cases (дизайн-система .srv-ui), у него своя навигация
     const openCase = (index) => {
-        selectCase.set(index);
-        go("case");
+        casesGo("case", index);
+        go("cases");
+    };
+    const navClick = (id) => {
+        if (id === "cases") casesGo("list");
+        go(id);
     };
 
     const buyPack = (item) => {
@@ -81,7 +84,7 @@
     const HandleKeyDown = (event) => {
         if (event.keyCode !== 27) return;
         if (modal) modal = null;
-        else if (section === "case") go("cases");
+        else if (section === "cases" && casesEsc()) return;
         else if (section !== "home") go("home");
         else close();
     };
@@ -113,7 +116,7 @@
         </div>
         <nav class="ds-nav">
             {#each NAV as n}
-                <button class="ds-nav__item" class:active={navActive === n.id} on:click={() => go(n.id)}>
+                <button class="ds-nav__item" class:active={navActive === n.id} on:click={() => navClick(n.id)}>
                     <Icon name={n.icon} /><span>{n.label}</span>
                 </button>
             {/each}

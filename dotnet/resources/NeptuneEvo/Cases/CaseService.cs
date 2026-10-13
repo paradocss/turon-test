@@ -318,10 +318,6 @@ namespace NeptuneEvo.Cases
             var state = GetOrNotify(player);
             if (state == null) return;
 
-            // Незабранные призы прошлого прокрута в окне рулетки - забираем (они и так сохранены в «Мои выигрыши»)
-            if (sessionData.RouletteData.Count > 0)
-                NeptuneEvo.Chars.Events.RoulleteConfirm(player, false, -1);
-
             state.Owned.TryGetValue(caseId, out var owned);
             if (owned < count)
             {
@@ -394,23 +390,6 @@ namespace NeptuneEvo.Cases
 
             Trigger.ClientEvent(player, "client.cases.result", caseId, JsonConvert.SerializeObject(results.Select(w => WinToJson(w))));
 
-            // Окно рулетки из донат-магазина (popups/roulette): прокрутка + «забрать / продать»
-            var legacy = new List<RouletteData>();
-            for (var i = 0; i < results.Count; i++)
-            {
-                var win = results[i];
-                var item = caseData.RouletteItemsData[win.ItemIndex];
-                var data = new RouletteData(item, win.ItemIndex, Rand.Next(10, 40), win.Amount, win.Price,
-                    CharsRepository.RouletteToItemsText(player, item.Name, win.Amount, win.Price, true), true, false,
-                    DateTime.Now.AddSeconds(20), caseId, 255)
-                {
-                    IndexList = i,
-                    WinId = win.Id
-                };
-                legacy.Add(data);
-            }
-            sessionData.RouletteData = legacy;
-            Trigger.ClientEvent(player, "client.roullete.start", JsonConvert.SerializeObject(legacy));
             SendState(player);
         }
 
