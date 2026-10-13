@@ -163,7 +163,8 @@
     // ───────── Список кейсов ─────────
     .ui-case.cs-case { width: auto; color: var(--text-primary); text-align: left; font: inherit; }
     // картинка ниже бейджей («Бесплатный», «У вас: N»), бейджи поверх
-    .cs-case__art { position: relative; z-index: 0; height: r(10.5); margin: r(1.25) 0 0; }
+    // без z-index/position: свой слой у картинки ломает mix-blend-mode: screen (проступает чёрный фон картинки)
+    .cs-case__art { height: r(10.5); margin: r(1.25) 0 0; }
     .cs-case .ui-card__badges, .cs-case .ui-case__owned { z-index: 2; }
     .cs-case__rar { font-size: r(0.75); }
     // Низ карточки: цена/подпись слева сжимается с «…», кнопка справа не наезжает

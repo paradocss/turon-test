@@ -553915,8 +553915,6 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   font: inherit;
 }
 .srv-ui .cs-case__art {
-  position: relative;
-  z-index: 0;
   height: calc(10.5 * var(--srv-rem));
   margin: calc(1.25 * var(--srv-rem)) 0 0;
 }
