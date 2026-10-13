@@ -1,4 +1,5 @@
 <script>
+    import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
     import { fractions, players, action, request } from '../store';
@@ -63,9 +64,7 @@
                     <Btn cmd="setleader" kind="primary" disabled={!idOk} on:click={() => { action('setleader', { id: Number(targetId), frac: frac.id }); refresh(); }}>Назначить лидером (setleader)</Btn>
                 </div>
                 <div class="ap-row">
-                    <select bind:value={rank}>
-                        {#each frac.ranks.filter(r => r.rank < frac.leaderRank) as r}<option value={r.rank}>{r.rank} — {r.name}</option>{/each}
-                    </select>
+                    <Select bind:value={rank} options={frac.ranks.filter(r => r.rank < frac.leaderRank).map(r => ({ value: r.rank, label: `${r.rank} — ${r.name}` }))} />
                     <Btn cmd="setfracrank" disabled={!idOk} on:click={() => { action('setfracrank', { id: Number(targetId), rank: Number(rank) }); refresh(); }}>Установить ранг</Btn>
                 </div>
                 <div class="ap-muted">Ранг ставится в текущей фракции игрока. Лидерский ранг — только через «Назначить лидером».</div>

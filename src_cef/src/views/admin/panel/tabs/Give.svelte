@@ -1,4 +1,5 @@
 <script>
+    import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
     import { init, players, selectedId, action, request } from '../store';
@@ -63,11 +64,7 @@
     <div class="ap-card">
         <h3>Бесплатный кейс (givecase)</h3>
         <div class="ap-row">
-            <select bind:value={caseId}>
-                <option value={0}>Free Case #0</option>
-                <option value={1}>Free Case #1</option>
-                <option value={2}>Free Case #2</option>
-            </select>
+            <Select bind:value={caseId} options={[{ value: 0, label: 'Free Case #0' }, { value: 1, label: 'Free Case #1' }, { value: 2, label: 'Free Case #2' }]} />
             <Btn cmd="givecase" disabled={!idOk} on:click={() => action('givecase', { id: Number(targetId), caseid: Number(caseId) })}>Выдать</Btn>
         </div>
     </div>

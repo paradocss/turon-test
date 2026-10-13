@@ -1,4 +1,5 @@
 <script>
+    import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
     import { init, vehicles, action, request } from '../store';
@@ -26,11 +27,7 @@
     <div class="ap-col" style="width: 420px; min-width: 420px;">
         <div class="ap-row">
             <input class="ap-grow" placeholder="Поиск модели" bind:value={search} />
-            <select bind:value={source}>
-                <option value="all">Все</option>
-                <option value="dlc">Кастомные (DLC)</option>
-                <option value="vanilla">GTA V</option>
-            </select>
+            <Select bind:value={source} options={[{ value: 'all', label: 'Все' }, { value: 'dlc', label: 'Кастомные (DLC)' }, { value: 'vanilla', label: 'GTA V' }]} />
         </div>
         <div class="ap-muted" style="margin-bottom: 6px">Показано {list.length} из {all.length}</div>
         <div class="ap-scroll">

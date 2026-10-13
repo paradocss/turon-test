@@ -1,4 +1,5 @@
 <script>
+    import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
     import { state, action, request } from '../store';
@@ -78,13 +79,13 @@
         <h3>Множители</h3>
         <div class="ap-row">
             <span class="ap-muted" style="width: 70px">Деньги</span>
-            <select bind:value={moneyMult}>{#each [1, 2, 3, 4, 5] as v}<option value={v}>x{v}</option>{/each}</select>
+            <Select bind:value={moneyMult} options={[1, 2, 3, 4, 5].map(v => ({ value: v, label: `x${v}` }))} />
             <Btn cmd="MoneyMultiplier" on:click={() => action('moneymult', { value: Number(moneyMult) })}>Применить</Btn>
             <span class="ap-muted">сейчас x{$state.moneyMultiplier}</span>
         </div>
         <div class="ap-row">
             <span class="ap-muted" style="width: 70px">Опыт</span>
-            <select bind:value={expMult}>{#each [1, 2, 3, 4, 5] as v}<option value={v}>x{v}</option>{/each}</select>
+            <Select bind:value={expMult} options={[1, 2, 3, 4, 5].map(v => ({ value: v, label: `x${v}` }))} />
             <Btn cmd="expmultiplier" on:click={() => action('expmult', { value: Number(expMult) })}>Применить</Btn>
             <span class="ap-muted">сейчас x{$state.expMultiplier}</span>
         </div>
@@ -93,9 +94,7 @@
     <div class="ap-card">
         <h3>Погода и время</h3>
         <div class="ap-row">
-            <select class="ap-grow" bind:value={weather}>
-                {#each weathers as w}<option value={w[0]}>{w[1]}</option>{/each}
-            </select>
+            <Select class="ap-grow" bind:value={weather} options={weathers.map(w => ({ value: w[0], label: w[1] }))} />
             <Btn cmd="sw" on:click={() => action('weather', { value: Number(weather) })}>Погода (sw)</Btn>
         </div>
         <div class="ap-row">

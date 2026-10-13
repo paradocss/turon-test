@@ -1,4 +1,5 @@
 <script>
+    import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import { init, logs, request } from '../store';
 
@@ -24,14 +25,9 @@
 {:else}
     <div class="ap-col" style="height: 100%">
         <div class="ap-row">
-            <select bind:value={source}>
-                <option value="db">Лог администрации (adminlog)</option>
-                <option value="panel">Действия через панель (с рестарта)</option>
-            </select>
+            <Select bind:value={source} options={[{ value: 'db', label: 'Лог администрации (adminlog)' }, { value: 'panel', label: 'Действия через панель (с рестарта)' }]} />
             <input class="ap-grow" maxlength="48" placeholder="Фильтр: ник админа, игрока или действие" bind:value={filter} on:keydown={e => e.keyCode === 13 && load()} />
-            <select bind:value={limit}>
-                {#each [50, 100, 200, 300] as l}<option value={l}>{l}</option>{/each}
-            </select>
+            <Select bind:value={limit} options={[50, 100, 200, 300].map(l => ({ value: l, label: String(l) }))} />
             <button class="ap-btn primary" on:click={load}>Показать</button>
         </div>
         <div class="ap-scroll">

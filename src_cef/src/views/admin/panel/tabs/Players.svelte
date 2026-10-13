@@ -1,4 +1,5 @@
 <script>
+    import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
     import { init, players, card, items, selectedId, request, action } from '../store';
@@ -64,11 +65,7 @@
     <div class="ap-col" style="width: 440px; min-width: 440px;">
         <div class="ap-row">
             <input class="ap-grow" placeholder="Поиск: ID, имя или фракция" bind:value={search} />
-            <select bind:value={sortKey}>
-                <option value="id">по ID</option>
-                <option value="name">по имени</option>
-                <option value="lvl">по уровню</option>
-            </select>
+            <Select bind:value={sortKey} options={[{ value: 'id', label: 'по ID' }, { value: 'name', label: 'по имени' }, { value: 'lvl', label: 'по уровню' }]} />
             <button class="ap-btn" on:click={() => request('players')}>Обновить</button>
         </div>
         <div class="ap-muted" style="margin-bottom: 6px">Онлайн: {($players || []).length}{search ? ` · найдено: ${filtered.length}` : ''}</div>
@@ -149,10 +146,8 @@
                 <h3>Предметы и оружие</h3>
                 <div class="ap-row">
                     <input class="w100" placeholder="Фильтр" bind:value={itemSearch} />
-                    <select class="ap-grow" style="min-width: 220px" bind:value={itemId}>
-                        <option value="">— предмет ({itemList.length}) —</option>
-                        {#each itemList as it}<option value={it.id}>{it.name} ({it.id})</option>{/each}
-                    </select>
+                    <Select class="ap-grow" width="220px" bind:value={itemId} placeholder={`— предмет (${itemList.length}) —`}
+                        options={itemList.map(it => ({ value: it.id, label: `${it.name} (${it.id})` }))} />
                 </div>
                 <div class="ap-row">
                     <span class="ap-muted">Кол-во</span>
@@ -161,10 +156,8 @@
                     <Btn cmd="additem" disabled={!itemId} on:click={() => run('additem', { item: itemId, count: Number(itemCount), data: itemData })}>Выдать предмет</Btn>
                 </div>
                 <div class="ap-row">
-                    <select class="ap-grow" bind:value={weaponId}>
-                        <option value="">— оружие —</option>
-                        {#each weaponList as w}<option value={w.id}>{w.name} ({w.id}){w.strong ? ' · с 6 ур.' : ''}</option>{/each}
-                    </select>
+                    <Select class="ap-grow" bind:value={weaponId} placeholder="— оружие —"
+                        options={weaponList.map(w => ({ value: w.id, label: `${w.name} (${w.id})${w.strong ? ' · с 6 ур.' : ''}` }))} />
                     <input class="w100" placeholder="Серийник (авто)" maxlength="9" bind:value={serial} />
                     <Btn cmd="givegun" disabled={!weaponId} on:click={() => run('givegun', { weapon: weaponId, serial })}>Выдать оружие</Btn>
                 </div>
@@ -206,17 +199,13 @@
                 <h3>Статус</h3>
                 <div class="ap-row">
                     <span class="ap-muted">VIP</span>
-                    <select bind:value={vipRank}>
-                        {#each [0, 1, 2, 3, 4, 5] as r}<option value={r}>{r}</option>{/each}
-                    </select>
+                    <Select bind:value={vipRank} options={[0, 1, 2, 3, 4, 5].map(r => ({ value: r, label: String(r) }))} />
                     <input class="w60" type="number" min="1" max="1095" bind:value={vipDays} title="Дней" />
                     <Btn cmd="givevip" on:click={() => run('givevip', { rank: Number(vipRank), days: Number(vipDays) })}>Выдать VIP</Btn>
                 </div>
                 <div class="ap-row">
                     <span class="ap-muted">Админ-уровень</span>
-                    <select bind:value={adminLevel}>
-                        {#each [1, 2, 3, 4, 5, 6, 7, 8] as l}<option value={l}>{l}</option>{/each}
-                    </select>
+                    <Select bind:value={adminLevel} options={[1, 2, 3, 4, 5, 6, 7, 8].map(l => ({ value: l, label: String(l) }))} />
                     <Btn cmd="setadmin" kind="danger" on:click={() => run('setadmin', { level: Number(adminLevel) })}>Сделать админом</Btn>
                 </div>
             </div>

@@ -543197,6 +543197,7 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   background: white;
   color: black;
 }
+@charset "UTF-8";
 .apanel {
   position: absolute;
   left: 0;
@@ -543659,6 +543660,101 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 .apanel .ap-mono {
   font-family: monospace;
   font-size: 12px;
+}
+
+/* --- свой выпадающий список (Select.svelte) --- */
+.apanel .ap-select {
+  position: relative;
+  display: inline-block;
+  min-width: 64px;
+}
+
+.apanel .ap-select.ap-grow {
+  flex: 1;
+}
+
+.apanel .ap-select__btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  color: #fff;
+  padding: 8px 10px;
+  font-family: "TTNorms-Regular", sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.apanel .ap-select.open .ap-select__btn,
+.apanel .ap-select__btn:hover {
+  border-color: rgba(223, 83, 83, 0.7);
+}
+
+.apanel .ap-select__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.apanel .ap-select__arrow {
+  opacity: 0.6;
+  font-size: 11px;
+}
+
+.apanel .ap-select__menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 100%;
+  z-index: 50;
+  background: #1d1d20;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  padding: 4px;
+}
+
+.apanel .ap-select__search {
+  width: 100%;
+  margin-bottom: 4px;
+  box-sizing: border-box;
+}
+
+.apanel .ap-select__list {
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.apanel .ap-select__opt {
+  padding: 7px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.apanel .ap-select__opt:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.apanel .ap-select__opt.active {
+  background: rgba(223, 83, 83, 0.25);
+}
+
+.apanel .ap-select__empty {
+  padding: 8px 10px;
+  opacity: 0.5;
+  font-size: 13px;
+}
+
+.apanel .ap-select.up .ap-select__menu {
+  top: auto;
+  bottom: calc(100% + 4px);
 }
 #autoshop {
   position: absolute;
