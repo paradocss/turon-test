@@ -110,14 +110,10 @@ const updateListData = (number, date, text, type, isMe, status) => {
     messagesData.list.unshift(getMessageData (number, date, text, type, isMe, status));
 }
 
-const updateStatus = (number) => {
-    const index = messagesData.list.findIndex(a => a.Number == number);
-
-    if (typeof messagesData.list [index] === "object" && !messagesData.list [index].Status) {
-        messagesData.list [index].Status = true;
-        mp.events.callRemote(serverName + "updStatus", number);
-    }
-}
+// Раньше здесь заранее ставилось Status = true и слался server.phone.updStatus — такого обработчика на сервере нет,
+// а следом getPhoneChatStatus видел «уже прочитано» и не отправлял getChatStatus(number, false) — прочтение не сохранялось
+// в БД. Теперь прочтение отмечает только getPhoneChatStatus (вызывается при открытии чата, message.svelte).
+const updateStatus = (number) => {}
 
 //
 
