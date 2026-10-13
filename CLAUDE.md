@@ -6,7 +6,10 @@ direct connect — риск остаётся, владелец в курсе.
 
 ## Где что
 - Репозиторий: этот (`github.com/paradocss/turon-test`, приватный). Рабочая копия для разработки на ПК — см. ниже.
-- Живой сервер: `D:\redage\server` (порты 22010/udp игра, 22011/tcp раздача клиенту, 22012/tcp сервер иконок одежды).
+- Живой сервер: `D:\redage\server` (порты 22010/udp игра, 22011/tcp раздача клиенту, 22012/tcp сервер иконок одежды
+  из `D:\redage\cdn`). `D:` — HDD: холодный старт (чтение 5 ГБ client_packages) ~17 мин. Перенос на SSD —
+  `scripts/move-server-to-e.ps1` → `E:\redage\server` (старая папка остаётся `D:\redage\server.old-<ts>`); после него все
+  пути `D:\redage\server` в этом файле читать как `E:\redage\server`, `deploy-full.ps1` находит сервер сам.
 - C#: `dotnet/resources/NeptuneEvo` (+ `NeptuneEvoSDK`, `Localization`), сборка `dotnet build NeptuneEvo.sln -c Debug`
   (.NET SDK 8, target netcoreapp3.1). Нужен кастомный `Bootstrapper.dll` RedAge (уже лежит в репо).
 - Клиентский JS: `src_client` → webpack → `client_packages/main.js`.

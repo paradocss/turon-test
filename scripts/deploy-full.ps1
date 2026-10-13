@@ -19,7 +19,7 @@
 param(
     [switch]$Migrate,
     [string]$Dev = 'D:\redage\dev',
-    [string]$Server = 'D:\redage\server',
+    [string]$Server = '',
     [string]$MigrationScript = 'D:\redage\uzc-migration\migrate-uzc.ps1'
 )
 
@@ -32,11 +32,17 @@ function Robo([string]$src, [string]$dst, [string[]]$extra) {
     if ($LASTEXITCODE -ge 8) { Fail "robocopy $src -> $dst failed (code $LASTEXITCODE)" }
 }
 
+if (-not $Server) {
+    # after scripts\move-server-to-e.ps1 the live server is on the SSD
+    $Server = if (Test-Path 'E:\redage\server\ragemp-server.exe') { 'E:\redage\server' } else { 'D:\redage\server' }
+}
+if (-not (Test-Path (Join-Path $Server 'ragemp-server.exe'))) { Fail "no server in $Server" }
+"server: $Server"
 if ($Migrate -and -not (Test-Path $MigrationScript)) { Fail "migration script not found: $MigrationScript" }
 
 # ---- 1. stop
 Head 'Stop server'
-$p = Get-CimInstance Win32_Process -Filter "Name='ragemp-server.exe'" | Where-Object { $_.ExecutablePath -like 'D:\redage\*' }
+$p = Get-CimInstance Win32_Process -Filter "Name='ragemp-server.exe'" | Where-Object { $_.ExecutablePath -like '?:\redage\*' }
 if ($p) {
     New-Item -ItemType File -Force (Join-Path $Server 'stop.flag') | Out-Null
     $deadline = (Get-Date).AddSeconds(150)
@@ -50,7 +56,7 @@ Start-Sleep 2
 # ---- 2. migration
 if ($Migrate) {
     Head 'Migration (-Apply)'
-    & powershell -NoProfile -ExecutionPolicy Bypass -File $MigrationScript -Apply
+    & powershell -NoProfile -ExecutionPolicy Bypass -File $MigrationScript -Apply -ServerDir $Server
     if ($LASTEXITCODE -ne 0) { Fail "migration failed (code $LASTEXITCODE). Server is stopped, code NOT deployed. See docs/MIGRATION-RUNBOOK.md" }
 }
 
