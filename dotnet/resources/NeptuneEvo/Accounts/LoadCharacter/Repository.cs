@@ -181,6 +181,8 @@ namespace NeptuneEvo.Accounts.LoadCharacter
                 returnData.Add("charsSlot", accountData.Chars);
                 returnData.Add("chars", charsData);
                 
+                if (!string.IsNullOrEmpty(Main.ServerSettings.ClothesCdnUrl))
+                    Trigger.ClientEvent(player, "client.cdn.clothes", Main.ServerSettings.ClothesCdnUrl);
                 Trigger.ClientEvent(player, "toslots", JsonConvert.SerializeObject(returnData), JsonConvert.SerializeObject(customizationsData), JsonConvert.SerializeObject(clothesData), JsonConvert.SerializeObject(accessoryData));
                 sessionData.Clothes.Clear();
                 sessionData.Accessory.Clear();

@@ -65,6 +65,11 @@ namespace Redage.SDK.Models
         /// </summary>
         public string SiteUrl = "";
         /// <summary>
+        /// Адрес HTTP-сервера иконок одежды (scripts/cdn-server.js), например "http://1.2.3.4:22012/cloud/".
+        /// Пусто - используется адрес из interface/local.html (127.0.0.1, только для игры с самого сервера).
+        /// </summary>
+        public string ClothesCdnUrl = "";
+        /// <summary>
         /// 
         /// </summary>
         public string GoogleTrackingId = ""; // UA-XXXXXXXXX-XX (old - UA-138889592-2)

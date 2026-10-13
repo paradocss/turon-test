@@ -1155,3 +1155,8 @@ gm.events.add("hud.event.cool", async (_subTitle, _title, _desc, _image, timeWai
 	await global.wait(timeWait);
 	mp.gui.emmit(`window.listernEvent ('hud.event', false);`);
 });
+// Адрес сервера иконок одежды из настроек сервера (serverSettings.json -> ClothesCdnUrl)
+gm.events.add('client.cdn.clothes', (url) => {
+	if (typeof url !== 'string' || !/^https?:\/\/[^\s"'<>]+$/.test(url)) return;
+	mp.gui.emmit(`document.cloudClothes = ${JSON.stringify(url.endsWith('/') ? url : url + '/')};`);
+});

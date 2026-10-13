@@ -47,3 +47,22 @@ mirror again and ship locally.
 and is served by `scripts/cdn-server.js` (`node D:\redage\cdn-server.js D:\redage\cdn 22012`, firewall rule "RedAge CDN 22012/tcp").
 `client_packages/interface/local.html` sets `document.cloudClothes`; for remote players replace 127.0.0.1 with the public IP/domain.
 The server does not autostart after a PC reboot — start it again (or add it to Task Scheduler).
+
+## Иконки одежды для игроков не с этого ПК
+По умолчанию `interface/local.html` указывает `document.cloudClothes = http://127.0.0.1:22012/cloud/` — работает только для игры на самом сервере.
+Для остальных игроков впишите внешний адрес в `settings/serverSettings.json` на сервере:
+
+    "ClothesCdnUrl": "http://<внешний IP или домен>:22012/cloud/"
+
+Сервер отправит его клиенту при входе (событие `client.cdn.clothes`). Порт 22012/tcp должен быть открыт (проброшен на роутере), как и 22010/22011.
+
+## Автозапуск сервера иконок
+`scripts/install-cdn-autostart.ps1` (копия лежит в `D:\redage\`) — запустить один раз в PowerShell от администратора:
+
+    powershell -ExecutionPolicy Bypass -File D:\redage\install-cdn-autostart.ps1
+
+Создаёт задачу планировщика «RedAge CDN (clothing icons)» на запуск при загрузке Windows.
+
+## Свои версии файлов CDN
+`scripts/cdn-overrides/` повторяет структуру `client_packages/interface/cloud/`. После повторного `mirror-cdn.ps1` скопируйте эти файлы поверх
+(например, `img/roulette/keys_6.png` — картинка «Редкого кейса» без логотипа RedAge).
