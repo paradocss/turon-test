@@ -128786,24 +128786,30 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[25] = list[i];
+	child_ctx[27] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[28] = list[i];
+	child_ctx[30] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[31] = list[i];
-	child_ctx[33] = i;
+	child_ctx[33] = list[i];
 	return child_ctx;
 }
 
-// (86:16) {#if B[i].current}
+function get_each_context_3(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[33] = list[i];
+	child_ctx[37] = i;
+	return child_ctx;
+}
+
+// (92:16) {#if B[i].current}
 function create_if_block_5(ctx) {
 	let span;
 
@@ -128822,7 +128828,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (87:16) {#if B[i].miss.length}
+// (93:16) {#if B[i].miss.length}
 function create_if_block_4(ctx) {
 	let i;
 
@@ -128842,24 +128848,24 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (82:8) {#each J as x, i}
-function create_each_block_2(ctx) {
+// (88:8) {#each J as x, i}
+function create_each_block_3(ctx) {
 	let button;
 	let span0;
 	let t0;
-	let t1_value = Math.max(1, /*x*/ ctx[31].lvl) + "";
+	let t1_value = Math.max(1, /*x*/ ctx[33].lvl) + "";
 	let t1;
 	let t2;
 	let span3;
 	let span1;
-	let t3_value = /*x*/ ctx[31].name + "";
+	let t3_value = /*x*/ ctx[33].name + "";
 	let t3;
 	let span2;
-	let t4_value = /*x*/ ctx[31].place + "";
+	let t4_value = /*x*/ ctx[33].place + "";
 	let t4;
 
-	let t5_value = (/*B*/ ctx[3][/*i*/ ctx[33]].exp
-	? ` · опыт ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*B*/ ctx[3][/*i*/ ctx[33]].exp)} · ${/*B*/ ctx[3][/*i*/ ctx[33]].lv} ур.`
+	let t5_value = (/*B*/ ctx[3][/*i*/ ctx[37]].exp
+	? ` · опыт ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*B*/ ctx[3][/*i*/ ctx[37]].exp)} · ${/*B*/ ctx[3][/*i*/ ctx[37]].lv} ур.`
 	: "") + "";
 
 	let t5;
@@ -128868,11 +128874,11 @@ function create_each_block_2(ctx) {
 	let t8;
 	let mounted;
 	let dispose;
-	let if_block0 = /*B*/ ctx[3][/*i*/ ctx[33]].current && create_if_block_5(ctx);
-	let if_block1 = /*B*/ ctx[3][/*i*/ ctx[33]].miss.length && create_if_block_4(ctx);
+	let if_block0 = /*B*/ ctx[3][/*i*/ ctx[37]].current && create_if_block_5(ctx);
+	let if_block1 = /*B*/ ctx[3][/*i*/ ctx[37]].miss.length && create_if_block_4(ctx);
 
 	function click_handler() {
-		return /*click_handler*/ ctx[18](/*i*/ ctx[33]);
+		return /*click_handler*/ ctx[20](/*i*/ ctx[37]);
 	}
 
 	return {
@@ -128900,8 +128906,8 @@ function create_each_block_2(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "li__main");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "li");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "opacity", /*B*/ ctx[3][/*i*/ ctx[33]].miss.length ? 0.55 : 1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[33] === /*si*/ ctx[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "opacity", /*B*/ ctx[3][/*i*/ ctx[37]].miss.length ? 0.55 : 1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[37] === /*si*/ ctx[1]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -128929,11 +128935,11 @@ function create_each_block_2(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*B*/ 8 && t5_value !== (t5_value = (/*B*/ ctx[3][/*i*/ ctx[33]].exp
-			? ` · опыт ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*B*/ ctx[3][/*i*/ ctx[33]].exp)} · ${/*B*/ ctx[3][/*i*/ ctx[33]].lv} ур.`
+			if (dirty[0] & /*B*/ 8 && t5_value !== (t5_value = (/*B*/ ctx[3][/*i*/ ctx[37]].exp
+			? ` · опыт ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*B*/ ctx[3][/*i*/ ctx[37]].exp)} · ${/*B*/ ctx[3][/*i*/ ctx[37]].lv} ур.`
 			: "") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
 
-			if (/*B*/ ctx[3][/*i*/ ctx[33]].current) {
+			if (/*B*/ ctx[3][/*i*/ ctx[37]].current) {
 				if (if_block0) {
 					
 				} else {
@@ -128946,7 +128952,7 @@ function create_each_block_2(ctx) {
 				if_block0 = null;
 			}
 
-			if (/*B*/ ctx[3][/*i*/ ctx[33]].miss.length) {
+			if (/*B*/ ctx[3][/*i*/ ctx[37]].miss.length) {
 				if (if_block1) {
 					
 				} else {
@@ -128960,11 +128966,11 @@ function create_each_block_2(ctx) {
 			}
 
 			if (dirty[0] & /*B*/ 8) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "opacity", /*B*/ ctx[3][/*i*/ ctx[33]].miss.length ? 0.55 : 1);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "opacity", /*B*/ ctx[3][/*i*/ ctx[37]].miss.length ? 0.55 : 1);
 			}
 
 			if (dirty[0] & /*si*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[33] === /*si*/ ctx[1]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[37] === /*si*/ ctx[1]);
 			}
 		},
 		d(detaching) {
@@ -128977,7 +128983,83 @@ function create_each_block_2(ctx) {
 	};
 }
 
-// (96:261) {#if b.current}
+// (98:8) {#each FREE as x}
+function create_each_block_2(ctx) {
+	let button;
+	let span0;
+	let t1;
+	let span3;
+	let span1;
+	let t2_value = /*x*/ ctx[33].name + "";
+	let t2;
+	let span2;
+	let t3_value = /*x*/ ctx[33].sub + "";
+	let t3;
+	let t4;
+	let i;
+	let t5;
+	let mounted;
+	let dispose;
+
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[21](/*x*/ ctx[33]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "—";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "lvl-tag");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "li__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "display", "block");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "li__sub");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "li__main");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", "ic ic-sm ic-map-pin");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i, "color", "var(--text-muted)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "li");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t5);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (111:261) {#if b.current}
 function create_if_block_3(ctx) {
 	let span;
 
@@ -128996,14 +129078,14 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (104:16) {#each b.req as r}
+// (119:16) {#each b.req as r}
 function create_each_block_1(ctx) {
 	let div;
 	let span0;
-	let t0_value = /*r*/ ctx[28].k + "";
+	let t0_value = /*r*/ ctx[30].k + "";
 	let t0;
 	let span1;
-	let t1_value = /*r*/ ctx[28].v + "";
+	let t1_value = /*r*/ ctx[30].v + "";
 	let t1;
 
 	return {
@@ -129014,9 +129096,9 @@ function create_each_block_1(ctx) {
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", /*r*/ ctx[28].ok === null
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", /*r*/ ctx[30].ok === null
 			? 'var(--text-primary)'
-			: /*r*/ ctx[28].ok ? 'var(--success)' : 'var(--danger)');
+			: /*r*/ ctx[30].ok ? 'var(--success)' : 'var(--danger)');
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "kv");
 		},
@@ -129028,13 +129110,13 @@ function create_each_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*b*/ 128 && t0_value !== (t0_value = /*r*/ ctx[28].k + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*b*/ 128 && t1_value !== (t1_value = /*r*/ ctx[28].v + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*b*/ 128 && t0_value !== (t0_value = /*r*/ ctx[30].k + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*b*/ 128 && t1_value !== (t1_value = /*r*/ ctx[30].v + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
 			if (dirty[0] & /*b*/ 128) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", /*r*/ ctx[28].ok === null
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", /*r*/ ctx[30].ok === null
 				? 'var(--text-primary)'
-				: /*r*/ ctx[28].ok ? 'var(--success)' : 'var(--danger)');
+				: /*r*/ ctx[30].ok ? 'var(--success)' : 'var(--danger)');
 			}
 		},
 		d(detaching) {
@@ -129043,7 +129125,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (105:183) {:else}
+// (120:183) {:else}
 function create_else_block(ctx) {
 	let span;
 
@@ -129064,7 +129146,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (105:64) {#if j.veh}
+// (120:64) {#if j.veh}
 function create_if_block_2(ctx) {
 	let span;
 	let t_value = /*j*/ ctx[2].veh + "";
@@ -129091,7 +129173,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (119:12) {#if b.current}
+// (134:12) {#if b.current}
 function create_if_block_1(ctx) {
 	let button;
 
@@ -129115,7 +129197,7 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*quit*/ ctx[11]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*quit*/ ctx[13]);
 				mounted = true;
 			}
 		},
@@ -129132,13 +129214,13 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (124:0) {#if toasts.length}
+// (139:0) {#if toasts.length}
 function create_if_block(ctx) {
 	let div;
 	let each_blocks = [];
 	let each_1_lookup = new Map();
 	let each_value = /*toasts*/ ctx[5];
-	const get_key = ctx => /*n*/ ctx[25].id;
+	const get_key = ctx => /*n*/ ctx[27].id;
 
 	for (let i = 0; i < each_value.length; i += 1) {
 		let child_ctx = get_each_context(ctx, each_value, i);
@@ -129184,16 +129266,16 @@ function create_if_block(ctx) {
 	};
 }
 
-// (126:8) {#each toasts as n (n.id)}
+// (141:8) {#each toasts as n (n.id)}
 function create_each_block(key_1, ctx) {
 	let div4;
 	let div0;
 	let div3;
 	let div1;
-	let t0_value = /*n*/ ctx[25].t + "";
+	let t0_value = /*n*/ ctx[27].t + "";
 	let t0;
 	let div2;
-	let t1_value = /*n*/ ctx[25].text + "";
+	let t1_value = /*n*/ ctx[27].text + "";
 	let t1;
 
 	return {
@@ -129227,8 +129309,8 @@ function create_each_block(key_1, ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty[0] & /*toasts*/ 32 && t0_value !== (t0_value = /*n*/ ctx[25].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*toasts*/ 32 && t1_value !== (t1_value = /*n*/ ctx[25].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*toasts*/ 32 && t0_value !== (t0_value = /*n*/ ctx[27].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*toasts*/ 32 && t1_value !== (t1_value = /*n*/ ctx[27].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
@@ -129237,8 +129319,8 @@ function create_each_block(key_1, ctx) {
 }
 
 function create_fragment(ctx) {
+	let div23;
 	let div22;
-	let div21;
 	let aside;
 	let div0;
 	let i0;
@@ -129247,95 +129329,105 @@ function create_fragment(ctx) {
 	let t1;
 	let t2;
 	let t3;
-	let section;
-	let div7;
-	let div3;
 	let div1;
-	let span1;
+	let t5;
+	let t6;
+	let section;
+	let div8;
+	let div4;
+	let div2;
+	let span2;
 
-	let t4_value = (/*j*/ ctx[2].lvl
+	let t7_value = (/*j*/ ctx[2].lvl
 	? `С ${/*j*/ ctx[2].lvl} уровня`
 	: "С первого уровня") + "";
 
-	let t4;
-	let t5;
-	let div2;
-	let span2;
-	let t6_value = /*j*/ ctx[2].name + "";
-	let t6;
 	let t7;
-	let div6;
-	let div4;
-	let div5;
-	let t9_value = /*b*/ ctx[7].bonus + "";
+	let t8;
+	let div3;
+	let span3;
+	let t9_value = /*j*/ ctx[2].name + "";
 	let t9;
 	let t10;
-	let p;
-	let t11_value = /*j*/ ctx[2].desc + "";
-	let t11;
+	let div7;
+	let div5;
+	let div6;
+	let t12_value = /*b*/ ctx[7].bonus + "";
 	let t12;
-	let div19;
-	let div11;
-	let div8;
+	let t13;
+	let p;
+	let t14_value = /*j*/ ctx[2].desc + "";
 	let t14;
 	let t15;
+	let div20;
+	let div12;
 	let div9;
-	let span3;
 	let t17;
+	let t18;
 	let div10;
 	let span4;
-	let span5;
-	let t19_value = /*j*/ ctx[2].place + "";
-	let t19;
 	let t20;
-	let div18;
-	let div12;
-	let t22;
-	let div13;
+	let div11;
+	let span5;
 	let span6;
-	let span7;
-	let t24_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*b*/ ctx[7].exp) + "";
-	let t24;
+	let t22_value = /*j*/ ctx[2].place + "";
+	let t22;
+	let t23;
+	let div19;
+	let div13;
 	let t25;
 	let div14;
+	let span7;
 	let span8;
-	let span9;
-	let t27_value = /*b*/ ctx[7].lv + "";
+	let t27_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*b*/ ctx[7].exp) + "";
 	let t27;
 	let t28;
-	let t29;
 	let div15;
+	let span9;
 	let span10;
-	let span11;
-	let t31_value = /*b*/ ctx[7].toNext + "";
+	let t30_value = /*b*/ ctx[7].lv + "";
+	let t30;
 	let t31;
 	let t32;
 	let div16;
+	let span11;
 	let span12;
-	let t33;
+	let t34_value = /*b*/ ctx[7].toNext + "";
+	let t34;
+	let t35;
 	let div17;
+	let span13;
+	let t36;
+	let div18;
 
-	let t34_value = (/*NO_BONUS*/ ctx[9].includes(/*j*/ ctx[2].sk)
+	let t37_value = (/*NO_BONUS*/ ctx[9].includes(/*j*/ ctx[2].sk)
 	? "Опыт копится за каждое задание; уровень показывает ваш стаж."
 	: "С уровнем работы растёт оплата: до +20% на 5 уровне.") + "";
 
-	let t34;
-	let t35;
-	let div20;
+	let t37;
+	let t38;
+	let div21;
 	let button;
-	let i3;
-	let span13;
+	let i4;
+	let span14;
 
-	let t36_value = (/*b*/ ctx[7].current
+	let t39_value = (/*b*/ ctx[7].current
 	? "Метка на карте"
 	: "Устроиться · метка на центр занятости") + "";
 
-	let t36;
-	let t37;
-	let t38;
+	let t39;
+	let t40;
+	let t41;
 	let mounted;
 	let dispose;
-	let each_value_2 = /*J*/ ctx[8];
+	let each_value_3 = /*J*/ ctx[8];
+	let each_blocks_2 = [];
+
+	for (let i = 0; i < each_value_3.length; i += 1) {
+		each_blocks_2[i] = create_each_block_3(get_each_context_3(ctx, each_value_3, i));
+	}
+
+	let each_value_2 = /*FREE*/ ctx[10];
 	let each_blocks_1 = [];
 
 	for (let i = 0; i < each_value_2.length; i += 1) {
@@ -129362,8 +129454,8 @@ function create_fragment(ctx) {
 
 	return {
 		c() {
+			div23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			aside = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("aside");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
@@ -129372,96 +129464,107 @@ function create_fragment(ctx) {
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*myLvl*/ ctx[4]);
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 
+			for (let i = 0; i < each_blocks_2.length; i += 1) {
+				each_blocks_2[i].c();
+			}
+
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.innerHTML = `<i class="ic ic-map-pin" aria-hidden="true"></i><span>Свободный заработок · без устройства</span>`;
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+
 			for (let i = 0; i < each_blocks_1.length; i += 1) {
 				each_blocks_1[i].c();
 			}
 
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			section = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
-			if (if_block0) if_block0.c();
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = "Бонус к оплате за уровень";
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t9_value);
+			if (if_block0) if_block0.c();
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5.textContent = "Бонус к оплате за уровень";
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t12_value);
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8.innerHTML = `<i class="ic ic-file-text" aria-hidden="true"></i>Требования`;
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t14_value);
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div9.innerHTML = `<i class="ic ic-file-text" aria-hidden="true"></i>Требования`;
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3.textContent = "Служебный транспорт";
-			if_block1.c();
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span4.textContent = "Где работать";
-			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t19_value);
+			span4.textContent = "Служебный транспорт";
+			if_block1.c();
 			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12.innerHTML = `<i class="ic ic-trending-up" aria-hidden="true"></i>Опыт работы`;
-			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span5.textContent = "Где работать";
 			span6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span6.textContent = "Набрано опыта";
-			span7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t24_value);
+			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t22_value);
+			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div13.innerHTML = `<i class="ic ic-trending-up" aria-hidden="true"></i>Опыт работы`;
 			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span7.textContent = "Набрано опыта";
 			span8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span8.textContent = "Уровень работы";
-			span9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t27_value);
-			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" из 5");
-			t29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span9.textContent = "Уровень работы";
 			span10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span10.textContent = "До следующего уровня";
-			span11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t31_value);
+			t30 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t30_value);
+			t31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" из 5");
 			t32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span11.textContent = "До следующего уровня";
 			span12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t33 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t34 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t34_value);
 			t35 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			i3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t36 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t36_value);
-			t37 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block2) if_block2.c();
+			t36 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t37 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t37_value);
 			t38 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			i4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t39 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t39_value);
+			t40 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t41 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block3) if_block3.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-briefcase");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "tile__k");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "padding", "0 calc(0.25 * var(--srv-rem)) calc(0.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "tile__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "padding", "calc(0.75 * var(--srv-rem)) calc(0.25 * var(--srv-rem)) calc(0.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(aside, "width", "calc(30 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(aside, "flex", "none");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(aside, "display", "flex");
@@ -129469,64 +129572,64 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(aside, "gap", "calc(0.25 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(aside, "overflow", "auto");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(aside, "min-height", "0");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "tile__k");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "font-family", "var(--font-display)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "font-size", "calc(2.5 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "font-weight", "800");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "align-items", "center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "gap", "calc(0.75 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "margin-top", "calc(0.375 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "font-size", "calc(0.75 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "big");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "color", "var(--money)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "font-size", "calc(1.75 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "text-align", "right");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "align-items", "flex-start");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "justify-content", "space-between");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "gap", "calc(1 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "tile__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "font-family", "var(--font-display)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "font-size", "calc(2.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "font-weight", "800");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "display", "flex");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "align-items", "center");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "gap", "calc(0.75 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "margin-top", "calc(0.375 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "t-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "font-size", "calc(0.75 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "big");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "color", "var(--money)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "font-size", "calc(1.75 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div7, "text-align", "right");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "display", "flex");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "align-items", "flex-start");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "justify-content", "space-between");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "gap", "calc(1 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(p, "class", "t-secondary");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(p, "margin", "0");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(p, "font-size", "calc(1 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(p, "max-width", "calc(52 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "tile__k");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "margin-bottom", "calc(0.375 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "kv");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "tile__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div9, "margin-bottom", "calc(0.375 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "kv");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "tile__k");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div12, "margin-bottom", "calc(0.375 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "kv");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "kv");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "tile__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div13, "margin-bottom", "calc(0.375 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "kv");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "kv");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span12, "width", /*b*/ ctx[7].pct + "%");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "hbar");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div16, "margin-top", "calc(0.75 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div17, "font-size", "calc(0.8125 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div17, "margin-top", "calc(0.625 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div19, "display", "grid");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div19, "grid-template-columns", "1fr 1fr");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div19, "gap", "calc(1.5 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div19, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div19, "min-height", "0");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i3, "class", "ic ic-map-pin");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i3, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "kv");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span13, "width", /*b*/ ctx[7].pct + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "hbar");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div17, "margin-top", "calc(0.75 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div18, "class", "t-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div18, "font-size", "calc(0.8125 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div18, "margin-top", "calc(0.625 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "display", "grid");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "grid-template-columns", "1fr 1fr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "gap", "calc(1.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "min-height", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i4, "class", "ic ic-map-pin");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i4, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--primary ui-btn--l");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div20, "gap", "calc(0.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div21, "display", "flex");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div21, "gap", "calc(0.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section, "class", "win-col tile");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section, "padding", "calc(2 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section, "gap", "calc(1.25 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div21, "class", "win-body");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div22, "class", "mm-scr mm-scr--CharJobs");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div22, "class", "win-body");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div23, "class", "mm-scr mm-scr--CharJobs");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div22, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, div21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, aside);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div23, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, div22);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, aside);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, i0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
@@ -129534,91 +129637,101 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t2);
 
+			for (let i = 0; i < each_blocks_2.length; i += 1) {
+				if (each_blocks_2[i]) {
+					each_blocks_2[i].m(aside, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t5);
+
 			for (let i = 0; i < each_blocks_1.length; i += 1) {
 				if (each_blocks_1[i]) {
 					each_blocks_1[i].m(aside, null);
 				}
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, section);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, section);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t6);
-			if (if_block0) if_block0.m(div2, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t9);
+			if (if_block0) if_block0.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t13);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, p);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(p, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(p, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div20);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t17);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(div11, null);
+					each_blocks[i].m(div12, null);
 				}
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, span3);
-			if_block1.m(div9, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div10);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, span4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, span5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t22);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, span6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, span7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span7, t24);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t25);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div14);
+			if_block1.m(div10, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t20);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, span5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, span6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span6, t22);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t23);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div19);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t25);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, span7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, span8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, span9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span9, t27);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span9, t28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t29);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span8, t27);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t28);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span9);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span11, t31);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t32);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span10, t30);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span10, t31);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t32);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, span11);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, span12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t33);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t34);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t35);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, button);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, i3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span13, t36);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t37);
-			if (if_block2) if_block2.m(div20, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, t38);
-			if (if_block3) if_block3.m(div22, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span12, t34);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t35);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, span13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, t36);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div19, div18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t37);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t38);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div21);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, i4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span14, t39);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, t40);
+			if (if_block2) if_block2.m(div21, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, t41);
+			if (if_block3) if_block3.m(div23, null);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*mark*/ ctx[10]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*mark*/ ctx[12]);
 				mounted = true;
 			}
 		},
@@ -129626,7 +129739,30 @@ function create_fragment(ctx) {
 			if (dirty[0] & /*myLvl*/ 16) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*myLvl*/ ctx[4]);
 
 			if (dirty[0] & /*B, si, sel, J*/ 267) {
-				each_value_2 = /*J*/ ctx[8];
+				each_value_3 = /*J*/ ctx[8];
+				let i;
+
+				for (i = 0; i < each_value_3.length; i += 1) {
+					const child_ctx = get_each_context_3(ctx, each_value_3, i);
+
+					if (each_blocks_2[i]) {
+						each_blocks_2[i].p(child_ctx, dirty);
+					} else {
+						each_blocks_2[i] = create_each_block_3(child_ctx);
+						each_blocks_2[i].c();
+						each_blocks_2[i].m(aside, t3);
+					}
+				}
+
+				for (; i < each_blocks_2.length; i += 1) {
+					each_blocks_2[i].d(1);
+				}
+
+				each_blocks_2.length = each_value_3.length;
+			}
+
+			if (dirty[0] & /*FREE, toast*/ 3072) {
+				each_value_2 = /*FREE*/ ctx[10];
 				let i;
 
 				for (i = 0; i < each_value_2.length; i += 1) {
@@ -129648,11 +129784,11 @@ function create_fragment(ctx) {
 				each_blocks_1.length = each_value_2.length;
 			}
 
-			if (dirty[0] & /*j*/ 4 && t4_value !== (t4_value = (/*j*/ ctx[2].lvl
+			if (dirty[0] & /*j*/ 4 && t7_value !== (t7_value = (/*j*/ ctx[2].lvl
 			? `С ${/*j*/ ctx[2].lvl} уровня`
-			: "С первого уровня") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+			: "С первого уровня") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
 
-			if (dirty[0] & /*j*/ 4 && t6_value !== (t6_value = /*j*/ ctx[2].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+			if (dirty[0] & /*j*/ 4 && t9_value !== (t9_value = /*j*/ ctx[2].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
 
 			if (/*b*/ ctx[7].current) {
 				if (if_block0) {
@@ -129660,15 +129796,15 @@ function create_fragment(ctx) {
 				} else {
 					if_block0 = create_if_block_3(ctx);
 					if_block0.c();
-					if_block0.m(div2, null);
+					if_block0.m(div3, null);
 				}
 			} else if (if_block0) {
 				if_block0.d(1);
 				if_block0 = null;
 			}
 
-			if (dirty[0] & /*b*/ 128 && t9_value !== (t9_value = /*b*/ ctx[7].bonus + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
-			if (dirty[0] & /*j*/ 4 && t11_value !== (t11_value = /*j*/ ctx[2].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
+			if (dirty[0] & /*b*/ 128 && t12_value !== (t12_value = /*b*/ ctx[7].bonus + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t12, t12_value);
+			if (dirty[0] & /*j*/ 4 && t14_value !== (t14_value = /*j*/ ctx[2].desc + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t14, t14_value);
 
 			if (dirty[0] & /*b*/ 128) {
 				each_value_1 = /*b*/ ctx[7].req;
@@ -129682,7 +129818,7 @@ function create_fragment(ctx) {
 					} else {
 						each_blocks[i] = create_each_block_1(child_ctx);
 						each_blocks[i].c();
-						each_blocks[i].m(div11, t15);
+						each_blocks[i].m(div12, t18);
 					}
 				}
 
@@ -129701,26 +129837,26 @@ function create_fragment(ctx) {
 
 				if (if_block1) {
 					if_block1.c();
-					if_block1.m(div9, null);
+					if_block1.m(div10, null);
 				}
 			}
 
-			if (dirty[0] & /*j*/ 4 && t19_value !== (t19_value = /*j*/ ctx[2].place + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t19, t19_value);
-			if (dirty[0] & /*b*/ 128 && t24_value !== (t24_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*b*/ ctx[7].exp) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t24, t24_value);
-			if (dirty[0] & /*b*/ 128 && t27_value !== (t27_value = /*b*/ ctx[7].lv + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t27, t27_value);
-			if (dirty[0] & /*b*/ 128 && t31_value !== (t31_value = /*b*/ ctx[7].toNext + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t31, t31_value);
+			if (dirty[0] & /*j*/ 4 && t22_value !== (t22_value = /*j*/ ctx[2].place + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t22, t22_value);
+			if (dirty[0] & /*b*/ 128 && t27_value !== (t27_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*b*/ ctx[7].exp) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t27, t27_value);
+			if (dirty[0] & /*b*/ 128 && t30_value !== (t30_value = /*b*/ ctx[7].lv + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t30, t30_value);
+			if (dirty[0] & /*b*/ 128 && t34_value !== (t34_value = /*b*/ ctx[7].toNext + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t34, t34_value);
 
 			if (dirty[0] & /*b*/ 128) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span12, "width", /*b*/ ctx[7].pct + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span13, "width", /*b*/ ctx[7].pct + "%");
 			}
 
-			if (dirty[0] & /*j*/ 4 && t34_value !== (t34_value = (/*NO_BONUS*/ ctx[9].includes(/*j*/ ctx[2].sk)
+			if (dirty[0] & /*j*/ 4 && t37_value !== (t37_value = (/*NO_BONUS*/ ctx[9].includes(/*j*/ ctx[2].sk)
 			? "Опыт копится за каждое задание; уровень показывает ваш стаж."
-			: "С уровнем работы растёт оплата: до +20% на 5 уровне.") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t34, t34_value);
+			: "С уровнем работы растёт оплата: до +20% на 5 уровне.") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t37, t37_value);
 
-			if (dirty[0] & /*b*/ 128 && t36_value !== (t36_value = (/*b*/ ctx[7].current
+			if (dirty[0] & /*b*/ 128 && t39_value !== (t39_value = (/*b*/ ctx[7].current
 			? "Метка на карте"
-			: "Устроиться · метка на центр занятости") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t36, t36_value);
+			: "Устроиться · метка на центр занятости") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t39, t39_value);
 
 			if (/*b*/ ctx[7].current) {
 				if (if_block2) {
@@ -129728,7 +129864,7 @@ function create_fragment(ctx) {
 				} else {
 					if_block2 = create_if_block_1(ctx);
 					if_block2.c();
-					if_block2.m(div20, null);
+					if_block2.m(div21, null);
 				}
 			} else if (if_block2) {
 				if_block2.d(1);
@@ -129741,7 +129877,7 @@ function create_fragment(ctx) {
 				} else {
 					if_block3 = create_if_block(ctx);
 					if_block3.c();
-					if_block3.m(div22, null);
+					if_block3.m(div23, null);
 				}
 			} else if (if_block3) {
 				if_block3.d(1);
@@ -129751,7 +129887,8 @@ function create_fragment(ctx) {
 		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div22);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div23);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_2, detaching);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
 			if (if_block0) if_block0.d();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
@@ -129776,9 +129913,9 @@ function instance($$self, $$props, $$invalidate) {
 	let $charData;
 	let $charWorkID;
 	let $profile;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_4__.charData, $$value => $$invalidate(15, $charData = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_4__.charWorkID, $$value => $$invalidate(16, $charWorkID = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _data_js__WEBPACK_IMPORTED_MODULE_6__.profile, $$value => $$invalidate(17, $profile = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_4__.charData, $$value => $$invalidate(17, $charData = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_4__.charWorkID, $$value => $$invalidate(18, $charWorkID = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _data_js__WEBPACK_IMPORTED_MODULE_6__.profile, $$value => $$invalidate(19, $profile = $$value));
 	const CENTER = [-1298.5, -567.38];
 
 	// id — JobsId, sk — индекс навыка (hud.js), lic — индекс Licenses (1 = B, 2 = C)
@@ -129945,6 +130082,23 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	let sel = null;
+
+	// Блипы «Гражданская шахта» и «Лесные ресурсы» на сервере (Jobs/Miner.cs, Jobs/Lumberjack.cs)
+	const FREE = [
+		{
+			name: "Шахтёр",
+			place: "Гражданская шахта",
+			sub: "Нужна кирка · руду сдаёте скупщику",
+			at: [124.83, -397.94]
+		},
+		{
+			name: "Лесоруб",
+			place: "Лесные ресурсы",
+			sub: "Нужен топор · брёвна сдаёте скупщику",
+			at: [-490.6, -1124.5]
+		}
+	];
+
 	let toasts = [];
 
 	const toast = (t, text) => {
@@ -129982,28 +130136,33 @@ function instance($$self, $$props, $$invalidate) {
 
 	const click_handler = i => $$invalidate(0, sel = i);
 
+	const click_handler_1 = x => {
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.mainmenu.waypoint", x.at[0], x.at[1]);
+		toast("Метка поставлена", `${x.place} отмечен на карте`);
+	};
+
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty[0] & /*$profile*/ 131072) {
+		if ($$self.$$.dirty[0] & /*$profile*/ 524288) {
 			$: $$invalidate(4, myLvl = $profile.level);
 		}
 
-		if ($$self.$$.dirty[0] & /*$profile*/ 131072) {
-			$: $$invalidate(14, lic = $profile.licenses || []);
+		if ($$self.$$.dirty[0] & /*$profile*/ 524288) {
+			$: $$invalidate(16, lic = $profile.licenses || []);
 		}
 
-		if ($$self.$$.dirty[0] & /*$charWorkID, $charData*/ 98304) {
-			$: $$invalidate(12, work = Number($charWorkID) || Number(($charData || {}).WorkID) || 0);
+		if ($$self.$$.dirty[0] & /*$charWorkID, $charData*/ 393216) {
+			$: $$invalidate(14, work = Number($charWorkID) || Number(($charData || {}).WorkID) || 0);
 		}
 
-		if ($$self.$$.dirty[0] & /*$charData*/ 32768) {
-			$: $$invalidate(13, skills = $charData && $charData.jobSkillsInfo || []);
+		if ($$self.$$.dirty[0] & /*$charData*/ 131072) {
+			$: $$invalidate(15, skills = $charData && $charData.jobSkillsInfo || []);
 		}
 
-		if ($$self.$$.dirty[0] & /*myLvl, lic, skills, work*/ 28688) {
+		if ($$self.$$.dirty[0] & /*myLvl, lic, skills, work*/ 114704) {
 			$: $$invalidate(3, B = J.map(j => build(j, myLvl, lic, skills, work)));
 		}
 
-		if ($$self.$$.dirty[0] & /*sel, work*/ 4097) {
+		if ($$self.$$.dirty[0] & /*sel, work*/ 16385) {
 			$: if (sel === null && work) $$invalidate(0, sel = Math.max(0, J.findIndex(j => j.id === work)));
 		}
 
@@ -130035,6 +130194,8 @@ function instance($$self, $$props, $$invalidate) {
 		b,
 		J,
 		NO_BONUS,
+		FREE,
+		toast,
 		mark,
 		quit,
 		work,
@@ -130043,7 +130204,8 @@ function instance($$self, $$props, $$invalidate) {
 		$charData,
 		$charWorkID,
 		$profile,
-		click_handler
+		click_handler,
+		click_handler_1
 	];
 }
 

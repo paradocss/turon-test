@@ -57,6 +57,12 @@
     $: j = J[si];
     $: b = B[si];
 
+    // Блипы «Гражданская шахта» и «Лесные ресурсы» на сервере (Jobs/Miner.cs, Jobs/Lumberjack.cs)
+    const FREE = [
+        { name: "Шахтёр", place: "Гражданская шахта", sub: "Нужна кирка · руду сдаёте скупщику", at: [124.83, -397.94] },
+        { name: "Лесоруб", place: "Лесные ресурсы", sub: "Нужен топор · брёвна сдаёте скупщику", at: [-490.6, -1124.5] },
+    ];
+
     let toasts = [];
     const toast = (t, text) => { const n = { id: Date.now() + Math.random(), t, text }; toasts = toasts.concat([n]).slice(-3); setTimeout(() => toasts = toasts.filter((x) => x.id !== n.id), 4000); };
     const mark = () => {
@@ -85,6 +91,15 @@
                 <span class="li__main"><span class="li__title" style="display: block;">{x.name}</span><span class="li__sub">{x.place}{B[i].exp ? ` · опыт ${fmt(B[i].exp)} · ${B[i].lv} ур.` : ""}</span></span>
                 {#if B[i].current}<span class="ui-badge ui-badge--new">Ваша</span>{/if}
                 {#if B[i].miss.length}<i class="ic ic-sm ic-lock" aria-hidden="true" style="color: var(--text-muted);"></i>{/if}
+            </button>
+        {/each}
+        <!-- Свободный заработок: без устройства, уровней и навыков (Jobs/Miner.cs, Jobs/Lumberjack.cs) — только метка -->
+        <div class="tile__k" style="padding: calc(0.75 * var(--srv-rem)) calc(0.25 * var(--srv-rem)) calc(0.5 * var(--srv-rem));"><i class="ic ic-map-pin" aria-hidden="true"></i><span>Свободный заработок · без устройства</span></div>
+        {#each FREE as x}
+            <button class="li" type="button" on:click={() => { executeClient("client.mainmenu.waypoint", x.at[0], x.at[1]); toast("Метка поставлена", `${x.place} отмечен на карте`); }}>
+                <span class="lvl-tag">—</span>
+                <span class="li__main"><span class="li__title" style="display: block;">{x.name}</span><span class="li__sub">{x.sub}</span></span>
+                <i class="ic ic-sm ic-map-pin" aria-hidden="true" style="color: var(--text-muted);"></i>
             </button>
         {/each}
     </aside>
