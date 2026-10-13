@@ -346,6 +346,7 @@ require('./player/dial.js');
 require('./player/docs.js');
 require('./player/donatemenu.js');
 require('./player/cases.js');
+require('./player/mainmenu.js');
 require('./player/fingerpointing.js');
 require('./player/fractionguns.js');
 require('./player/gamertag.js');

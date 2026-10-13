@@ -1,0 +1,125 @@
+// SrvDropdown — выпадающий список дизайн-системы. Только внутри .srv-ui; размеры через --srv-rem.
+// Chromium 80: без gap у flex, без :is/:has/inset.
+
+@function r($n) {
+    @return calc(#{$n} * var(--srv-rem));
+}
+
+.srv-ui .srv-dd {
+    position: relative;
+    min-width: 0;
+    font-family: var(--font-text);
+    font-size: r(0.78125);
+}
+
+.srv-ui .srv-dd__btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: r(1.875);
+    box-sizing: border-box;
+    padding: 0 r(0.5);
+    border: 1px solid var(--border-control);
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    color: var(--text-primary);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color var(--duration-fast) var(--ease-standard);
+
+    &:hover { border-color: var(--text-muted); }
+    &:focus { outline: none; }
+    &:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+    &.is-open { border-color: var(--accent); }
+    &[disabled] { background: var(--surface-1); border-color: var(--border); color: var(--text-disabled); cursor: not-allowed; }
+
+    .ui-icon.srv-dd__chev {
+        width: r(0.875);
+        height: r(0.875);
+        margin-left: r(0.375);
+        color: var(--text-muted);
+        transition: transform var(--duration-base) var(--ease-standard);
+    }
+    &.is-open .ui-icon.srv-dd__chev { transform: rotate(180deg); }
+}
+
+.srv-ui .srv-dd__val {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.srv-ui .srv-dd__ph { color: var(--text-muted); }
+
+.srv-ui .srv-dd__menu {
+    position: absolute;
+    top: r(2.125);
+    left: 0;
+    right: 0;
+    min-width: r(12);
+    z-index: 60;
+    box-sizing: border-box;
+    padding: r(0.25);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-control);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--elevation-2);
+    max-height: r(17);
+    overflow: auto;
+
+    &.srv-dd__menu--up { top: auto; bottom: r(2.125); }
+}
+
+.srv-ui .srv-dd__search {
+    display: block;
+    width: 100%;
+    height: r(1.875);
+    box-sizing: border-box;
+    margin-bottom: r(0.25);
+    padding: 0 r(0.5);
+    border: 1px solid var(--border-control);
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    color: var(--text-primary);
+    font: inherit;
+
+    &::placeholder { color: var(--text-muted); }
+    &:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+}
+
+.srv-ui .srv-dd__opt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: r(1.75);
+    box-sizing: border-box;
+    padding: 0 r(0.5);
+    border: 0;
+    border-radius: r(0.25);
+    background: transparent;
+    color: var(--text-secondary);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+
+    span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    small { flex: none; margin-left: r(0.5); color: var(--text-muted); font-size: r(0.6875); white-space: nowrap; }
+    &:focus { outline: none; }
+    &.is-hi { background: var(--surface-3); color: var(--text-primary); }
+    &.is-selected { color: var(--accent); }
+    &[disabled] { color: var(--text-disabled); cursor: not-allowed; background: transparent; }
+}
+
+.srv-ui .srv-dd__empty {
+    padding: r(0.5);
+    color: var(--text-muted);
+    font-size: r(0.75);
+}
+.srv-ui .srv-dd__keys {
+    padding: r(0.25) r(0.5);
+    font-size: r(0.625);
+}

@@ -60,6 +60,8 @@
 	import PlayerWedding from '@/views/player/wedding/index.svelte';
 	import PlayerTickets from '@/views/player/tickets/index.svelte';
 	import PlayerRestart from '@/views/player/restart/index.svelte';
+	// Новое главное меню (дизайн-система, фаза 1) — пока только как отдельный view, старое меню не заменяет
+	import MainMenu from '@/views/mainmenu/index.svelte';
 
 	//Администрации
 
@@ -151,6 +153,7 @@
 		PlayerWedding,
 		PlayerTickets,
 		PlayerRestart,
+		MainMenu,//Новое главное меню (window.router.setView('MainMenu', { tab, sub }))
 
 		BusinessAutoShop,
 		BusinessWeaponShop,

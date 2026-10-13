@@ -1,0 +1,89 @@
+// SrvPlayerMini — мини-профиль игрока. Только внутри .srv-ui; размеры через --srv-rem. Без gap у flex.
+
+@function r($n) {
+    @return calc(#{$n} * var(--srv-rem));
+}
+
+.srv-ui .srv-pm {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    font-family: var(--font-text);
+    color: var(--text-primary);
+}
+
+.srv-ui .srv-pm__av {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: r(2.25);
+    height: r(2.25);
+    margin-right: r(0.625);
+    border-radius: var(--radius-pill);
+    background: var(--surface-3);
+    color: var(--text-secondary);
+    font-size: r(0.75);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+.srv-ui .srv-pm--sm .srv-pm__av { width: r(1.75); height: r(1.75); font-size: r(0.625); margin-right: r(0.5); }
+.srv-ui .srv-pm--lg .srv-pm__av { width: r(3); height: r(3); font-size: r(0.9375); margin-right: r(0.75); }
+
+.srv-ui .srv-pm__main { min-width: 0; display: flex; flex-direction: column; }
+
+.srv-ui .srv-pm__top {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    > * + * { margin-left: r(0.375); }
+}
+
+.srv-ui .srv-pm__nick {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: r(0.875);
+}
+.srv-ui .srv-pm--sm .srv-pm__nick { font-size: r(0.8125); }
+.srv-ui .srv-pm--lg .srv-pm__nick { font-size: r(1); }
+
+.srv-ui .srv-pm__adm {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    height: r(1);
+    padding: 0 r(0.25);
+    border-radius: 3px;
+    background: var(--warning-soft);
+    color: var(--warning);
+    font-size: r(0.625);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.srv-ui .srv-pm__meta {
+    display: flex;
+    align-items: center;
+    margin-top: r(0.125);
+    font-size: r(0.71875);
+    color: var(--text-muted);
+    white-space: nowrap;
+    > * + * { margin-left: r(0.375); }
+}
+
+.srv-ui .srv-pm__dot {
+    flex: none;
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--text-disabled);
+}
+.srv-ui .srv-pm__dot--on { background: var(--success); }
+.srv-ui .srv-pm__dot--afk { background: var(--warning); }
+.srv-ui .srv-pm__st--on { color: var(--success); }
+.srv-ui .srv-pm__st--afk { color: var(--warning); }

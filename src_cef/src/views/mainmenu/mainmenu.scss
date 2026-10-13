@@ -1,0 +1,384 @@
+// Главное меню игрока на дизайн-системе SERVER NAME (src/ui/ds). Всё внутри .srv-ui, классы экрана — с префиксом mm-.
+// Макет: artifact SpNsnjiogVZJHzcideXbuF (menu.css: .win, .win-head, .rail, .tile, .kv, .hbar, .ring, .bento).
+// Размеры — в rem дизайн-системы: r(1.5) = calc(1.5 * var(--srv-rem)), 1 → 16px на 1080p.
+// Chromium 80: без gap у flex (отступы через > * + *), без inset / aspect-ratio / :is / :has. Базовый режим: без свечений и градиентов.
+
+@function r($n) {
+    @return calc(#{$n} * var(--srv-rem));
+}
+
+.srv-ui.mm-root {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 10;
+    background: rgba(4, 6, 10, 0.35);
+    font-family: var(--font-text);
+    color: var(--text-primary);
+    font-size: r(0.9375);
+    line-height: 1.5;
+    user-select: none;
+}
+
+.srv-ui {
+    // ───────── Окно 100 × 56.25 rem по центру ─────────
+    .mm-win {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: r(100);
+        height: r(56.25);
+        margin-left: r(-50);
+        margin-top: r(-28.125);
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        background: var(--glass-bg);
+        -webkit-backdrop-filter: blur(var(--blur-md));
+        backdrop-filter: blur(var(--blur-md));
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--elevation-3);
+        overflow: hidden;
+    }
+
+    // ───────── Шапка: бренд, вкладки, балансы, закрыть ─────────
+    .mm-head {
+        flex: none;
+        background: var(--bg-elevated);
+        border-bottom: 1px solid var(--border);
+    }
+    .mm-head__row {
+        display: flex;
+        align-items: center;
+        height: r(4);
+        padding: 0 r(1.25) 0 r(1.5);
+        > * + * { margin-left: r(0.75); }
+    }
+    .mm-brand {
+        font-family: var(--font-display);
+        font-size: r(1);
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        white-space: nowrap;
+        margin-right: r(0.75);
+    }
+    .mm-tabs {
+        display: flex;
+        align-self: stretch;
+        flex: 1;
+        min-width: 0;
+        .ui-tab { height: r(4); padding: 0 r(0.875); font-size: r(0.8125); }
+        .ui-tab::after { left: r(0.875); right: r(0.875); }
+    }
+    .mm-balance .ui-icon { margin-right: r(0.375); }
+    .mm-chips {
+        display: flex;
+        align-items: center;
+        height: r(3.25);
+        padding: 0 r(1.5);
+        border-top: 1px solid var(--border);
+        > * + * { margin-left: r(0.5); }
+    }
+    .mm-chip {
+        display: inline-flex;
+        align-items: center;
+        height: r(2);
+        padding: 0 r(0.875);
+        box-sizing: border-box;
+        border-radius: var(--radius-pill);
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--text-secondary);
+        font: inherit;
+        font-size: r(0.8125);
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color var(--duration-fast) var(--ease-standard), color var(--duration-fast) var(--ease-standard);
+        &:hover { color: var(--text-primary); border-color: var(--border-control); }
+        &:focus { outline: none; }
+        &:focus-visible { box-shadow: var(--focus-ring); }
+        &.is-selected { background: var(--text-primary); border-color: transparent; color: var(--bg); }
+        &.is-dim { color: var(--text-muted); }
+    }
+    .mm-spacer { flex: 1; }
+    .mm-keys {
+        display: inline-flex;
+        align-items: center;
+        color: var(--text-muted);
+        font-size: r(0.75);
+        white-space: nowrap;
+        .ui-kbd { margin-right: r(0.375); }
+        .ui-kbd + .ui-kbd { margin-left: 0; }
+        .mm-keys__gap { margin-left: r(0.75); }
+    }
+
+    // ───────── Тело окна ─────────
+    .mm-body {
+        flex: 1;
+        min-height: 0;
+        box-sizing: border-box;
+        padding: r(1.5);
+        display: flex;
+        overflow: hidden;
+        > * + * { margin-left: r(1.25); }
+    }
+    .mm-col {
+        flex: 1;
+        min-width: 0;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        > * + * { margin-top: r(1); }
+    }
+    .mm-scroll {
+        flex: 1;
+        min-width: 0;
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+    .mm-center {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    // ───────── Портрет персонажа ─────────
+    .mm-rail {
+        width: r(20);
+        flex: none;
+        display: flex;
+        flex-direction: column;
+        > * + * { margin-top: r(0.75); }
+    }
+    .mm-portrait {
+        position: relative;
+        height: r(25);
+        flex: none;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        background: linear-gradient(180deg, var(--surface-2) 0%, var(--surface-1) 100%);
+        border: 1px solid var(--glass-border);
+    }
+    .mm-portrait__fig {
+        position: absolute;
+        left: 50%;
+        bottom: r(-1.5);
+        width: r(15);
+        height: r(20);
+        margin-left: r(-7.5);
+        color: var(--surface-3);
+        .ui-icon { width: 100%; height: 100%; stroke-width: 1; }
+    }
+    .mm-portrait__top {
+        position: absolute;
+        top: r(1);
+        left: r(1);
+        right: r(1);
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        .ui-badge .ui-icon { width: r(0.875); height: r(0.875); margin-right: r(0.25); }
+    }
+    .mm-portrait__name {
+        position: absolute;
+        left: r(1.25);
+        right: r(1.25);
+        bottom: r(1.125);
+    }
+    .mm-nick {
+        font-family: var(--font-display);
+        font-size: r(1.5);
+        font-weight: 700;
+        line-height: 1.15;
+        word-break: break-all;
+    }
+    .mm-idline {
+        display: flex;
+        align-items: center;
+        color: var(--text-secondary);
+        font-size: r(0.8125);
+        font-variant-numeric: tabular-nums;
+        > * + * { margin-left: r(0.375); }
+        .ui-btn { width: r(1.5); height: r(1.5); min-width: 0; padding: 0; }
+        .ui-icon { width: r(1); height: r(1); }
+    }
+    .mm-lvl {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: r(3.5);
+        height: r(3.5);
+        border-radius: 50%;
+        background: var(--accent);
+        color: var(--text-on-accent);
+        font-weight: 800;
+        line-height: 1;
+        font-variant-numeric: tabular-nums;
+        small { font-size: r(0.5625); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; }
+        span { font-size: r(1.25); }
+    }
+
+    // ───────── Плитки ─────────
+    .mm-tile {
+        position: relative;
+        box-sizing: border-box;
+        background: var(--surface-1);
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-lg);
+        padding: r(1.25);
+        min-width: 0;
+        min-height: 0;
+    }
+    .mm-tile--rail { padding: r(0.5) r(1.25); }
+    // VIP — золото (--rarity-yellow): --rarity-legendary в токенах переопределена в красный (редкости кейсов)
+    .mm-tile--gold { box-shadow: inset 0 0 0 1px var(--rarity-yellow); }
+    .mm-vip-badge.ui-badge--vip { background: var(--rarity-yellow); }
+    .mm-tile--flex {
+        display: flex;
+        flex-direction: column;
+    }
+    .mm-stack > * + * { margin-top: r(0.75); }
+    .mm-stack--l > * + * { margin-top: r(1.125); }
+    .mm-k {
+        display: flex;
+        align-items: center;
+        font-size: r(0.6875);
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        .ui-icon { width: r(0.875); height: r(0.875); margin-right: r(0.5); }
+    }
+    .mm-k--gold { color: var(--rarity-yellow); }
+    .mm-tile__head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: r(0.125);
+    }
+    .mm-h2 {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: r(1.125);
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+    .mm-big {
+        font-family: var(--font-display);
+        font-size: r(2.25);
+        font-weight: 700;
+        line-height: 1.1;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+    }
+    .mm-mid { font-size: r(1.25); font-weight: 700; line-height: 1.25; font-variant-numeric: tabular-nums; }
+    .mm-small { font-size: r(0.8125); }
+    .mm-tiny { font-size: r(0.75); }
+    .mm-money { color: var(--money); }
+    .mm-donate { color: var(--donate); }
+    .mm-warn { color: var(--warning); }
+    .mm-ok { color: var(--success); }
+    .mm-push { margin-top: auto; }
+    .mm-self-start { align-self: flex-start; }
+
+    .mm-kv {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: r(0.6875) 0;
+        border-bottom: 1px solid var(--border);
+        font-size: r(0.875);
+        > * + * { margin-left: r(0.75); }
+        &:last-child { border-bottom: 0; }
+        > span:first-child { color: var(--text-muted); white-space: nowrap; }
+        > span:last-child { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+    }
+    .mm-kv--tight { padding: r(0.4375) 0; }
+    .mm-kv__muted { color: var(--text-muted); font-weight: 500; }
+
+    .mm-hbar {
+        height: r(0.5);
+        border-radius: var(--radius-pill);
+        background: var(--surface-3);
+        overflow: hidden;
+        > span { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+    }
+    .mm-hbar--split {
+        display: flex;
+        height: r(0.625);
+        > span { border-radius: 0; }
+        > span + span { margin-left: 2px; }
+    }
+    .mm-dot {
+        display: inline-block;
+        width: r(0.5);
+        height: r(0.5);
+        border-radius: 2px;
+        margin-right: r(0.375);
+        flex: none;
+    }
+    .mm-legend {
+        display: flex;
+        align-items: center;
+        color: var(--text-muted);
+        font-size: r(0.75);
+        .ui-icon { width: r(0.875); height: r(0.875); margin-right: r(0.375); }
+    }
+
+    // Кольцо таймера (conic-gradient, без свечения)
+    .mm-ring {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: r(8);
+        height: r(8);
+        border-radius: 50%;
+        text-align: center;
+        &::before {
+            content: "";
+            position: absolute;
+            top: r(0.4375); left: r(0.4375); right: r(0.4375); bottom: r(0.4375);
+            border-radius: 50%;
+            background: var(--surface-1);
+        }
+        > * { position: relative; }
+    }
+
+    // ───────── Сетки экранов ─────────
+    .mm-bento {
+        flex: 1;
+        min-width: 0;
+        min-height: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: auto minmax(0, 1fr);
+        gap: r(1);
+    }
+    .mm-span2 { grid-column: span 2; }
+    .mm-grid { display: grid; gap: r(1); }
+    .mm-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: r(0.75); }
+    .mm-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .mm-grid--cols { flex: 1; min-height: 0; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+
+    .mm-lic {
+        display: flex;
+        align-items: center;
+        padding: r(0.5) 0;
+        border-bottom: 1px solid var(--border);
+        font-size: r(0.875);
+        &:last-child { border-bottom: 0; }
+        .ui-icon { width: r(1); height: r(1); flex: none; margin-right: r(0.625); }
+        &.is-off { color: var(--text-muted); }
+        &.is-on .ui-icon { color: var(--success); }
+    }
+    .mm-lic__state { margin-left: auto; font-size: r(0.75); font-weight: 600; }
+
+    // Кейсы внутри меню: подразделы уже в шапке окна — собственную строку чипов CasesRoot прячем
+    .mm-cases .cs-nav { display: none; }
+}
