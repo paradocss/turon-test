@@ -1,24 +1,26 @@
 <script>
-    // Магазин внутри главного меню: те же разделы, что в донат-магазине (views/donate/main/sections), тот же контекст
-    // "donate" (go / openBuy / openTopup / openCase / buyPack), покупка — те же события client.donate.*.
-    // section — id раздела доната: home | packs | premium | services | numbers | exchange | games.
+    // Магазин внутри главного меню. Экраны по макетам Claude Design — screens/shop/*; разделы, которые ещё не
+    // перенесены, временно показываются из донат-магазина (views/donate/main/sections) внутри .ds-embed.
+    // Контекст "donate" (go / openBuy / openTopup / openCase / buyPack) общий для тех и других, покупка — client.donate.*.
+    // section — id раздела: home | packs | premium | services | numbers | exchange | games.
+    import '../menu.gen.css';
+    import '../screens.gen.css';
     import '../../donate/ui/donate.scss';
     import { setContext, onDestroy, createEventDispatcher } from 'svelte';
-    import { fade } from 'svelte/transition';
     import { accountRedbucks, accountUnique } from 'store/account';
     import { executeClient } from 'api/rage';
     import { addListernEvent } from 'api/functions';
-    import Toasts from '../../donate/ui/Toasts.svelte';
-    import BuyModal from '../../donate/ui/BuyModal.svelte';
     import { onBalanceChange } from '../../donate/ui/toast.js';
+    import Toasts from '../../donate/ui/Toasts.svelte';
     import { uniquePrice, hasUniqueDiscount } from '../../donate/ui/pricing.js';
     import TopupModal from '../../donate/main/TopupModal.svelte';
-    import Home from '../../donate/main/sections/Home.svelte';
-    import Packs from '../../donate/main/sections/Packs.svelte';
+    import ShopBuyModal from './shop/ShopBuyModal.svelte';
+    import ShopHome from './shop/ShopHome.svelte';
+    import ShopPacks from './shop/ShopPacks.svelte';
+    import ShopCurrency from './shop/ShopCurrency.svelte';
     import Premium from '../../donate/main/sections/Premium.svelte';
     import Services from '../../donate/main/sections/Services.svelte';
     import Numbers from '../../donate/main/sections/Numbers.svelte';
-    import Exchange from '../../donate/main/sections/Exchange.svelte';
     import Games from '../../donate/main/sections/Games.svelte';
 
     export let section = "home";
@@ -26,33 +28,25 @@
     export let topup = false;
 
     const dispatch = createEventDispatcher();
-    const VIEWS = { home: Home, packs: Packs, premium: Premium, services: Services, numbers: Numbers, exchange: Exchange, games: Games };
-    $: view = VIEWS[section] || Home;
+    const NEW = { home: ShopHome, packs: ShopPacks, exchange: ShopCurrency };
+    const OLD = { premium: Premium, services: Services, numbers: Numbers, games: Games };
 
     // modal: { type: "buy", data } | { type: "topup" }
     let modal = null;
-    const closeModal = () => {
-        modal = null;
-        dispatch("modal", false);
-    };
-    const openBuy = (data) => { modal = { type: "buy", data }; dispatch("modal", true); };
-    const openTopup = () => { modal = { type: "topup" }; dispatch("modal", true); };
+    const closeModal = () => modal = null;
+    const openBuy = (data) => modal = { type: "buy", data };
+    const openTopup = () => modal = { type: "topup" };
     $: if (topup) { openTopup(); topup = false; }
 
-    let content;
     // Переходы из разделов (кнопки «Все кейсы», «Наборы» и т. п.) — меню само решает, какая вкладка
-    const go = (id) => {
-        dispatch("go", id);
-        if (content) content.scrollTop = 0;
-    };
+    const go = (id) => dispatch("go", id);
     const openCase = (index) => dispatch("case", index);
 
     const buyPack = (item) => {
         const price = uniquePrice(item.price, "packages", item.id, $accountUnique);
         openBuy({
             title: `Набор «${item.name}»`,
-            img: document.cloud + `donate/personal/${item.id + 1}.png`,
-            icon: "box",
+            icon: "gift",
             perks: item.list,
             price,
             oldPrice: hasUniqueDiscount($accountUnique, "packages", item.id) ? item.price : null,
@@ -77,29 +71,48 @@
     });
     onDestroy(unsubBalance);
 
+    // Данные донат-магазина (VIP, наборы, кейсы) — сервер шлёт client.donate.init → donate.init
     let isLoad = false;
     executeClient("client.donate.load");
     addListernEvent("donate.init", () => isLoad = true);
 </script>
 
-<div class="ds-root ds-embed">
-    <section class="ds-content" class:blurred={!!modal} bind:this={content}>
-        {#if isLoad}
-            {#key section}
-                <div class="ds-page" in:fade={{ duration: 160 }}>
-                    <svelte:component this={view} />
-                </div>
-            {/key}
-        {:else}
-            <div class="ds-loading"><span class="ds-spinner"></span>Загружаем магазин…</div>
-        {/if}
-    </section>
-
-    {#if modal && modal.type === "buy"}
-        <BuyModal data={modal.data} close={closeModal} {openTopup} />
-    {:else if modal && modal.type === "topup"}
-        <TopupModal close={closeModal} />
+<div class="mm-scr mm-shop">
+    {#if NEW[section]}
+        {#key section}<svelte:component this={NEW[section]} />{/key}
+    {:else}
+        <div class="ds-root ds-embed">
+            <section class="ds-content">
+                {#if isLoad}
+                    {#key section}<div class="ds-page"><svelte:component this={OLD[section] || Premium} /></div>{/key}
+                {:else}
+                    <div class="ds-loading"><span class="ds-spinner"></span>Загружаем магазин…</div>
+                {/if}
+            </section>
+        </div>
     {/if}
 
-    <Toasts />
+    {#if modal && modal.type === "buy"}
+        <ShopBuyModal data={modal.data} close={closeModal} {openTopup} />
+    {:else if modal && modal.type === "topup"}
+        <div class="ds-root" style="z-index: 1000;"><TopupModal close={closeModal} /></div>
+    {/if}
+
+    <div class="ds-root" style="pointer-events: none; z-index: 1001;"><Toasts /></div>
 </div>
+
+<style>
+    .mm-shop {
+        flex: 1;
+        min-width: 0;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .mm-shop > :global(.mm-scr) {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+</style>

@@ -122,6 +122,8 @@
         overflow: hidden;
         > * + * { margin-left: r(1.25); }
     }
+    // Экраны по макетам (screens/shop) рисуют свой .win-body с тем же отступом
+    .mm-body--bare { padding: 0; }
     .mm-col {
         flex: 1;
         min-width: 0;

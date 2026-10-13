@@ -89,7 +89,7 @@
             on:tab={(e) => setTab(e.detail)} on:sub={(e) => setSub(e.detail)}
             on:topup={openTopup} on:close={close} />
 
-        <div class="mm-body">
+        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini"}>
             {#if withRail}<CharRail p={$profile} />{/if}
 
             {#if tab === "char" && sub === "main"}

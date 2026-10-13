@@ -72,7 +72,7 @@ module.exports = {
                 ]
             },
             // {
-                // test: /\.(jpe?g|png|svg?|gif)$/i,
+                // test: /\.(jpe?g|png|svg?|gif|webp)$/i,
                 // use: [{
                     // loader: 'file-loader',
                     // options: {
