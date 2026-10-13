@@ -7,7 +7,7 @@ export const TABS = [
     { id: "faction", label: "Фракция", chips: [c("home", "Главная"), c("members", "Состав и ранги"), c("squads", "Отряды"), c("tasks", "Задания"), c("garage", "Гараж"), c("armory", "Склад оружия"), c("complaints", "Жалобы"), c("war", "Война за бизнесы", true), c("top", "Лучшие", true), c("form", "Анкета", true)] },
     { id: "shop", label: "Магазин", chips: [c("home", "Витрина"), c("packs", "Наборы"), c("premium", "VIP и подписка"), c("numbers", "Номера"), c("services", "Услуги"), c("currency", "Обмен валюты"), c("history", "История", true), c("topup", "Пополнить"), c("clothes", "Одежда", true), c("cars", "Транспорт", true)] },
     { id: "cases", label: "Кейсы", chips: [c("list", "Все кейсы"), c("mine", "Мои кейсы"), c("wins", "Мои выигрыши")] },
-    { id: "rewards", label: "Награды", chips: [c("bp", "Battle Pass", true), c("quests", "Задания"), c("daily", "Ежедневные"), c("ach", "Достижения"), c("donate", "Донат-награды"), c("events", "События и новости")] },
+    { id: "rewards", label: "Награды", chips: [c("bp", "Battle Pass"), c("quests", "Задания"), c("daily", "Ежедневные"), c("ach", "Достижения"), c("donate", "Донат-награды"), c("events", "События и новости")] },
     { id: "anim", label: "Анимации", chips: [] },
     { id: "mini", label: "Мини-игры", chips: [] },
     { id: "support", label: "Поддержка", chips: [c("my", "Мои репорты"), c("new", "Создать репорт"), c("rules", "Правила")] },
@@ -24,6 +24,7 @@ export const READY = {
     "char/main": true, "char/stats": true, "cases/list": true, "cases/mine": true, "cases/wins": true,
     "shop/home": true, "shop/packs": true, "shop/premium": true, "shop/numbers": true, "shop/services": true,
     "shop/currency": true, "shop/topup": true, "mini/": true,
+    "rewards/bp": true,
 };
 
 // Подраздел меню «Магазин» -> раздел донат-магазина (views/donate/main/sections)
@@ -31,5 +32,5 @@ export const SHOP_SECTION = { home: "home", packs: "packs", premium: "premium", 
 // Обратно: go(id) из экранов магазина -> [вкладка, подраздел]
 export const DONATE_TO_MENU = {
     home: ["shop", "home"], packs: ["shop", "packs"], premium: ["shop", "premium"], numbers: ["shop", "numbers"],
-    services: ["shop", "services"], exchange: ["shop", "currency"], topup: ["shop", "topup"], games: ["mini", ""], cases: ["cases", "list"],
+    services: ["shop", "services"], exchange: ["shop", "currency"], topup: ["shop", "topup"], games: ["mini", ""], cases: ["cases", "list"], bp: ["rewards", "bp"],
 };

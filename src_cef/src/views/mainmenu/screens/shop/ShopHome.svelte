@@ -82,10 +82,7 @@
         { id: "services", icon: "user", title: "Услуги", sub: () => "имя, внешность, warn" },
     ];
 
-    const openBattlePass = () => {
-        executeClient("client.mainmenu.close");
-        executeClient("client.battlepass.open");
-    };
+    const openBattlePass = () => ds.go("bp");
 </script>
 
 <div class="mm-scr mm-scr--ShopHome">

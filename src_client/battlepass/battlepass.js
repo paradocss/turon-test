@@ -39,12 +39,24 @@ gm.events.add(clientName + "open", () => {
     mp.events.callRemote(serverName + "open", isInit);
 });
 
+// Главное меню (Награды → Battle Pass): те же данные, но без смены экрана — меню уже открыто.
+// CEF: client.battlepass.menuLoad → server.battlepass.open → show → listernEvent('mm.bp.ready') → rpc.battlepass.getAll
+let menuLoad = false;
+gm.events.add(clientName + "menuLoad", () => {
+    menuLoad = true;
+    mp.events.callRemote(serverName + "open", battlepassData.awards.length > 0);
+});
+
 let isBattlePassOpen = false;
 gm.events.add(clientName + "show", async (lvl, exp, isPremium, tasksDay, tasksWeek, tookReward, tookRewardPremium, awards, awardsPremium, time, missionsTask, missionDataTasks, missionDataSelect) => {
 
-    await global.awaitMenuCheck ();
+    const forMenu = menuLoad;
+    menuLoad = false;
 
-    if (isBattlePassOpen)
+    if (!forMenu)
+        await global.awaitMenuCheck ();
+
+    if (isBattlePassOpen && !forMenu)
         return;
 
     battlepassData.lvl = lvl;
@@ -74,6 +86,11 @@ gm.events.add(clientName + "show", async (lvl, exp, isPremium, tasksDay, tasksWe
     battlepassData.missionDataSelect = missionDataSelect;
 
     //
+
+    if (forMenu) {
+        mp.gui.emmit(`window.listernEvent ('mm.bp.ready');`);
+        return;
+    }
 
     mp.gui.emmit(`window.router.setView("PlayerBattlePass");`);
     gm.discord(translateText("Изучает боевой пропуск"));
@@ -123,6 +140,24 @@ const getAwards = (page) => {
 
 rpc.register(rpcName + "getAwards", (page) => {
     return JSON.stringify (getAwards (page));
+});
+
+// Всё для экрана главного меню одним вызовом: уровень, опыт, премиум, задания, все награды дорожки, миссии
+rpc.register(rpcName + "getAll", () => {
+    const pages = Math.ceil(battlepassData.awards.length / maxCountAwards);
+    let awards = [];
+    for (let p = 0; p < pages; p++) awards = awards.concat(getAwards (p));
+    return JSON.stringify ({
+        lvl: battlepassData.lvl,
+        exp: battlepassData.exp,
+        isPremium: battlepassData.isPremium,
+        time: battlepassData.time,
+        tasksDay: battlepassData.tasksDay,
+        tasksWeek: battlepassData.tasksWeek,
+        awards: awards.filter((a) => a.usual.Type !== undefined || a.premium.Type !== undefined),
+        missions: (() => { let all = [], p = 0, part; do { part = getMissions (p++); all = all.concat(part); } while (part.length && p < 50); return all; })(),
+        missionSelect: battlepassData.missionDataSelect,
+    });
 });
 
 const isAllAwardsTaked = () => {

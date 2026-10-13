@@ -16,6 +16,7 @@
     import CharMain from './screens/CharMain.svelte';
     import CharStats from './screens/CharStats.svelte';
     import Shop from './screens/Shop.svelte';
+    import RewardsBP from './screens/rewards/RewardsBP.svelte';
     import CasesRoot from '../cases/CasesRoot.svelte';
     import { view as casesView, go as casesGo, handleEsc as casesEsc } from '../cases/nav.js';
 
@@ -41,6 +42,7 @@
 
     // Магазин живёт в этом меню (screens/Shop.svelte); «+» у баланса — Магазин → Пополнить
     let shop;
+    let screen;   // экран вкладки с собственными окнами (handleEsc), например Награды → Battle Pass
     const openShop = () => { tab = "shop"; sub = "home"; };
     const openTopup = () => { tab = "shop"; sub = "topup"; };
     const shopGo = (id) => {
@@ -67,6 +69,7 @@
         if (e.keyCode === 27) {
             if (tab === "cases" && casesEsc()) return;
             if (shop && shop.handleEsc()) return;
+            if (screen && typeof screen.handleEsc === "function" && screen.handleEsc()) return;
             close();
         } else if (e.keyCode === 37 || e.keyCode === 39) {
             const i = TABS.findIndex(t => t.id === tab);
@@ -87,7 +90,7 @@
             on:tab={(e) => setTab(e.detail)} on:sub={(e) => setSub(e.detail)}
             on:topup={openTopup} on:close={close} />
 
-        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini"}>
+        <div class="mm-body" class:mm-body--bare={tab === "shop" || tab === "mini" || (tab === "rewards" && sub === "bp")}>
             {#if withRail}<CharRail p={$profile} />{/if}
 
             {#if tab === "char" && sub === "main"}
@@ -96,6 +99,8 @@
                 <CharStats p={$profile} />
             {:else if tab === "cases"}
                 <div class="mm-scroll mm-cases"><CasesRoot /></div>
+            {:else if tab === "rewards" && sub === "bp"}
+                <RewardsBP bind:this={screen} />
             {:else if (tab === "shop" || tab === "mini") && ready}
                 <Shop bind:this={shop} section={shopSection} on:go={(e) => shopGo(e.detail)} on:case={(e) => shopCase(e.detail)} />
             {:else}
