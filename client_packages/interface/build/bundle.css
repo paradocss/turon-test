@@ -552930,18 +552930,14 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   flex-direction: column;
   justify-content: space-between;
   align-self: stretch;
-  padding: 0.24em 0.3em 0.22em 0.05em;
-  justify-content: flex-start;
-}
-.srv-ui .pl-plate__flag > * + *,
-.pl-plate__flag > * + * {
-  margin-top: 0.12em;
+  padding: 0.16em 0.3em 0.1em 0.05em;
+  justify-content: space-between;
 }
 .srv-ui .pl-plate__stripes,
 .pl-plate__stripes {
   display: block;
-  width: 0.72em;
-  height: 0.34em;
+  width: 0.8em;
+  height: 0.36em;
   overflow: hidden;
 }
 .srv-ui .pl-plate__stripes i,
@@ -552969,7 +552965,7 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   align-self: center;
   color: #1a8fd6;
   font-family: Arial, sans-serif;
-  font-size: 0.32em;
+  font-size: 0.44em;
   font-weight: 700;
   letter-spacing: 0.02em;
 }
