@@ -60,9 +60,9 @@
     35000,
     50000,
     175000,
-    10000,
-    25000,
-    50000
+    1399,
+    3499,
+    6999
   ],
   "DalnoboyMoney": [
     3500,
@@ -70,12 +70,12 @@
   ],
   "CreateOrgPrice": 1500000,
   "FirstOrgPrice": 1000000,
-  "SecondOrgPrice": 50000,
+  "SecondOrgPrice": 6999,
   "CustomsPrice": 750000,
   "StockPrice": 500000,
   "CrimeOptionsPrice": 60000,
-  "UpdateTypeOrganization": 1999,
-  "UpdateOrganizationLeader": 250,
+  "UpdateTypeOrganization": 279,
+  "UpdateOrganizationLeader": 35,
   "AirdropInfoPrice": 50000,
   "AirdropOrderPrice": 250000,
   "ZapravkaMinPrice": 1,

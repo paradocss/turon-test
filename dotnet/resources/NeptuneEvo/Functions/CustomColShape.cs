@@ -111,6 +111,8 @@ namespace NeptuneEvo.Functions
 
         ChangeAutoNumber,
 
+        PlateShop,
+
         ElectionPoint,
 
         AdminMP,

@@ -22,7 +22,7 @@
 
     $: blocks = [
         { cmd: 'givemoney', label: 'Деньги', icon: 'banknote', color: 'var(--money)', unit: '$', max: lim.money, presets: [10000, 100000, 1000000, 10000000] },
-        { cmd: 'givereds', label: 'RedBucks', icon: 'gem', color: 'var(--donate)', unit: 'RB', max: lim.reds, presets: [100, 500, 1000, 5000] },
+        { cmd: 'givereds', label: 'UZC (UzCoin)', icon: 'gem', color: 'var(--donate)', unit: 'UZC', max: lim.reds, presets: [15, 70, 140, 700] },
         { cmd: 'giveexp', label: 'Опыт', icon: 'sparkles', color: 'var(--info)', unit: 'exp', max: lim.exp, presets: [1, 5, 10, 50] },
         { cmd: 'givelvl', label: 'Уровни', icon: 'star', color: 'var(--warning)', unit: 'ур.', max: lim.lvl, presets: [1, 5, 10] },
     ].map(b => ({ ...b, presets: b.presets.filter(p => !b.max || p <= b.max) }));

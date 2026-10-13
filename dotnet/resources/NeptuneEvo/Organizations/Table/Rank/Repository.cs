@@ -667,7 +667,7 @@ namespace NeptuneEvo.Organizations.Table.Rank
                 
                 if (accountData.RedBucks < Main.PricesSettings.UpdateOrganizationLeader)
                 {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас не хватает RedBucks для смены лидера.", 3000);
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас не хватает UZC для смены лидера.", 3000);
                     return;
                 }
                 UpdateData.RedBucks(player, -Main.PricesSettings.UpdateOrganizationLeader, msg:"Смена лидера");

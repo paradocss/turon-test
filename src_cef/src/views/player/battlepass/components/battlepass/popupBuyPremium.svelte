@@ -3,9 +3,11 @@
     import { isPopupBuyOpened } from '../../stores.js'
     import { format } from 'api/formatter'
     import { accountRedbucks } from 'store/account'
+    import { serverDonatePrices } from 'store/server'
     import { executeClientToGroup, executeClientAsyncToGroup} from 'api/rage'
 
-    const pricePremium = 19999;
+    // Цена премиум-пропуска (UZC) — из settings/donatePrices.json
+    $: pricePremium = Number($serverDonatePrices.BattlePassPremium) || 2799;
 
     let isPremium = 0;
     executeClientAsyncToGroup("getPremium").then((result) => {

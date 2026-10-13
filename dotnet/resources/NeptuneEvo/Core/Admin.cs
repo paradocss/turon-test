@@ -243,7 +243,7 @@ namespace NeptuneEvo.Core
                 if (targetAccountData == null) return;
                 if (!target.IsCharacterData()) return;
                 if (targetAccountData.RedBucks + amount < 0) amount = 0;
-                UpdateData.RedBucks(target, amount, msg: "Отправка RB");
+                UpdateData.RedBucks(target, amount, msg: "Отправка UZC");
                 Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbOutcome, target.Name, amount), 3000);
                 //Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbIncome, amount, player.Name), 3000);
                 GameLog.Admin(player.Name, $"givereds({amount})", target.Name);
@@ -1401,8 +1401,8 @@ namespace NeptuneEvo.Core
 
                 if (targetAccountData == null) return;
                 int targetRb = targetAccountData.RedBucks;
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"У игрока {target.Name} ({target.Value}) - {targetRb} RedBucks", 5000);
-                AdminLog(characterData.AdminLVL, $"{player.Name} ({player.Value}) узнал количество RB у {target.Name} ({target.Value}) - {targetRb}");
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"У игрока {target.Name} ({target.Value}) - {targetRb} UZC", 5000);
+                AdminLog(characterData.AdminLVL, $"{player.Name} ({player.Value}) узнал количество UZC у {target.Name} ({target.Value}) - {targetRb}");
             }
             catch (Exception e)
             {

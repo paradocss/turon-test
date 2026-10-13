@@ -375,17 +375,17 @@ namespace NeptuneEvo.PedSystem.Pet
         public static Dictionary<int, PetShop> PetsShop = new Dictionary<int, PetShop>() 
         { 
             {0, new PetShop(200000, false, (uint)PedHash.Cat) }, 
-            {1, new PetShop(42000, true, (uint)PedHash.Rottweiler) }, 
-            {2, new PetShop(50000, true, (uint)PedHash.Husky) }, 
+            {1, new PetShop(979, true, (uint)PedHash.Rottweiler) }, // UZC 
+            {2, new PetShop(1099, true, (uint)PedHash.Husky) }, // UZC 
             {3, new PetShop(500000, false, (uint)PedHash.Poodle) },// 
             {4, new PetShop(420000, false, (uint)PedHash.Pug) }, 
             {5, new PetShop(800000, false, (uint)PedHash.Retriever) }, 
             {6, new PetShop(1500000, false, (uint)PedHash.Shepherd) }, 
-            {7, new PetShop(15000, true, (uint)PedHash.Westy) }, 
+            {7, new PetShop(349, true, (uint)PedHash.Westy) }, // UZC 
             {8, new PetShop(600000, false, (uint)PedHash.Pig) }, 
             {9, new PetShop(1000000, false, (uint)PedHash.Boar) }, 
             {10, new PetShop(3000000, false, (uint)PedHash.MountainLion) }, 
-            {11, new PetShop(100000, true, 3877461608) }, 
+            {11, new PetShop(2099, true, 3877461608) }, // UZC 
             {12, new PetShop(750000, false, (uint)PedHash.Coyote) }, 
  
         };

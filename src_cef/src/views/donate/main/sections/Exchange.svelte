@@ -36,7 +36,7 @@
     const onChange = () => {
         const amount = Number(changeRbBtn);
         if (!amount || amount <= 0) return toast.error("Укажите сумму обмена");
-        if ($accountRedbucks < amount) return toast.error("Недостаточно RB на балансе");
+        if ($accountRedbucks < amount) return toast.error("Недостаточно UZC на балансе");
         ds.openBuy({
             title: "Обмен валюты",
             icon: "exchange",
@@ -56,7 +56,7 @@
             <span class="ds-exfield__box">
                 <Coin />
                 <input value={changeRbBtn} on:input={(e) => onHandleInputTransfer(e.target.value, true)} placeholder="10" />
-                <span class="ds-exfield__cur">RB</span>
+                <span class="ds-exfield__cur">UZC</span>
             </span>
         </label>
         <div class="ds-exchange__swap"><Icon name="exchange" /></div>
@@ -71,12 +71,12 @@
     </div>
     <div class="ds-exchange__presets">
         {#each PRESETS as p}
-            <button class="ds-count" class:active={Number(changeRbBtn) === p} on:click={() => onHandleInputTransfer(String(p), true)}>{format("money", p)} RB</button>
+            <button class="ds-count" class:active={Number(changeRbBtn) === p} on:click={() => onHandleInputTransfer(String(p), true)}>{format("money", p)} UZC</button>
         {/each}
         <button class="ds-count" on:click={() => onHandleInputTransfer(String($accountRedbucks || 0), true)}>Всё</button>
     </div>
     <div class="ds-exchange__foot">
-        <div class="ds-exchange__rate"><Icon name="info" />Курс: 1 RB = {rate} $</div>
+        <div class="ds-exchange__rate"><Icon name="info" />Курс: 1 UZC = {rate} $</div>
         <button class="ds-btn primary lg" on:click={onChange}>Обменять</button>
     </div>
 </div>

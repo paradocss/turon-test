@@ -38,14 +38,14 @@
         }
         sell(w.id, false);
         hide([w.id]);
-        toast("success", "Продано", `${itemTitle(w)} · +${fmt(w.sell)} RB`);
+        toast("success", "Продано", `${itemTitle(w)} · +${fmt(w.sell)} UZC`);
     };
     const takeAll = () => {
         if (!list.length) return;
         const n = list.length;
         take("all");
         hide(list.map(w => w.id));
-        toast("success", `Забрано ${n} шт.`, "Вещи — в инвентаре, деньги и RB — на счёте.");
+        toast("success", `Забрано ${n} шт.`, "Вещи — в инвентаре, деньги и UZC — на счёте.");
     };
     const sellAll = () => {
         if (!cheap.length) return;
@@ -55,7 +55,7 @@
             onDone: () => {
                 hide(ids);
                 skipped = sk;
-                toast("success", `Продано ${count} шт.`, `+${fmt(sum)} RB${sk ? ` · пропущено дорогих: ${sk}` : ""}`);
+                toast("success", `Продано ${count} шт.`, `+${fmt(sum)} UZC${sk ? ` · пропущено дорогих: ${sk}` : ""}`);
             },
         });
     };
@@ -65,11 +65,11 @@
     <section class="cs-main">
         <div class="cs-sum">
             <div><div class="cs-k">Не забрано</div><div class="cs-mid">{$wins ? `${list.length} шт.` : "—"}</div></div>
-            <div><div class="cs-k">Можно продать</div><div class="cs-mid" style="color: var(--success);">+{fmt(allSum)} RB</div></div>
+            <div><div class="cs-k">Можно продать</div><div class="cs-mid" style="color: var(--success);">+{fmt(allSum)} UZC</div></div>
             <span class="cs-spacer"></span>
             {#if skipped > 0 && pricey.length}<span class="cs-pill-warn"><Icon name="triangle-alert" />Пропущено дорогих: {skipped}</span>{/if}
             <button class="ui-btn ui-btn--secondary" type="button" disabled={!list.length} on:click={takeAll}><Icon name="package" /><span>Забрать всё</span></button>
-            <button class="ui-btn ui-btn--danger" type="button" disabled={!cheap.length} on:click={sellAll}>{cheap.length ? `Продать всё · +${fmt(cheapSum)} RB` : "Продать всё"}</button>
+            <button class="ui-btn ui-btn--danger" type="button" disabled={!cheap.length} on:click={sellAll}>{cheap.length ? `Продать всё · +${fmt(cheapSum)} UZC` : "Продать всё"}</button>
         </div>
 
         <div class="cs-tile cs-list">
@@ -94,7 +94,7 @@
                         <span class="cs-wr__acts">
                             <button class="ui-btn ui-btn--secondary ui-btn--s" type="button" on:click={() => takeOne(w)}>Забрать</button>
                             {#if w.sell > 0}
-                                <button class="ui-btn {w.expensive ? 'ui-btn--danger' : 'ui-btn--ghost'} ui-btn--s" type="button" on:click={() => sellOne(w)}>Продать за {fmt(w.sell)} RB</button>
+                                <button class="ui-btn {w.expensive ? 'ui-btn--danger' : 'ui-btn--ghost'} ui-btn--s" type="button" on:click={() => sellOne(w)}>Продать за {fmt(w.sell)} UZC</button>
                             {:else}
                                 <span class="cs-wr__nosell">только забрать</span>
                             {/if}

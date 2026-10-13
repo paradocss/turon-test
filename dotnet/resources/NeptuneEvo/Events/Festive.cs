@@ -298,7 +298,7 @@ namespace NeptuneEvo.Events
             try
             {
                 if (!player.IsCharacterData()) return;
-                Trigger.ClientEvent(player, "openInput", $"Обмен {EventCoinsName} | 3 = 1 RB", "Вводите числа, кратные 3 - 3, 6, 9 и т.д.", 3, "sell_festive");
+                Trigger.ClientEvent(player, "openInput", $"Обмен {EventCoinsName} | {Main.DonatePrices.FestiveCoinsPerUnit} = 1 UZC", $"Вводите числа, кратные {Main.DonatePrices.FestiveCoinsPerUnit}", 3, "sell_festive");
             }
             catch (Exception e)
             {

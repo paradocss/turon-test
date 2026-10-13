@@ -403,7 +403,7 @@
                         <div class="newbarbershop__menu_element-absolute"></div>
                         <div class="newbarbershop__menu_name">{@html getName(data.descName)}</div>
                         {#if data.Donate > 0}
-                        <div class="newbarbershop__menu_price">{format("money", data.Donate)} RB</div>
+                        <div class="newbarbershop__menu_price">{format("money", data.Donate)} UZC</div>
                         {:else}
                         <div class="newbarbershop__menu_price">$ {format("money", data.Price)}</div>
                         {/if}

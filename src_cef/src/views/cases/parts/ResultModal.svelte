@@ -1,5 +1,5 @@
 <script>
-    // Окно выигрыша: один приз — «Забрать» / «Продать за N RB»; ×N — сводка с выбором «оставить / продать» по каждому.
+    // Окно выигрыша: один приз — «Забрать» / «Продать за N UZC»; ×N — сводка с выбором «оставить / продать» по каждому.
     // Дорогой приз (win.expensive) продаётся только через двойное подтверждение (DoubleConfirm) → server.cases.sell(id, true).
     import Icon from '@/ui/ds/Icon.svelte';
     import { fmt, plural } from '@/ui/ds/fmt.js';
@@ -28,7 +28,7 @@
         if (w.expensive) return askSell(w, () => closeResult());
         sell(w.id, false);
         closeResult();
-        toast("success", "Продано", `${itemTitle(w)} · +${fmt(w.sell)} RB`);
+        toast("success", "Продано", `${itemTitle(w)} · +${fmt(w.sell)} UZC`);
     };
     const later = () => {
         closeResult();
@@ -77,12 +77,12 @@
         closeResult();
         const parts = [];
         if (k.length) parts.push(`${k.length} ${plural(k.length, "приз забран", "приза забрано", "призов забрано")}`);
-        if (s.length) parts.push(`продано на ${fmt(sellSum)} RB`);
+        if (s.length) parts.push(`продано на ${fmt(sellSum)} UZC`);
         if (parts.length) toast("success", "Готово", parts.join(" · "));
     };
     $: doneLabel = !open.length ? "Закрыть"
         : sellN.length && keepN ? `Готово: забрать ${keepN}, продать ${sellN.length}`
-        : sellN.length ? `Продать за ${fmt(sellSum)} RB` : "Забрать всё";
+        : sellN.length ? `Продать за ${fmt(sellSum)} UZC` : "Забрать всё";
 </script>
 
 {#if o && o.phase === "result" && single}
@@ -105,7 +105,7 @@
                         <button class="ui-btn ui-btn--primary ui-btn--l ui-btn--block" type="button" on:click={() => takeOne(single)}><Icon name="package" /><span>Забрать</span></button>
                         {#if single.sell > 0}
                             <button class="ui-btn {single.expensive ? 'ui-btn--danger' : 'ui-btn--secondary'} ui-btn--l ui-btn--block" type="button" on:click={() => sellOne(single)}>
-                                <Icon name="hand-coins" /><span>Продать за {fmt(single.sell)} RB</span>
+                                <Icon name="hand-coins" /><span>Продать за {fmt(single.sell)} UZC</span>
                             </button>
                             {#if single.expensive}<div><span class="cs-pill-warn"><Icon name="triangle-alert" />Приз дороже кейса — продажа в два шага</span></div>{/if}
                         {:else}
@@ -147,7 +147,7 @@
                 </div>
                 <div class="cs-multi__side">
                     <div class="cs-kv"><span>Забрать</span><span>{keepN} шт.</span></div>
-                    <div class="cs-kv"><span>Продать</span><span style="color: var(--success);">{sellN.length ? `${sellN.length} шт. · +${fmt(sellSum)} RB` : "—"}</span></div>
+                    <div class="cs-kv"><span>Продать</span><span style="color: var(--success);">{sellN.length ? `${sellN.length} шт. · +${fmt(sellSum)} UZC` : "—"}</span></div>
                     <div class="cs-grid" style="grid-template-columns: 1fr 1fr; gap: 0.5em;">
                         <button class="ui-btn ui-btn--secondary ui-btn--s" type="button" on:click={allKeep}>Всё забрать</button>
                         <button class="ui-btn ui-btn--secondary ui-btn--s" type="button" on:click={allSell}>Всё продать</button>

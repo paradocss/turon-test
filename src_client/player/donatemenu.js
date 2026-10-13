@@ -17,9 +17,7 @@ global.binderFunctions.o_donate = () => {// F9
 	}
 };
 
-gm.events.add('client.donate.buyVehNumber', (number) => {
-    mp.events.callRemote('server.donate.buyVehNumber', number);
-});
+// Номера для транспорта: client.donate.plate.* — см. vehicle/plates.js
 
 gm.events.add('client.donate.buySim', (number) => {
     mp.events.callRemote('server.donate.buySim', number);
@@ -90,8 +88,8 @@ gm.events.add('donbuy', (id, data, surname) => {
                 mp.events.call('notify', 1, 9, translateText("Неправильный формат логина"), 3000);
                 return;
             }
-            if(surname < 25 || surname > 9999) {
-                mp.events.call('notify', 1, 9, translateText("За раз можно отправить от 25 до 9.999 RedBucks"), 3000);
+            if(surname < 4 || surname > 1402) {
+                mp.events.call('notify', 1, 9, translateText("За раз можно отправить от 4 до 1 402 UZC"), 3000);
                 return;
             }
             mp.events.callRemote("giftdonate", data, surname);
@@ -275,7 +273,7 @@ let packList = [
         id: 0,
         name: translateText("На ход ноги"),
         desc: "",
-        price: 5000,
+        price: 99,
         list: []
     },
     {
@@ -355,11 +353,11 @@ let vipLists = [
         id: 0,
         name: translateText("Подписка"),
         class: "reborn",
-        price: 15000,
+        price: 349,
         img: "subscripte",
         list: [
             translateText("20000$ каждый день."),
-            translateText("150 RB Каждый день."),
+            translateText("5 UZC каждый день."),
             translateText("+ 1 Особенный кейс."),
             translateText("Подписку нужно забирать самостоятельно раз в 24 часа."),
         ]
@@ -368,7 +366,7 @@ let vipLists = [
         id: 1,
         name: "Silver",
         class: "bronze",
-        price: 1500,
+        price: 39,
         img: "silver",
         list: [
             translateText("50$ прибавка к ежечасной зарплате."),
@@ -379,7 +377,7 @@ let vipLists = [
         id: 2,
         name: "Gold",
         class: "silver",
-        price: 3500,
+        price: 69,
         img: "gold",
         list: [
             translateText("70$ прибавка к ежечасной зарплате."),
@@ -393,7 +391,7 @@ let vipLists = [
         id: 3,
         name: "Platinum",
         class: "gold",
-        price: 5000,
+        price: 99,
         img: "platinum",
         list: [
             translateText("110$ прибавка к ежечасной зарплате."),
@@ -401,14 +399,14 @@ let vipLists = [
             translateText("Удвоенное XP."),
             translateText("Возможность оплачивать налоги за недвижимость и бизнес на 20 дней вперёд."),
             translateText("Скидка 20% на аренду транспорта."),
-            translateText("Каждый PayDay +2 RB на донат-счёт"),
+            translateText("+1 UZC на донат-счёт каждый 4-й PayDay"),
         ]
     },
     {
         id: 4,
         name: "Diamond",
         class: "platinum",
-        price: 10000,
+        price: 139,
         img: "bronze",
         list: [
             translateText("200$ прибавка к ежечасной зарплате."),
@@ -416,7 +414,7 @@ let vipLists = [
             translateText("Утроенное XP."),
             translateText("Возможность оплачивать налоги за недвижимость и бизнес на 30 дней вперёд."),
             translateText("Скидка 25% на аренду транспорта."),
-            translateText("Каждый PayDay +5 RB на донат-счёт"),
+            translateText("+1 UZC на донат-счёт каждый 2-й PayDay"),
             translateText("[NEW] Писать репорты без задержек!"),
         ]
     },
@@ -430,7 +428,7 @@ gm.events.add('client.donate.init', (premium, priceRb, giveMoney, jsonCategory, 
         item.price = premium[item.id].Price;
         if (item.id == 0) {
             item.list[0] = premium[item.id].GiveMoney + translateText("$ каждый день.");
-            item.list[1] = premium[item.id].GiveRb + translateText(" RB каждый день.");
+            item.list[1] = premium[item.id].GiveRb + translateText(" UZC каждый день.");
         } else {
             item.list[0] = premium[item.id].GiveMoney + translateText("$ прибавка к ежечасной зарплате.");
         }

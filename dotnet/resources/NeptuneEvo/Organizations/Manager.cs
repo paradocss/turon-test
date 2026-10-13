@@ -1,4 +1,4 @@
-using Database;
+﻿using Database;
 using GTANetworkAPI;
 using NeptuneEvo.Handles;
 using LinqToDB;
@@ -844,21 +844,18 @@ namespace NeptuneEvo.Organizations
             var organizationData = GetOrganizationData(orgid);
             if (organizationData == null) return "";
 
+            // Номера всех машин всех семей (раньше здесь было Keys.ToString() — проверка дубликатов не работала)
             var vehiclesNumbers = Manager.Organizations.Values
-                .Select(o => o.Vehicles.Keys.ToString())
-                .ToList();
-            
-            
+                .SelectMany(o => o.Vehicles.Keys)
+                .ToHashSet();
+
+            // Формат юрлица: 01 DDD ORG (как у служебного транспорта), без пересечений с номерами игроков и служб
             string number;
+            int attempt = 0;
             do
             {
-                number = "";
-                number += "O";
-                number += (char)Rnd.Next(65, 90); 
-                for (int i = 0; i < 4; i++) number += (char)Rnd.Next(48, 57); 
-                number += (char)Rnd.Next(65, 90);
-
-            } while (vehiclesNumbers.Contains(number));
+                number = Core.Plates.Build(Core.PlateKind.Legal, Core.Plates.DefaultRegion, "ORG", Core.Plates.RandomDigits());
+            } while ((vehiclesNumbers.Contains(number) || Core.Plates.IsTaken(number)) && ++attempt < 2000);
             return number;
         }
         public static void SetFracRankOffline(ExtPlayer player, int uuid, int rank)
@@ -1159,7 +1156,7 @@ namespace NeptuneEvo.Organizations
                 }
                 if (accountData.RedBucks < Main.PricesSettings.UpdateTypeOrganization)
                 {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас не хватает RedBucks для улучшения семьи.", 3000);
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас не хватает UZC для улучшения семьи.", 3000);
                     return false;
                 }
                 UpdateData.RedBucks(player, -Main.PricesSettings.UpdateTypeOrganization, msg:"Улучшение семьи");
@@ -1391,7 +1388,7 @@ namespace NeptuneEvo.Organizations
                 {
                     if (accountData.RedBucks < Main.PricesSettings.SecondOrgPrice)
                     {
-                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас не хватает RedBucks для улучшения семьи.", 3000);
+                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас не хватает UZC для улучшения семьи.", 3000);
                         return false;
                     }
                     UpdateData.RedBucks(player, -Main.PricesSettings.SecondOrgPrice, msg:"Улучшение семьи");

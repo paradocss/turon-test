@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Globalization;
@@ -34,7 +34,7 @@ namespace NeptuneEvo.AdminPanel
 
         // ---- Лимиты ----
         private const int MaxGiveMoney = 50_000_000;
-        private const int MaxGiveReds = 100_000;
+        private static int MaxGiveReds => Main.DonatePrices.AdminGiveMax;
         private const int MaxGiveExp = 10_000;
         private const int MaxGiveLvl = 100;
         private const int MaxItemCount = 1000;
@@ -242,6 +242,8 @@ namespace NeptuneEvo.AdminPanel
             // Полёт (серверное событие invisible) и ESP доступны любому администратору.
             access["noclip"] = new { min = 1, ok = true };
             access["esp"] = new { min = 1, ok = true };
+            // Раздел «Цены» — только директор (по логину из serverSettings.DirectorLogins)
+            access[AdminPanelPrices.AccessKey] = new { min = -1, ok = AdminPanelPrices.HasAccess(player) };
             return access;
         }
 
@@ -479,6 +481,9 @@ namespace NeptuneEvo.AdminPanel
                     case "vehicles":
                         Send(player, "vehicles", BuildVehicles());
                         break;
+                    case "curveh":
+                        Send(player, "curveh", BuildCurrentVehicle(player));
+                        break;
                     case "items":
                         Send(player, "items", BuildItems());
                         break;
@@ -490,6 +495,10 @@ namespace NeptuneEvo.AdminPanel
                         break;
                     case "logs":
                         SendLogs(player, args);
+                        break;
+                    case "prices":
+                        if (!AdminPanelPrices.HasAccess(player)) return;
+                        Send(player, "prices", AdminPanelPrices.Build());
                         break;
                 }
             }
@@ -946,7 +955,7 @@ namespace NeptuneEvo.AdminPanel
                     if ((target = GetTarget(player, args)) == null) return;
                     if (!TryInt(args, "amount", 1, MaxGiveReds, out var amount))
                     {
-                        Error(player, $"RedBucks: от 1 до {MaxGiveReds:N0}");
+                        Error(player, $"UZC: от 1 до {MaxGiveReds:N0}");
                         return;
                     }
                     PanelLog(player, $"givereds {amount}", target.Name);
@@ -1019,6 +1028,31 @@ namespace NeptuneEvo.AdminPanel
                     PanelLog(player, "payday");
                     Commands.payDay(player);
                     return;
+                case "prices.set":
+                {
+                    if (!AdminPanelPrices.HasAccess(player))
+                    {
+                        Error(player, "Только для директора");
+                        return;
+                    }
+                    var key = GetString(args, "key", 64);
+                    if (!TryInt(args, "value", 0, 10_000_000, out var value))
+                    {
+                        Error(player, "Значение: целое число от 0 до 10 000 000");
+                        return;
+                    }
+                    var error = AdminPanelPrices.Set(key, value, out var oldText);
+                    if (error != null)
+                    {
+                        Error(player, error);
+                        return;
+                    }
+                    PanelLog(player, $"prices.set {key}: {oldText} -> {value}");
+                    GameLog.Admin(player.Name, $"prices.set({key}, {oldText} -> {value})", "settings");
+                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Сохранено: {key} = {value}", 3000);
+                    Send(player, "prices", AdminPanelPrices.Build());
+                    return;
+                }
                 case "moneymult":
                 {
                     if (!TryInt(args, "value", 1, 5, out var value)) return;
@@ -1074,6 +1108,26 @@ namespace NeptuneEvo.AdminPanel
             PanelLog(player, $"tpc {label} ({Inv(x)}, {Inv(y)}, {Inv(z)})");
             // Через тот же обработчик, что и /tpc: проверка прав + AdminLog.
             Commands.CMD_tpCoord(player, $"{Inv(x)} {Inv(y)} {Inv(z)}");
+        }
+
+        /// <summary>Текущий / ближайший (15 м) транспорт: номер (вкладка «Транспорт» показывает табличкой), модель, владелец</summary>
+        private static object BuildCurrentVehicle(ExtPlayer player)
+        {
+            var vehicle = player.IsInVehicle ? (ExtVehicle) player.Vehicle : GetNearestVehicle(player, 15f);
+            if (vehicle == null) return null;
+            var vehicleLocalData = NeptuneEvo.VehicleData.LocalData.Repository.GetVehicleLocalData(vehicle);
+            var number = vehicleLocalData?.NumberPlate ?? vehicle.NumberPlate ?? "";
+            var vehicleData = VehicleManager.GetVehicleToNumber(number);
+            return new
+            {
+                number,
+                formatted = Plates.Format(number),
+                model = vehicleData?.Model ?? vehicle.Model.ToString(),
+                holder = vehicleData?.Holder ?? "",
+                sqlId = vehicleData?.SqlId ?? 0,
+                access = vehicleLocalData?.Access.ToString() ?? "",
+                inVehicle = player.IsInVehicle,
+            };
         }
 
         private static ExtVehicle GetNearestVehicle(ExtPlayer player, float radius)

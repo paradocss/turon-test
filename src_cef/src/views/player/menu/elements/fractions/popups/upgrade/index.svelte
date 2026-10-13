@@ -45,7 +45,7 @@
             <div class="popup__newhud_title">
                 <span class="popup__newhud_icon hud__icon-inventory"/> {translateText('popups', 'Улучшения')}
             </div>
-            <div class="popup__newhud_text">Вы действительно хотите купить '{selectItem.name}' за {!selectItem.isRb ? `$${format("money", selectItem.price)}` : `${format("money", selectItem.price)} RB`}?</div>
+            <div class="popup__newhud_text">Вы действительно хотите купить '{selectItem.name}' за {!selectItem.isRb ? `$${format("money", selectItem.price)}` : `${format("money", selectItem.price)} UZC`}?</div>
 
             <div class="popup__newhud__buttons">
                 <div class="popup__newhud_button" on:click={onBuy}>{translateText('popups', 'Купить')}</div>
@@ -73,7 +73,7 @@
                             {#if !item.isRb}
                                 <div class="gray">${format("money", item.price)}</div>
                             {:else}
-                                <div class="gray">{format("money", item.price)} RB</div>
+                                <div class="gray">{format("money", item.price)} UZC</div>
                             {/if}
                             <div class="popup__grid_button" on:click={() => onSelectItem (item)}>{translateText('popups', 'Купить')}</div>
                         </div>

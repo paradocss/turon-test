@@ -1912,31 +1912,99 @@ namespace NeptuneEvo.Core
             }
         }
 
+        /// <summary>Номер физлица РУз со случайным регионом (01D899RB) — для новых машин игроков</summary>
         public static string GenerateNumber()
         {
-            string number;
+            var number = Plates.Generate(PlateKind.Private);
+            if (number != null) return number;
+            // Свободный не нашёлся (практически невозможно) — запасной вариант без проверки региона/букв
             do
             {
-                number = "";
-                number += (char)Rnd.Next(65, 90);
-                for (int i = 0; i < 3; i++) number += (char)Rnd.Next(48, 57);
-                number += (char)Rnd.Next(65, 90);
-
-            } while (VehicleNumbers.Contains(number));
+                number = Plates.RandomRegion() + Plates.RandomLetters(1) + Plates.RandomDigits() + Plates.RandomLetters(2);
+            } while (Plates.IsTaken(number));
             return number;
         }
-        
-        public static string GenerateNumber(VehicleAccess vehicleAccess, string prifix)
+
+        /// <summary>
+        /// Служебный/временный транспорт: номер юрлица 01DDDXXX, буквы по службе (SAL — салон, RNT — аренда, TAX, BUS, LWN, TRK, CLR, MEC, PST).
+        /// prefix — код службы или старый префикс (AUTOROOM, RCAR, TAXI-…), см. Plates.ServiceLetters.
+        /// </summary>
+        public static string GenerateNumber(VehicleAccess vehicleAccess, string prefix)
         {
+            var key = (prefix ?? "").ToUpperInvariant();
+            if (!Plates.ServiceLetters.TryGetValue(key, out var letters))
+            {
+                letters = new string(key.Where(char.IsLetterOrDigit).Take(3).ToArray());
+                if (letters.Length < 3) letters = (letters + "SRV").Substring(0, 3);
+            }
+            var handles = NeptuneEvo.VehicleData.LocalData.Repository.VehicleNumberToHandle;
             string number;
+            int attempt = 0;
             do
             {
-                number = prifix;
-                for (int i = 0; i < 4; i++) 
-                    number += (char)Rnd.Next(48, 57);
-
-            } while (NeptuneEvo.VehicleData.LocalData.Repository.VehicleNumberToHandle[vehicleAccess].ContainsKey(number));
+                number = Plates.Build(PlateKind.Legal, Plates.DefaultRegion, letters, Plates.RandomDigits());
+            } while ((Plates.IsTaken(number) || (handles.ContainsKey(vehicleAccess) && handles[vehicleAccess].ContainsKey(number))) && ++attempt < 2000);
             return number;
+        }
+
+        /// <summary>
+        /// Единое безопасное переименование номера машины игрока (предмет-номер, обмен у NPC, /givecarnumber, точка регистрации).
+        /// Обновляет Vehicles / VehicleNumbers / VehiclesSqlIdToNumber, заспавненную машину (Personal и Garage: VehicleNumberToHandle,
+        /// NumberPlate, SetVehicleNumberPlate), штрафы (Fractions.Ticket) и очередь сохранения владельца; пишет номер в БД.
+        /// </summary>
+        /// <param name="freeOld">true — старый номер освобождается; false — остаётся занятым (ушёл в предмет / второй машине при обмене)</param>
+        /// <param name="allowReserved">true — новый номер может быть зарезервирован предметом (устанавливаем с предмета)</param>
+        /// <param name="requireFormat">true — новый номер должен быть по формату РУз (физлицо или юрлицо)</param>
+        /// <returns>null — успех, иначе текст ошибки для игрока</returns>
+        public static string RenameNumber(VehicleData.Models.VehicleData vehicleData, string newNum, bool freeOld = true, bool allowReserved = false, bool requireFormat = true)
+        {
+            try
+            {
+                if (vehicleData == null) return "Транспорт не найден";
+                newNum = Plates.Normalize(newNum);
+                if (!Plates.IsSafe(newNum)) return "Неверный формат номера";
+                if (requireFormat && !Plates.IsValid(newNum)) return "Номер должен быть в формате 01 D 899 RB или 01 899 UZB";
+
+                var oldNum = vehicleData.Number;
+                if (oldNum == newNum) return null;
+
+                if (Vehicles.ContainsKey(newNum)) return "Такой номер уже существует";
+                if (!allowReserved && VehicleNumbers.Contains(newNum)) return "Такой номер уже существует";
+                foreach (var dict in NeptuneEvo.VehicleData.LocalData.Repository.VehicleNumberToHandle.Values)
+                    if (dict.ContainsKey(newNum)) return "Такой номер уже существует";
+
+                // Словари
+                if (!string.IsNullOrEmpty(oldNum) && Vehicles.TryGetValue(oldNum, out var current) && ReferenceEquals(current, vehicleData))
+                    Vehicles.TryRemove(oldNum, out _);
+                vehicleData.Number = newNum;
+                Vehicles[newNum] = vehicleData;
+                VehiclesSqlIdToNumber[vehicleData.SqlId] = newNum;
+                if (freeOld && !string.IsNullOrEmpty(oldNum)) RemoveVehicleNumber(oldNum);
+                AddVehicleNumber(newNum);
+
+                // Заспавненная машина (на улице или в гараже) — номер меняем на месте
+                var handles = NeptuneEvo.VehicleData.LocalData.Repository.VehicleNumberToHandle;
+                foreach (var access in new[] { VehicleAccess.Personal, VehicleAccess.Garage })
+                {
+                    if (string.IsNullOrEmpty(oldNum) || !handles.ContainsKey(access) || !handles[access].TryGetValue(oldNum, out var vehicle) || vehicle == null)
+                        continue;
+                    handles[access].TryRemove(oldNum, out _);
+                    handles[access][newNum] = vehicle;
+                    var vehicleLocalData = vehicle.GetVehicleLocalData();
+                    if (vehicleLocalData != null) vehicleLocalData.NumberPlate = newNum;
+                    NAPI.Vehicle.SetVehicleNumberPlate(vehicle, newNum);
+                }
+
+                Ticket.OnVehicleRenamed(vehicleData.SqlId, newNum);
+                Persistence.PersistenceService.RenameVehicleHolder(oldNum, newNum);
+                SaveNumber(newNum);
+                return null;
+            }
+            catch (Exception e)
+            {
+                Log.Write($"RenameNumber Exception: {e.ToString()}");
+                return "Ошибка смены номера";
+            }
         }
         public static void changeOwner(string oldName, string newName)
         {

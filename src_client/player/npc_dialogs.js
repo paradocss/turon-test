@@ -2465,7 +2465,7 @@ const actorData = {
     npc_stock:translateText("Александром"),
     npc_huntingshop:translateText("Беаром Гриллсом"),
     npc_treessell:"Дмитрием",
-    npc_donateautoroom:translateText("Донатой Редбаксовной"),
+    npc_donateautoroom:translateText("Донатой Узкоиновной"),
     npc_cityhall:translateText("Эльнарой Каримовой"),
     npc_wedding:translateText("Отцом Никитой"),
     npc_pet:translateText("Михаилом"),

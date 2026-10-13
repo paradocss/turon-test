@@ -1,7 +1,7 @@
 // Данные главного меню — только то, что CEF уже получает (без изменений сервера):
 //  • charData — ответ «server.gamemenu.updatestats» → client.inventory.stats (src_client/player/hud.js, getStatsData);
 //    тот же источник, что у старого меню (views/player/menu/elements/stats.svelte).
-//  • живые сторы char*/account* — обновляются событиями client.charStore.* / client.accountStore.* (деньги, уровень, VIP, RB).
+//  • живые сторы char*/account* — обновляются событиями client.charStore.* / client.accountStore.* (деньги, уровень, VIP, UZC).
 //  • serverDateTime — серверное время (PayDay каждый час в :00, Main.cs payDayTrigger).
 import { derived } from 'svelte/store';
 import { charData, charName, charUUID, charMoney, charBankMoney, charLVL, charEXP, charWorkID,

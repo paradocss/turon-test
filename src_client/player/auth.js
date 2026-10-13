@@ -32,6 +32,13 @@ gm.events.add('client.init', function (serverId, serverName, donatMultiplier, do
     global.menuOpen();
 });
 
+// Цены в UZC из settings/donatePrices.json — сервер шлёт JSON после client.init и при правке цен в админке.
+// mp.gui.emmit сам ставит вызов в очередь, пока интерфейс не загружен.
+gm.events.add('client.donatePrices', (json) => {
+    const text = typeof json === 'string' ? json : JSON.stringify(json || {});
+    mp.gui.emmit(`window.serverStore.serverDonatePrices(${JSON.stringify(text)})`);
+});
+
 gm.events.add('client.closeAll', () => {
     global.FadeScreen (false, 500);
 	mp.gui.emmit(`window.router.close()`);

@@ -98,6 +98,10 @@ namespace NeptuneEvo.Players.Models
         public int ArmorHealth { get; set; } = -1;
         public TradePropertyData TradePropertyData { get; set; } = null;
         public ChangeAutoNumber ChangeAutoNumber { get; set; } = null;
+        /// <summary>Черновик номера физлица (точка у полиции, $)</summary>
+        public PlateDraft PlateDraft { get; set; } = null;
+        /// <summary>Черновик номера юрлица (донат-магазин, UZC)</summary>
+        public PlateDraft DonatePlateDraft { get; set; } = null;
         public int SappeData { get; set; } = -1;
         public SapperGameData SapperGame { get; set; } = null;
         public DateTime SapperAntiFlood { get; set; } = DateTime.MinValue;

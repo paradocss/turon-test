@@ -3,11 +3,13 @@
     import { executeClient } from 'api/rage'
     import { format } from 'api/formatter'
     import { accountRedbucks } from 'store/account'
+    import { serverDonatePrices } from 'store/server'
     import './main.scss'
     import logo from './images/logo-sapper.png'
 
-    const betMin = 10;
-    const betMax = 5000;
+    // Лимиты ставки (UZC) — из settings/donatePrices.json
+    $: betMin = Number($serverDonatePrices.SapperBetMin) || 1;
+    $: betMax = Number($serverDonatePrices.SapperBetMax) || 699;
     let inputCash = "10";
 
 
@@ -83,15 +85,15 @@
         if (IsGame !== false || IsPending) return;
         else if (Number (inputCash) > Number ($accountRedbucks)) {
             inputCash = $accountRedbucks;
-            window.notificationAdd(4, 9, `У Вас нет столько RB!`, 3000);
+            window.notificationAdd(4, 9, `У Вас нет столько UZC!`, 3000);
             return;
         } else if (Number (inputCash) < betMin) {
             inputCash = betMin;
-            window.notificationAdd(4, 9, `Минимальная ставка составляет ${format("money", betMin)} RB`, 3000);
+            window.notificationAdd(4, 9, `Минимальная ставка составляет ${format("money", betMin)} UZC`, 3000);
             return;
         } else if (Number (inputCash) > Number (betMax)) {
             inputCash = betMax;
-            window.notificationAdd(4, 9, `Максимальная ставка составляет ${format("money", betMax)} RB`, 3000);
+            window.notificationAdd(4, 9, `Максимальная ставка составляет ${format("money", betMax)} UZC`, 3000);
             return;
         }
         executeClient ("client.sapper.start", Number (inputCash));
@@ -125,7 +127,7 @@
         if (result === 0 && row >= 0 && row < Rows) SlotToggled[row] = false;
 
         if (result === 0) window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000);
-        else if (result === 1) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${format("money", win)} RB`, 3000);
+        else if (result === 1) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${format("money", win)} UZC`, 3000);
         else window.notificationAdd(4, 9, `Ставка возвращена`, 3000);
 
         CurrentWin = result === 1 ? win : 0;
@@ -166,11 +168,11 @@
 
                 <div class="title">{translateText('donate', 'Игра')} -<span>{translateText('donate', 'Сапёр')}</span></div>
                 <p class="desc">{translateText('donate', 'Игра "Сапёр" - проверьте свою удачу, с каждым шагом двигаясь ко всё более крупному призу')}!</p>
-                <div class="title rb">{translateText('donate', 'Ваш баланс')}: <span>{format("money", $accountRedbucks)} RB</span></div>
+                <div class="title rb">{translateText('donate', 'Ваш баланс')}: <span>{format("money", $accountRedbucks)} UZC</span></div>
                 
 
                 <div class="win">
-                    <div class="n">{format("money", CurrentWin)} RB</div>
+                    <div class="n">{format("money", CurrentWin)} UZC</div>
                     <p>{translateText('donate', 'твой выигрыш')}</p>
                 </div>
 

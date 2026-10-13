@@ -71,7 +71,7 @@
             <div class="house__and">и</div>
             <div class="box-column">
                 <div class="house__popup_top">{format("money", garagesData [nextType].Price)}</div>
-                <div class="house__gray">{!garagesData [nextType].IsDonate ? "Валюты" : "RedBucks"}</div>
+                <div class="house__gray">{!garagesData [nextType].IsDonate ? "Валюты" : "UZC"}</div>
             </div>
         </div>
     </div>

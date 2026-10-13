@@ -12215,6 +12215,16 @@ if (true) {
 
 /***/ }),
 
+/***/ "./src/views/plates/plates.scss":
+/*!**************************************!*\
+  !*** ./src/views/plates/plates.scss ***!
+  \**************************************/
+/***/ (() => {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
 /***/ "./src/views/player/animations/fonts/style.css":
 /*!*****************************************************!*\
   !*** ./src/views/player/animations/fonts/style.css ***!
@@ -41129,52 +41139,53 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _views_player_tickets_index_svelte__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(/*! @/views/player/tickets/index.svelte */ "./src/views/player/tickets/index.svelte");
 /* harmony import */ var _views_player_restart_index_svelte__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(/*! @/views/player/restart/index.svelte */ "./src/views/player/restart/index.svelte");
 /* harmony import */ var _views_mainmenu_index_svelte__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(/*! @/views/mainmenu/index.svelte */ "./src/views/mainmenu/index.svelte");
-/* harmony import */ var _views_admin_panel_index_svelte__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(/*! @/views/admin/panel/index.svelte */ "./src/views/admin/panel/index.svelte");
-/* harmony import */ var _views_business_autoshop_index_svelte__WEBPACK_IMPORTED_MODULE_52__ = __webpack_require__(/*! @/views/business/autoshop/index.svelte */ "./src/views/business/autoshop/index.svelte");
-/* harmony import */ var _views_business_weaponshop_index_svelte__WEBPACK_IMPORTED_MODULE_53__ = __webpack_require__(/*! @/views/business/weaponshop/index.svelte */ "./src/views/business/weaponshop/index.svelte");
-/* harmony import */ var _views_business_petshop_index_svelte__WEBPACK_IMPORTED_MODULE_54__ = __webpack_require__(/*! @/views/business/petshop/index.svelte */ "./src/views/business/petshop/index.svelte");
-/* harmony import */ var _views_business_menu_index_svelte__WEBPACK_IMPORTED_MODULE_55__ = __webpack_require__(/*! @/views/business/menu/index.svelte */ "./src/views/business/menu/index.svelte");
-/* harmony import */ var _views_business_newpetshop_index_svelte__WEBPACK_IMPORTED_MODULE_56__ = __webpack_require__(/*! @/views/business/newpetshop/index.svelte */ "./src/views/business/newpetshop/index.svelte");
-/* harmony import */ var _views_business_clothes_index_svelte__WEBPACK_IMPORTED_MODULE_57__ = __webpack_require__(/*! @/views/business/clothes/index.svelte */ "./src/views/business/clothes/index.svelte");
-/* harmony import */ var _views_fractions_bsearch_index_svelte__WEBPACK_IMPORTED_MODULE_58__ = __webpack_require__(/*! @/views/fractions/bsearch/index.svelte */ "./src/views/fractions/bsearch/index.svelte");
-/* harmony import */ var _views_fractions_mats_index_svelte__WEBPACK_IMPORTED_MODULE_59__ = __webpack_require__(/*! @/views/fractions/mats/index.svelte */ "./src/views/fractions/mats/index.svelte");
-/* harmony import */ var _views_fractions_craft_index_svelte__WEBPACK_IMPORTED_MODULE_60__ = __webpack_require__(/*! @/views/fractions/craft/index.svelte */ "./src/views/fractions/craft/index.svelte");
-/* harmony import */ var _views_fractions_create_index_svelte__WEBPACK_IMPORTED_MODULE_61__ = __webpack_require__(/*! @/views/fractions/create/index.svelte */ "./src/views/fractions/create/index.svelte");
-/* harmony import */ var _views_fractions_stock_index_svelte__WEBPACK_IMPORTED_MODULE_62__ = __webpack_require__(/*! @/views/fractions/stock/index.svelte */ "./src/views/fractions/stock/index.svelte");
-/* harmony import */ var _views_fractions_policecomputer_index_svelte__WEBPACK_IMPORTED_MODULE_63__ = __webpack_require__(/*! @/views/fractions/policecomputer/index.svelte */ "./src/views/fractions/policecomputer/index.svelte");
-/* harmony import */ var _views_fractions_ticket_index_svelte__WEBPACK_IMPORTED_MODULE_64__ = __webpack_require__(/*! @/views/fractions/ticket/index.svelte */ "./src/views/fractions/ticket/index.svelte");
-/* harmony import */ var _views_fractions_bortovoi_index_svelte__WEBPACK_IMPORTED_MODULE_65__ = __webpack_require__(/*! @/views/fractions/bortovoi/index.svelte */ "./src/views/fractions/bortovoi/index.svelte");
-/* harmony import */ var _views_fractions_weazelnews_index_svelte__WEBPACK_IMPORTED_MODULE_66__ = __webpack_require__(/*! @/views/fractions/weazelnews/index.svelte */ "./src/views/fractions/weazelnews/index.svelte");
-/* harmony import */ var _views_fractions_war_index_svelte__WEBPACK_IMPORTED_MODULE_67__ = __webpack_require__(/*! @/views/fractions/war/index.svelte */ "./src/views/fractions/war/index.svelte");
-/* harmony import */ var _views_casino_blackjack_index_svelte__WEBPACK_IMPORTED_MODULE_68__ = __webpack_require__(/*! @/views/casino/blackjack/index.svelte */ "./src/views/casino/blackjack/index.svelte");
-/* harmony import */ var _views_casino_horse_index_svelte__WEBPACK_IMPORTED_MODULE_69__ = __webpack_require__(/*! @/views/casino/horse/index.svelte */ "./src/views/casino/horse/index.svelte");
-/* harmony import */ var _views_casino_jacpot_index_svelte__WEBPACK_IMPORTED_MODULE_70__ = __webpack_require__(/*! @/views/casino/jacpot/index.svelte */ "./src/views/casino/jacpot/index.svelte");
-/* harmony import */ var _views_casino_roullete_index_svelte__WEBPACK_IMPORTED_MODULE_71__ = __webpack_require__(/*! @/views/casino/roullete/index.svelte */ "./src/views/casino/roullete/index.svelte");
-/* harmony import */ var _views_vehicle_air_index_svelte__WEBPACK_IMPORTED_MODULE_72__ = __webpack_require__(/*! @/views/vehicle/air/index.svelte */ "./src/views/vehicle/air/index.svelte");
-/* harmony import */ var _views_vehicle_lscustom_index_svelte__WEBPACK_IMPORTED_MODULE_73__ = __webpack_require__(/*! @/views/vehicle/lscustom/index.svelte */ "./src/views/vehicle/lscustom/index.svelte");
-/* harmony import */ var _views_games_other_index_svelte__WEBPACK_IMPORTED_MODULE_74__ = __webpack_require__(/*! @/views/games/other/index.svelte */ "./src/views/games/other/index.svelte");
-/* harmony import */ var _views_games_other_mafia_index_svelte__WEBPACK_IMPORTED_MODULE_75__ = __webpack_require__(/*! @/views/games/other/mafia/index.svelte */ "./src/views/games/other/mafia/index.svelte");
-/* harmony import */ var _views_games_other_lobby_index_svelte__WEBPACK_IMPORTED_MODULE_76__ = __webpack_require__(/*! @/views/games/other/lobby/index.svelte */ "./src/views/games/other/lobby/index.svelte");
-/* harmony import */ var _views_donate_main_index_svelte__WEBPACK_IMPORTED_MODULE_77__ = __webpack_require__(/*! @/views/donate/main/index.svelte */ "./src/views/donate/main/index.svelte");
-/* harmony import */ var _views_donate_sapper_index_svelte__WEBPACK_IMPORTED_MODULE_78__ = __webpack_require__(/*! @/views/donate/sapper/index.svelte */ "./src/views/donate/sapper/index.svelte");
-/* harmony import */ var _views_quests_dialog_index_svelte__WEBPACK_IMPORTED_MODULE_79__ = __webpack_require__(/*! @/views/quests/dialog/index.svelte */ "./src/views/quests/dialog/index.svelte");
-/* harmony import */ var _views_events_valentine_index_svelte__WEBPACK_IMPORTED_MODULE_80__ = __webpack_require__(/*! @/views/events/valentine/index.svelte */ "./src/views/events/valentine/index.svelte");
-/* harmony import */ var _views_house_menu_index_svelte__WEBPACK_IMPORTED_MODULE_81__ = __webpack_require__(/*! @/views/house/menu/index.svelte */ "./src/views/house/menu/index.svelte");
-/* harmony import */ var _views_house_rieltagency_index_svelte__WEBPACK_IMPORTED_MODULE_82__ = __webpack_require__(/*! @/views/house/rieltagency/index.svelte */ "./src/views/house/rieltagency/index.svelte");
-/* harmony import */ var _views_house_buymenu_index_svelte__WEBPACK_IMPORTED_MODULE_83__ = __webpack_require__(/*! @/views/house/buymenu/index.svelte */ "./src/views/house/buymenu/index.svelte");
-/* harmony import */ var _views_house_furniture_index_svelte__WEBPACK_IMPORTED_MODULE_84__ = __webpack_require__(/*! @/views/house/furniture/index.svelte */ "./src/views/house/furniture/index.svelte");
-/* harmony import */ var _popups_input_index_svelte__WEBPACK_IMPORTED_MODULE_85__ = __webpack_require__(/*! @/popups/input/index.svelte */ "./src/popups/input/index.svelte");
-/* harmony import */ var _popups_confirm_index_svelte__WEBPACK_IMPORTED_MODULE_86__ = __webpack_require__(/*! @/popups/confirm/index.svelte */ "./src/popups/confirm/index.svelte");
-/* harmony import */ var _popups_confirm_hospital_index_svelte__WEBPACK_IMPORTED_MODULE_87__ = __webpack_require__(/*! @/popups/confirm/hospital_index.svelte */ "./src/popups/confirm/hospital_index.svelte");
-/* harmony import */ var _popups_donate_index_svelte__WEBPACK_IMPORTED_MODULE_88__ = __webpack_require__(/*! @/popups/donate/index.svelte */ "./src/popups/donate/index.svelte");
-/* harmony import */ var _popups_death_index_svelte__WEBPACK_IMPORTED_MODULE_89__ = __webpack_require__(/*! @/popups/death/index.svelte */ "./src/popups/death/index.svelte");
-/* harmony import */ var _popups_circle_index_svelte__WEBPACK_IMPORTED_MODULE_90__ = __webpack_require__(/*! @/popups/circle/index.svelte */ "./src/popups/circle/index.svelte");
-/* harmony import */ var _popups_main_index_svelte__WEBPACK_IMPORTED_MODULE_91__ = __webpack_require__(/*! @/popups/main/index.svelte */ "./src/popups/main/index.svelte");
-/* harmony import */ var _popups_select_index_svelte__WEBPACK_IMPORTED_MODULE_92__ = __webpack_require__(/*! @/popups/select/index.svelte */ "./src/popups/select/index.svelte");
-/* harmony import */ var _popups_upgrade_index_svelte__WEBPACK_IMPORTED_MODULE_93__ = __webpack_require__(/*! @/popups/upgrade/index.svelte */ "./src/popups/upgrade/index.svelte");
-/* harmony import */ var _popups_camera_index_svelte__WEBPACK_IMPORTED_MODULE_94__ = __webpack_require__(/*! @/popups/camera/index.svelte */ "./src/popups/camera/index.svelte");
-/* harmony import */ var _popups_war_index_svelte__WEBPACK_IMPORTED_MODULE_95__ = __webpack_require__(/*! @/popups/war/index.svelte */ "./src/popups/war/index.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_96__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _views_plates_index_svelte__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(/*! @/views/plates/index.svelte */ "./src/views/plates/index.svelte");
+/* harmony import */ var _views_admin_panel_index_svelte__WEBPACK_IMPORTED_MODULE_52__ = __webpack_require__(/*! @/views/admin/panel/index.svelte */ "./src/views/admin/panel/index.svelte");
+/* harmony import */ var _views_business_autoshop_index_svelte__WEBPACK_IMPORTED_MODULE_53__ = __webpack_require__(/*! @/views/business/autoshop/index.svelte */ "./src/views/business/autoshop/index.svelte");
+/* harmony import */ var _views_business_weaponshop_index_svelte__WEBPACK_IMPORTED_MODULE_54__ = __webpack_require__(/*! @/views/business/weaponshop/index.svelte */ "./src/views/business/weaponshop/index.svelte");
+/* harmony import */ var _views_business_petshop_index_svelte__WEBPACK_IMPORTED_MODULE_55__ = __webpack_require__(/*! @/views/business/petshop/index.svelte */ "./src/views/business/petshop/index.svelte");
+/* harmony import */ var _views_business_menu_index_svelte__WEBPACK_IMPORTED_MODULE_56__ = __webpack_require__(/*! @/views/business/menu/index.svelte */ "./src/views/business/menu/index.svelte");
+/* harmony import */ var _views_business_newpetshop_index_svelte__WEBPACK_IMPORTED_MODULE_57__ = __webpack_require__(/*! @/views/business/newpetshop/index.svelte */ "./src/views/business/newpetshop/index.svelte");
+/* harmony import */ var _views_business_clothes_index_svelte__WEBPACK_IMPORTED_MODULE_58__ = __webpack_require__(/*! @/views/business/clothes/index.svelte */ "./src/views/business/clothes/index.svelte");
+/* harmony import */ var _views_fractions_bsearch_index_svelte__WEBPACK_IMPORTED_MODULE_59__ = __webpack_require__(/*! @/views/fractions/bsearch/index.svelte */ "./src/views/fractions/bsearch/index.svelte");
+/* harmony import */ var _views_fractions_mats_index_svelte__WEBPACK_IMPORTED_MODULE_60__ = __webpack_require__(/*! @/views/fractions/mats/index.svelte */ "./src/views/fractions/mats/index.svelte");
+/* harmony import */ var _views_fractions_craft_index_svelte__WEBPACK_IMPORTED_MODULE_61__ = __webpack_require__(/*! @/views/fractions/craft/index.svelte */ "./src/views/fractions/craft/index.svelte");
+/* harmony import */ var _views_fractions_create_index_svelte__WEBPACK_IMPORTED_MODULE_62__ = __webpack_require__(/*! @/views/fractions/create/index.svelte */ "./src/views/fractions/create/index.svelte");
+/* harmony import */ var _views_fractions_stock_index_svelte__WEBPACK_IMPORTED_MODULE_63__ = __webpack_require__(/*! @/views/fractions/stock/index.svelte */ "./src/views/fractions/stock/index.svelte");
+/* harmony import */ var _views_fractions_policecomputer_index_svelte__WEBPACK_IMPORTED_MODULE_64__ = __webpack_require__(/*! @/views/fractions/policecomputer/index.svelte */ "./src/views/fractions/policecomputer/index.svelte");
+/* harmony import */ var _views_fractions_ticket_index_svelte__WEBPACK_IMPORTED_MODULE_65__ = __webpack_require__(/*! @/views/fractions/ticket/index.svelte */ "./src/views/fractions/ticket/index.svelte");
+/* harmony import */ var _views_fractions_bortovoi_index_svelte__WEBPACK_IMPORTED_MODULE_66__ = __webpack_require__(/*! @/views/fractions/bortovoi/index.svelte */ "./src/views/fractions/bortovoi/index.svelte");
+/* harmony import */ var _views_fractions_weazelnews_index_svelte__WEBPACK_IMPORTED_MODULE_67__ = __webpack_require__(/*! @/views/fractions/weazelnews/index.svelte */ "./src/views/fractions/weazelnews/index.svelte");
+/* harmony import */ var _views_fractions_war_index_svelte__WEBPACK_IMPORTED_MODULE_68__ = __webpack_require__(/*! @/views/fractions/war/index.svelte */ "./src/views/fractions/war/index.svelte");
+/* harmony import */ var _views_casino_blackjack_index_svelte__WEBPACK_IMPORTED_MODULE_69__ = __webpack_require__(/*! @/views/casino/blackjack/index.svelte */ "./src/views/casino/blackjack/index.svelte");
+/* harmony import */ var _views_casino_horse_index_svelte__WEBPACK_IMPORTED_MODULE_70__ = __webpack_require__(/*! @/views/casino/horse/index.svelte */ "./src/views/casino/horse/index.svelte");
+/* harmony import */ var _views_casino_jacpot_index_svelte__WEBPACK_IMPORTED_MODULE_71__ = __webpack_require__(/*! @/views/casino/jacpot/index.svelte */ "./src/views/casino/jacpot/index.svelte");
+/* harmony import */ var _views_casino_roullete_index_svelte__WEBPACK_IMPORTED_MODULE_72__ = __webpack_require__(/*! @/views/casino/roullete/index.svelte */ "./src/views/casino/roullete/index.svelte");
+/* harmony import */ var _views_vehicle_air_index_svelte__WEBPACK_IMPORTED_MODULE_73__ = __webpack_require__(/*! @/views/vehicle/air/index.svelte */ "./src/views/vehicle/air/index.svelte");
+/* harmony import */ var _views_vehicle_lscustom_index_svelte__WEBPACK_IMPORTED_MODULE_74__ = __webpack_require__(/*! @/views/vehicle/lscustom/index.svelte */ "./src/views/vehicle/lscustom/index.svelte");
+/* harmony import */ var _views_games_other_index_svelte__WEBPACK_IMPORTED_MODULE_75__ = __webpack_require__(/*! @/views/games/other/index.svelte */ "./src/views/games/other/index.svelte");
+/* harmony import */ var _views_games_other_mafia_index_svelte__WEBPACK_IMPORTED_MODULE_76__ = __webpack_require__(/*! @/views/games/other/mafia/index.svelte */ "./src/views/games/other/mafia/index.svelte");
+/* harmony import */ var _views_games_other_lobby_index_svelte__WEBPACK_IMPORTED_MODULE_77__ = __webpack_require__(/*! @/views/games/other/lobby/index.svelte */ "./src/views/games/other/lobby/index.svelte");
+/* harmony import */ var _views_donate_main_index_svelte__WEBPACK_IMPORTED_MODULE_78__ = __webpack_require__(/*! @/views/donate/main/index.svelte */ "./src/views/donate/main/index.svelte");
+/* harmony import */ var _views_donate_sapper_index_svelte__WEBPACK_IMPORTED_MODULE_79__ = __webpack_require__(/*! @/views/donate/sapper/index.svelte */ "./src/views/donate/sapper/index.svelte");
+/* harmony import */ var _views_quests_dialog_index_svelte__WEBPACK_IMPORTED_MODULE_80__ = __webpack_require__(/*! @/views/quests/dialog/index.svelte */ "./src/views/quests/dialog/index.svelte");
+/* harmony import */ var _views_events_valentine_index_svelte__WEBPACK_IMPORTED_MODULE_81__ = __webpack_require__(/*! @/views/events/valentine/index.svelte */ "./src/views/events/valentine/index.svelte");
+/* harmony import */ var _views_house_menu_index_svelte__WEBPACK_IMPORTED_MODULE_82__ = __webpack_require__(/*! @/views/house/menu/index.svelte */ "./src/views/house/menu/index.svelte");
+/* harmony import */ var _views_house_rieltagency_index_svelte__WEBPACK_IMPORTED_MODULE_83__ = __webpack_require__(/*! @/views/house/rieltagency/index.svelte */ "./src/views/house/rieltagency/index.svelte");
+/* harmony import */ var _views_house_buymenu_index_svelte__WEBPACK_IMPORTED_MODULE_84__ = __webpack_require__(/*! @/views/house/buymenu/index.svelte */ "./src/views/house/buymenu/index.svelte");
+/* harmony import */ var _views_house_furniture_index_svelte__WEBPACK_IMPORTED_MODULE_85__ = __webpack_require__(/*! @/views/house/furniture/index.svelte */ "./src/views/house/furniture/index.svelte");
+/* harmony import */ var _popups_input_index_svelte__WEBPACK_IMPORTED_MODULE_86__ = __webpack_require__(/*! @/popups/input/index.svelte */ "./src/popups/input/index.svelte");
+/* harmony import */ var _popups_confirm_index_svelte__WEBPACK_IMPORTED_MODULE_87__ = __webpack_require__(/*! @/popups/confirm/index.svelte */ "./src/popups/confirm/index.svelte");
+/* harmony import */ var _popups_confirm_hospital_index_svelte__WEBPACK_IMPORTED_MODULE_88__ = __webpack_require__(/*! @/popups/confirm/hospital_index.svelte */ "./src/popups/confirm/hospital_index.svelte");
+/* harmony import */ var _popups_donate_index_svelte__WEBPACK_IMPORTED_MODULE_89__ = __webpack_require__(/*! @/popups/donate/index.svelte */ "./src/popups/donate/index.svelte");
+/* harmony import */ var _popups_death_index_svelte__WEBPACK_IMPORTED_MODULE_90__ = __webpack_require__(/*! @/popups/death/index.svelte */ "./src/popups/death/index.svelte");
+/* harmony import */ var _popups_circle_index_svelte__WEBPACK_IMPORTED_MODULE_91__ = __webpack_require__(/*! @/popups/circle/index.svelte */ "./src/popups/circle/index.svelte");
+/* harmony import */ var _popups_main_index_svelte__WEBPACK_IMPORTED_MODULE_92__ = __webpack_require__(/*! @/popups/main/index.svelte */ "./src/popups/main/index.svelte");
+/* harmony import */ var _popups_select_index_svelte__WEBPACK_IMPORTED_MODULE_93__ = __webpack_require__(/*! @/popups/select/index.svelte */ "./src/popups/select/index.svelte");
+/* harmony import */ var _popups_upgrade_index_svelte__WEBPACK_IMPORTED_MODULE_94__ = __webpack_require__(/*! @/popups/upgrade/index.svelte */ "./src/popups/upgrade/index.svelte");
+/* harmony import */ var _popups_camera_index_svelte__WEBPACK_IMPORTED_MODULE_95__ = __webpack_require__(/*! @/popups/camera/index.svelte */ "./src/popups/camera/index.svelte");
+/* harmony import */ var _popups_war_index_svelte__WEBPACK_IMPORTED_MODULE_96__ = __webpack_require__(/*! @/popups/war/index.svelte */ "./src/popups/war/index.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_97__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* src/App.svelte generated by Svelte v3.59.2 */
 
 
@@ -41240,6 +41251,8 @@ const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.global
 
 
 // Новое главное меню (дизайн-система, фаза 1) — пока только как отдельный view, старое меню не заменяет
+
+
 
 
 //Администрации
@@ -41406,7 +41419,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (391:0) <ViewContainer visible={Popus[$router.popup] ? true : false} opacity={$router.opacity && $router.popup !== "PopupCamera" ? 1 : 0}>
+// (393:0) <ViewContainer visible={Popus[$router.popup] ? true : false} opacity={$router.opacity && $router.popup !== "PopupCamera" ? 1 : 0}>
 function create_default_slot_1(ctx) {
 	let t0;
 	let playergamemenu;
@@ -41495,7 +41508,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (403:0) <PopusContainer visible={Popus[$router.popup] ? true : false} opacity={$router.opacity}>
+// (405:0) <PopusContainer visible={Popus[$router.popup] ? true : false} opacity={$router.opacity}>
 function create_default_slot(ctx) {
 	let switch_instance;
 	let switch_instance_anchor;
@@ -41730,68 +41743,69 @@ function instance($$self, $$props, $$invalidate) {
 		PlayerTickets: _views_player_tickets_index_svelte__WEBPACK_IMPORTED_MODULE_48__.default,
 		PlayerRestart: _views_player_restart_index_svelte__WEBPACK_IMPORTED_MODULE_49__.default,
 		MainMenu: _views_mainmenu_index_svelte__WEBPACK_IMPORTED_MODULE_50__.default,
-		BusinessAutoShop: _views_business_autoshop_index_svelte__WEBPACK_IMPORTED_MODULE_52__.default,
-		BusinessWeaponShop: _views_business_weaponshop_index_svelte__WEBPACK_IMPORTED_MODULE_53__.default,
-		BusinessPetShop: _views_business_petshop_index_svelte__WEBPACK_IMPORTED_MODULE_54__.default,
-		BusinessMenu: _views_business_menu_index_svelte__WEBPACK_IMPORTED_MODULE_55__.default,
-		BusinessNewPetShop: _views_business_newpetshop_index_svelte__WEBPACK_IMPORTED_MODULE_56__.default,
-		BusinessClothes: _views_business_clothes_index_svelte__WEBPACK_IMPORTED_MODULE_57__.default,
+		PlateShop: _views_plates_index_svelte__WEBPACK_IMPORTED_MODULE_51__.default,
+		BusinessAutoShop: _views_business_autoshop_index_svelte__WEBPACK_IMPORTED_MODULE_53__.default,
+		BusinessWeaponShop: _views_business_weaponshop_index_svelte__WEBPACK_IMPORTED_MODULE_54__.default,
+		BusinessPetShop: _views_business_petshop_index_svelte__WEBPACK_IMPORTED_MODULE_55__.default,
+		BusinessMenu: _views_business_menu_index_svelte__WEBPACK_IMPORTED_MODULE_56__.default,
+		BusinessNewPetShop: _views_business_newpetshop_index_svelte__WEBPACK_IMPORTED_MODULE_57__.default,
+		BusinessClothes: _views_business_clothes_index_svelte__WEBPACK_IMPORTED_MODULE_58__.default,
 		//FractionsAdverts,//лс невс
-		FractionsBSearch: _views_fractions_bsearch_index_svelte__WEBPACK_IMPORTED_MODULE_58__.default,
-		FractionsMats: _views_fractions_mats_index_svelte__WEBPACK_IMPORTED_MODULE_59__.default,
-		FractionsCraft: _views_fractions_craft_index_svelte__WEBPACK_IMPORTED_MODULE_60__.default,
-		FractionsStock: _views_fractions_stock_index_svelte__WEBPACK_IMPORTED_MODULE_62__.default,
-		FractionsPolicecomputer: _views_fractions_policecomputer_index_svelte__WEBPACK_IMPORTED_MODULE_63__.default,
-		FractionsTicket: _views_fractions_ticket_index_svelte__WEBPACK_IMPORTED_MODULE_64__.default,
-		FractionsBortovoi: _views_fractions_bortovoi_index_svelte__WEBPACK_IMPORTED_MODULE_65__.default,
-		FractionsWeazelNews: _views_fractions_weazelnews_index_svelte__WEBPACK_IMPORTED_MODULE_66__.default,
-		FractionsWar: _views_fractions_war_index_svelte__WEBPACK_IMPORTED_MODULE_67__.default,
-		FractionsCreate: _views_fractions_create_index_svelte__WEBPACK_IMPORTED_MODULE_61__.default,
-		CasinoBlackjack: _views_casino_blackjack_index_svelte__WEBPACK_IMPORTED_MODULE_68__.default,
-		CasinoHorse: _views_casino_horse_index_svelte__WEBPACK_IMPORTED_MODULE_69__.default,
-		CasinoJacpot: _views_casino_jacpot_index_svelte__WEBPACK_IMPORTED_MODULE_70__.default,
-		CasinoRoullete: _views_casino_roullete_index_svelte__WEBPACK_IMPORTED_MODULE_71__.default,
-		AdminPanel: _views_admin_panel_index_svelte__WEBPACK_IMPORTED_MODULE_51__.default,
+		FractionsBSearch: _views_fractions_bsearch_index_svelte__WEBPACK_IMPORTED_MODULE_59__.default,
+		FractionsMats: _views_fractions_mats_index_svelte__WEBPACK_IMPORTED_MODULE_60__.default,
+		FractionsCraft: _views_fractions_craft_index_svelte__WEBPACK_IMPORTED_MODULE_61__.default,
+		FractionsStock: _views_fractions_stock_index_svelte__WEBPACK_IMPORTED_MODULE_63__.default,
+		FractionsPolicecomputer: _views_fractions_policecomputer_index_svelte__WEBPACK_IMPORTED_MODULE_64__.default,
+		FractionsTicket: _views_fractions_ticket_index_svelte__WEBPACK_IMPORTED_MODULE_65__.default,
+		FractionsBortovoi: _views_fractions_bortovoi_index_svelte__WEBPACK_IMPORTED_MODULE_66__.default,
+		FractionsWeazelNews: _views_fractions_weazelnews_index_svelte__WEBPACK_IMPORTED_MODULE_67__.default,
+		FractionsWar: _views_fractions_war_index_svelte__WEBPACK_IMPORTED_MODULE_68__.default,
+		FractionsCreate: _views_fractions_create_index_svelte__WEBPACK_IMPORTED_MODULE_62__.default,
+		CasinoBlackjack: _views_casino_blackjack_index_svelte__WEBPACK_IMPORTED_MODULE_69__.default,
+		CasinoHorse: _views_casino_horse_index_svelte__WEBPACK_IMPORTED_MODULE_70__.default,
+		CasinoJacpot: _views_casino_jacpot_index_svelte__WEBPACK_IMPORTED_MODULE_71__.default,
+		CasinoRoullete: _views_casino_roullete_index_svelte__WEBPACK_IMPORTED_MODULE_72__.default,
+		AdminPanel: _views_admin_panel_index_svelte__WEBPACK_IMPORTED_MODULE_52__.default,
 		//AdminPlayersView,//Не работает
 		//AdminReport,
-		VehicleAir: _views_vehicle_air_index_svelte__WEBPACK_IMPORTED_MODULE_72__.default,
-		VehicleLsCustom: _views_vehicle_lscustom_index_svelte__WEBPACK_IMPORTED_MODULE_73__.default,
-		GamesOtherMain: _views_games_other_index_svelte__WEBPACK_IMPORTED_MODULE_74__.default,
-		GamesOtherMafia: _views_games_other_mafia_index_svelte__WEBPACK_IMPORTED_MODULE_75__.default,
-		GamesOtherLobby: _views_games_other_lobby_index_svelte__WEBPACK_IMPORTED_MODULE_76__.default,
-		DonateMain: _views_donate_main_index_svelte__WEBPACK_IMPORTED_MODULE_77__.default,
+		VehicleAir: _views_vehicle_air_index_svelte__WEBPACK_IMPORTED_MODULE_73__.default,
+		VehicleLsCustom: _views_vehicle_lscustom_index_svelte__WEBPACK_IMPORTED_MODULE_74__.default,
+		GamesOtherMain: _views_games_other_index_svelte__WEBPACK_IMPORTED_MODULE_75__.default,
+		GamesOtherMafia: _views_games_other_mafia_index_svelte__WEBPACK_IMPORTED_MODULE_76__.default,
+		GamesOtherLobby: _views_games_other_lobby_index_svelte__WEBPACK_IMPORTED_MODULE_77__.default,
+		DonateMain: _views_donate_main_index_svelte__WEBPACK_IMPORTED_MODULE_78__.default,
 		//DonateCards,
-		DonateSapper: _views_donate_sapper_index_svelte__WEBPACK_IMPORTED_MODULE_78__.default,
-		QuestsDialog: _views_quests_dialog_index_svelte__WEBPACK_IMPORTED_MODULE_79__.default,
+		DonateSapper: _views_donate_sapper_index_svelte__WEBPACK_IMPORTED_MODULE_79__.default,
+		QuestsDialog: _views_quests_dialog_index_svelte__WEBPACK_IMPORTED_MODULE_80__.default,
 		//QuestsDialog1,
 		//QuestsDialog2,
 		//QuestsDialog3,
-		EventsValentine: _views_events_valentine_index_svelte__WEBPACK_IMPORTED_MODULE_80__.default,
-		HouseBuy: _views_house_buymenu_index_svelte__WEBPACK_IMPORTED_MODULE_83__.default,
-		HouseMenu: _views_house_menu_index_svelte__WEBPACK_IMPORTED_MODULE_81__.default,
-		HouseRielt: _views_house_rieltagency_index_svelte__WEBPACK_IMPORTED_MODULE_82__.default,
-		HouseFurniture: _views_house_furniture_index_svelte__WEBPACK_IMPORTED_MODULE_84__.default
+		EventsValentine: _views_events_valentine_index_svelte__WEBPACK_IMPORTED_MODULE_81__.default,
+		HouseBuy: _views_house_buymenu_index_svelte__WEBPACK_IMPORTED_MODULE_84__.default,
+		HouseMenu: _views_house_menu_index_svelte__WEBPACK_IMPORTED_MODULE_82__.default,
+		HouseRielt: _views_house_rieltagency_index_svelte__WEBPACK_IMPORTED_MODULE_83__.default,
+		HouseFurniture: _views_house_furniture_index_svelte__WEBPACK_IMPORTED_MODULE_85__.default
 	};
 
 	//window.router.setView("PlayerAuthentication")
 	window.router.setHud();
 
 	const Popus = {
-		PopupConfirm: _popups_confirm_index_svelte__WEBPACK_IMPORTED_MODULE_86__.default,
-		HospitalPopupConfirm: _popups_confirm_hospital_index_svelte__WEBPACK_IMPORTED_MODULE_87__.default,
-		PopupInput: _popups_input_index_svelte__WEBPACK_IMPORTED_MODULE_85__.default,
-		PopupDeath: _popups_death_index_svelte__WEBPACK_IMPORTED_MODULE_89__.default,
-		PopupDonate: _popups_donate_index_svelte__WEBPACK_IMPORTED_MODULE_88__.default,
-		CircleMenu: _popups_circle_index_svelte__WEBPACK_IMPORTED_MODULE_90__.default,
-		PopupSelect: _popups_select_index_svelte__WEBPACK_IMPORTED_MODULE_92__.default,
+		PopupConfirm: _popups_confirm_index_svelte__WEBPACK_IMPORTED_MODULE_87__.default,
+		HospitalPopupConfirm: _popups_confirm_hospital_index_svelte__WEBPACK_IMPORTED_MODULE_88__.default,
+		PopupInput: _popups_input_index_svelte__WEBPACK_IMPORTED_MODULE_86__.default,
+		PopupDeath: _popups_death_index_svelte__WEBPACK_IMPORTED_MODULE_90__.default,
+		PopupDonate: _popups_donate_index_svelte__WEBPACK_IMPORTED_MODULE_89__.default,
+		CircleMenu: _popups_circle_index_svelte__WEBPACK_IMPORTED_MODULE_91__.default,
+		PopupSelect: _popups_select_index_svelte__WEBPACK_IMPORTED_MODULE_93__.default,
 		//PopupAuth,
-		PopupMain: _popups_main_index_svelte__WEBPACK_IMPORTED_MODULE_91__.default,
-		PopupUpgrade: _popups_upgrade_index_svelte__WEBPACK_IMPORTED_MODULE_93__.default,
-		PopupCamera: _popups_camera_index_svelte__WEBPACK_IMPORTED_MODULE_94__.default,
-		PopupWar: _popups_war_index_svelte__WEBPACK_IMPORTED_MODULE_95__.default
+		PopupMain: _popups_main_index_svelte__WEBPACK_IMPORTED_MODULE_92__.default,
+		PopupUpgrade: _popups_upgrade_index_svelte__WEBPACK_IMPORTED_MODULE_94__.default,
+		PopupCamera: _popups_camera_index_svelte__WEBPACK_IMPORTED_MODULE_95__.default,
+		PopupWar: _popups_war_index_svelte__WEBPACK_IMPORTED_MODULE_96__.default
 	};
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_96__.onMount)(() => {
+	(0,svelte__WEBPACK_IMPORTED_MODULE_97__.onMount)(() => {
 		(0,api_rage__WEBPACK_IMPORTED_MODULE_18__.executeClient)("client:OnBrowserInit");
 
 		if (!isMultiplayer) {
@@ -45021,7 +45035,7 @@ function create_if_block(ctx) {
 	let t0;
 	let br0;
 	let br1;
-	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_4__.translateText)('popups', 'Если выйти из игры до завершения транзакции, то на аккаунт будут зачислены RedBucks по текущему курсу.') + "";
+	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_4__.translateText)('popups', 'Если выйти из игры до завершения транзакции, то на аккаунт будут зачислены UZC по текущему курсу.') + "";
 	let t1;
 
 	return {
@@ -45061,7 +45075,7 @@ function create_fragment(ctx) {
 	let div2;
 
 	let t3_value = (!/*selectType*/ ctx[1]
-	? "Купить за RedBucks"
+	? "Купить за UZC"
 	: "Купить за рубли") + "";
 
 	let t3;
@@ -45070,7 +45084,7 @@ function create_fragment(ctx) {
 	let t5_value = /*popupData*/ ctx[0].data[/*selectType*/ ctx[1]] + "";
 	let t5;
 	let span0;
-	let t6_value = (!/*selectType*/ ctx[1] ? "RB" : "руб.") + "";
+	let t6_value = (!/*selectType*/ ctx[1] ? "UZC" : "руб.") + "";
 	let t6;
 	let t7;
 	let div4;
@@ -45265,11 +45279,11 @@ function create_fragment(ctx) {
 			if (dirty & /*popupData*/ 1 && t1_value !== (t1_value = /*popupData*/ ctx[0].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
 			if (dirty & /*selectType*/ 2 && t3_value !== (t3_value = (!/*selectType*/ ctx[1]
-			? "Купить за RedBucks"
+			? "Купить за UZC"
 			: "Купить за рубли") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
 
 			if (dirty & /*popupData, selectType*/ 3 && t5_value !== (t5_value = /*popupData*/ ctx[0].data[/*selectType*/ ctx[1]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
-			if (dirty & /*selectType*/ 2 && t6_value !== (t6_value = (!/*selectType*/ ctx[1] ? "RB" : "руб.") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+			if (dirty & /*selectType*/ 2 && t6_value !== (t6_value = (!/*selectType*/ ctx[1] ? "UZC" : "руб.") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 			if (dirty & /*selectType*/ 2 && t8_value !== (t8_value = (!/*selectType*/ ctx[1] ? "В эквиваленте" : "К оплате") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
 			if (dirty & /*popupData, selectType*/ 3 && t10_value !== (t10_value = /*getPrice*/ ctx[3](/*popupData*/ ctx[0].data[/*selectType*/ ctx[1]], /*selectType*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
 
@@ -49363,11 +49377,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _tabs_Give_svelte__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./tabs/Give.svelte */ "./src/views/admin/panel/tabs/Give.svelte");
 /* harmony import */ var _tabs_Server_svelte__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./tabs/Server.svelte */ "./src/views/admin/panel/tabs/Server.svelte");
 /* harmony import */ var _tabs_Logs_svelte__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./tabs/Logs.svelte */ "./src/views/admin/panel/tabs/Logs.svelte");
-/* harmony import */ var _views_player_reports_index__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @/views/player/reports/index */ "./src/views/player/reports/index.js");
+/* harmony import */ var _tabs_Prices_svelte__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./tabs/Prices.svelte */ "./src/views/admin/panel/tabs/Prices.svelte");
+/* harmony import */ var _views_player_reports_index__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @/views/player/reports/index */ "./src/views/player/reports/index.js");
 /* src/views/admin/panel/index.svelte generated by Svelte v3.59.2 */
 
 
 const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.globals;
+
 
 
 
@@ -49394,7 +49410,7 @@ function get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (92:12) {#if restart}
+// (94:12) {#if restart}
 function create_if_block_7(ctx) {
 	let span1;
 	let icon;
@@ -49440,7 +49456,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (95:12) {#if $init}
+// (97:12) {#if $init}
 function create_if_block_5(ctx) {
 	let span3;
 	let span0;
@@ -49548,7 +49564,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (101:20) {#if isDir}
+// (103:20) {#if isDir}
 function create_if_block_6(ctx) {
 	let span;
 	let icon;
@@ -49585,7 +49601,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (114:24) {#if tab.id === 'players' && $init && ($players || []).length}
+// (116:24) {#if tab.id === 'players' && $init && ($players || []).length}
 function create_if_block_4(ctx) {
 	let b;
 	let t_value = /*$players*/ ctx[7].length + "";
@@ -49610,7 +49626,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (117:24) {#if tab.id === 'reports' && $reportsData.length}
+// (119:24) {#if tab.id === 'reports' && $reportsData.length}
 function create_if_block_3(ctx) {
 	let b;
 	let t_value = /*$reportsData*/ ctx[8].length + "";
@@ -49635,7 +49651,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (110:16) {#each visibleTabs as tab}
+// (112:16) {#each visibleTabs as tab}
 function create_each_block(ctx) {
 	let button;
 	let icon;
@@ -49751,7 +49767,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (124:119) {:else}
+// (126:119) {:else}
 function create_else_block_1(ctx) {
 	let t;
 
@@ -49769,7 +49785,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (124:68) 
+// (126:68) 
 function create_if_block_2(ctx) {
 	let t0;
 	let t1;
@@ -49793,7 +49809,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (124:20) {#if !$init}
+// (126:20) {#if !$init}
 function create_if_block_1(ctx) {
 	let t;
 
@@ -49811,7 +49827,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (129:12) {:else}
+// (131:12) {:else}
 function create_else_block(ctx) {
 	let div1;
 
@@ -49833,7 +49849,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (127:12) {#if $init}
+// (129:12) {#if $init}
 function create_if_block(ctx) {
 	let switch_instance;
 	let switch_instance_anchor;
@@ -50254,7 +50270,7 @@ function instance($$self, $$props, $$invalidate) {
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_8__.state, $$value => $$invalidate(12, $state = $$value));
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_8__.init, $$value => $$invalidate(1, $init = $$value));
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_8__.players, $$value => $$invalidate(7, $players = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_19__.reportsData, $$value => $$invalidate(8, $reportsData = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_20__.reportsData, $$value => $$invalidate(8, $reportsData = $$value));
 
 	const tabs = [
 		{
@@ -50346,6 +50362,13 @@ function instance($$self, $$props, $$invalidate) {
 			icon: 'gift',
 			comp: _tabs_Give_svelte__WEBPACK_IMPORTED_MODULE_16__.default,
 			cmds: ['givemoney', 'givereds', 'giveexp', 'givelvl', 'givecase']
+		},
+		{
+			id: 'prices',
+			name: 'Цены',
+			icon: 'hand-coins',
+			comp: _tabs_Prices_svelte__WEBPACK_IMPORTED_MODULE_19__.default,
+			cmds: ['prices']
 		}
 	];
 
@@ -53350,12 +53373,12 @@ function instance($$self, $$props, $$invalidate) {
 				},
 				{
 					cmd: 'givereds',
-					label: 'RedBucks',
+					label: 'UZC (UzCoin)',
 					icon: 'gem',
 					color: 'var(--donate)',
-					unit: 'RB',
+					unit: 'UZC',
 					max: lim.reds,
-					presets: [100, 500, 1000, 5000]
+					presets: [15, 70, 140, 700]
 				},
 				{
 					cmd: 'giveexp',
@@ -57475,7 +57498,7 @@ function instance($$self, $$props, $$invalidate) {
 					['HP / броня', `${c.hp} / ${c.armor}`, c.dead ? 'var(--danger)' : ''],
 					['Варны', `${c.warns} / 3`, c.warns > 0 ? 'var(--warning)' : ''],
 					c.reds >= 0
-					? ['RedBucks', `${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_8__.fmt)(c.reds)} RB`, 'var(--donate)']
+					? ['UZC', `${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_8__.fmt)(c.reds)} UZC`, 'var(--donate)']
 					: null,
 					['Наличные', `${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_8__.fmt)(c.money)} $`, 'var(--money)'],
 					['Банк. счёт', String(c.bank), 'var(--money)'],
@@ -57593,6 +57616,1343 @@ class Players extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteCompone
 if (false) {}
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Players);
+
+
+/***/ }),
+
+/***/ "./src/views/admin/panel/tabs/Prices.svelte":
+/*!**************************************************!*\
+  !*** ./src/views/admin/panel/tabs/Prices.svelte ***!
+  \**************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/ui/ds/Icon.svelte */ "./src/ui/ds/Icon.svelte");
+/* harmony import */ var _ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/ui/ds/fmt.js */ "./src/ui/ds/fmt.js");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
+/* harmony import */ var _Num_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../Num.svelte */ "./src/views/admin/panel/Num.svelte");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* src/views/admin/panel/tabs/Prices.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+function add_css(target) {
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append_styles)(target, "svelte-1ayzl2w", ".pr-chips.svelte-1ayzl2w.svelte-1ayzl2w.svelte-1ayzl2w{flex-wrap:wrap}.pr-chips.svelte-1ayzl2w>.svelte-1ayzl2w+.svelte-1ayzl2w{margin-left:calc(0.375 * var(--srv-rem))}.pr-chip__n.svelte-1ayzl2w.svelte-1ayzl2w.svelte-1ayzl2w{margin-left:calc(0.375 * var(--srv-rem));font-weight:700;opacity:0.7}.pr-head.svelte-1ayzl2w.svelte-1ayzl2w.svelte-1ayzl2w{padding:calc(0.75 * var(--srv-rem)) calc(0.875 * var(--srv-rem)) calc(0.5 * var(--srv-rem));border-bottom:1px solid var(--border)}.pr-head.svelte-1ayzl2w>.svelte-1ayzl2w+.svelte-1ayzl2w{margin-top:calc(0.375 * var(--srv-rem))}");
+}
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[25] = list[i];
+	child_ctx[26] = list;
+	child_ctx[27] = i;
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[28] = list[i];
+	return child_ctx;
+}
+
+// (66:0) {:else}
+function create_else_block(ctx) {
+	let div2;
+	let div0;
+	let span1;
+	let icon0;
+	let span0;
+	let t5;
+	let span2;
+	let t6;
+	let input;
+	let t7;
+	let button;
+	let icon1;
+	let t8;
+	let div1;
+	let t9;
+	let current_block_type_index;
+	let if_block;
+	let current;
+	let mounted;
+	let dispose;
+	icon0 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "hand-coins" } });
+	icon1 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "refresh-cw" } });
+	let each_value_1 = /*sections*/ ctx[4];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	const if_block_creators = [create_if_block_1, create_if_block_2];
+	const if_blocks = [];
+
+	function select_block_type_1(ctx, dirty) {
+		if (!/*$prices*/ ctx[5]) return 0;
+		if (/*section*/ ctx[3]) return 1;
+		return -1;
+	}
+
+	if (~(current_block_type_index = select_block_type_1(ctx, [-1, -1]))) {
+		if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	}
+
+	return {
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = `Цены в ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_4__.DONATE} (${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_4__.DONATE_NAME})`;
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block) if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "box__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "margin", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "agrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "class", "ain");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(input, "width", "calc(12 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "maxlength", "40");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", "Поиск по полю");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "aria-label", "Поиск по полю");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "abtn abtn--icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", "Обновить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", "Обновить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "arow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "arow pr-chips svelte-1ayzl2w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "amain amain--col");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, span1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, input);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*filter*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t9);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].m(div2, null);
+			}
+
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[17]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[18])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*filter*/ 1 && input.value !== /*filter*/ ctx[0]) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*filter*/ ctx[0]);
+			}
+
+			if (dirty[0] & /*sections, currentId, filter*/ 19) {
+				each_value_1 = /*sections*/ ctx[4];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div1, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_1.length;
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type_1(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if (~current_block_type_index) {
+					if_blocks[current_block_type_index].p(ctx, dirty);
+				}
+			} else {
+				if (if_block) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+						if_blocks[previous_block_index] = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+
+				if (~current_block_type_index) {
+					if_block = if_blocks[current_block_type_index];
+
+					if (!if_block) {
+						if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+						if_block.c();
+					} else {
+						if_block.p(ctx, dirty);
+					}
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+					if_block.m(div2, null);
+				} else {
+					if_block = null;
+				}
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].d();
+			}
+
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+// (62:0) {#if !acc.ok}
+function create_if_block(ctx) {
+	let div4;
+	let div3;
+	let div2;
+	let icon;
+	let div0;
+	let div1;
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "crown" } });
+
+	return {
+		c() {
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Только для директора";
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.textContent = "Раздел «Цены» меняет settings/*.json на сервере и доступен логинам из DirectorLogins.";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "aempty__t");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "aempty__x");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "aempty");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box box--fill agrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "amain");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (75:12) {#each sections as s}
+function create_each_block_1(ctx) {
+	let button;
+	let t0_value = /*s*/ ctx[28].title + "";
+	let t0;
+	let b;
+	let t1_value = /*s*/ ctx[28].fields.length + "";
+	let t1;
+	let mounted;
+	let dispose;
+
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[19](/*s*/ ctx[28]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(b, "class", "pr-chip__n svelte-1ayzl2w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "achip svelte-1ayzl2w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*s*/ ctx[28].id === /*currentId*/ ctx[1]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if (dirty[0] & /*sections*/ 16 && t0_value !== (t0_value = /*s*/ ctx[28].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*sections*/ 16 && t1_value !== (t1_value = /*s*/ ctx[28].fields.length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*sections, currentId*/ 18) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*s*/ ctx[28].id === /*currentId*/ ctx[1]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (81:26) 
+function create_if_block_2(ctx) {
+	let div2;
+	let div0;
+	let span3;
+	let icon;
+	let span0;
+	let t0_value = /*section*/ ctx[3].title + "";
+	let t0;
+	let span1;
+	let span2;
+	let t1;
+	let t2_value = /*section*/ ctx[3].file + "";
+	let t2;
+	let t3;
+	let t4;
+	let t5;
+	let div1;
+	let table;
+	let thead;
+	let t9;
+	let tbody;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "save" } });
+	let if_block0 = /*section*/ ctx[3].note && create_if_block_7(ctx);
+	let if_block1 = /*dirtyCount*/ ctx[7] && create_if_block_6(ctx);
+	let each_value = /*rows*/ ctx[8];
+	const get_key = ctx => /*f*/ ctx[25].key;
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
+	}
+
+	let each_1_else = null;
+
+	if (!each_value.length) {
+		each_1_else = create_else_block_1(ctx);
+	}
+
+	return {
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("settings/");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			table = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("table");
+			thead = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("thead");
+			thead.innerHTML = `<tr><th>Поле</th><th class="num">Сейчас</th><th>Новое значение</th><th></th></tr>`;
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			tbody = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("tbody");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			if (each_1_else) {
+				each_1_else.c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "agrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "box__note amono");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "box__h svelte-1ayzl2w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "margin", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pr-head svelte-1ayzl2w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(table, "class", "atable");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ascroll");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "box box--fill box--flush agrow");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, span3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
+			if (if_block0) if_block0.m(div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t4);
+			if (if_block1) if_block1.m(div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, table);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(table, thead);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(table, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(table, tbody);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(tbody, null);
+				}
+			}
+
+			if (each_1_else) {
+				each_1_else.m(tbody, null);
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if ((!current || dirty[0] & /*section*/ 8) && t0_value !== (t0_value = /*section*/ ctx[3].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if ((!current || dirty[0] & /*section*/ 8) && t2_value !== (t2_value = /*section*/ ctx[3].file + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+
+			if (/*section*/ ctx[3].note) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_7(ctx);
+					if_block0.c();
+					if_block0.m(div0, t4);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (/*dirtyCount*/ ctx[7]) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block_6(ctx);
+					if_block1.c();
+					if_block1.m(div0, null);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (dirty[0] & /*drafts, isDirty, rows, reset, confirmKey, valid, save, unitOf*/ 32068) {
+				each_value = /*rows*/ ctx[8];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, tbody, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, null, get_each_context);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+
+				if (!each_value.length && each_1_else) {
+					each_1_else.p(ctx, dirty);
+				} else if (!each_value.length) {
+					each_1_else = create_else_block_1(ctx);
+					each_1_else.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_1_else, 1);
+					each_1_else.m(tbody, null);
+				} else if (each_1_else) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_1_else, 1, 1, () => {
+						each_1_else = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (if_block0) if_block0.d();
+			if (if_block1) if_block1.d();
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+
+			if (each_1_else) each_1_else.d();
+		}
+	};
+}
+
+// (79:8) {#if !$prices}
+function create_if_block_1(ctx) {
+	let div1;
+
+	return {
+		c() {
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.innerHTML = `<div class="aload"><span class="aspin"></span><span>Получение цен с сервера…</span></div>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "box box--fill agrow");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (85:20) {#if section.note}
+function create_if_block_7(ctx) {
+	let div;
+	let t_value = /*section*/ ctx[3].note + "";
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ahint svelte-1ayzl2w");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*section*/ 8 && t_value !== (t_value = /*section*/ ctx[3].note + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (86:20) {#if dirtyCount}
+function create_if_block_6(ctx) {
+	let div;
+	let t0;
+	let t1;
+	let t2;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Несохранённых изменений: ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*dirtyCount*/ ctx[7]);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(". Каждое поле сохраняется отдельно, после подтверждения.");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ahint svelte-1ayzl2w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "color", "var(--warning)");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*dirtyCount*/ 128) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*dirtyCount*/ ctx[7]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (111:28) {:else}
+function create_else_block_1(ctx) {
+	let tr;
+	let td;
+	let div2;
+	let icon;
+	let div0;
+	let div1;
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "search" } });
+
+	return {
+		c() {
+			tr = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("tr");
+			td = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("td");
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Ничего не найдено";
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.textContent = "Измените запрос или выберите другой раздел.";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "aempty__t");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "aempty__x");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "aempty");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(td, "colspan", "4");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, tr, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, td);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(td, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(tr);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (95:73) {#if unitOf(f)}
+function create_if_block_5(ctx) {
+	let t0;
+	let span;
+	let t1_value = /*unitOf*/ ctx[14](/*f*/ ctx[25]) + "";
+	let t1;
+
+	return {
+		c() {
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" ");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "amuted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*rows*/ 256 && t1_value !== (t1_value = /*unitOf*/ ctx[14](/*f*/ ctx[25]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (99:44) {#if unitOf(f)}
+function create_if_block_4(ctx) {
+	let span;
+	let t_value = /*unitOf*/ ctx[14](/*f*/ ctx[25]) + "";
+	let t;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "amuted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "margin-left", "calc(0.375 * var(--srv-rem))");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*rows*/ 256 && t_value !== (t_value = /*unitOf*/ ctx[14](/*f*/ ctx[25]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (103:40) {#if drafts && isDirty(f)}
+function create_if_block_3(ctx) {
+	let span;
+	let btn;
+	let t;
+	let button;
+	let icon;
+	let current;
+	let mounted;
+	let dispose;
+
+	function click_handler_2() {
+		return /*click_handler_2*/ ctx[21](/*f*/ ctx[25]);
+	}
+
+	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				cmd: "prices",
+				kind: /*confirmKey*/ ctx[6] === /*f*/ ctx[25].key
+				? 'confirm'
+				: 'primary',
+				icon: "save",
+				disabled: !(/*drafts*/ ctx[2] && /*valid*/ ctx[11](/*f*/ ctx[25])),
+				$$slots: { default: [create_default_slot] },
+				$$scope: { ctx }
+			}
+		});
+
+	btn.$on("click", click_handler_2);
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "undo-2" } });
+
+	function click_handler_3() {
+		return /*click_handler_3*/ ctx[22](/*f*/ ctx[25]);
+	}
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn.$$.fragment);
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "abtn abtn--ghost abtn--icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", "Отменить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", "Отменить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "margin-left", "calc(0.25 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "arow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "justify-content", "flex-end");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn, span, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, button, null);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_3);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const btn_changes = {};
+
+			if (dirty[0] & /*confirmKey, rows*/ 320) btn_changes.kind = /*confirmKey*/ ctx[6] === /*f*/ ctx[25].key
+			? 'confirm'
+			: 'primary';
+
+			if (dirty[0] & /*drafts, rows*/ 260) btn_changes.disabled = !(/*drafts*/ ctx[2] && /*valid*/ ctx[11](/*f*/ ctx[25]));
+
+			if (dirty[0] & /*confirmKey, rows*/ 320 | dirty[1] & /*$$scope*/ 1) {
+				btn_changes.$$scope = { dirty, ctx };
+			}
+
+			btn.$set(btn_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (105:48) <Btn cmd="prices" kind={confirmKey === f.key ? 'confirm' : 'primary'} icon="save" disabled={!(drafts && valid(f))} on:click={() => save(f)}>
+function create_default_slot(ctx) {
+	let t_value = (/*confirmKey*/ ctx[6] === /*f*/ ctx[25].key
+	? 'Подтвердить'
+	: 'Сохранить') + "";
+
+	let t;
+
+	return {
+		c() {
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*confirmKey, rows*/ 320 && t_value !== (t_value = (/*confirmKey*/ ctx[6] === /*f*/ ctx[25].key
+			? 'Подтвердить'
+			: 'Сохранить') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t);
+		}
+	};
+}
+
+// (92:28) {#each rows as f (f.key)}
+function create_each_block(key_1, ctx) {
+	let tr;
+	let td0;
+	let div0;
+	let t0_value = /*f*/ ctx[25].label + "";
+	let t0;
+	let div1;
+	let t1_value = /*f*/ ctx[25].key + "";
+	let t1;
+	let t2;
+	let td1;
+	let b;
+	let t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(/*f*/ ctx[25].value) + "";
+	let t3;
+	let show_if_2 = /*unitOf*/ ctx[14](/*f*/ ctx[25]);
+	let t4;
+	let td2;
+	let span;
+	let num;
+	let updating_value;
+	let t5;
+	let show_if_1 = /*unitOf*/ ctx[14](/*f*/ ctx[25]);
+	let t6;
+	let td3;
+	let show_if = /*drafts*/ ctx[2] && /*isDirty*/ ctx[10](/*f*/ ctx[25]);
+	let t7;
+	let current;
+	let if_block0 = show_if_2 && create_if_block_5(ctx);
+
+	function num_value_binding(value) {
+		/*num_value_binding*/ ctx[20](value, /*f*/ ctx[25]);
+	}
+
+	let num_props = {
+		min: /*f*/ ctx[25].min || 0,
+		max: /*f*/ ctx[25].max || 10000000,
+		maxlength: 8,
+		width: "calc(6 * var(--srv-rem))",
+		label: /*f*/ ctx[25].label
+	};
+
+	if (/*drafts*/ ctx[2][/*f*/ ctx[25].key] !== void 0) {
+		num_props.value = /*drafts*/ ctx[2][/*f*/ ctx[25].key];
+	}
+
+	num = new _Num_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: num_props });
+	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(num, 'value', num_value_binding));
+	let if_block1 = show_if_1 && create_if_block_4(ctx);
+	let if_block2 = show_if && create_if_block_3(ctx);
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			tr = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("tr");
+			td0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("td");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			td1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("td");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			if (if_block0) if_block0.c();
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			td2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("td");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(num.$$.fragment);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			td3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("td");
+			if (if_block2) if_block2.c();
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ahint amono");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(td0, "class", "is-wrap");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(td1, "class", "num");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "arow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(td3, "class", "num");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(tr, "is-selected", /*drafts*/ ctx[2] && /*isDirty*/ ctx[10](/*f*/ ctx[25]));
+			this.first = tr;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, tr, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, td0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(td0, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(td0, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, td1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(td1, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t3);
+			if (if_block0) if_block0.m(td1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, td2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(td2, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(num, span, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t5);
+			if (if_block1) if_block1.m(span, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, td3);
+			if (if_block2) if_block2.m(td3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(tr, t7);
+			current = true;
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if ((!current || dirty[0] & /*rows*/ 256) && t0_value !== (t0_value = /*f*/ ctx[25].label + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if ((!current || dirty[0] & /*rows*/ 256) && t1_value !== (t1_value = /*f*/ ctx[25].key + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if ((!current || dirty[0] & /*rows*/ 256) && t3_value !== (t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(/*f*/ ctx[25].value) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+			if (dirty[0] & /*rows*/ 256) show_if_2 = /*unitOf*/ ctx[14](/*f*/ ctx[25]);
+
+			if (show_if_2) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_5(ctx);
+					if_block0.c();
+					if_block0.m(td1, null);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			const num_changes = {};
+			if (dirty[0] & /*rows*/ 256) num_changes.min = /*f*/ ctx[25].min || 0;
+			if (dirty[0] & /*rows*/ 256) num_changes.max = /*f*/ ctx[25].max || 10000000;
+			if (dirty[0] & /*rows*/ 256) num_changes.label = /*f*/ ctx[25].label;
+
+			if (!updating_value && dirty[0] & /*drafts, rows*/ 260) {
+				updating_value = true;
+				num_changes.value = /*drafts*/ ctx[2][/*f*/ ctx[25].key];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_flush_callback)(() => updating_value = false);
+			}
+
+			num.$set(num_changes);
+			if (dirty[0] & /*rows*/ 256) show_if_1 = /*unitOf*/ ctx[14](/*f*/ ctx[25]);
+
+			if (show_if_1) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block_4(ctx);
+					if_block1.c();
+					if_block1.m(span, null);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (dirty[0] & /*drafts, rows*/ 260) show_if = /*drafts*/ ctx[2] && /*isDirty*/ ctx[10](/*f*/ ctx[25]);
+
+			if (show_if) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+
+					if (dirty[0] & /*drafts, rows*/ 260) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					}
+				} else {
+					if_block2 = create_if_block_3(ctx);
+					if_block2.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					if_block2.m(td3, null);
+				}
+			} else if (if_block2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2, 1, 1, () => {
+					if_block2 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (!current || dirty[0] & /*drafts, isDirty, rows*/ 1284) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(tr, "is-selected", /*drafts*/ ctx[2] && /*isDirty*/ ctx[10](/*f*/ ctx[25]));
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(num.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(num.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(tr);
+			if (if_block0) if_block0.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(num);
+			if (if_block1) if_block1.d();
+			if (if_block2) if_block2.d();
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let current_block_type_index;
+	let if_block;
+	let if_block_anchor;
+	let current;
+	const if_block_creators = [create_if_block, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (!/*acc*/ ctx[9].ok) return 0;
+		return 1;
+	}
+
+	current_block_type_index = select_block_type(ctx, [-1, -1]);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			if_blocks[current_block_type_index].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block.c();
+				} else {
+					if_block.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(if_block_anchor.parentNode, if_block_anchor);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if_blocks[current_block_type_index].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let acc;
+	let sections;
+	let section;
+	let q;
+	let rows;
+	let $prices;
+	let $init;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_7__.prices, $$value => $$invalidate(5, $prices = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_7__.init, $$value => $$invalidate(16, $init = $$value));
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onMount)(() => {
+		if (acc.ok) (0,_store__WEBPACK_IMPORTED_MODULE_7__.request)('prices');
+	});
+
+	let filter = '';
+	let currentId = '';
+
+	// Черновики: key → строка из поля. Заполняются текущими значениями при каждом приходе данных с сервера.
+	let drafts = {};
+
+	let confirmKey = '';
+	let confirmTimer = null;
+
+	const draftOf = f => drafts[f.key] !== undefined
+	? drafts[f.key]
+	: String(f.value);
+
+	const isDirty = f => drafts[f.key] !== undefined && drafts[f.key] !== '' && String(drafts[f.key]) !== String(f.value);
+
+	const valid = f => {
+		const n = parseInt(draftOf(f), 10);
+		return !isNaN(n) && n >= (f.min || 0) && n <= (f.max || 10000000);
+	};
+
+	const reset = f => {
+		$$invalidate(2, drafts = { ...drafts, [f.key]: String(f.value) });
+		if (confirmKey === f.key) $$invalidate(6, confirmKey = '');
+	};
+
+	const save = f => {
+		if (!isDirty(f) || !valid(f)) return;
+
+		if (confirmKey !== f.key) {
+			$$invalidate(6, confirmKey = f.key);
+			clearTimeout(confirmTimer);
+
+			confirmTimer = setTimeout(
+				() => {
+					if (confirmKey === f.key) $$invalidate(6, confirmKey = '');
+				},
+				5000
+			);
+
+			return;
+		}
+
+		$$invalidate(6, confirmKey = '');
+
+		(0,_store__WEBPACK_IMPORTED_MODULE_7__.action)('prices.set', {
+			key: f.key,
+			value: parseInt(draftOf(f), 10)
+		});
+	};
+
+	let dirtyCount = 0;
+	const unitOf = f => f.unit === 'UZC' ? _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_4__.DONATE : f.unit || '';
+
+	function input_input_handler() {
+		filter = this.value;
+		$$invalidate(0, filter);
+	}
+
+	const click_handler = () => (0,_store__WEBPACK_IMPORTED_MODULE_7__.request)('prices');
+
+	const click_handler_1 = s => {
+		$$invalidate(1, currentId = s.id);
+		$$invalidate(0, filter = '');
+	};
+
+	function num_value_binding(value, f) {
+		if ($$self.$$.not_equal(drafts[f.key], value)) {
+			drafts[f.key] = value;
+			($$invalidate(2, drafts), $$invalidate(5, $prices));
+		}
+	}
+
+	const click_handler_2 = f => save(f);
+	const click_handler_3 = f => reset(f);
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty[0] & /*$init*/ 65536) {
+			$: $$invalidate(9, acc = $init && $init.access && $init.access.prices || { ok: false, min: -1 });
+		}
+
+		if ($$self.$$.dirty[0] & /*$prices*/ 32) {
+			$: $$invalidate(4, sections = $prices && $prices.sections || []);
+		}
+
+		if ($$self.$$.dirty[0] & /*sections, currentId*/ 18) {
+			$: if (sections.length && !sections.find(s => s.id === currentId)) $$invalidate(1, currentId = sections[0].id);
+		}
+
+		if ($$self.$$.dirty[0] & /*sections, currentId*/ 18) {
+			$: $$invalidate(3, section = sections.find(s => s.id === currentId) || null);
+		}
+
+		if ($$self.$$.dirty[0] & /*filter*/ 1) {
+			$: $$invalidate(15, q = filter.trim().toLowerCase());
+		}
+
+		if ($$self.$$.dirty[0] & /*section, q*/ 32776) {
+			$: $$invalidate(8, rows = section
+			? section.fields.filter(f => !q || f.label.toLowerCase().indexOf(q) >= 0 || f.key.toLowerCase().indexOf(q) >= 0)
+			: []);
+		}
+
+		if ($$self.$$.dirty[0] & /*$prices*/ 32) {
+			$: if ($prices) {
+				const d = {};
+				for (const s of $prices.sections || []) for (const f of s.fields || []) d[f.key] = String(f.value);
+				$$invalidate(2, drafts = d);
+				$$invalidate(6, confirmKey = '');
+			}
+		}
+
+		if ($$self.$$.dirty[0] & /*drafts, section*/ 12) {
+			$: $$invalidate(7, dirtyCount = (drafts, section)
+			? section.fields.filter(isDirty).length
+			: 0);
+		}
+	};
+
+	return [
+		filter,
+		currentId,
+		drafts,
+		section,
+		sections,
+		$prices,
+		confirmKey,
+		dirtyCount,
+		rows,
+		acc,
+		isDirty,
+		valid,
+		reset,
+		save,
+		unitOf,
+		q,
+		$init,
+		input_input_handler,
+		click_handler,
+		click_handler_1,
+		num_value_binding,
+		click_handler_2,
+		click_handler_3
+	];
+}
+
+class Prices extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {}, add_css, [-1, -1]);
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Prices);
 
 
 /***/ }),
@@ -62897,8 +64257,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _Num_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Num.svelte */ "./src/views/admin/panel/Num.svelte");
 /* harmony import */ var _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @/ui/ds/Icon.svelte */ "./src/ui/ds/Icon.svelte");
 /* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
-/* harmony import */ var _dlcVehicles_json__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../dlcVehicles.json */ "./src/views/admin/panel/dlcVehicles.json");
+/* harmony import */ var _views_plates_Plate_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @/views/plates/Plate.svelte */ "./src/views/plates/Plate.svelte");
+/* harmony import */ var _views_plates_plates_scss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @/views/plates/plates.scss */ "./src/views/plates/plates.scss");
+/* harmony import */ var _views_plates_plates_scss__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_views_plates_plates_scss__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var _dlcVehicles_json__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../dlcVehicles.json */ "./src/views/admin/panel/dlcVehicles.json");
 /* src/views/admin/panel/tabs/Vehicles.svelte generated by Svelte v3.59.2 */
+
+
 
 
 
@@ -62911,38 +64276,38 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[37] = list[i];
+	child_ctx[39] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[37] = list[i];
+	child_ctx[39] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[42] = list[i];
+	child_ctx[44] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_3(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[45] = list[i];
+	child_ctx[47] = list[i];
 	return child_ctx;
 }
 
-// (76:20) {#each sources as s}
+// (79:20) {#each sources as s}
 function create_each_block_3(ctx) {
 	let button;
-	let t_value = /*s*/ ctx[45].label + "";
+	let t_value = /*s*/ ctx[47].label + "";
 	let t;
 	let mounted;
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[22](/*s*/ ctx[45]);
+		return /*click_handler*/ ctx[23](/*s*/ ctx[47]);
 	}
 
 	return {
@@ -62951,7 +64316,7 @@ function create_each_block_3(ctx) {
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-seg__item");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*source*/ ctx[4] === /*s*/ ctx[45].value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*source*/ ctx[4] === /*s*/ ctx[47].value);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -62964,10 +64329,10 @@ function create_each_block_3(ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty[0] & /*sources*/ 2048 && t_value !== (t_value = /*s*/ ctx[45].label + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			if (dirty[0] & /*sources*/ 2048 && t_value !== (t_value = /*s*/ ctx[47].label + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 
 			if (dirty[0] & /*source, sources*/ 2064) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*source*/ ctx[4] === /*s*/ ctx[45].value);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*source*/ ctx[4] === /*s*/ ctx[47].value);
 			}
 		},
 		d(detaching) {
@@ -62978,8 +64343,8 @@ function create_each_block_3(ctx) {
 	};
 }
 
-// (87:28) {#if v.dlc}
-function create_if_block_3(ctx) {
+// (90:28) {#if v.dlc}
+function create_if_block_5(ctx) {
 	let span;
 
 	return {
@@ -62997,8 +64362,8 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (88:28) {#if v.dlc && !v.verified}
-function create_if_block_2(ctx) {
+// (91:28) {#if v.dlc && !v.verified}
+function create_if_block_4(ctx) {
 	let span;
 
 	return {
@@ -63017,8 +64382,8 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (89:28) {#if v.dlc && !canDlc}
-function create_if_block_1(ctx) {
+// (92:28) {#if v.dlc && !canDlc}
+function create_if_block_3(ctx) {
 	let icon;
 	let current;
 	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "lock" } });
@@ -63046,11 +64411,11 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (83:20) {#each list as v (v.dlc + v.model)}
+// (86:20) {#each list as v (v.dlc + v.model)}
 function create_each_block_2(key_1, ctx) {
 	let button;
 	let b;
-	let t0_value = /*v*/ ctx[42].model + "";
+	let t0_value = /*v*/ ctx[44].model + "";
 	let t0;
 	let t1;
 	let t2;
@@ -63060,12 +64425,12 @@ function create_each_block_2(key_1, ctx) {
 	let current;
 	let mounted;
 	let dispose;
-	let if_block0 = /*v*/ ctx[42].dlc && create_if_block_3(ctx);
-	let if_block1 = /*v*/ ctx[42].dlc && !/*v*/ ctx[42].verified && create_if_block_2(ctx);
-	let if_block2 = /*v*/ ctx[42].dlc && !/*canDlc*/ ctx[12] && create_if_block_1(ctx);
+	let if_block0 = /*v*/ ctx[44].dlc && create_if_block_5(ctx);
+	let if_block1 = /*v*/ ctx[44].dlc && !/*v*/ ctx[44].verified && create_if_block_4(ctx);
+	let if_block2 = /*v*/ ctx[44].dlc && !/*canDlc*/ ctx[12] && create_if_block_3(ctx);
 
 	function click_handler_1() {
-		return /*click_handler_1*/ ctx[23](/*v*/ ctx[42]);
+		return /*click_handler_1*/ ctx[24](/*v*/ ctx[44]);
 	}
 
 	return {
@@ -63086,12 +64451,12 @@ function create_each_block_2(key_1, ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "vmo");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = /*v*/ ctx[42].dlc && !/*canDlc*/ ctx[12]
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = /*v*/ ctx[44].dlc && !/*canDlc*/ ctx[12]
 			? 'Кастомные (DLC) модели — с 6 уровня'
-			: /*v*/ ctx[42].model);
+			: /*v*/ ctx[44].model);
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*model*/ ctx[1] === /*v*/ ctx[42].model);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-off", /*v*/ ctx[42].dlc && !/*canDlc*/ ctx[12]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*model*/ ctx[1] === /*v*/ ctx[44].model);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-off", /*v*/ ctx[44].dlc && !/*canDlc*/ ctx[12]);
 			this.first = button;
 		},
 		m(target, anchor) {
@@ -63114,13 +64479,13 @@ function create_each_block_2(key_1, ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if ((!current || dirty[0] & /*list*/ 8192) && t0_value !== (t0_value = /*v*/ ctx[42].model + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if ((!current || dirty[0] & /*list*/ 8192) && t0_value !== (t0_value = /*v*/ ctx[44].model + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
 
-			if (/*v*/ ctx[42].dlc) {
+			if (/*v*/ ctx[44].dlc) {
 				if (if_block0) {
 					
 				} else {
-					if_block0 = create_if_block_3(ctx);
+					if_block0 = create_if_block_5(ctx);
 					if_block0.c();
 					if_block0.m(button, t2);
 				}
@@ -63129,11 +64494,11 @@ function create_each_block_2(key_1, ctx) {
 				if_block0 = null;
 			}
 
-			if (/*v*/ ctx[42].dlc && !/*v*/ ctx[42].verified) {
+			if (/*v*/ ctx[44].dlc && !/*v*/ ctx[44].verified) {
 				if (if_block1) {
 					
 				} else {
-					if_block1 = create_if_block_2(ctx);
+					if_block1 = create_if_block_4(ctx);
 					if_block1.c();
 					if_block1.m(button, t3);
 				}
@@ -63142,13 +64507,13 @@ function create_each_block_2(key_1, ctx) {
 				if_block1 = null;
 			}
 
-			if (/*v*/ ctx[42].dlc && !/*canDlc*/ ctx[12]) {
+			if (/*v*/ ctx[44].dlc && !/*canDlc*/ ctx[12]) {
 				if (if_block2) {
 					if (dirty[0] & /*list, canDlc*/ 12288) {
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
 					}
 				} else {
-					if_block2 = create_if_block_1(ctx);
+					if_block2 = create_if_block_3(ctx);
 					if_block2.c();
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
 					if_block2.m(button, t4);
@@ -63163,18 +64528,18 @@ function create_each_block_2(key_1, ctx) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (!current || dirty[0] & /*list, canDlc*/ 12288 && button_title_value !== (button_title_value = /*v*/ ctx[42].dlc && !/*canDlc*/ ctx[12]
+			if (!current || dirty[0] & /*list, canDlc*/ 12288 && button_title_value !== (button_title_value = /*v*/ ctx[44].dlc && !/*canDlc*/ ctx[12]
 			? 'Кастомные (DLC) модели — с 6 уровня'
-			: /*v*/ ctx[42].model)) {
+			: /*v*/ ctx[44].model)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value);
 			}
 
 			if (!current || dirty[0] & /*model, list*/ 8194) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*model*/ ctx[1] === /*v*/ ctx[42].model);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*model*/ ctx[1] === /*v*/ ctx[44].model);
 			}
 
 			if (!current || dirty[0] & /*list, canDlc*/ 12288) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-off", /*v*/ ctx[42].dlc && !/*canDlc*/ ctx[12]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-off", /*v*/ ctx[44].dlc && !/*canDlc*/ ctx[12]);
 			}
 		},
 		i(local) {
@@ -63197,8 +64562,8 @@ function create_each_block_2(key_1, ctx) {
 	};
 }
 
-// (93:16) {#if !list.length}
-function create_if_block(ctx) {
+// (96:16) {#if !list.length}
+function create_if_block_2(ctx) {
 	let div;
 	let span;
 
@@ -63232,7 +64597,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (103:38) {#each PAL as p}
+// (106:38) {#each PAL as p}
 function create_each_block_1(ctx) {
 	let button;
 	let button_title_value;
@@ -63240,16 +64605,16 @@ function create_each_block_1(ctx) {
 	let dispose;
 
 	function click_handler_2() {
-		return /*click_handler_2*/ ctx[25](/*p*/ ctx[37]);
+		return /*click_handler_2*/ ctx[26](/*p*/ ctx[39]);
 	}
 
 	return {
 		c() {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "background", /*p*/ ctx[37][1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = "" + (/*p*/ ctx[37][0] + " · " + /*p*/ ctx[37][2]));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[37][0]) === String(/*color1*/ ctx[2]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "background", /*p*/ ctx[39][1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = "" + (/*p*/ ctx[39][0] + " · " + /*p*/ ctx[39][2]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[39][0]) === String(/*color1*/ ctx[2]));
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -63262,8 +64627,8 @@ function create_each_block_1(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*PAL, color1*/ 65540) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[37][0]) === String(/*color1*/ ctx[2]));
+			if (dirty[0] & /*PAL, color1*/ 131076) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[39][0]) === String(/*color1*/ ctx[2]));
 			}
 		},
 		d(detaching) {
@@ -63274,7 +64639,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (107:38) {#each PAL as p}
+// (110:38) {#each PAL as p}
 function create_each_block(ctx) {
 	let button;
 	let button_title_value;
@@ -63282,16 +64647,16 @@ function create_each_block(ctx) {
 	let dispose;
 
 	function click_handler_3() {
-		return /*click_handler_3*/ ctx[27](/*p*/ ctx[37]);
+		return /*click_handler_3*/ ctx[28](/*p*/ ctx[39]);
 	}
 
 	return {
 		c() {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "background", /*p*/ ctx[37][1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = "" + (/*p*/ ctx[37][0] + " · " + /*p*/ ctx[37][2]));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[37][0]) === String(/*color2*/ ctx[3]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "background", /*p*/ ctx[39][1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = "" + (/*p*/ ctx[39][0] + " · " + /*p*/ ctx[39][2]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[39][0]) === String(/*color2*/ ctx[3]));
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -63304,8 +64669,8 @@ function create_each_block(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*PAL, color2*/ 65544) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[37][0]) === String(/*color2*/ ctx[3]));
+			if (dirty[0] & /*PAL, color2*/ 131080) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", String(/*p*/ ctx[39][0]) === String(/*color2*/ ctx[3]));
 			}
 		},
 		d(detaching) {
@@ -63316,7 +64681,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (111:20) <Btn cmd="veh" kind="primary" icon="car" disabled={!model || !colorsOk} on:click={() => action('veh', { model, color1: Number(color1), color2: Number(color2) })}>
+// (114:20) <Btn cmd="veh" kind="primary" icon="car" disabled={!model || !colorsOk} on:click={() => action('veh', { model, color1: Number(color1), color2: Number(color2) })}>
 function create_default_slot_5(ctx) {
 	let t;
 
@@ -63333,7 +64698,127 @@ function create_default_slot_5(ctx) {
 	};
 }
 
-// (120:16) <Btn cmd="fixcar" icon="wrench" block on:click={() => action('fixcar')}>
+// (130:40) 
+function create_if_block_1(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.textContent = "Транспорта рядом нет (15 м)";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ahint");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "margin-bottom", "calc(0.5 * var(--srv-rem))");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (122:12) {#if $curveh}
+function create_if_block(ctx) {
+	let div1;
+	let plate;
+	let t0;
+	let div0;
+	let b;
+	let t1_value = /*$curveh*/ ctx[14].model + "";
+	let t1;
+	let t2;
+	let span;
+
+	let t3_value = (/*$curveh*/ ctx[14].holder
+	? `владелец ${/*$curveh*/ ctx[14].holder}`
+	: /*$curveh*/ ctx[14].access || 'служебный') + "";
+
+	let t3;
+
+	let t4_value = (/*$curveh*/ ctx[14].sqlId
+	? ` · #${/*$curveh*/ ctx[14].sqlId}`
+	: '') + "";
+
+	let t4;
+	let t5_value = (/*$curveh*/ ctx[14].inVehicle ? '' : ' · рядом') + "";
+	let t5;
+	let current;
+
+	plate = new _views_plates_Plate_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				size: "s",
+				number: /*$curveh*/ ctx[14].number
+			}
+		});
+
+	return {
+		c() {
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "asec");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "vcur__info");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "vcur");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t5);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const plate_changes = {};
+			if (dirty[0] & /*$curveh*/ 16384) plate_changes.number = /*$curveh*/ ctx[14].number;
+			plate.$set(plate_changes);
+			if ((!current || dirty[0] & /*$curveh*/ 16384) && t1_value !== (t1_value = /*$curveh*/ ctx[14].model + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if ((!current || dirty[0] & /*$curveh*/ 16384) && t3_value !== (t3_value = (/*$curveh*/ ctx[14].holder
+			? `владелец ${/*$curveh*/ ctx[14].holder}`
+			: /*$curveh*/ ctx[14].access || 'служебный') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if ((!current || dirty[0] & /*$curveh*/ 16384) && t4_value !== (t4_value = (/*$curveh*/ ctx[14].sqlId
+			? ` · #${/*$curveh*/ ctx[14].sqlId}`
+			: '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+
+			if ((!current || dirty[0] & /*$curveh*/ 16384) && t5_value !== (t5_value = (/*$curveh*/ ctx[14].inVehicle ? '' : ' · рядом') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate);
+		}
+	};
+}
+
+// (134:16) <Btn cmd="fixcar" icon="wrench" block on:click={() => action('fixcar')}>
 function create_default_slot_4(ctx) {
 	let t;
 
@@ -63350,7 +64835,7 @@ function create_default_slot_4(ctx) {
 	};
 }
 
-// (121:16) <Btn cmd="flip" icon="rotate-ccw" block on:click={() => action('flip')}>
+// (135:16) <Btn cmd="flip" icon="rotate-ccw" block on:click={() => action('flip')}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -63367,7 +64852,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (126:16) <Btn cmd="afuel" icon="fuel" on:click={() => action('afuel', { fuel: Number(fuel) })}>
+// (140:16) <Btn cmd="afuel" icon="fuel" on:click={() => action('afuel', { fuel: Number(fuel) })}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -63384,7 +64869,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (129:16) <Btn cmd="delveh" icon="trash-2" block kind={confirm === 'cur' ? 'confirm' : 'danger'} on:click={() => twoStep('cur', () => action('delveh'))}>
+// (143:16) <Btn cmd="delveh" icon="trash-2" block kind={confirm === 'cur' ? 'confirm' : 'danger'} on:click={() => twoStep('cur', () => action('delveh'))}>
 function create_default_slot_1(ctx) {
 	let t_value = (/*confirm*/ ctx[8] === 'cur'
 	? 'Точно удалить текущий?'
@@ -63410,7 +64895,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (135:12) <Btn cmd="delmyveh" block kind={confirm === 'all' ? 'confirm' : 'danger'} on:click={() => twoStep('all', () => action('delmyveh'))}>
+// (149:12) <Btn cmd="delmyveh" block kind={confirm === 'all' ? 'confirm' : 'danger'} on:click={() => twoStep('all', () => action('delmyveh'))}>
 function create_default_slot(ctx) {
 	let t_value = (/*confirm*/ ctx[8] === 'all'
 	? 'Точно удалить все свои?'
@@ -63511,33 +64996,39 @@ function create_fragment(ctx) {
 	let div15;
 	let icon1;
 	let span8;
+	let span9;
+	let button;
+	let icon2;
 	let t25;
+	let current_block_type_index;
+	let if_block1;
+	let t26;
 	let div16;
 	let btn1;
-	let t26;
-	let btn2;
 	let t27;
+	let btn2;
+	let t28;
 	let div17;
 	let num2;
 	let updating_value_2;
-	let t28;
-	let span9;
-	let t30;
-	let btn3;
+	let t29;
+	let span10;
 	let t31;
+	let btn3;
+	let t32;
 	let div18;
 	let btn4;
-	let t32;
+	let t33;
 	let div19;
 	let autohide_action_1;
-	let t36;
+	let t37;
 	let div22;
 	let div21;
-	let icon2;
-	let span10;
+	let icon3;
 	let span11;
 	let span12;
-	let t39;
+	let span13;
+	let t40;
 	let btn5;
 	let autohide_action_2;
 	let current;
@@ -63552,7 +65043,7 @@ function create_fragment(ctx) {
 	}
 
 	let each_value_2 = /*list*/ ctx[13];
-	const get_key = ctx => /*v*/ ctx[42].dlc + /*v*/ ctx[42].model;
+	const get_key = ctx => /*v*/ ctx[44].dlc + /*v*/ ctx[44].model;
 
 	for (let i = 0; i < each_value_2.length; i += 1) {
 		let child_ctx = get_each_context_2(ctx, each_value_2, i);
@@ -63560,10 +65051,10 @@ function create_fragment(ctx) {
 		each1_lookup.set(key, each_blocks_2[i] = create_each_block_2(key, child_ctx));
 	}
 
-	let if_block = !/*list*/ ctx[13].length && create_if_block(ctx);
+	let if_block0 = !/*list*/ ctx[13].length && create_if_block_2(ctx);
 
 	function num0_value_binding(value) {
-		/*num0_value_binding*/ ctx[24](value);
+		/*num0_value_binding*/ ctx[25](value);
 	}
 
 	let num0_props = {
@@ -63580,7 +65071,7 @@ function create_fragment(ctx) {
 
 	num0 = new _Num_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: num0_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(num0, 'value', num0_value_binding));
-	let each_value_1 = /*PAL*/ ctx[16];
+	let each_value_1 = /*PAL*/ ctx[17];
 	let each_blocks_1 = [];
 
 	for (let i = 0; i < each_value_1.length; i += 1) {
@@ -63588,7 +65079,7 @@ function create_fragment(ctx) {
 	}
 
 	function num1_value_binding(value) {
-		/*num1_value_binding*/ ctx[26](value);
+		/*num1_value_binding*/ ctx[27](value);
 	}
 
 	let num1_props = {
@@ -63605,7 +65096,7 @@ function create_fragment(ctx) {
 
 	num1 = new _Num_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: num1_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(num1, 'value', num1_value_binding));
-	let each_value = /*PAL*/ ctx[16];
+	let each_value = /*PAL*/ ctx[17];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value.length; i += 1) {
@@ -63623,8 +65114,21 @@ function create_fragment(ctx) {
 			}
 		});
 
-	btn0.$on("click", /*click_handler_4*/ ctx[28]);
+	btn0.$on("click", /*click_handler_4*/ ctx[29]);
 	icon1 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "car" } });
+	icon2 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "rotate-ccw" } });
+	const if_block_creators = [create_if_block, create_if_block_1];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*$curveh*/ ctx[14]) return 0;
+		if (/*$curveh*/ ctx[14] === false) return 1;
+		return -1;
+	}
+
+	if (~(current_block_type_index = select_block_type(ctx, [-1, -1]))) {
+		if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	}
 
 	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -63636,7 +65140,7 @@ function create_fragment(ctx) {
 			}
 		});
 
-	btn1.$on("click", /*click_handler_5*/ ctx[29]);
+	btn1.$on("click", /*click_handler_6*/ ctx[31]);
 
 	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -63648,10 +65152,10 @@ function create_fragment(ctx) {
 			}
 		});
 
-	btn2.$on("click", /*click_handler_6*/ ctx[30]);
+	btn2.$on("click", /*click_handler_7*/ ctx[32]);
 
 	function num2_value_binding(value) {
-		/*num2_value_binding*/ ctx[31](value);
+		/*num2_value_binding*/ ctx[33](value);
 	}
 
 	let num2_props = {
@@ -63678,7 +65182,7 @@ function create_fragment(ctx) {
 			}
 		});
 
-	btn3.$on("click", /*click_handler_7*/ ctx[32]);
+	btn3.$on("click", /*click_handler_8*/ ctx[34]);
 
 	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -63691,8 +65195,8 @@ function create_fragment(ctx) {
 			}
 		});
 
-	btn4.$on("click", /*click_handler_8*/ ctx[33]);
-	icon2 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "trash-2" } });
+	btn4.$on("click", /*click_handler_9*/ ctx[35]);
+	icon3 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_5__.default({ props: { name: "trash-2" } });
 
 	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -63704,7 +65208,7 @@ function create_fragment(ctx) {
 			}
 		});
 
-	btn5.$on("click", /*click_handler_9*/ ctx[34]);
+	btn5.$on("click", /*click_handler_10*/ ctx[36]);
 
 	return {
 		c() {
@@ -63738,7 +65242,7 @@ function create_fragment(ctx) {
 			}
 
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block) if_block.c();
+			if (if_block0) if_block0.c();
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Показано ");
@@ -63789,35 +65293,40 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
 			span8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			span8.textContent = "Текущий / ближайший";
+			span9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
 			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn1.$$.fragment);
-			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn2.$$.fragment);
 			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn2.$$.fragment);
+			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(num2.$$.fragment);
-			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span9.textContent = "л · 1–199";
-			t30 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn3.$$.fragment);
+			t29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span10.textContent = "л · 1–199";
 			t31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn3.$$.fragment);
+			t32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn4.$$.fragment);
-			t32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t33 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div19.innerHTML = `Починить, заправить и удалить работают, <b>когда вы сидите в транспорте</b>. Перевернуть — свой или ближайший в радиусе 15 м. Удаляется только админ-транспорт.`;
-			t36 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t37 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
-			span10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span10.textContent = "Мой админ-транспорт";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon3.$$.fragment);
 			span11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span11.textContent = "Мой админ-транспорт";
 			span12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span12.textContent = "delmyveh";
-			t39 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span13.textContent = "delmyveh";
+			t40 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn5.$$.fragment);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "agrow");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "box__note");
@@ -63837,13 +65346,13 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "width", "calc(6.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "title", "0–160");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "vsw");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "background", /*hexOf*/ ctx[17](/*color1*/ ctx[2]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "background", /*hexOf*/ ctx[18](/*color1*/ ctx[2]));
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "arow");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "vpal");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span5, "class", "alabel");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span5, "width", "calc(6.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span6, "class", "vsw");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span6, "background", /*hexOf*/ ctx[17](/*color2*/ ctx[3]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span6, "background", /*hexOf*/ ctx[18](/*color2*/ ctx[3]));
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "arow");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "vpal");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span7, "class", "asec");
@@ -63853,17 +65362,22 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "vcolors");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "box box--fill");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section0, "class", "acol is-grow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span9, "class", "agrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--ghost ui-btn--icon ui-btn--s");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", "Обновить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", "Обновить");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "box__h");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "g2b");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span9, "class", "ahint agrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span10, "class", "ahint agrow");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "arow");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div17, "margin-top", "calc(0.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div18, "margin-top", "calc(0.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div19, "class", "ahint");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div19, "margin-top", "calc(0.625 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div20, "class", "box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span11, "class", "agrow");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span12, "class", "box__note");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span12, "class", "agrow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span13, "class", "box__note");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div21, "class", "box__h");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div22, "class", "box");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section1, "class", "acol");
@@ -63905,7 +65419,7 @@ function create_fragment(ctx) {
 			}
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t6);
-			if (if_block) if_block.m(div4, null);
+			if (if_block0) if_block0.m(div4, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div5);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t8);
@@ -63957,38 +65471,48 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div15);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div15, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, button, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t25);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].m(div20, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t26);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div16);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn1, div16, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t26);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t27);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn2, div16, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t27);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t28);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div17);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(num2, div17, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, span9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t30);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t29);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, span10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t31);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn3, div17, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t31);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t32);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div18);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn4, div18, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t32);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, t33);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div20, div19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, t36);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, t37);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, div22);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, div21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, div21, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, span10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon3, div21, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, span11);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, span12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, t39);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div21, span13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, t40);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn5, div22, null);
 			current = true;
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*onSearch*/ ctx[14]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*onSearch*/ ctx[15]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div14)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_5*/ ctx[30]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div20)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_2 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div22))
 				];
@@ -64026,7 +65550,7 @@ function create_fragment(ctx) {
 				each_blocks_3.length = each_value_3.length;
 			}
 
-			if (dirty[0] & /*list, canDlc, model, pick*/ 45058) {
+			if (dirty[0] & /*list, canDlc, model, pick*/ 77826) {
 				each_value_2 = /*list*/ ctx[13];
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 				each_blocks_2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks_2, dirty, get_key, 1, ctx, each_value_2, each1_lookup, div3, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block_2, null, get_each_context_2);
@@ -64034,16 +65558,16 @@ function create_fragment(ctx) {
 			}
 
 			if (!/*list*/ ctx[13].length) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
 				} else {
-					if_block = create_if_block(ctx);
-					if_block.c();
-					if_block.m(div4, null);
+					if_block0 = create_if_block_2(ctx);
+					if_block0.c();
+					if_block0.m(div4, null);
 				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
 			}
 
 			if ((!current || dirty[0] & /*list*/ 8192) && t9_value !== (t9_value = /*list*/ ctx[13].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
@@ -64064,11 +65588,11 @@ function create_fragment(ctx) {
 			num0.$set(num0_changes);
 
 			if (!current || dirty[0] & /*color1*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "background", /*hexOf*/ ctx[17](/*color1*/ ctx[2]));
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "background", /*hexOf*/ ctx[18](/*color1*/ ctx[2]));
 			}
 
-			if (dirty[0] & /*PAL, color1*/ 65540) {
-				each_value_1 = /*PAL*/ ctx[16];
+			if (dirty[0] & /*PAL, color1*/ 131076) {
+				each_value_1 = /*PAL*/ ctx[17];
 				let i;
 
 				for (i = 0; i < each_value_1.length; i += 1) {
@@ -64101,11 +65625,11 @@ function create_fragment(ctx) {
 			num1.$set(num1_changes);
 
 			if (!current || dirty[0] & /*color2*/ 8) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span6, "background", /*hexOf*/ ctx[17](/*color2*/ ctx[3]));
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span6, "background", /*hexOf*/ ctx[18](/*color2*/ ctx[3]));
 			}
 
-			if (dirty[0] & /*PAL, color2*/ 65544) {
-				each_value = /*PAL*/ ctx[16];
+			if (dirty[0] & /*PAL, color2*/ 131080) {
+				each_value = /*PAL*/ ctx[17];
 				let i;
 
 				for (i = 0; i < each_value.length; i += 1) {
@@ -64134,21 +65658,56 @@ function create_fragment(ctx) {
 			const btn0_changes = {};
 			if (dirty[0] & /*model, colorsOk*/ 514) btn0_changes.disabled = !/*model*/ ctx[1] || !/*colorsOk*/ ctx[9];
 
-			if (dirty[1] & /*$$scope*/ 131072) {
+			if (dirty[1] & /*$$scope*/ 524288) {
 				btn0_changes.$$scope = { dirty, ctx };
 			}
 
 			btn0.$set(btn0_changes);
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if (~current_block_type_index) {
+					if_blocks[current_block_type_index].p(ctx, dirty);
+				}
+			} else {
+				if (if_block1) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+						if_blocks[previous_block_index] = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+
+				if (~current_block_type_index) {
+					if_block1 = if_blocks[current_block_type_index];
+
+					if (!if_block1) {
+						if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+						if_block1.c();
+					} else {
+						if_block1.p(ctx, dirty);
+					}
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					if_block1.m(div20, t26);
+				} else {
+					if_block1 = null;
+				}
+			}
+
 			const btn1_changes = {};
 
-			if (dirty[1] & /*$$scope*/ 131072) {
+			if (dirty[1] & /*$$scope*/ 524288) {
 				btn1_changes.$$scope = { dirty, ctx };
 			}
 
 			btn1.$set(btn1_changes);
 			const btn2_changes = {};
 
-			if (dirty[1] & /*$$scope*/ 131072) {
+			if (dirty[1] & /*$$scope*/ 524288) {
 				btn2_changes.$$scope = { dirty, ctx };
 			}
 
@@ -64164,7 +65723,7 @@ function create_fragment(ctx) {
 			num2.$set(num2_changes);
 			const btn3_changes = {};
 
-			if (dirty[1] & /*$$scope*/ 131072) {
+			if (dirty[1] & /*$$scope*/ 524288) {
 				btn3_changes.$$scope = { dirty, ctx };
 			}
 
@@ -64172,7 +65731,7 @@ function create_fragment(ctx) {
 			const btn4_changes = {};
 			if (dirty[0] & /*confirm*/ 256) btn4_changes.kind = /*confirm*/ ctx[8] === 'cur' ? 'confirm' : 'danger';
 
-			if (dirty[0] & /*confirm*/ 256 | dirty[1] & /*$$scope*/ 131072) {
+			if (dirty[0] & /*confirm*/ 256 | dirty[1] & /*$$scope*/ 524288) {
 				btn4_changes.$$scope = { dirty, ctx };
 			}
 
@@ -64180,7 +65739,7 @@ function create_fragment(ctx) {
 			const btn5_changes = {};
 			if (dirty[0] & /*confirm*/ 256) btn5_changes.kind = /*confirm*/ ctx[8] === 'all' ? 'confirm' : 'danger';
 
-			if (dirty[0] & /*confirm*/ 256 | dirty[1] & /*$$scope*/ 131072) {
+			if (dirty[0] & /*confirm*/ 256 | dirty[1] & /*$$scope*/ 524288) {
 				btn5_changes.$$scope = { dirty, ctx };
 			}
 
@@ -64198,12 +65757,14 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(num1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn2.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(num2.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn3.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn4.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon3.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn5.$$.fragment, local);
 			current = true;
 		},
@@ -64218,12 +65779,14 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(num1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn2.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(num2.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn3.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn4.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon3.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn5.$$.fragment, local);
 			current = false;
 		},
@@ -64236,19 +65799,25 @@ function create_fragment(ctx) {
 				each_blocks_2[i].d();
 			}
 
-			if (if_block) if_block.d();
+			if (if_block0) if_block0.d();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(num0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(num1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].d();
+			}
+
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(num2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn5);
 			mounted = false;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
@@ -64267,11 +65836,14 @@ function instance($$self, $$props, $$invalidate) {
 	let colorsOk;
 	let $init;
 	let $vehicles;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.init, $$value => $$invalidate(21, $init = $$value));
+	let $curveh;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.init, $$value => $$invalidate(22, $init = $$value));
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.vehicles, $$value => $$invalidate(6, $vehicles = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.curveh, $$value => $$invalidate(14, $curveh = $$value));
 
 	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onMount)(() => {
 		if (!$vehicles) (0,_store__WEBPACK_IMPORTED_MODULE_6__.request)('vehicles');
+		(0,_store__WEBPACK_IMPORTED_MODULE_6__.request)('curveh');
 	});
 
 	let search = '';
@@ -64280,7 +65852,7 @@ function instance($$self, $$props, $$invalidate) {
 	let fuel = '100';
 	let source = 'all';
 
-	const dlc = (_dlcVehicles_json__WEBPACK_IMPORTED_MODULE_7__.vehicles || []).map(v => ({
+	const dlc = (_dlcVehicles_json__WEBPACK_IMPORTED_MODULE_9__.vehicles || []).map(v => ({
 		model: v.model,
 		dlc: true,
 		verified: v.verified
@@ -64365,30 +65937,31 @@ function instance($$self, $$props, $$invalidate) {
 		color2: Number(color2)
 	});
 
-	const click_handler_5 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('fixcar');
-	const click_handler_6 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('flip');
+	const click_handler_5 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.request)('curveh');
+	const click_handler_6 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('fixcar');
+	const click_handler_7 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('flip');
 
 	function num2_value_binding(value) {
 		fuel = value;
 		$$invalidate(7, fuel);
 	}
 
-	const click_handler_7 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('afuel', { fuel: Number(fuel) });
-	const click_handler_8 = () => twoStep('cur', () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('delveh'));
-	const click_handler_9 = () => twoStep('all', () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('delmyveh'));
+	const click_handler_8 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('afuel', { fuel: Number(fuel) });
+	const click_handler_9 = () => twoStep('cur', () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('delveh'));
+	const click_handler_10 = () => twoStep('all', () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('delmyveh'));
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty[0] & /*$vehicles*/ 64) {
-			$: $$invalidate(19, vanilla = ($vehicles || []).map(m => ({ model: m, dlc: false, verified: true })));
+			$: $$invalidate(20, vanilla = ($vehicles || []).map(m => ({ model: m, dlc: false, verified: true })));
 		}
 
-		if ($$self.$$.dirty[0] & /*source, vanilla*/ 524304) {
-			$: $$invalidate(20, all = source === 'dlc'
+		if ($$self.$$.dirty[0] & /*source, vanilla*/ 1048592) {
+			$: $$invalidate(21, all = source === 'dlc'
 			? dlc
 			: source === 'vanilla' ? vanilla : [...dlc, ...vanilla]);
 		}
 
-		if ($$self.$$.dirty[0] & /*all, search*/ 1048577) {
+		if ($$self.$$.dirty[0] & /*all, search*/ 2097153) {
 			$: $$invalidate(5, found = all.filter(v => !search || v.model.includes(search.toLowerCase().trim())));
 		}
 
@@ -64396,11 +65969,11 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(13, list = found.slice(0, 300));
 		}
 
-		if ($$self.$$.dirty[0] & /*$init*/ 2097152) {
+		if ($$self.$$.dirty[0] & /*$init*/ 4194304) {
 			$: $$invalidate(12, canDlc = $init && $init.level >= 6);
 		}
 
-		if ($$self.$$.dirty[0] & /*vanilla*/ 524288) {
+		if ($$self.$$.dirty[0] & /*vanilla*/ 1048576) {
 			$: $$invalidate(11, sources = [
 				{
 					value: 'all',
@@ -64435,6 +66008,7 @@ function instance($$self, $$props, $$invalidate) {
 		sources,
 		canDlc,
 		list,
+		$curveh,
 		onSearch,
 		pick,
 		PAL,
@@ -64452,10 +66026,11 @@ function instance($$self, $$props, $$invalidate) {
 		click_handler_4,
 		click_handler_5,
 		click_handler_6,
-		num2_value_binding,
 		click_handler_7,
+		num2_value_binding,
 		click_handler_8,
-		click_handler_9
+		click_handler_9,
+		click_handler_10
 	];
 }
 
@@ -64528,7 +66103,7 @@ function create_each_block_1(ctx) {
 	let span;
 	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*value*/ ctx[29].price) + "";
 	let t1;
-	let t2_value = (/*isDonateAutoroom*/ ctx[4] === true ? 'RB' : '$') + "";
+	let t2_value = (/*isDonateAutoroom*/ ctx[4] === true ? ' UZC' : '$') + "";
 	let t2;
 	let t3;
 	let mounted;
@@ -64569,7 +66144,7 @@ function create_each_block_1(ctx) {
 			ctx = new_ctx;
 			if (dirty[0] & /*list*/ 1 && raw_value !== (raw_value = /*value*/ ctx[29].modelName + "")) html_tag.p(raw_value);
 			if (dirty[0] & /*list*/ 1 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*value*/ ctx[29].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty[0] & /*isDonateAutoroom*/ 16 && t2_value !== (t2_value = (/*isDonateAutoroom*/ ctx[4] === true ? 'RB' : '$') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*isDonateAutoroom*/ 16 && t2_value !== (t2_value = (/*isDonateAutoroom*/ ctx[4] === true ? ' UZC' : '$') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
 
 			if (dirty[0] & /*select*/ 2) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*select*/ ctx[1] === /*index*/ ctx[31]);
@@ -64995,7 +66570,7 @@ function create_if_block(ctx) {
 	let t1;
 
 	let t2_value = (/*isDonateAutoroom*/ ctx[4] === true
-	? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)}RB`
+	? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)} UZC`
 	: `$${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)}`) + "";
 
 	let t2;
@@ -65006,7 +66581,7 @@ function create_if_block(ctx) {
 	let t5;
 
 	let t6_value = (/*isDonateAutoroom*/ ctx[4] === true
-	? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)}RB`
+	? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)} UZC`
 	: `$${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].gosPrice)}`) + "";
 
 	let t6;
@@ -65049,11 +66624,11 @@ function create_if_block(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*isDonateAutoroom, list, select*/ 19 && t2_value !== (t2_value = (/*isDonateAutoroom*/ ctx[4] === true
-			? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)}RB`
+			? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)} UZC`
 			: `$${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)}`) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
 
 			if (dirty[0] & /*isDonateAutoroom, list, select*/ 19 && t6_value !== (t6_value = (/*isDonateAutoroom*/ ctx[4] === true
-			? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)}RB`
+			? `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].price)} UZC`
 			: `$${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*list*/ ctx[0][/*select*/ ctx[1]].gosPrice)}`) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 		},
 		d(detaching) {
@@ -65644,7 +67219,7 @@ function create_if_block_4(ctx) {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newbarbershop__menu_price");
 		},
 		m(target, anchor) {
@@ -68585,7 +70160,7 @@ function create_fragment(ctx) {
 	let t8;
 
 	let t9_value = (/*viewData*/ ctx[0][/*currentPed*/ ctx[1]].isDonate
-	? "RB"
+	? "UZC"
 	: "$") + "";
 
 	let t9;
@@ -68813,7 +70388,7 @@ function create_fragment(ctx) {
 			if (dirty & /*viewData, currentPed*/ 3 && t7_value !== (t7_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_5__.format)("money", /*viewData*/ ctx[0][/*currentPed*/ ctx[1]].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
 
 			if (dirty & /*viewData, currentPed*/ 3 && t9_value !== (t9_value = (/*viewData*/ ctx[0][/*currentPed*/ ctx[1]].isDonate
-			? "RB"
+			? "UZC"
 			: "$") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
 
 			if (dirty & /*Select*/ 4) {
@@ -68887,7 +70462,7 @@ function instance($$self, $$props, $$invalidate) {
 		},
 		{
 			name: "Ротвеллер",
-			price: "42.000 RB",
+			price: "979 UZC",
 			description: [
 				{
 					text: "Может следовать за тобой",
@@ -68916,7 +70491,7 @@ function instance($$self, $$props, $$invalidate) {
 		},
 		{
 			name: "Хаски",
-			price: "50.000 RB",
+			price: "1 099 UZC",
 			description: [
 				{
 					text: "Может следовать за тобой",
@@ -69061,7 +70636,7 @@ function instance($$self, $$props, $$invalidate) {
 		},
 		{
 			name: "Болонка",
-			price: "15.000 RB",
+			price: "349 UZC",
 			description: [
 				{
 					text: "Может следовать за тобой",
@@ -69186,7 +70761,7 @@ function instance($$self, $$props, $$invalidate) {
 },
 {
     name: "Черная пантера",
-    price: "100.000 RB",
+    price: "2 099 UZC",
     description: [
         {
             text: "Может следовать за тобой",
@@ -73852,7 +75427,7 @@ function create_if_block_7(ctx) {
 			span0.textContent = "Купить";
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB за штуку");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC за штуку");
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
@@ -73880,7 +75455,7 @@ function create_if_block_7(ctx) {
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("На счёте ");
 			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "t-overline");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "cs-act__meta");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "cs-act__head");
@@ -74481,7 +76056,7 @@ function create_each_block_1(key_1, ctx) {
 	let span2;
 
 	let t5_value = (/*i*/ ctx[44].sell > 0
-	? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*i*/ ctx[44].sell) + " RB"
+	? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*i*/ ctx[44].sell) + " UZC"
 	: "только забрать") + "";
 
 	let t5;
@@ -74554,7 +76129,7 @@ function create_each_block_1(key_1, ctx) {
 			if ((!current || dirty[0] & /*sorted*/ 8388608) && t4_value !== (t4_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.pct)(/*i*/ ctx[44].chance) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
 
 			if ((!current || dirty[0] & /*sorted*/ 8388608) && t5_value !== (t5_value = (/*i*/ ctx[44].sell > 0
-			? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*i*/ ctx[44].sell) + " RB"
+			? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*i*/ ctx[44].sell) + " UZC"
 			: "только забрать") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
 
 			if (!current || dirty[0] & /*sorted*/ 8388608 && div1_class_value !== (div1_class_value = "cs-loot " + (0,_store_js__WEBPACK_IMPORTED_MODULE_5__.rarity)(/*i*/ ctx[44].rarity).cls)) {
@@ -74727,7 +76302,7 @@ function instance($$self, $$props, $$invalidate) {
 		if (!c || $busy.buy || waiting) return;
 
 		if (balance < total) {
-			(0,_store_js__WEBPACK_IMPORTED_MODULE_5__.toast)("error", "Недостаточно RB", `Нужно ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(total)} RB, на счёте ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(balance)}. Пополните баланс.`);
+			(0,_store_js__WEBPACK_IMPORTED_MODULE_5__.toast)("error", "Недостаточно UZC", `Нужно ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(total)} UZC, на счёте ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(balance)}. Пополните баланс.`);
 			return;
 		}
 
@@ -76862,7 +78437,7 @@ function create_if_block_2(ctx) {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Продать за ");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value = "ui-btn " + (/*w*/ ctx[22].expensive
 			? 'ui-btn--danger'
@@ -77123,7 +78698,7 @@ function create_fragment(ctx) {
 	let button1;
 
 	let t12_value = (/*cheap*/ ctx[0].length
-	? `Продать всё · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(/*cheapSum*/ ctx[5])} RB`
+	? `Продать всё · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(/*cheapSum*/ ctx[5])} UZC`
 	: "Продать всё") + "";
 
 	let t12;
@@ -77178,7 +78753,7 @@ function create_fragment(ctx) {
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("+");
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
@@ -77318,7 +78893,7 @@ function create_fragment(ctx) {
 			}
 
 			if ((!current || dirty & /*cheap, cheapSum*/ 33) && t12_value !== (t12_value = (/*cheap*/ ctx[0].length
-			? `Продать всё · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(/*cheapSum*/ ctx[5])} RB`
+			? `Продать всё · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(/*cheapSum*/ ctx[5])} UZC`
 			: "Продать всё") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t12, t12_value);
 
 			if (!current || dirty & /*cheap*/ 1 && button1_disabled_value !== (button1_disabled_value = !/*cheap*/ ctx[0].length)) {
@@ -77422,7 +78997,7 @@ function instance($$self, $$props, $$invalidate) {
 
 		(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.sell)(w.id, false);
 		hide([w.id]);
-		(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.toast)("success", "Продано", `${(0,_util_js__WEBPACK_IMPORTED_MODULE_6__.itemTitle)(w)} · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(w.sell)} RB`);
+		(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.toast)("success", "Продано", `${(0,_util_js__WEBPACK_IMPORTED_MODULE_6__.itemTitle)(w)} · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(w.sell)} UZC`);
 	};
 
 	const takeAll = () => {
@@ -77430,7 +79005,7 @@ function instance($$self, $$props, $$invalidate) {
 		const n = list.length;
 		(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.take)("all");
 		hide(list.map(w => w.id));
-		(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.toast)("success", `Забрано ${n} шт.`, "Вещи — в инвентаре, деньги и RB — на счёте.");
+		(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.toast)("success", `Забрано ${n} шт.`, "Вещи — в инвентаре, деньги и UZC — на счёте.");
 	};
 
 	const sellAll = () => {
@@ -77449,7 +79024,7 @@ function instance($$self, $$props, $$invalidate) {
 			onDone: () => {
 				hide(ids);
 				$$invalidate(3, skipped = sk);
-				(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.toast)("success", `Продано ${count} шт.`, `+${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(sum)} RB${sk ? ` · пропущено дорогих: ${sk}` : ""}`);
+				(0,_store_js__WEBPACK_IMPORTED_MODULE_4__.toast)("success", `Продано ${count} шт.`, `+${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_3__.fmt)(sum)} UZC${sk ? ` · пропущено дорогих: ${sk}` : ""}`);
 			}
 		});
 	};
@@ -77844,7 +79419,7 @@ function create_else_block(ctx) {
 			h2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("h2");
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Точно продать за ");
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB?");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC?");
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
@@ -77854,7 +79429,7 @@ function create_else_block(ctx) {
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" за ");
 			b1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
 			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
@@ -79070,7 +80645,7 @@ function create_if_block_3(ctx) {
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" шт. за ");
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB.");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC.");
 			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
@@ -79080,7 +80655,7 @@ function create_if_block_3(ctx) {
 			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Продать за ");
 			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t13_value);
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ui-modal__icon ui-modal__icon--danger");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(h2, "class", "ui-modal__title");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(h2, "font-size", "1.25em");
@@ -79394,7 +80969,7 @@ function create_each_block(key_1, ctx) {
 	let td3;
 
 	let t6_value = (/*i*/ ctx[9].sell > 0
-	? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*i*/ ctx[9].sell) + " RB"
+	? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*i*/ ctx[9].sell) + " UZC"
 	: "только забрать") + "";
 
 	let t6;
@@ -79456,7 +81031,7 @@ function create_each_block(key_1, ctx) {
 			if (dirty & /*oddsList*/ 2 && t4_value !== (t4_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.pct)(/*i*/ ctx[9].chance) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
 
 			if (dirty & /*oddsList*/ 2 && t6_value !== (t6_value = (/*i*/ ctx[9].sell > 0
-			? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*i*/ ctx[9].sell) + " RB"
+			? (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*i*/ ctx[9].sell) + " UZC"
 			: "только забрать") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 
 			if (dirty & /*oddsList*/ 2 && tr_class_value !== (tr_class_value = (0,_store_js__WEBPACK_IMPORTED_MODULE_3__.rarity)(/*i*/ ctx[9].rarity).cls)) {
@@ -79620,7 +81195,7 @@ function instance($$self, $$props, $$invalidate) {
 		const { win, onDone } = m;
 		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.sell)(win.id, true);
 		(0,_nav_js__WEBPACK_IMPORTED_MODULE_4__.closeModal)();
-		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.toast)("success", "Продано", `${(0,_util_js__WEBPACK_IMPORTED_MODULE_5__.itemTitle)(win)} · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(win.sell)} RB`);
+		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.toast)("success", "Продано", `${(0,_util_js__WEBPACK_IMPORTED_MODULE_5__.itemTitle)(win)} · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(win.sell)} UZC`);
 		if (onDone) onDone();
 	};
 
@@ -79706,7 +81281,7 @@ function create_if_block(ctx) {
 
 	return {
 		c() {
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
@@ -80232,7 +81807,7 @@ function create_if_block_6(ctx) {
 	let span3;
 
 	let t14_value = (/*sellN*/ ctx[2].length
-	? `${/*sellN*/ ctx[2].length} шт. · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*sellSum*/ ctx[1])} RB`
+	? `${/*sellN*/ ctx[2].length} шт. · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*sellSum*/ ctx[1])} UZC`
 	: "—") + "";
 
 	let t14;
@@ -80442,7 +82017,7 @@ function create_if_block_6(ctx) {
 			if (!current || dirty[0] & /*keepN*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, /*keepN*/ ctx[3]);
 
 			if ((!current || dirty[0] & /*sellN, sellSum*/ 6) && t14_value !== (t14_value = (/*sellN*/ ctx[2].length
-			? `${/*sellN*/ ctx[2].length} шт. · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*sellSum*/ ctx[1])} RB`
+			? `${/*sellN*/ ctx[2].length} шт. · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(/*sellSum*/ ctx[1])} UZC`
 			: "—") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t14, t14_value);
 
 			if (/*skipped*/ ctx[8] > 0) {
@@ -81287,7 +82862,7 @@ function create_if_block_2(ctx) {
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Продать за ");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block) if_block.c();
 			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
@@ -81522,7 +83097,7 @@ function instance($$self, $$props, $$invalidate) {
 		if (w.expensive) return askSell(w, () => (0,_store_js__WEBPACK_IMPORTED_MODULE_3__.closeResult)());
 		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.sell)(w.id, false);
 		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.closeResult)();
-		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.toast)("success", "Продано", `${(0,_util_js__WEBPACK_IMPORTED_MODULE_5__.itemTitle)(w)} · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(w.sell)} RB`);
+		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.toast)("success", "Продано", `${(0,_util_js__WEBPACK_IMPORTED_MODULE_5__.itemTitle)(w)} · +${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(w.sell)} UZC`);
 	};
 
 	const later = () => {
@@ -81591,7 +83166,7 @@ function instance($$self, $$props, $$invalidate) {
 		(0,_store_js__WEBPACK_IMPORTED_MODULE_3__.closeResult)();
 		const parts = [];
 		if (k.length) parts.push(`${k.length} ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.plural)(k.length, "приз забран", "приза забрано", "призов забрано")}`);
-		if (s.length) parts.push(`продано на ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(sellSum)} RB`);
+		if (s.length) parts.push(`продано на ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(sellSum)} UZC`);
 		if (parts.length) (0,_store_js__WEBPACK_IMPORTED_MODULE_3__.toast)("success", "Готово", parts.join(" · "));
 	};
 
@@ -81656,7 +83231,7 @@ function instance($$self, $$props, $$invalidate) {
 			: sellN.length && keepN
 				? `Готово: забрать ${keepN}, продать ${sellN.length}`
 				: sellN.length
-					? `Продать за ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(sellSum)} RB`
+					? `Продать за ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_2__.fmt)(sellSum)} UZC`
 					: "Забрать всё");
 		}
 	};
@@ -84350,7 +85925,7 @@ function create_default_slot(ctx) {
 			div1.textContent = "Пополнение баланса";
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.textContent = "Пополнение RB";
+			div2.textContent = "Пополнение UZC";
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
@@ -84359,18 +85934,18 @@ function create_default_slot(ctx) {
 			if (if_block) if_block.c();
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = "Как получить RB уже сейчас";
+			div4.textContent = "Как получить UZC уже сейчас";
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
 			li0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span0.textContent = "Подписка — RB каждый день, забирайте награду раз в 24 часа";
+			span0.textContent = "Подписка — UZC каждый день, забирайте награду раз в 24 часа";
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			li1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "VIP Platinum и Diamond — RB на счёт каждый PayDay";
+			span1.textContent = "VIP Platinum и Diamond — UZC на счёт каждый PayDay";
 			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			li2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon3.$$.fragment);
@@ -85060,7 +86635,7 @@ function create_fragment(ctx) {
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
 			div3.innerHTML = `<div class="ds-brand__name">Донат-магазин</div> 
-                <div class="ds-brand__sub">Покупки за RB</div>`;
+                <div class="ds-brand__sub">Покупки за UZC</div>`;
 
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			nav = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("nav");
@@ -85097,7 +86672,7 @@ function create_fragment(ctx) {
 			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
 			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2.textContent = "RB";
+			span2.textContent = "UZC";
 			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
@@ -85124,7 +86699,7 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ds-balance__num");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "ds-balance__cur");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ds-balance");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "title", "Баланс RB");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "title", "Баланс UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ds-btn primary");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "class", "ds-iconbtn");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "title", "Закрыть (ESC)");
@@ -85449,7 +87024,7 @@ function instance($$self, $$props, $$invalidate) {
 			label: "Обмен валюты",
 			icon: "exchange",
 			title: "Обмен валюты",
-			sub: "Конвертация RB в игровые деньги",
+			sub: "Конвертация UZC в игровые деньги",
 			view: _sections_Exchange_svelte__WEBPACK_IMPORTED_MODULE_24__.default
 		},
 		{
@@ -85457,7 +87032,7 @@ function instance($$self, $$props, $$invalidate) {
 			label: "Мини-игры",
 			icon: "gamepad",
 			title: "Мини-игры",
-			sub: "Испытайте удачу на RB",
+			sub: "Испытайте удачу на UZC",
 			view: _sections_Games_svelte__WEBPACK_IMPORTED_MODULE_25__.default
 		}
 	];
@@ -85519,7 +87094,7 @@ function instance($$self, $$props, $$invalidate) {
 		if (modal) $$invalidate(3, modal = null); else if (section === "cases" && (0,_cases_nav_js__WEBPACK_IMPORTED_MODULE_17__.handleEsc)()) return; else if (section !== "home") go("home"); else close();
 	};
 
-	// Тост «Покупка совершена» по факту списания RB
+	// Тост «Покупка совершена» по факту списания UZC
 	let prevBalance = null;
 
 	const unsubBalance = store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks.subscribe(value => {
@@ -85641,7 +87216,7 @@ function create_each_block(ctx) {
 		c() {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-count");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", Number(/*changeRbBtn*/ ctx[0]) === /*p*/ ctx[13]);
 		},
@@ -85736,7 +87311,7 @@ function create_fragment(ctx) {
 			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "RB";
+			span1.textContent = "UZC";
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
@@ -85767,7 +87342,7 @@ function create_fragment(ctx) {
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Курс: 1 RB = ");
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Курс: 1 UZC = ");
 			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*rate*/ ctx[2]);
 			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
 			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
@@ -85942,7 +87517,7 @@ function instance($$self, $$props, $$invalidate) {
 	const onChange = () => {
 		const amount = Number(changeRbBtn);
 		if (!amount || amount <= 0) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Укажите сумму обмена");
-		if ($accountRedbucks < amount) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно RB на балансе");
+		if ($accountRedbucks < amount) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно UZC на балансе");
 
 		ds.openBuy({
 			title: "Обмен валюты",
@@ -86012,7 +87587,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
 /* harmony import */ var _img_sapper_png__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../img/sapper.png */ "./src/views/donate/main/img/sapper.png");
 /* harmony import */ var _img_sapper_png__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_img_sapper_png__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var _ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/ui/ds/fmt.js */ "./src/ui/ds/fmt.js");
 /* src/views/donate/main/sections/Games.svelte generated by Svelte v3.59.2 */
+
+
 
 
 
@@ -86020,18 +87599,29 @@ __webpack_require__.r(__webpack_exports__);
 
 function create_price_slot(ctx) {
 	let span;
+	let t0;
+	let t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*betMin*/ ctx[1]) + "";
+	let t1;
+	let t2;
 
 	return {
 		c() {
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span.textContent = "Ставка от 10 RB";
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Ставка от ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "slot", "price");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
 		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		p(ctx, dirty) {
+			if (dirty & /*betMin*/ 2 && t1_value !== (t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*betMin*/ ctx[1]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
 		}
@@ -86049,9 +87639,9 @@ function create_fragment(ctx) {
 				icon: "bomb",
 				title: "Сапёр",
 				tone: "255, 149, 64",
-				desc: "Делайте ставку в RB и проходите поле ряд за рядом — чем дальше, тем выше множитель выигрыша.",
+				desc: "Делайте ставку в UZC и проходите поле ряд за рядом — чем дальше, тем выше множитель выигрыша.",
 				perks: [
-					"Ставка от 10 до 5 000 RB",
+					`Ставка от ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*betMin*/ ctx[1])} до ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*betMax*/ ctx[0])} UZC`,
 					"Множитель до ×3",
 					"Забрать выигрыш можно в любой момент"
 				],
@@ -86061,8 +87651,8 @@ function create_fragment(ctx) {
 			}
 		});
 
-	productcard.$on("open", /*onSapper*/ ctx[0]);
-	productcard.$on("buy", /*onSapper*/ ctx[0]);
+	productcard.$on("open", /*onSapper*/ ctx[2]);
+	productcard.$on("buy", /*onSapper*/ ctx[2]);
 
 	return {
 		c() {
@@ -86078,7 +87668,13 @@ function create_fragment(ctx) {
 		p(ctx, [dirty]) {
 			const productcard_changes = {};
 
-			if (dirty & /*$$scope*/ 2) {
+			if (dirty & /*betMin, betMax*/ 3) productcard_changes.perks = [
+				`Ставка от ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*betMin*/ ctx[1])} до ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*betMax*/ ctx[0])} UZC`,
+				"Множитель до ×3",
+				"Забрать выигрыш можно в любой момент"
+			];
+
+			if (dirty & /*$$scope, betMin*/ 18) {
 				productcard_changes.$$scope = { dirty, ctx };
 			}
 
@@ -86100,9 +87696,24 @@ function create_fragment(ctx) {
 	};
 }
 
-function instance($$self) {
+function instance($$self, $$props, $$invalidate) {
+	let betMin;
+	let betMax;
+	let $serverDonatePrices;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_3__.serverDonatePrices, $$value => $$invalidate(3, $serverDonatePrices = $$value));
 	const onSapper = () => window.router.setView('DonateSapper');
-	return [onSapper];
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$serverDonatePrices*/ 8) {
+			$: $$invalidate(1, betMin = Number($serverDonatePrices.SapperBetMin) || 1);
+		}
+
+		if ($$self.$$.dirty & /*$serverDonatePrices*/ 8) {
+			$: $$invalidate(0, betMax = Number($serverDonatePrices.SapperBetMax) || 699);
+		}
+	};
+
+	return [betMax, betMin, onSapper, $serverDonatePrices];
 }
 
 class Games extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
@@ -87042,7 +88653,7 @@ function instance($$self, $$props, $$invalidate) {
 		{
 			id: "exchange",
 			title: "Обмен валюты",
-			text: "Конвертация RB в игровые деньги",
+			text: "Конвертация UZC в игровые деньги",
 			icon: "exchange"
 		}
 	];
@@ -87115,13 +88726,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
 /* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
-/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
-/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
-/* harmony import */ var _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Price.svelte */ "./src/views/donate/ui/Price.svelte");
-/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var api_events__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/events */ "./src/api/events.js");
+/* harmony import */ var api_events__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(api_events__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/ui/ds/tokens.css */ "./src/ui/ds/tokens.css");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var _ui_ds_bundle_css__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/ui/ds/bundle.css */ "./src/ui/ds/bundle.css");
+/* harmony import */ var _ui_ds_bundle_css__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_bundle_css__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _plates_plates_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../plates/plates.scss */ "./src/views/plates/plates.scss");
+/* harmony import */ var _plates_plates_scss__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_plates_plates_scss__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _plates_PlateEditor_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../plates/PlateEditor.svelte */ "./src/views/plates/PlateEditor.svelte");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
+/* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../../ui/Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
 /* src/views/donate/main/sections/Numbers.svelte generated by Svelte v3.59.2 */
 
 
@@ -87134,100 +88756,13 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function create_if_block_3(ctx) {
-	let span;
-	let t_value = /*plateData*/ ctx[3][2] + "";
-	let t;
-	let span_class_value;
 
-	return {
-		c() {
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*plateData*/ ctx[3][2]]);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*plateData*/ 8 && t_value !== (t_value = /*plateData*/ ctx[3][2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 
-			if (dirty & /*plateData*/ 8 && span_class_value !== (span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*plateData*/ ctx[3][2]])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
-		}
-	};
-}
 
-// (120:87) {:else}
-function create_else_block_1(ctx) {
-	let span;
 
-	return {
-		c() {
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span.textContent = "Введите номер, чтобы узнать цену";
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ds-muted");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
-		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
-		}
-	};
-}
 
-// (120:12) {#if plate}
-function create_if_block_2(ctx) {
-	let price;
-	let current;
 
-	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
-			props: {
-				price: /*plateData*/ ctx[3][0],
-				currency: /*plateData*/ ctx[3][1],
-				size: "lg"
-			}
-		});
 
-	return {
-		c() {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(price, target, anchor);
-			current = true;
-		},
-		p(ctx, dirty) {
-			const price_changes = {};
-			if (dirty & /*plateData*/ 8) price_changes.price = /*plateData*/ ctx[3][0];
-			if (dirty & /*plateData*/ 8) price_changes.currency = /*plateData*/ ctx[3][1];
-			price.$set(price_changes);
-		},
-		i(local) {
-			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(price.$$.fragment, local);
-			current = true;
-		},
-		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(price.$$.fragment, local);
-			current = false;
-		},
-		d(detaching) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(price, detaching);
-		}
-	};
-}
-
-// (139:12) {#if sim}
 function create_if_block_1(ctx) {
 	let span;
 	let t_value = /*simData*/ ctx[2][2] + "";
@@ -87238,7 +88773,7 @@ function create_if_block_1(ctx) {
 		c() {
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*simData*/ ctx[2][2]]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "ds-badge " + /*RARITY*/ ctx[9][/*simData*/ ctx[2][2]]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
@@ -87247,7 +88782,7 @@ function create_if_block_1(ctx) {
 		p(ctx, dirty) {
 			if (dirty & /*simData*/ 4 && t_value !== (t_value = /*simData*/ ctx[2][2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 
-			if (dirty & /*simData*/ 4 && span_class_value !== (span_class_value = "ds-badge " + /*RARITY*/ ctx[6][/*simData*/ ctx[2][2]])) {
+			if (dirty & /*simData*/ 4 && span_class_value !== (span_class_value = "ds-badge " + /*RARITY*/ ctx[9][/*simData*/ ctx[2][2]])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
 			}
 		},
@@ -87257,7 +88792,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (143:59) {:else}
+// (129:81) {:else}
 function create_else_block(ctx) {
 	let span;
 
@@ -87279,13 +88814,17 @@ function create_else_block(ctx) {
 	};
 }
 
-// (143:12) {#if sim}
+// (129:12) {#if sim}
 function create_if_block(ctx) {
 	let price;
 	let current;
 
-	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
-			props: { price: /*simData*/ ctx[2][0], size: "lg" }
+	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_14__.default({
+			props: {
+				price: /*simData*/ ctx[2][0],
+				currency: /*simData*/ ctx[2][1],
+				size: "lg"
+			}
 		});
 
 	return {
@@ -87299,6 +88838,7 @@ function create_if_block(ctx) {
 		p(ctx, dirty) {
 			const price_changes = {};
 			if (dirty & /*simData*/ 4) price_changes.price = /*simData*/ ctx[2][0];
+			if (dirty & /*simData*/ 4) price_changes.currency = /*simData*/ ctx[2][1];
 			price.$set(price_changes);
 		},
 		i(local) {
@@ -87317,8 +88857,7 @@ function create_if_block(ctx) {
 }
 
 function create_fragment(ctx) {
-	let div18;
-	let div8;
+	let div6;
 	let div4;
 	let div0;
 	let icon0;
@@ -87326,79 +88865,67 @@ function create_fragment(ctx) {
 	let div3;
 	let t4;
 	let div5;
-	let span0;
-	let t6;
-	let input0;
-	let t7;
-	let div6;
-	let t8;
-	let span1;
-	let t10;
+	let plateeditor;
+	let t5;
+	let div16;
+	let div15;
+	let div11;
 	let div7;
+	let icon1;
+	let t6;
+	let div10;
+	let t10;
+	let div12;
+	let span0;
+	let icon2;
+	let t11;
+	let input;
+	let t12;
+	let div13;
+	let t13;
+	let span1;
+	let t15;
+	let div14;
 	let current_block_type_index;
 	let if_block1;
-	let t11;
-	let button0;
-	let t12;
-	let button0_disabled_value;
-	let t13;
-	let div17;
-	let div13;
-	let div9;
-	let icon1;
-	let t14;
-	let div12;
-	let t18;
-	let div14;
-	let span2;
-	let icon2;
-	let t19;
-	let input1;
-	let t20;
-	let div15;
-	let t21;
-	let span3;
-	let t23;
-	let div16;
-	let current_block_type_index_1;
-	let if_block3;
-	let t24;
-	let button1;
-	let t25;
-	let button1_disabled_value;
+	let t16;
+	let button;
+	let t17;
+	let button_disabled_value;
 	let current;
 	let mounted;
 	let dispose;
-	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "car" } });
-	let if_block0 = /*plate*/ ctx[0] && create_if_block_3(ctx);
-	const if_block_creators = [create_if_block_2, create_else_block_1];
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_13__.default({ props: { name: "car" } });
+
+	plateeditor = new _plates_PlateEditor_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+			props: {
+				mode: "legal",
+				state: /*plateView*/ ctx[3],
+				busy: /*plateBusy*/ ctx[1]
+			}
+		});
+
+	plateeditor.$on("start", /*onPlateStart*/ ctx[4]);
+	plateeditor.$on("region", /*onPlateRegion*/ ctx[5]);
+	plateeditor.$on("spin", /*onPlateSpin*/ ctx[6]);
+	plateeditor.$on("save", /*onPlateSave*/ ctx[7]);
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_13__.default({ props: { name: "phone" } });
+	icon2 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_13__.default({ props: { name: "phone" } });
+	let if_block0 = /*sim*/ ctx[0] && create_if_block_1(ctx);
+	const if_block_creators = [create_if_block, create_else_block];
 	const if_blocks = [];
 
 	function select_block_type(ctx, dirty) {
-		if (/*plate*/ ctx[0]) return 0;
+		if (/*sim*/ ctx[0]) return 0;
 		return 1;
 	}
 
 	current_block_type_index = select_block_type(ctx, -1);
 	if_block1 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
-	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "phone" } });
-	icon2 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "phone" } });
-	let if_block2 = /*sim*/ ctx[1] && create_if_block_1(ctx);
-	const if_block_creators_1 = [create_if_block, create_else_block];
-	const if_blocks_1 = [];
-
-	function select_block_type_1(ctx, dirty) {
-		if (/*sim*/ ctx[1]) return 0;
-		return 1;
-	}
-
-	current_block_type_index_1 = select_block_type_1(ctx, -1);
-	if_block3 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
 
 	return {
 		c() {
-			div18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
@@ -87406,165 +88933,130 @@ function create_fragment(ctx) {
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
 			div3.innerHTML = `<div class="ds-panel__title">Номер для транспорта</div> 
-                <div class="ds-panel__sub">Соберите свой номер из латинских букв и цифр</div>`;
+            <div class="ds-panel__sub">Номер юрлица: буквы из списка, цифры крутятся отдельно, регион — бесплатно. Выдаётся предметом в инвентарь</div>`;
 
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span0.textContent = "SA";
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			input0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if (if_block0) if_block0.c();
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "Цена зависит от количества символов и формата номера";
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plateeditor.$$.fragment);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if_block1.c();
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить");
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
-			div12.innerHTML = `<div class="ds-panel__title">Номер SIM-карты</div> 
+			div10.innerHTML = `<div class="ds-panel__title">Номер SIM-карты</div> 
                 <div class="ds-panel__sub">Чем короче номер — тем он эксклюзивнее</div>`;
 
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			input1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if (if_block2) if_block2.c();
-			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3.textContent = "Номер не должен начинаться с 0";
-			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if_block3.c();
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			input = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block0) if_block0.c();
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Номер не должен начинаться с 0";
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block1.c();
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-tile__icon");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-panel__head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "srv-ui pl-embed");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-panel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "--tone", "64, 156, 255");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "margin-bottom", "1.25em");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-tile__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "ds-panel__head");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ds-plate__tag");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "class", "ds-plate__input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "type", "text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "placeholder", "A777AA");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "maxlength", "8");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input0, "spellcheck", "false");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-plate");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "class", "ds-plate__input");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "type", "text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", "777");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "maxlength", "9");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "spellcheck", "false");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "ds-plate phone");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ds-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-panel__meta");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ds-btn primary");
-			button0.disabled = button0_disabled_value = !/*plate*/ ctx[0];
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-card__foot");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "ds-panel");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "--tone", "64, 156, 255");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "ds-tile__icon");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "ds-panel__head");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "ds-plate__tag");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "class", "ds-plate__input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "type", "text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "placeholder", "777");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "maxlength", "9");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input1, "spellcheck", "false");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "ds-plate phone");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "ds-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "ds-panel__meta");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ds-btn primary");
-			button1.disabled = button1_disabled_value = !/*sim*/ ctx[1];
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "ds-card__foot");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div17, "class", "ds-panel");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div17, "--tone", "52, 199, 120");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div18, "class", "ds-grid two");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "ds-panel__meta");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary");
+			button.disabled = button_disabled_value = !/*sim*/ ctx[0];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "ds-card__foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "ds-panel");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div15, "--tone", "52, 199, 120");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "ds-grid two");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div18, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div0, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, input0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*plate*/ ctx[0]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
-			if (if_block0) if_block0.m(div6, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			if_blocks[current_block_type_index].m(div7, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, button0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div18, div17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div9, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, span2, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, input1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*sim*/ ctx[1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div15);
-			if (if_block2) if_block2.m(div15, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, t23);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div17, div16);
-			if_blocks_1[current_block_type_index_1].m(div16, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t24);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, button1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t25);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plateeditor, div5, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t5, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div16, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div7, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, span0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, input);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*sim*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div13);
+			if (if_block0) if_block0.m(div13, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div14);
+			if_blocks[current_block_type_index].m(div14, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t17);
 			current = true;
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[7]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*onBuyPlate*/ ctx[4]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[8]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input_handler*/ ctx[9]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*onBuySim*/ ctx[5])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[13]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[14]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onBuySim*/ ctx[8])
 				];
 
 				mounted = true;
 			}
 		},
 		p(ctx, [dirty]) {
-			if (dirty & /*plate*/ 1 && input0.value !== /*plate*/ ctx[0]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input0, /*plate*/ ctx[0]);
+			const plateeditor_changes = {};
+			if (dirty & /*plateView*/ 8) plateeditor_changes.state = /*plateView*/ ctx[3];
+			if (dirty & /*plateBusy*/ 2) plateeditor_changes.busy = /*plateBusy*/ ctx[1];
+			plateeditor.$set(plateeditor_changes);
+
+			if (dirty & /*sim*/ 1 && input.value !== /*sim*/ ctx[0]) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*sim*/ ctx[0]);
 			}
 
-			if (/*plate*/ ctx[0]) {
+			if (/*sim*/ ctx[0]) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
-					if_block0 = create_if_block_3(ctx);
+					if_block0 = create_if_block_1(ctx);
 					if_block0.c();
-					if_block0.m(div6, t8);
+					if_block0.m(div13, t13);
 				}
 			} else if (if_block0) {
 				if_block0.d(1);
@@ -87594,86 +89086,40 @@ function create_fragment(ctx) {
 				}
 
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
-				if_block1.m(div7, t11);
+				if_block1.m(div14, t16);
 			}
 
-			if (!current || dirty & /*plate*/ 1 && button0_disabled_value !== (button0_disabled_value = !/*plate*/ ctx[0])) {
-				button0.disabled = button0_disabled_value;
-			}
-
-			if (dirty & /*sim*/ 2 && input1.value !== /*sim*/ ctx[1]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input1, /*sim*/ ctx[1]);
-			}
-
-			if (/*sim*/ ctx[1]) {
-				if (if_block2) {
-					if_block2.p(ctx, dirty);
-				} else {
-					if_block2 = create_if_block_1(ctx);
-					if_block2.c();
-					if_block2.m(div15, t21);
-				}
-			} else if (if_block2) {
-				if_block2.d(1);
-				if_block2 = null;
-			}
-
-			let previous_block_index_1 = current_block_type_index_1;
-			current_block_type_index_1 = select_block_type_1(ctx, dirty);
-
-			if (current_block_type_index_1 === previous_block_index_1) {
-				if_blocks_1[current_block_type_index_1].p(ctx, dirty);
-			} else {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks_1[previous_block_index_1], 1, 1, () => {
-					if_blocks_1[previous_block_index_1] = null;
-				});
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
-				if_block3 = if_blocks_1[current_block_type_index_1];
-
-				if (!if_block3) {
-					if_block3 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
-					if_block3.c();
-				} else {
-					if_block3.p(ctx, dirty);
-				}
-
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
-				if_block3.m(div16, t24);
-			}
-
-			if (!current || dirty & /*sim*/ 2 && button1_disabled_value !== (button1_disabled_value = !/*sim*/ ctx[1])) {
-				button1.disabled = button1_disabled_value;
+			if (!current || dirty & /*sim*/ 1 && button_disabled_value !== (button_disabled_value = !/*sim*/ ctx[0])) {
+				button.disabled = button_disabled_value;
 			}
 		},
 		i(local) {
 			if (current) return;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plateeditor.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
 			current = true;
 		},
 		o(local) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plateeditor.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div18);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
-			if (if_block0) if_block0.d();
-			if_blocks[current_block_type_index].d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plateeditor);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t5);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div16);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
-			if (if_block2) if_block2.d();
-			if_blocks_1[current_block_type_index_1].d();
+			if (if_block0) if_block0.d();
+			if_blocks[current_block_type_index].d();
 			mounted = false;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
@@ -87681,73 +89127,104 @@ function create_fragment(ctx) {
 }
 
 function instance($$self, $$props, $$invalidate) {
-	let plateData;
+	let plateView;
 	let simData;
 	let $accountRedbucks;
-	let $charMoney;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(10, $accountRedbucks = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charMoney, $$value => $$invalidate(11, $charMoney = $$value));
+	let $serverDonatePrices;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_9__.accountRedbucks, $$value => $$invalidate(11, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_11__.serverDonatePrices, $$value => $$invalidate(12, $serverDonatePrices = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 
-	// ---- Номер для транспорта (логика цены 1:1 с прежней) ----
-	let plate = "";
+	// ---- Номер для транспорта: номер ЮРЛИЦА (01 899 UZB) за UZC — общий редактор views/plates/PlateEditor (mode="legal") ----
+	// Сервер → cef.donate.plate(json {draft, regions, letterSets, prices{spinDigits}, redbucks}); действия → client.donate.plate.<start|region|spin|save>
+	let plateState = null;
 
-	const getPlatePrice = text => {
-		text = text.toLowerCase();
+	let plateBusy = false;
+	let plateTimer = null;
 
-		if (text.match(/^([A-Za-z]{1,1})([0-9]{1,1})([0-9]{1,1})([0-9]{1,1})([A-Za-z]{1,1})$/)) {
-			let coincidence = 0;
-			for (let i = 1; i < 4; i++) for (let x = i + 1; x < 4; x++) if (text[i] == text[x]) coincidence++;
-
-			if (text[0] != text[4]) {
-				if (coincidence == 0) return [500000, "$", "Обычный"]; else if (coincidence == 1 && text[1] != text[3]) return [3000, "RB", "Редкий"]; else if (coincidence == 1 && text[1] == text[3]) return [5000, "RB", "Уникальный"]; else if (coincidence == 3) return [7500, "RB", "Уникальный"];
-			} else if (text[0] == text[4]) {
-				if (coincidence == 0) return [3000, "RB", "Редкий"]; else if (coincidence == 1 && text[1] != text[3]) return [5000, "RB", "Уникальный"]; else if (coincidence == 1 && text[1] == text[3]) return [7500, "RB", "Уникальный"]; else if (coincidence == 3) return [10000, "RB", "Люкс"];
-			}
-		}
-
-		return [30000, "RB", "Люкс"];
+	const plateSetBusy = () => {
+		$$invalidate(1, plateBusy = true);
+		clearTimeout(plateTimer);
+		plateTimer = setTimeout(() => $$invalidate(1, plateBusy = false), 3000);
 	};
 
-	const onBuyPlate = () => {
-		const check = (0,api_validation__WEBPACK_IMPORTED_MODULE_3__.validate)("vehicleNumber", plate);
-		if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error(check.text);
-		const data = getPlatePrice(plate);
-		if (data[1] === "RB" && $accountRedbucks < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно RB на балансе");
-		if (data[1] === "$" && $charMoney < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно денег");
-		const number = plate;
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onMount)(() => {
+		window.events.addEvent("cef.donate.plate", json => {
+			try {
+				$$invalidate(10, plateState = typeof json === "string" ? JSON.parse(json) : json);
+			} catch(e) {
+				$$invalidate(10, plateState = null);
+			}
+
+			$$invalidate(1, plateBusy = false);
+			clearTimeout(plateTimer);
+		});
+
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.plate.state");
+	});
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(() => {
+		window.events.removeEvent("cef.donate.plate");
+		clearTimeout(plateTimer);
+	});
+
+	const onPlateStart = e => {
+		const set = (plateState && plateState.letterSets || []).find(l => l.code === e.detail);
+		if (!set) return;
+		if ($accountRedbucks < set.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_15__.toast.error(`Недостаточно ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE} на балансе`);
 
 		ds.openBuy({
-			title: `Номер «${number.toUpperCase()}»`,
+			title: `Буквы «${set.code}» для номера`,
 			icon: "car",
 			tone: "64, 156, 255",
-			desc: "Номер выдаётся как предмет в инвентарь.",
-			perks: [`Редкость: ${data[2]}`],
-			price: data[0],
-			currency: data[1],
+			desc: "После покупки буквы фиксируются, цифры — случайные: их можно крутить. Незавершённый номер при закрытии не возвращает " + _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE + ".",
+			perks: [
+				"Номер юрлица 01 899 " + set.code,
+				`Прокрутка цифр · ${plateState.prices && plateState.prices.spinDigits || 0} ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE}`
+			],
+			price: set.price,
+			currency: _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE,
 			onConfirm: () => {
 				if (!window.loaderData.delay("donate.onBuy", 1.5)) return false;
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buyVehNumber", number);
+				plateSetBusy();
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.plate.start", set.code);
 			}
 		});
 	};
 
-	// ---- Номер SIM (логика цены 1:1 с прежней) ----
+	const onPlateRegion = e => {
+		plateSetBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.plate.region", e.detail);
+	};
+
+	const onPlateSpin = () => {
+		plateSetBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.plate.spin");
+	};
+
+	const onPlateSave = () => {
+		plateSetBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.plate.save");
+	};
+
+	// ---- Номер SIM: цены по длине номера из settings/donatePrices.json (SimNumbers[len-1]) — те же, что списывает сервер ----
 	let sim = "";
 
-	const getSimPrice = text => {
-		text = Number(text);
-		const length = text.toString().length;
-		if (length == 1) return [50000, "RB", "Люкс"]; else if (length == 2) return [40000, "RB", "Люкс"]; else if (length == 3) return [30000, "RB", "Люкс"]; else if (length == 4) return [20000, "RB", "Редкий"]; else if (length == 5) return [15000, "RB", "Редкий"]; else if (length == 6) return [10000, "RB", "Уникальный"]; else if (length == 7) return [7500, "RB", "Уникальный"]; else if (length == 8) return [5000, "RB", "Уникальный"]; else if (length == 9) return [2500, "RB", "Обычный"];
-		return [0, "RB", "Обычный"];
+	const getSimPrice = (text, prices) => {
+		const length = String(Number(text) || "").length;
+		const tiers = prices && prices.SimNumbers || [];
+		if (!length || !tiers.length) return [0, _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE, "—"];
+		const tier = tiers[Math.min(length, tiers.length) - 1];
+		return [Number(tier.Price) || 0, tier.Currency || _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE, tier.Rarity || ""];
 	};
 
 	const onBuySim = () => {
 		const number = Number(sim);
-		const check = (0,api_validation__WEBPACK_IMPORTED_MODULE_3__.validate)("phonenumber", number);
-		if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error(check.text);
-		const data = getSimPrice(number);
-		if (data[1] === "RB" && $accountRedbucks < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error("Недостаточно RB на балансе");
+		const check = (0,api_validation__WEBPACK_IMPORTED_MODULE_8__.validate)("phonenumber", number);
+		if (!check.valid) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_15__.toast.error(check.text);
+		const data = getSimPrice(number, $serverDonatePrices);
+		if (!data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_15__.toast.error("Цены ещё не загружены");
+		if ((0,_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.isDonateCurrency)(data[1]) && $accountRedbucks < data[0]) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_15__.toast.error(`Недостаточно ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_12__.DONATE} на балансе`);
 
 		ds.openBuy({
 			title: `SIM-номер ${number}`,
@@ -87756,9 +89233,10 @@ function instance($$self, $$props, $$invalidate) {
 			desc: "Номер телефона выдаётся как предмет в инвентарь.",
 			perks: [`Редкость: ${data[2]}`],
 			price: data[0],
+			currency: data[1],
 			onConfirm: () => {
 				if (!window.loaderData.delay("donate.onBuy", 1.5)) return false;
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buySim", number);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.donate.buySim", number);
 			}
 		});
 	};
@@ -87770,38 +89248,44 @@ function instance($$self, $$props, $$invalidate) {
 		"Люкс": "gold"
 	};
 
-	function input0_input_handler() {
-		plate = this.value;
-		$$invalidate(0, plate);
-	}
-
-	function input1_input_handler() {
+	function input_input_handler() {
 		sim = this.value;
-		$$invalidate(1, sim);
+		$$invalidate(0, sim);
 	}
 
-	const input_handler = () => $$invalidate(1, sim = String(sim).replace(/\D+/g, ""));
+	const input_handler = () => $$invalidate(0, sim = String(sim).replace(/\D+/g, ""));
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty & /*plate*/ 1) {
-			$: $$invalidate(3, plateData = getPlatePrice(plate));
+		if ($$self.$$.dirty & /*plateState, $accountRedbucks*/ 3072) {
+			// Баланс — из стора (обновляется сервером сразу после списания)
+			$: $$invalidate(3, plateView = plateState
+			? {
+					...plateState,
+					redbucks: $accountRedbucks
+				}
+			: null);
 		}
 
-		if ($$self.$$.dirty & /*sim*/ 2) {
-			$: $$invalidate(2, simData = getSimPrice(sim));
+		if ($$self.$$.dirty & /*sim, $serverDonatePrices*/ 4097) {
+			$: $$invalidate(2, simData = getSimPrice(sim, $serverDonatePrices));
 		}
 	};
 
 	return [
-		plate,
 		sim,
+		plateBusy,
 		simData,
-		plateData,
-		onBuyPlate,
+		plateView,
+		onPlateStart,
+		onPlateRegion,
+		onPlateSpin,
+		onPlateSave,
 		onBuySim,
 		RARITY,
-		input0_input_handler,
-		input1_input_handler,
+		plateState,
+		$accountRedbucks,
+		$serverDonatePrices,
+		input_input_handler,
 		input_handler
 	];
 }
@@ -88805,7 +90289,7 @@ function create_else_block_3(ctx) {
 			div0.textContent = "Не активна";
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = "Ежедневно деньги, RB и кейс — оформите ниже";
+			div1.textContent = "Ежедневно деньги, UZC и кейс — оформите ниже";
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-status__title");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__sub");
 		},
@@ -89565,7 +91049,7 @@ function instance($$self, $$props, $$invalidate) {
 		if (o.type === "lower" || o.type === "max") return;
 		const price = days === 90 ? o.price90 : o.price30;
 		const full = days === 90 ? o.full90 : o.full30;
-		if ($accountRedbucks < price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно RB на балансе");
+		if ($accountRedbucks < price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно UZC на балансе");
 
 		const what = o.type === "extend"
 		? `Продление VIP ${item.name} на ${days} дней`
@@ -89595,8 +91079,8 @@ function instance($$self, $$props, $$invalidate) {
 
 	const showPopup = item => {
 		if (item.id === 0) {
-			if (Bool($accountSubscribe) && $accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно RB на балансе");
-		} else if ($accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно RB на балансе");
+			if (Bool($accountSubscribe) && $accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно UZC на балансе");
+		} else if ($accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно UZC на балансе");
 
 		const price = getPrice(item.price, item.id, $accountSubscribe);
 
@@ -89789,13 +91273,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var api_validation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/validation */ "./src/api/validation.js");
 /* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
 /* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
-/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../img/p_1.svg */ "./src/views/donate/main/img/p_1.svg");
-/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_img_p_1_svg__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../img/p_2.svg */ "./src/views/donate/main/img/p_2.svg");
-/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_img_p_2_svg__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../img/p_3.svg */ "./src/views/donate/main/img/p_3.svg");
-/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_img_p_3_svg__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../img/p_1.svg */ "./src/views/donate/main/img/p_1.svg");
+/* harmony import */ var _img_p_1_svg__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_img_p_1_svg__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../img/p_2.svg */ "./src/views/donate/main/img/p_2.svg");
+/* harmony import */ var _img_p_2_svg__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_img_p_2_svg__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../img/p_3.svg */ "./src/views/donate/main/img/p_3.svg");
+/* harmony import */ var _img_p_3_svg__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_img_p_3_svg__WEBPACK_IMPORTED_MODULE_9__);
 /* src/views/donate/main/sections/Services.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -89809,11 +91295,11 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[9] = list[i];
+	child_ctx[11] = list[i];
 	return child_ctx;
 }
 
-// (61:12) {#if item.isName}
+// (64:12) {#if item.isName}
 function create_if_block(ctx) {
 	let div;
 	let input0;
@@ -89848,9 +91334,9 @@ function create_if_block(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[5]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[6]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.stop_propagation)(/*click_handler*/ ctx[4]))
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[6]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[7]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.stop_propagation)(/*click_handler*/ ctx[5]))
 				];
 
 				mounted = true;
@@ -89873,10 +91359,10 @@ function create_if_block(ctx) {
 	};
 }
 
-// (59:8) <ProductCard img={item.img} icon={item.icon} title={item.name} desc={item.text} price={item.price} tone={item.tone}             on:buy={() => onBuy(item)}>
+// (62:8) <ProductCard img={item.img} icon={item.icon} title={item.name} desc={item.text} price={item.price} tone={item.tone}             on:buy={() => onBuy(item)}>
 function create_default_slot(ctx) {
 	let t;
-	let if_block = /*item*/ ctx[9].isName && create_if_block(ctx);
+	let if_block = /*item*/ ctx[11].isName && create_if_block(ctx);
 
 	return {
 		c() {
@@ -89888,7 +91374,18 @@ function create_default_slot(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t, anchor);
 		},
 		p(ctx, dirty) {
-			if (/*item*/ ctx[9].isName) if_block.p(ctx, dirty);
+			if (/*item*/ ctx[11].isName) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block(ctx);
+					if_block.c();
+					if_block.m(t.parentNode, t);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
 		},
 		d(detaching) {
 			if (if_block) if_block.d(detaching);
@@ -89897,23 +91394,23 @@ function create_default_slot(ctx) {
 	};
 }
 
-// (58:4) {#each list as item}
+// (61:4) {#each list as item}
 function create_each_block(ctx) {
 	let productcard;
 	let current;
 
 	function buy_handler() {
-		return /*buy_handler*/ ctx[7](/*item*/ ctx[9]);
+		return /*buy_handler*/ ctx[8](/*item*/ ctx[11]);
 	}
 
 	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
-				img: /*item*/ ctx[9].img,
-				icon: /*item*/ ctx[9].icon,
-				title: /*item*/ ctx[9].name,
-				desc: /*item*/ ctx[9].text,
-				price: /*item*/ ctx[9].price,
-				tone: /*item*/ ctx[9].tone,
+				img: /*item*/ ctx[11].img,
+				icon: /*item*/ ctx[11].icon,
+				title: /*item*/ ctx[11].name,
+				desc: /*item*/ ctx[11].text,
+				price: /*item*/ ctx[11].price,
+				tone: /*item*/ ctx[11].tone,
 				$$slots: { default: [create_default_slot] },
 				$$scope: { ctx }
 			}
@@ -89932,8 +91429,14 @@ function create_each_block(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 			const productcard_changes = {};
+			if (dirty & /*list*/ 4) productcard_changes.img = /*item*/ ctx[11].img;
+			if (dirty & /*list*/ 4) productcard_changes.icon = /*item*/ ctx[11].icon;
+			if (dirty & /*list*/ 4) productcard_changes.title = /*item*/ ctx[11].name;
+			if (dirty & /*list*/ 4) productcard_changes.desc = /*item*/ ctx[11].text;
+			if (dirty & /*list*/ 4) productcard_changes.price = /*item*/ ctx[11].price;
+			if (dirty & /*list*/ 4) productcard_changes.tone = /*item*/ ctx[11].tone;
 
-			if (dirty & /*$$scope, LastName, FirstName*/ 4099) {
+			if (dirty & /*$$scope, LastName, FirstName, list*/ 16391) {
 				productcard_changes.$$scope = { dirty, ctx };
 			}
 
@@ -90043,15 +91546,19 @@ function create_fragment(ctx) {
 }
 
 function instance($$self, $$props, $$invalidate) {
+	let list;
+	let $serverDonatePrices;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_6__.serverDonatePrices, $$value => $$invalidate(4, $serverDonatePrices = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 
-	const list = [
+	const baseList = [
 		{
 			id: 0,
 			isName: true,
 			icon: "idcard",
-			img: (_img_p_1_svg__WEBPACK_IMPORTED_MODULE_6___default()),
-			price: 800,
+			img: (_img_p_1_svg__WEBPACK_IMPORTED_MODULE_7___default()),
+			key: "ChangeName",
+			price: 109,
 			tone: "64, 156, 255",
 			name: "Смена имени",
 			text: "Позволяет один раз сменить имя одного вашего персонажа. Персонаж забудет о совершённых ранее рукопожатиях, инвентарь и статистика не изменятся — только никнейм."
@@ -90059,8 +91566,9 @@ function instance($$self, $$props, $$invalidate) {
 		{
 			id: 1,
 			icon: "face",
-			img: (_img_p_2_svg__WEBPACK_IMPORTED_MODULE_7___default()),
-			price: 1000,
+			img: (_img_p_2_svg__WEBPACK_IMPORTED_MODULE_8___default()),
+			key: "ChangeAppearance",
+			price: 139,
 			tone: "175, 110, 255",
 			name: "Смена внешности",
 			text: "Персонаж будет отправлен в редактор внешности (как при создании), где вы сможете заново настроить его облик. Инвентарь и татуировки сохранятся."
@@ -90068,8 +91576,9 @@ function instance($$self, $$props, $$invalidate) {
 		{
 			id: 2,
 			icon: "shield",
-			img: (_img_p_3_svg__WEBPACK_IMPORTED_MODULE_8___default()),
-			price: 1000,
+			img: (_img_p_3_svg__WEBPACK_IMPORTED_MODULE_9___default()),
+			key: "Unwarn",
+			price: 139,
 			tone: "52, 199, 120",
 			name: "Снятие предупреждения",
 			text: "Снимает 1 warn от администрации. При двух предупреждениях услугу нужно оплатить дважды. При трёх warn персонаж автоматически блокируется на 30 дней."
@@ -90118,11 +91627,24 @@ function instance($$self, $$props, $$invalidate) {
 
 	const buy_handler = item => onBuy(item);
 
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$serverDonatePrices*/ 16) {
+			// Цены в UZC — из settings/donatePrices.json (client.donatePrices); значения выше — запасные
+			$: $$invalidate(2, list = baseList.map(item => ({
+				...item,
+				price: Number($serverDonatePrices[item.key]) > 0
+				? Number($serverDonatePrices[item.key])
+				: item.price
+			})));
+		}
+	};
+
 	return [
 		FirstName,
 		LastName,
 		list,
 		onBuy,
+		$serverDonatePrices,
 		click_handler,
 		input0_input_handler,
 		input1_input_handler,
@@ -90161,12 +91683,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
 /* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var _main_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./main.scss */ "./src/views/donate/sapper/main.scss");
-/* harmony import */ var _main_scss__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_main_scss__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var _images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./images/logo-sapper.png */ "./src/views/donate/sapper/images/logo-sapper.png");
-/* harmony import */ var _images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var _main_scss__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./main.scss */ "./src/views/donate/sapper/main.scss");
+/* harmony import */ var _main_scss__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_main_scss__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var _images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./images/logo-sapper.png */ "./src/views/donate/sapper/images/logo-sapper.png");
+/* harmony import */ var _images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* src/views/donate/sapper/index.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -90179,34 +91703,34 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[24] = list[i];
-	child_ctx[26] = i;
-	return child_ctx;
-}
-
-function get_each_context_1(ctx, list, i) {
-	const child_ctx = ctx.slice();
 	child_ctx[27] = list[i];
 	child_ctx[29] = i;
 	return child_ctx;
 }
 
-// (185:32) {#each items as slot, indexSlot}
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[30] = list[i];
+	child_ctx[32] = i;
+	return child_ctx;
+}
+
+// (187:32) {#each items as slot, indexSlot}
 function create_each_block_1(ctx) {
 	let li;
 	let mounted;
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[13](/*index*/ ctx[26], /*indexSlot*/ ctx[29]);
+		return /*click_handler*/ ctx[14](/*index*/ ctx[29], /*indexSlot*/ ctx[32]);
 	}
 
 	return {
 		c() {
 			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[27] === false);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[27] === true);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[27] === 9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[30] === false);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[30] === true);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[30] === 9);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
@@ -90219,16 +91743,16 @@ function create_each_block_1(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty & /*SlotListToggled*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[27] === false);
+			if (dirty[0] & /*SlotListToggled*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[30] === false);
 			}
 
-			if (dirty & /*SlotListToggled*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[27] === true);
+			if (dirty[0] & /*SlotListToggled*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[30] === true);
 			}
 
-			if (dirty & /*SlotListToggled*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[27] === 9);
+			if (dirty[0] & /*SlotListToggled*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[30] === 9);
 			}
 		},
 		d(detaching) {
@@ -90239,17 +91763,17 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (179:20) {#each SlotListToggled as items, index}
+// (181:20) {#each SlotListToggled as items, index}
 function create_each_block(ctx) {
 	let li;
 	let div;
-	let t0_value = /*SlotListCoef*/ ctx[7][/*index*/ ctx[26]] + "";
+	let t0_value = /*SlotListCoef*/ ctx[7][/*index*/ ctx[29]] + "";
 	let t0;
 	let t1;
 	let t2;
 	let ul;
 	let t3;
-	let each_value_1 = /*items*/ ctx[24];
+	let each_value_1 = /*items*/ ctx[27];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value_1.length; i += 1) {
@@ -90271,9 +91795,9 @@ function create_each_block(ctx) {
 
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === true);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === false);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[26]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[29]] === true);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[29]] === false);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[29]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "items");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", "group");
 		},
@@ -90294,20 +91818,20 @@ function create_each_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t3);
 		},
 		p(ctx, dirty) {
-			if (dirty & /*SlotToggled*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === true);
+			if (dirty[0] & /*SlotToggled*/ 4) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[29]] === true);
 			}
 
-			if (dirty & /*SlotToggled*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === false);
+			if (dirty[0] & /*SlotToggled*/ 4) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[29]] === false);
 			}
 
-			if (dirty & /*SelectSlot*/ 8) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[26]);
+			if (dirty[0] & /*SelectSlot*/ 8) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[29]);
 			}
 
-			if (dirty & /*SlotListToggled, onSlotUse*/ 258) {
-				each_value_1 = /*items*/ ctx[24];
+			if (dirty[0] & /*SlotListToggled, onSlotUse*/ 258) {
+				each_value_1 = /*items*/ ctx[27];
 				let i;
 
 				for (i = 0; i < each_value_1.length; i += 1) {
@@ -90336,7 +91860,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (200:20) {:else}
+// (202:20) {:else}
 function create_else_block(ctx) {
 	let div;
 	let mounted;
@@ -90365,7 +91889,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (198:20) {#if IsGame == false}
+// (200:20) {#if IsGame == false}
 function create_if_block(ctx) {
 	let div;
 	let mounted;
@@ -90449,7 +91973,7 @@ function create_fragment(ctx) {
 		return create_else_block;
 	}
 
-	let current_block_type = select_block_type(ctx, -1);
+	let current_block_type = select_block_type(ctx, [-1, -1]);
 	let if_block = current_block_type(ctx);
 
 	return {
@@ -90474,12 +91998,12 @@ function create_fragment(ctx) {
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(": ");
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t13_value);
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			p1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
 			p1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'твой выигрыш')}`;
@@ -90498,7 +92022,7 @@ function create_fragment(ctx) {
 			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('donate', 'Выйти')}`;
-			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = (_images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_6___default()))) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
+			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = (_images_logo_sapper_png__WEBPACK_IMPORTED_MODULE_7___default()))) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "alt", "");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "class", "logoSapper");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "title");
@@ -90564,19 +92088,19 @@ function create_fragment(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[14]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[15]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[15]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[16]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", /*onExit*/ ctx[12])
 				];
 
 				mounted = true;
 			}
 		},
-		p(ctx, [dirty]) {
-			if (dirty & /*$accountRedbucks*/ 64 && t10_value !== (t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*$accountRedbucks*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
-			if (dirty & /*CurrentWin*/ 32 && t13_value !== (t13_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*CurrentWin*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, t13_value);
+		p(ctx, dirty) {
+			if (dirty[0] & /*$accountRedbucks*/ 64 && t10_value !== (t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*$accountRedbucks*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
+			if (dirty[0] & /*CurrentWin*/ 32 && t13_value !== (t13_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*CurrentWin*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, t13_value);
 
-			if (dirty & /*SlotListToggled, onSlotUse, SlotToggled, SelectSlot, SlotListCoef*/ 398) {
+			if (dirty[0] & /*SlotListToggled, onSlotUse, SlotToggled, SelectSlot, SlotListCoef*/ 398) {
 				each_value = /*SlotListToggled*/ ctx[1];
 				let i;
 
@@ -90599,11 +92123,11 @@ function create_fragment(ctx) {
 				each_blocks.length = each_value.length;
 			}
 
-			if (dirty & /*IsGame*/ 16 && input_disabled_value !== (input_disabled_value = /*IsGame*/ ctx[4] !== false)) {
+			if (dirty[0] & /*IsGame*/ 16 && input_disabled_value !== (input_disabled_value = /*IsGame*/ ctx[4] !== false)) {
 				input.disabled = input_disabled_value;
 			}
 
-			if (dirty & /*inputCash*/ 1 && input.value !== /*inputCash*/ ctx[0]) {
+			if (dirty[0] & /*inputCash*/ 1 && input.value !== /*inputCash*/ ctx[0]) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*inputCash*/ ctx[0]);
 			}
 
@@ -90631,13 +92155,15 @@ function create_fragment(ctx) {
 	};
 }
 
-const betMin = 10;
-const betMax = 5000;
 const Columns = 5;
 
 function instance($$self, $$props, $$invalidate) {
+	let betMin;
+	let betMax;
 	let $accountRedbucks;
+	let $serverDonatePrices;
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(6, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDonatePrices, $$value => $$invalidate(13, $serverDonatePrices = $$value));
 	let inputCash = "10";
 
 	let SlotListToggled = [
@@ -90706,15 +92232,15 @@ function instance($$self, $$props, $$invalidate) {
 	const onStartGame = () => {
 		if (IsGame !== false || IsPending) return; else if (Number(inputCash) > Number($accountRedbucks)) {
 			$$invalidate(0, inputCash = $accountRedbucks);
-			window.notificationAdd(4, 9, `У Вас нет столько RB!`, 3000);
+			window.notificationAdd(4, 9, `У Вас нет столько UZC!`, 3000);
 			return;
 		} else if (Number(inputCash) < betMin) {
 			$$invalidate(0, inputCash = betMin);
-			window.notificationAdd(4, 9, `Минимальная ставка составляет ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", betMin)} RB`, 3000);
+			window.notificationAdd(4, 9, `Минимальная ставка составляет ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", betMin)} UZC`, 3000);
 			return;
 		} else if (Number(inputCash) > Number(betMax)) {
 			$$invalidate(0, inputCash = betMax);
-			window.notificationAdd(4, 9, `Максимальная ставка составляет ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", betMax)} RB`, 3000);
+			window.notificationAdd(4, 9, `Максимальная ставка составляет ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", betMax)} UZC`, 3000);
 			return;
 		}
 
@@ -90748,7 +92274,7 @@ function instance($$self, $$props, $$invalidate) {
 		}
 
 		if (result === 0 && row >= 0 && row < Rows) $$invalidate(2, SlotToggled[row] = false, SlotToggled);
-		if (result === 0) window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000); else if (result === 1) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", win)} RB`, 3000); else window.notificationAdd(4, 9, `Ставка возвращена`, 3000);
+		if (result === 0) window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000); else if (result === 1) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", win)} UZC`, 3000); else window.notificationAdd(4, 9, `Ставка возвращена`, 3000);
 		$$invalidate(5, CurrentWin = result === 1 ? win : 0);
 		$$invalidate(4, IsGame = false);
 		IsPending = false;
@@ -90764,7 +92290,7 @@ function instance($$self, $$props, $$invalidate) {
 	window.events.addEvent("cef.sapper.safe", onSafe);
 	window.events.addEvent("cef.sapper.end", onEnd);
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_7__.onDestroy)(() => {
+	(0,svelte__WEBPACK_IMPORTED_MODULE_8__.onDestroy)(() => {
 		clearTimeout(pendingTimer);
 
 		// выход из окна с активной игрой = «Забрать» (сервер сам решит: выплата или возврат ставки)
@@ -90788,6 +92314,17 @@ function instance($$self, $$props, $$invalidate) {
 
 	const input_handler = event => onHandleInput(event.target.value, 10);
 
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty[0] & /*$serverDonatePrices*/ 8192) {
+			// Лимиты ставки (UZC) — из settings/donatePrices.json
+			$: betMin = Number($serverDonatePrices.SapperBetMin) || 1;
+		}
+
+		if ($$self.$$.dirty[0] & /*$serverDonatePrices*/ 8192) {
+			$: betMax = Number($serverDonatePrices.SapperBetMax) || 699;
+		}
+	};
+
 	return [
 		inputCash,
 		SlotListToggled,
@@ -90802,6 +92339,7 @@ function instance($$self, $$props, $$invalidate) {
 		onStartGame,
 		onCashout,
 		onExit,
+		$serverDonatePrices,
 		click_handler,
 		input_input_handler,
 		input_handler
@@ -90811,7 +92349,7 @@ function instance($$self, $$props, $$invalidate) {
 class Sapper extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {}, null, [-1, -1]);
 	}
 }
 
@@ -90843,7 +92381,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
 /* harmony import */ var _Price_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./Price.svelte */ "./src/views/donate/ui/Price.svelte");
 /* harmony import */ var _toast_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
 /* src/views/donate/ui/BuyModal.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -90861,7 +92401,7 @@ function get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (56:12) {#if data.desc}
+// (57:12) {#if data.desc}
 function create_if_block_5(ctx) {
 	let div;
 	let t_value = /*data*/ ctx[0].desc + "";
@@ -90886,7 +92426,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (57:12) {#if data.perks && data.perks.length}
+// (58:12) {#if data.perks && data.perks.length}
 function create_if_block_4(ctx) {
 	let div;
 	let t1;
@@ -90985,7 +92525,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (60:20) {#each data.perks as p}
+// (61:20) {#each data.perks as p}
 function create_each_block(ctx) {
 	let li;
 	let icon;
@@ -91028,7 +92568,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (69:33) 
+// (70:33) 
 function create_if_block_3(ctx) {
 	let div;
 	let icon;
@@ -91066,7 +92606,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (67:12) {#if insufficient}
+// (68:12) {#if insufficient}
 function create_if_block_2(ctx) {
 	let div;
 	let icon;
@@ -91117,7 +92657,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (76:16) {:else}
+// (77:16) {:else}
 function create_else_block(ctx) {
 	let button;
 	let button_disabled_value;
@@ -91179,7 +92719,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (74:16) {#if insufficient && currency === "RB" && openTopup}
+// (75:16) {#if insufficient && isDonateCurrency(currency) && openTopup}
 function create_if_block(ctx) {
 	let button;
 	let mounted;
@@ -91213,7 +92753,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (80:24) {:else}
+// (81:24) {:else}
 function create_else_block_1(ctx) {
 	let t_value = (/*data*/ ctx[0].confirmText || "Купить") + "";
 	let t;
@@ -91234,7 +92774,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (78:24) {#if step === 2}
+// (79:24) {#if step === 2}
 function create_if_block_1(ctx) {
 	let t_value = (/*wait*/ ctx[6] > 0
 	? `Точно купить? (${/*wait*/ ctx[6]})`
@@ -91260,7 +92800,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (47:0) <Modal {close} width="calc(var(--u) * 760)">
+// (48:0) <Modal {close} width="calc(var(--u) * 760)">
 function create_default_slot(ctx) {
 	let div7;
 	let div1;
@@ -91294,6 +92834,7 @@ function create_default_slot(ctx) {
 	let div5;
 	let button;
 	let t13;
+	let show_if;
 	let current;
 	let mounted;
 	let dispose;
@@ -91332,7 +92873,9 @@ function create_default_slot(ctx) {
 	}
 
 	function select_block_type_1(ctx, dirty) {
-		if (/*insufficient*/ ctx[7] && /*currency*/ ctx[3] === "RB" && /*openTopup*/ ctx[2]) return create_if_block;
+		if (dirty & /*insufficient, currency, openTopup*/ 140) show_if = null;
+		if (show_if == null) show_if = !!(/*insufficient*/ ctx[7] && (0,_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_9__.isDonateCurrency)(/*currency*/ ctx[3]) && /*openTopup*/ ctx[2]);
+		if (show_if) return create_if_block;
 		return create_else_block;
 	}
 
@@ -91610,7 +93153,7 @@ function create_fragment(ctx) {
 	};
 }
 
-const BIG = 1000;
+const BIG = 140;
 
 function instance($$self, $$props, $$invalidate) {
 	let currency;
@@ -91631,7 +93174,7 @@ function instance($$self, $$props, $$invalidate) {
 	const proceed = () => {
 		if (insufficient) return _toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.error(currency === "$"
 		? "Недостаточно денег"
-		: "Недостаточно RB на балансе");
+		: `Недостаточно ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_9__.DONATE} на балансе`);
 
 		if (step === 1 && isBig) {
 			$$invalidate(5, step = 2);
@@ -91654,7 +93197,7 @@ function instance($$self, $$props, $$invalidate) {
 		if (wait > 0) return;
 		const res = data.onConfirm();
 		if (res === false) return;
-		if (currency === "RB") (0,_toast_js__WEBPACK_IMPORTED_MODULE_8__.trackPurchase)(data.title);
+		if ((0,_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_9__.isDonateCurrency)(currency)) (0,_toast_js__WEBPACK_IMPORTED_MODULE_8__.trackPurchase)(data.title);
 		_toast_js__WEBPACK_IMPORTED_MODULE_8__.toast.info("Запрос на покупку отправлен");
 		close();
 	};
@@ -91669,7 +93212,7 @@ function instance($$self, $$props, $$invalidate) {
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty & /*data*/ 1) {
-			$: $$invalidate(3, currency = data.currency || "RB");
+			$: $$invalidate(3, currency = data.currency || _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_9__.DONATE);
 		}
 
 		if ($$self.$$.dirty & /*currency, $charMoney, $accountRedbucks*/ 1544) {
@@ -91681,7 +93224,7 @@ function instance($$self, $$props, $$invalidate) {
 		}
 
 		if ($$self.$$.dirty & /*currency, data*/ 9) {
-			$: isBig = currency === "RB" && data.price >= BIG;
+			$: isBig = (0,_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_9__.isDonateCurrency)(currency) && data.price >= BIG;
 		}
 	};
 
@@ -91771,7 +93314,7 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "fill", "none");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "stroke", "rgba(255,255,255,.35)");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(circle1, "stroke-width", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path, "d", "M9.6 16.5V7.5h3.2c1.9 0 3 1 3 2.6 0 1.2-.7 2.1-1.8 2.4l2.1 4h-1.9l-1.9-3.8H11.3v3.8z M11.3 11.3h1.4c.9 0 1.4-.4 1.4-1.2 0-.7-.5-1.1-1.4-1.1h-1.4z");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path, "d", "M8.4 7.5h1.9v5.4c0 1.3.7 2 1.7 2s1.7-.7 1.7-2V7.5h1.9v5.5c0 2.3-1.4 3.7-3.6 3.7S8.4 15.3 8.4 13z");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(path, "fill", "#fff");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "class", "ds-coin");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(svg, "viewBox", "0 0 24 24");
@@ -92534,7 +94077,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
 /* harmony import */ var _Coin_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Coin.svelte */ "./src/views/donate/ui/Coin.svelte");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
 /* src/views/donate/ui/Price.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -92560,7 +94105,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (12:4) {#if currency === "RB"}
+// (13:4) {#if isDonateCurrency(currency)}
 function create_if_block_1(ctx) {
 	let coin;
 	let current;
@@ -92589,7 +94134,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (14:4) {#if oldPrice && oldPrice > price}
+// (15:4) {#if oldPrice && oldPrice > price}
 function create_if_block(ctx) {
 	let s;
 	let t_value = /*fmt*/ ctx[4](/*oldPrice*/ ctx[1]) + "";
@@ -92616,6 +94161,7 @@ function create_if_block(ctx) {
 
 function create_fragment(ctx) {
 	let div;
+	let show_if;
 	let current_block_type_index;
 	let if_block0;
 	let t0;
@@ -92629,7 +94175,9 @@ function create_fragment(ctx) {
 	const if_blocks = [];
 
 	function select_block_type(ctx, dirty) {
-		if (/*currency*/ ctx[2] === "RB") return 0;
+		if (dirty & /*currency*/ 4) show_if = null;
+		if (show_if == null) show_if = !!(0,_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_3__.isDonateCurrency)(/*currency*/ ctx[2]);
+		if (show_if) return 0;
 		return 1;
 	}
 
@@ -92723,7 +94271,7 @@ function create_fragment(ctx) {
 function instance($$self, $$props, $$invalidate) {
 	let { price = 0 } = $$props;
 	let { oldPrice = null } = $$props;
-	let { currency = "RB" } = $$props;
+	let { currency = _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_3__.DONATE } = $$props;
 	let { size = "" } = $$props;
 	const fmt = v => (0,api_formatter__WEBPACK_IMPORTED_MODULE_1__.format)("money", Math.round(v || 0)) || "0";
 
@@ -92774,7 +94322,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _Img_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Img.svelte */ "./src/views/donate/ui/Img.svelte");
 /* harmony import */ var _Icon_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
 /* harmony import */ var _Price_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Price.svelte */ "./src/views/donate/ui/Price.svelte");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
 /* src/views/donate/ui/ProductCard.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -92796,7 +94346,7 @@ function get_each_context_1(ctx, list, i) {
 	return child_ctx;
 }
 
-// (34:8) {#if badges && badges.length}
+// (35:8) {#if badges && badges.length}
 function create_if_block_5(ctx) {
 	let div;
 	let each_value_1 = /*badges*/ ctx[8];
@@ -92856,7 +94406,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (36:16) {#each badges as b}
+// (37:16) {#each badges as b}
 function create_each_block_1(ctx) {
 	let span;
 	let t_value = /*b*/ ctx[27].text + "";
@@ -92886,7 +94436,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (42:8) {#if desc}
+// (43:8) {#if desc}
 function create_if_block_4(ctx) {
 	let div;
 	let t;
@@ -92910,7 +94460,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (43:8) {#if shown.length}
+// (44:8) {#if shown.length}
 function create_if_block_2(ctx) {
 	let ul;
 	let t;
@@ -93020,7 +94570,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (45:16) {#each shown as p}
+// (46:16) {#each shown as p}
 function create_each_block(ctx) {
 	let li;
 	let icon_1;
@@ -93063,7 +94613,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (46:16) {#if rest > 0}
+// (47:16) {#if rest > 0}
 function create_if_block_3(ctx) {
 	let li;
 	let t0;
@@ -93090,7 +94640,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (56:12) {:else}
+// (57:12) {:else}
 function create_else_block(ctx) {
 	let div;
 	let current;
@@ -93144,7 +94694,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (51:12) {#if price !== null}
+// (52:12) {#if price !== null}
 function create_if_block(ctx) {
 	let div;
 	let t;
@@ -93212,7 +94762,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (53:20) {#if priceLabel}
+// (54:20) {#if priceLabel}
 function create_if_block_1(ctx) {
 	let span;
 	let t;
@@ -93521,7 +95071,7 @@ function instance($$self, $$props, $$invalidate) {
 	let { maxPerks = 4 } = $$props;
 	let { price = null } = $$props;
 	let { oldPrice = null } = $$props;
-	let { currency = "RB" } = $$props;
+	let { currency = _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__.DONATE } = $$props;
 	let { priceLabel = "" } = $$props;
 	let { badges = [] } = $$props;
 	let { cta = "Купить" } = $$props;
@@ -119229,7 +120779,7 @@ function create_if_block(ctx) {
 
 	let t20_value = (!/*garagesData*/ ctx[2][/*nextType*/ ctx[1]].IsDonate
 	? "Валюты"
-	: "RedBucks") + "";
+	: "UZC") + "";
 
 	let t20;
 	let t21;
@@ -119370,7 +120920,7 @@ function create_if_block(ctx) {
 
 			if (dirty & /*garagesData, nextType*/ 6 && t20_value !== (t20_value = (!/*garagesData*/ ctx[2][/*nextType*/ ctx[1]].IsDonate
 			? "Валюты"
-			: "RedBucks") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t20, t20_value);
+			: "UZC") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t20, t20_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div22);
@@ -122708,8 +124258,8 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "ui-price ui-price--donate");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ui-btn ui-btn--donate ui-btn--icon");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "aria-label", "Пополнить RB");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "title", "Пополнить RB");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "aria-label", "Пополнить UZC");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "title", "Пополнить UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "ui-balance ui-balance--donate mm-balance");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "title", "Донат-валюта");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ui-btn ui-btn--ghost ui-btn--icon");
@@ -123812,7 +125362,7 @@ function create_fragment(ctx) {
 			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			section1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
 			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
@@ -124331,7 +125881,7 @@ function instance($$self, $$props, $$invalidate) {
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty & /*p*/ 1) {
-			// ── Состояние: наличные + банк (RB отдельно, не суммируется) ──
+			// ── Состояние: наличные + банк (UZC отдельно, не суммируется) ──
 			$: $$invalidate(2, total = p.money + p.bank);
 		}
 
@@ -125449,6 +126999,2762 @@ class CharStats extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteCompo
 if (false) {}
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (CharStats);
+
+
+/***/ }),
+
+/***/ "./src/views/plates/Plate.svelte":
+/*!***************************************!*\
+  !*** ./src/views/plates/Plate.svelte ***!
+  \***************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var _ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/ui/ds/plate.js */ "./src/ui/ds/plate.js");
+/* src/views/plates/Plate.svelte generated by Svelte v3.59.2 */
+
+
+
+
+function create_if_block(ctx) {
+	let span;
+	let t;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*showRegion*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "pl-plate__region");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*showRegion*/ 8) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, /*showRegion*/ ctx[3]);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let span4;
+	let t0;
+	let span0;
+	let t1;
+	let t2;
+	let span3;
+	let span4_class_value;
+	let span4_title_value;
+	let if_block = /*showRegion*/ ctx[3] && create_if_block(ctx);
+
+	return {
+		c() {
+			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			if (if_block) if_block.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*showMain*/ ctx[2]);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+
+			span3.innerHTML = `<span class="pl-plate__stripes"><i></i><i></i><i></i></span> 
+        <span class="pl-plate__uz">UZ</span>`;
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "pl-plate__main");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "pl-plate__flag");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "aria-label", "UZ");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", span4_class_value = "pl-plate pl-plate--" + /*size*/ ctx[0] + " " + /*cls*/ ctx[1]);
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "title", span4_title_value = /*showRegion*/ ctx[3]
+			? `${/*showRegion*/ ctx[3]} ${/*showMain*/ ctx[2]}`
+			: /*showMain*/ ctx[2]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span4, anchor);
+			if (if_block) if_block.m(span4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, span3);
+		},
+		p(ctx, [dirty]) {
+			if (/*showRegion*/ ctx[3]) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block(ctx);
+					if_block.c();
+					if_block.m(span4, t0);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+
+			if (dirty & /*showMain*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, /*showMain*/ ctx[2]);
+
+			if (dirty & /*size, cls*/ 3 && span4_class_value !== (span4_class_value = "pl-plate pl-plate--" + /*size*/ ctx[0] + " " + /*cls*/ ctx[1])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", span4_class_value);
+			}
+
+			if (dirty & /*showRegion, showMain*/ 12 && span4_title_value !== (span4_title_value = /*showRegion*/ ctx[3]
+			? `${/*showRegion*/ ctx[3]} ${/*showMain*/ ctx[2]}`
+			: /*showMain*/ ctx[2])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "title", span4_title_value);
+			}
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span4);
+			if (if_block) if_block.d();
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let parsed;
+	let showRegion;
+	let showMain;
+	let { number = "" } = $$props;
+	let { size = "m" } = $$props;
+	let { region = null } = $$props;
+	let { main = null } = $$props;
+	let { class: cls = "" } = $$props;
+
+	$$self.$$set = $$props => {
+		if ('number' in $$props) $$invalidate(4, number = $$props.number);
+		if ('size' in $$props) $$invalidate(0, size = $$props.size);
+		if ('region' in $$props) $$invalidate(5, region = $$props.region);
+		if ('main' in $$props) $$invalidate(6, main = $$props.main);
+		if ('class' in $$props) $$invalidate(1, cls = $$props.class);
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*number*/ 16) {
+			$: $$invalidate(7, parsed = (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__.parsePlate)(number));
+		}
+
+		if ($$self.$$.dirty & /*region, parsed*/ 160) {
+			$: $$invalidate(3, showRegion = region != null ? region : parsed ? parsed.region : "");
+		}
+
+		if ($$self.$$.dirty & /*main, parsed, number*/ 208) {
+			$: $$invalidate(2, showMain = main != null
+			? main
+			: parsed ? parsed.main : (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__.normalizePlate)(number));
+		}
+	};
+
+	return [size, cls, showMain, showRegion, number, region, main, parsed];
+}
+
+class Plate extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {
+			number: 4,
+			size: 0,
+			region: 5,
+			main: 6,
+			class: 1
+		});
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Plate);
+
+
+/***/ }),
+
+/***/ "./src/views/plates/PlateEditor.svelte":
+/*!*********************************************!*\
+  !*** ./src/views/plates/PlateEditor.svelte ***!
+  \*********************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/ui/ds/Icon.svelte */ "./src/ui/ds/Icon.svelte");
+/* harmony import */ var _ui_ds_SrvDropdown_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/ui/ds/SrvDropdown.svelte */ "./src/ui/ds/SrvDropdown.svelte");
+/* harmony import */ var _ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/ui/ds/fmt.js */ "./src/ui/ds/fmt.js");
+/* harmony import */ var _ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @/ui/ds/plate.js */ "./src/ui/ds/plate.js");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
+/* harmony import */ var _Plate_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./Plate.svelte */ "./src/views/plates/Plate.svelte");
+/* src/views/plates/PlateEditor.svelte generated by Svelte v3.59.2 */
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[39] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[39] = list[i];
+	return child_ctx;
+}
+
+// (184:4) {:else}
+function create_else_block_2(ctx) {
+	let div1;
+
+	return {
+		c() {
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.innerHTML = `<div class="ui-empty__title">Загрузка…</div>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ui-empty");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (130:20) 
+function create_if_block_4(ctx) {
+	let t0;
+	let div0;
+	let plate;
+	let t1;
+	let div1;
+	let span0;
+	let t2;
+	let b;
+	let t3_value = /*draft*/ ctx[1].region + "";
+	let t3;
+	let t4;
+	let t5_value = (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_5__.regionName)(/*draft*/ ctx[1].region, /*regions*/ ctx[5]) + "";
+	let t5;
+	let t6;
+	let srvdropdown;
+	let t7;
+	let t8;
+	let div2;
+	let button0;
+	let span1;
+	let span2;
+	let t10;
+	let t11_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*spinDigitsPrice*/ ctx[10]) + "";
+	let t11;
+	let t12;
+	let t13;
+	let button0_disabled_value;
+	let t14;
+	let t15;
+	let div3;
+	let button1;
+	let icon;
+	let t16;
+	let span3;
+	let t18;
+	let button1_class_value;
+	let button1_disabled_value;
+	let t19;
+	let show_if;
+	let current_block_type_index;
+	let if_block4;
+	let t20;
+	let current_block_type_index_1;
+	let if_block5;
+	let if_block5_anchor;
+	let current;
+	let mounted;
+	let dispose;
+	let if_block0 = /*legal*/ ctx[4] && create_if_block_11(ctx);
+
+	plate = new _Plate_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				size: "l",
+				number: /*draft*/ ctx[1].number,
+				region: /*draft*/ ctx[1].region,
+				main: /*animText*/ ctx[7] != null
+				? /*animText*/ ctx[7]
+				: /*mainOf*/ ctx[17](/*draft*/ ctx[1]),
+				class: /*anim*/ ctx[6] ? "is-spinning" : ""
+			}
+		});
+
+	srvdropdown = new _ui_ds_SrvDropdown_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+			props: {
+				value: /*draft*/ ctx[1].region,
+				options: /*regionOptions*/ ctx[15],
+				width: "calc(16 * var(--srv-rem))",
+				disabled: /*busy*/ ctx[0] || !!/*anim*/ ctx[6]
+			}
+		});
+
+	srvdropdown.$on("change", /*onRegion*/ ctx[19]);
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*regionPrice*/ ctx[14] > 0) return create_if_block_10;
+		return create_else_block_1;
+	}
+
+	let current_block_type = select_block_type_1(ctx, [-1, -1]);
+	let if_block1 = current_block_type(ctx);
+	let if_block2 = !/*legal*/ ctx[4] && create_if_block_9(ctx);
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "package" } });
+	let if_block3 = /*savePrice*/ ctx[9] > 0 && create_if_block_8(ctx);
+	const if_block_creators = [create_if_block_6, create_if_block_7];
+	const if_blocks = [];
+
+	function select_block_type_2(ctx, dirty) {
+		if (dirty[0] & /*balance, savePrice, spinDigitsPrice, legal*/ 1808) show_if = null;
+		if (show_if == null) show_if = !!(/*balance*/ ctx[8] < Math.min(/*savePrice*/ ctx[9], /*spinDigitsPrice*/ ctx[10]) && !/*legal*/ ctx[4]);
+		if (show_if) return 0;
+		if (/*legal*/ ctx[4] && /*balance*/ ctx[8] < /*spinDigitsPrice*/ ctx[10]) return 1;
+		return -1;
+	}
+
+	if (~(current_block_type_index = select_block_type_2(ctx, [-1, -1]))) {
+		if_block4 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	}
+
+	const if_block_creators_1 = [create_if_block_5, create_else_block];
+	const if_blocks_1 = [];
+
+	function select_block_type_3(ctx, dirty) {
+		if (/*legal*/ ctx[4]) return 0;
+		return 1;
+	}
+
+	current_block_type_index_1 = select_block_type_3(ctx, [-1, -1]);
+	if_block5 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+
+	return {
+		c() {
+			if (if_block0) if_block0.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate.$$.fragment);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Регион: ");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(srvdropdown.$$.fragment);
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block1.c();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Крутить цифры";
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("· ");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*cur*/ ctx[16]);
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span3.textContent = "Сохранить в инвентарь";
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block3) if_block3.c();
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block4) if_block4.c();
+			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block5.c();
+			if_block5_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pl-hero");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "pl-region__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl-region");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "pl-btn__price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span2, "is-short", /*balance*/ ctx[8] < /*spinDigitsPrice*/ ctx[10]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ui-btn ui-btn--secondary ui-btn--l");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
+			button0.disabled = button0_disabled_value = !/*can*/ ctx[18](/*spinDigitsPrice*/ ctx[10]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "pl-actions");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", button1_class_value = "ui-btn " + (/*legal*/ ctx[4] ? 'ui-btn--donate' : 'ui-btn--primary') + " ui-btn--l");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			button1.disabled = button1_disabled_value = !/*can*/ ctx[18](/*savePrice*/ ctx[9]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "pl-save");
+		},
+		m(target, anchor) {
+			if (if_block0) if_block0.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(srvdropdown, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t7);
+			if_block1.m(div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t8, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t14);
+			if (if_block2) if_block2.m(div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t15, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, button1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t18);
+			if (if_block3) if_block3.m(button1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t19);
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].m(div3, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t20, anchor);
+			if_blocks_1[current_block_type_index_1].m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block5_anchor, anchor);
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_2*/ ctx[30]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*save*/ ctx[21])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (/*legal*/ ctx[4]) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_11(ctx);
+					if_block0.c();
+					if_block0.m(t0.parentNode, t0);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			const plate_changes = {};
+			if (dirty[0] & /*draft*/ 2) plate_changes.number = /*draft*/ ctx[1].number;
+			if (dirty[0] & /*draft*/ 2) plate_changes.region = /*draft*/ ctx[1].region;
+
+			if (dirty[0] & /*animText, draft*/ 130) plate_changes.main = /*animText*/ ctx[7] != null
+			? /*animText*/ ctx[7]
+			: /*mainOf*/ ctx[17](/*draft*/ ctx[1]);
+
+			if (dirty[0] & /*anim*/ 64) plate_changes.class = /*anim*/ ctx[6] ? "is-spinning" : "";
+			plate.$set(plate_changes);
+			if ((!current || dirty[0] & /*draft*/ 2) && t3_value !== (t3_value = /*draft*/ ctx[1].region + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+			if ((!current || dirty[0] & /*draft, regions*/ 34) && t5_value !== (t5_value = (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_5__.regionName)(/*draft*/ ctx[1].region, /*regions*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+			const srvdropdown_changes = {};
+			if (dirty[0] & /*draft*/ 2) srvdropdown_changes.value = /*draft*/ ctx[1].region;
+			if (dirty[0] & /*regionOptions*/ 32768) srvdropdown_changes.options = /*regionOptions*/ ctx[15];
+			if (dirty[0] & /*busy, anim*/ 65) srvdropdown_changes.disabled = /*busy*/ ctx[0] || !!/*anim*/ ctx[6];
+			srvdropdown.$set(srvdropdown_changes);
+
+			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block1) {
+				if_block1.p(ctx, dirty);
+			} else {
+				if_block1.d(1);
+				if_block1 = current_block_type(ctx);
+
+				if (if_block1) {
+					if_block1.c();
+					if_block1.m(div1, null);
+				}
+			}
+
+			if ((!current || dirty[0] & /*spinDigitsPrice*/ 1024) && t11_value !== (t11_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*spinDigitsPrice*/ ctx[10]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
+			if (!current || dirty[0] & /*cur*/ 65536) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, /*cur*/ ctx[16]);
+
+			if (!current || dirty[0] & /*balance, spinDigitsPrice*/ 1280) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span2, "is-short", /*balance*/ ctx[8] < /*spinDigitsPrice*/ ctx[10]);
+			}
+
+			if (!current || dirty[0] & /*spinDigitsPrice*/ 1024 && button0_disabled_value !== (button0_disabled_value = !/*can*/ ctx[18](/*spinDigitsPrice*/ ctx[10]))) {
+				button0.disabled = button0_disabled_value;
+			}
+
+			if (!/*legal*/ ctx[4]) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+				} else {
+					if_block2 = create_if_block_9(ctx);
+					if_block2.c();
+					if_block2.m(div2, null);
+				}
+			} else if (if_block2) {
+				if_block2.d(1);
+				if_block2 = null;
+			}
+
+			if (/*savePrice*/ ctx[9] > 0) {
+				if (if_block3) {
+					if_block3.p(ctx, dirty);
+				} else {
+					if_block3 = create_if_block_8(ctx);
+					if_block3.c();
+					if_block3.m(button1, null);
+				}
+			} else if (if_block3) {
+				if_block3.d(1);
+				if_block3 = null;
+			}
+
+			if (!current || dirty[0] & /*legal*/ 16 && button1_class_value !== (button1_class_value = "ui-btn " + (/*legal*/ ctx[4] ? 'ui-btn--donate' : 'ui-btn--primary') + " ui-btn--l")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", button1_class_value);
+			}
+
+			if (!current || dirty[0] & /*savePrice*/ 512 && button1_disabled_value !== (button1_disabled_value = !/*can*/ ctx[18](/*savePrice*/ ctx[9]))) {
+				button1.disabled = button1_disabled_value;
+			}
+
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type_2(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if (~current_block_type_index) {
+					if_blocks[current_block_type_index].p(ctx, dirty);
+				}
+			} else {
+				if (if_block4) {
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+						if_blocks[previous_block_index] = null;
+					});
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				}
+
+				if (~current_block_type_index) {
+					if_block4 = if_blocks[current_block_type_index];
+
+					if (!if_block4) {
+						if_block4 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+						if_block4.c();
+					} else {
+						if_block4.p(ctx, dirty);
+					}
+
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block4, 1);
+					if_block4.m(div3, null);
+				} else {
+					if_block4 = null;
+				}
+			}
+
+			let previous_block_index_1 = current_block_type_index_1;
+			current_block_type_index_1 = select_block_type_3(ctx, dirty);
+
+			if (current_block_type_index_1 === previous_block_index_1) {
+				if_blocks_1[current_block_type_index_1].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks_1[previous_block_index_1], 1, 1, () => {
+					if_blocks_1[previous_block_index_1] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block5 = if_blocks_1[current_block_type_index_1];
+
+				if (!if_block5) {
+					if_block5 = if_blocks_1[current_block_type_index_1] = if_block_creators_1[current_block_type_index_1](ctx);
+					if_block5.c();
+				} else {
+					if_block5.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block5, 1);
+				if_block5.m(if_block5_anchor.parentNode, if_block5_anchor);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(srvdropdown.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block5);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(srvdropdown.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block5);
+			current = false;
+		},
+		d(detaching) {
+			if (if_block0) if_block0.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(srvdropdown);
+			if_block1.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t8);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			if (if_block2) if_block2.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t15);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (if_block3) if_block3.d();
+
+			if (~current_block_type_index) {
+				if_blocks[current_block_type_index].d();
+			}
+
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t20);
+			if_blocks_1[current_block_type_index_1].d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block5_anchor);
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+// (89:4) {#if legal && !draft}
+function create_if_block(ctx) {
+	let div3;
+	let t5;
+	let t6;
+	let t7;
+	let t8;
+	let div4;
+	let icon;
+	let span1;
+	let t9;
+
+	let t10_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*letterSets*/ ctx[2].length
+	? Math.min.apply(null, /*letterSets*/ ctx[2].map(func))
+	: 0) + "";
+
+	let t10;
+	let t11;
+	let t12_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*premiumFrom*/ ctx[3]) + "";
+	let t12;
+	let t13;
+	let t14;
+	let t15;
+	let t16_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*spinDigitsPrice*/ ctx[10]) + "";
+	let t16;
+	let t17;
+	let t18;
+	let t19;
+	let current;
+	let if_block0 = /*letterSets*/ ctx[2].length === 0 && create_if_block_3(ctx);
+	let if_block1 = /*premiumSets*/ ctx[12].length && create_if_block_2(ctx);
+	let if_block2 = /*commonSets*/ ctx[13].length && create_if_block_1(ctx);
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "info", size: "sm" } });
+
+	return {
+		c() {
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div3.innerHTML = `<span class="pl-step__num">1</span> 
+            <div><div class="pl-step__title">Выберите буквы</div> 
+                <div class="pl-step__sub">Буквы фиксируются после покупки, цифры крутятся отдельно</div></div>`;
+
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Купить за ");
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("–");
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t12_value);
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE);
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(": после покупки буквы фиксированы, цифры — случайные, их можно крутить за ");
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE);
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "pl-step");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "pl-hint");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t5, anchor);
+			if (if_block0) if_block0.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t6, anchor);
+			if (if_block1) if_block1.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t7, anchor);
+			if (if_block2) if_block2.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t8, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t19);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (/*letterSets*/ ctx[2].length === 0) {
+				if (if_block0) {
+					
+				} else {
+					if_block0 = create_if_block_3(ctx);
+					if_block0.c();
+					if_block0.m(t6.parentNode, t6);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (/*premiumSets*/ ctx[12].length) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+
+					if (dirty[0] & /*premiumSets*/ 4096) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					}
+				} else {
+					if_block1 = create_if_block_2(ctx);
+					if_block1.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					if_block1.m(t7.parentNode, t7);
+				}
+			} else if (if_block1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1, 1, 1, () => {
+					if_block1 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (/*commonSets*/ ctx[13].length) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+
+					if (dirty[0] & /*commonSets*/ 8192) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					}
+				} else {
+					if_block2 = create_if_block_1(ctx);
+					if_block2.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					if_block2.m(t8.parentNode, t8);
+				}
+			} else if (if_block2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2, 1, 1, () => {
+					if_block2 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if ((!current || dirty[0] & /*letterSets*/ 4) && t10_value !== (t10_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*letterSets*/ ctx[2].length
+			? Math.min.apply(null, /*letterSets*/ ctx[2].map(func))
+			: 0) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
+
+			if ((!current || dirty[0] & /*premiumFrom*/ 8) && t12_value !== (t12_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*premiumFrom*/ ctx[3]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t12, t12_value);
+			if ((!current || dirty[0] & /*spinDigitsPrice*/ 1024) && t16_value !== (t16_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*spinDigitsPrice*/ ctx[10]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t5);
+			if (if_block0) if_block0.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t6);
+			if (if_block1) if_block1.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t7);
+			if (if_block2) if_block2.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t8);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (131:8) {#if legal}
+function create_if_block_11(ctx) {
+	let div3;
+	let span;
+	let t1;
+	let div2;
+	let div0;
+	let t3;
+	let div1;
+	let t4;
+	let t5_value = /*draft*/ ctx[1].letters + "";
+	let t5;
+	let t6;
+
+	return {
+		c() {
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "2";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Цифры";
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Буквы «");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("» куплены · регион меняется бесплатно");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "pl-step__num");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pl-step__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl-step__sub");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "pl-step");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*draft*/ 2 && t5_value !== (t5_value = /*draft*/ ctx[1].letters + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
+		}
+	};
+}
+
+// (150:12) {:else}
+function create_else_block_1(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "смена бесплатно";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "pl-region__price");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (148:12) {#if regionPrice > 0}
+function create_if_block_10(ctx) {
+	let span;
+	let t0;
+	let t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*regionPrice*/ ctx[14]) + "";
+	let t1;
+	let t2;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("смена · ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "pl-region__price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span, "is-short", /*balance*/ ctx[8] < /*regionPrice*/ ctx[14]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*regionPrice*/ 16384 && t1_value !== (t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*regionPrice*/ ctx[14]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*balance, regionPrice*/ 16640) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span, "is-short", /*balance*/ ctx[8] < /*regionPrice*/ ctx[14]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (159:12) {#if !legal}
+function create_if_block_9(ctx) {
+	let button;
+	let span0;
+	let span1;
+	let t1;
+	let t2_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*spinLettersPrice*/ ctx[11]) + "";
+	let t2;
+	let t3;
+	let t4;
+	let button_disabled_value;
+	let mounted;
+	let dispose;
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Крутить буквы";
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("· ");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*cur*/ ctx[16]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "pl-btn__price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "is-short", /*balance*/ ctx[8] < /*spinLettersPrice*/ ctx[11]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--secondary ui-btn--l");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			button.disabled = button_disabled_value = !/*can*/ ctx[18](/*spinLettersPrice*/ ctx[11]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t4);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_3*/ ctx[31]);
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*spinLettersPrice*/ 2048 && t2_value !== (t2_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*spinLettersPrice*/ ctx[11]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*cur*/ 65536) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, /*cur*/ ctx[16]);
+
+			if (dirty[0] & /*balance, spinLettersPrice*/ 2304) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span1, "is-short", /*balance*/ ctx[8] < /*spinLettersPrice*/ ctx[11]);
+			}
+
+			if (dirty[0] & /*spinLettersPrice*/ 2048 && button_disabled_value !== (button_disabled_value = !/*can*/ ctx[18](/*spinLettersPrice*/ ctx[11]))) {
+				button.disabled = button_disabled_value;
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (170:16) {#if savePrice > 0}
+function create_if_block_8(ctx) {
+	let span;
+	let t0;
+	let t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*savePrice*/ ctx[9]) + "";
+	let t1;
+	let t2;
+	let t3;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("· ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*cur*/ ctx[16]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "pl-btn__price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span, "is-short", /*balance*/ ctx[8] < /*savePrice*/ ctx[9]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t3);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*savePrice*/ 512 && t1_value !== (t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*savePrice*/ ctx[9]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*cur*/ 65536) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*cur*/ ctx[16]);
+
+			if (dirty[0] & /*balance, savePrice*/ 768) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(span, "is-short", /*balance*/ ctx[8] < /*savePrice*/ ctx[9]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (174:57) 
+function create_if_block_7(ctx) {
+	let span1;
+	let icon;
+	let span0;
+	let current;
+
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+			props: { name: "triangle-alert", size: "sm" }
+		});
+
+	return {
+		c() {
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = `Недостаточно ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE} для прокрутки`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "pl-save__warn");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, span1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (172:12) {#if balance < Math.min(savePrice, spinDigitsPrice) && !legal}
+function create_if_block_6(ctx) {
+	let span1;
+	let icon;
+	let span0;
+	let current;
+
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+			props: { name: "triangle-alert", size: "sm" }
+		});
+
+	return {
+		c() {
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Недостаточно $ на руках";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "pl-save__warn");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, span1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (181:8) {:else}
+function create_else_block(ctx) {
+	let div;
+	let icon;
+	let span;
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "info", size: "sm" } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Первый вариант — бесплатно. Номер становится предметом: его можно поставить на свою машину, продать или передать.";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "pl-hint");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (179:8) {#if legal}
+function create_if_block_5(ctx) {
+	let div;
+	let icon;
+	let span;
+	let t0;
+	let t1;
+	let t2;
+	let t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*draft*/ ctx[1].paid || 0) + "";
+	let t3;
+	let t4;
+	let t5;
+	let t6;
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "info", size: "sm" } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Незавершённый номер при закрытии не возвращает ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(". Потрачено: ");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "pl-hint");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t6);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if ((!current || dirty[0] & /*draft*/ 2) && t3_value !== (t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*draft*/ ctx[1].paid || 0) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (98:8) {#if letterSets.length === 0}
+function create_if_block_3(ctx) {
+	let div1;
+
+	return {
+		c() {
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.innerHTML = `<div class="ui-empty__title">Список буквосочетаний пуст</div>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ui-empty");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (101:8) {#if premiumSets.length}
+function create_if_block_2(ctx) {
+	let div0;
+	let icon;
+	let span;
+	let t1;
+	let div1;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "crown", size: "sm" } });
+	let each_value_1 = /*premiumSets*/ ctx[12];
+	const get_key = ctx => /*l*/ ctx[39].code;
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		let child_ctx = get_each_context_1(ctx, each_value_1, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block_1(key, child_ctx));
+	}
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Красивые";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pl-sets__head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl-sets");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*busy, balance, premiumSets, start*/ 4198657) {
+				each_value_1 = /*premiumSets*/ ctx[12];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_1, each_1_lookup, div1, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block_1, null, get_each_context_1);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+
+			for (let i = 0; i < each_value_1.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+		}
+	};
+}
+
+// (104:16) {#each premiumSets as l (l.code)}
+function create_each_block_1(key_1, ctx) {
+	let button;
+	let plate;
+	let t0;
+	let span2;
+	let span0;
+	let t2;
+	let span1;
+	let icon;
+	let t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*l*/ ctx[39].price) + "";
+	let t3;
+	let t4;
+	let button_disabled_value;
+	let current;
+	let mounted;
+	let dispose;
+
+	plate = new _Plate_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				size: "s",
+				region: "01",
+				main: `899 ${/*l*/ ctx[39].code}`
+			}
+		});
+
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "gem", size: "sm" } });
+
+	function click_handler() {
+		return /*click_handler*/ ctx[28](/*l*/ ctx[39]);
+	}
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Красивый";
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ui-badge ui-badge--vip");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ui-price ui-price--donate ui-price--sm");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "pl-set__row");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "pl-set pl-set--premium");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			button.disabled = button_disabled_value = /*busy*/ ctx[0] || /*balance*/ ctx[8] < /*l*/ ctx[39].price;
+			this.first = button;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, span1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t4);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const plate_changes = {};
+			if (dirty[0] & /*premiumSets*/ 4096) plate_changes.main = `899 ${/*l*/ ctx[39].code}`;
+			plate.$set(plate_changes);
+			if ((!current || dirty[0] & /*premiumSets*/ 4096) && t3_value !== (t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*l*/ ctx[39].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (!current || dirty[0] & /*busy, balance, premiumSets*/ 4353 && button_disabled_value !== (button_disabled_value = /*busy*/ ctx[0] || /*balance*/ ctx[8] < /*l*/ ctx[39].price)) {
+				button.disabled = button_disabled_value;
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (115:8) {#if commonSets.length}
+function create_if_block_1(ctx) {
+	let div0;
+	let t1;
+	let div1;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let current;
+	let each_value = /*commonSets*/ ctx[13];
+	const get_key = ctx => /*l*/ ctx[39].code;
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
+	}
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.innerHTML = `<span>Обычные</span>`;
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pl-sets__head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl-sets");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*busy, balance, commonSets, start*/ 4202753) {
+				each_value = /*commonSets*/ ctx[13];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div1, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, null, get_each_context);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+		},
+		i(local) {
+			if (current) return;
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+		}
+	};
+}
+
+// (118:16) {#each commonSets as l (l.code)}
+function create_each_block(key_1, ctx) {
+	let button;
+	let plate;
+	let t0;
+	let span2;
+	let span0;
+	let t2;
+	let span1;
+	let icon;
+	let t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*l*/ ctx[39].price) + "";
+	let t3;
+	let t4;
+	let button_disabled_value;
+	let current;
+	let mounted;
+	let dispose;
+
+	plate = new _Plate_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				size: "s",
+				region: "01",
+				main: `899 ${/*l*/ ctx[39].code}`
+			}
+		});
+
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: { name: "gem", size: "sm" } });
+
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[29](/*l*/ ctx[39]);
+	}
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Обычный";
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ui-badge");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ui-price ui-price--donate ui-price--sm");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "pl-set__row");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "pl-set");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			button.disabled = button_disabled_value = /*busy*/ ctx[0] || /*balance*/ ctx[8] < /*l*/ ctx[39].price;
+			this.first = button;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, span1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t4);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			const plate_changes = {};
+			if (dirty[0] & /*commonSets*/ 8192) plate_changes.main = `899 ${/*l*/ ctx[39].code}`;
+			plate.$set(plate_changes);
+			if ((!current || dirty[0] & /*commonSets*/ 8192) && t3_value !== (t3_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*l*/ ctx[39].price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (!current || dirty[0] & /*busy, balance, commonSets*/ 8449 && button_disabled_value !== (button_disabled_value = /*busy*/ ctx[0] || /*balance*/ ctx[8] < /*l*/ ctx[39].price)) {
+				button.disabled = button_disabled_value;
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div;
+	let current_block_type_index;
+	let if_block;
+	let current;
+	const if_block_creators = [create_if_block, create_if_block_4, create_else_block_2];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*legal*/ ctx[4] && !/*draft*/ ctx[1]) return 0;
+		if (/*draft*/ ctx[1]) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type(ctx, [-1, -1]);
+	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "pl-editor");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "is-legal", /*legal*/ ctx[4]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			if_blocks[current_block_type_index].m(div, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block = if_blocks[current_block_type_index];
+
+				if (!if_block) {
+					if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block.c();
+				} else {
+					if_block.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if_block.m(div, null);
+			}
+
+			if (!current || dirty[0] & /*legal*/ 16) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "is-legal", /*legal*/ ctx[4]);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if_blocks[current_block_type_index].d();
+		}
+	};
+}
+
+const LETTERS = "ABCDEFGHJKLMNPRSTUVWXYZ";
+const func = l => l.price;
+
+function instance($$self, $$props, $$invalidate) {
+	let legal;
+	let draft;
+	let regions;
+	let prices;
+	let letterSets;
+	let balance;
+	let cur;
+	let regionOptions;
+	let spinDigitsPrice;
+	let spinLettersPrice;
+	let regionPrice;
+	let savePrice;
+	let premiumFrom;
+	let commonSets;
+	let premiumSets;
+	let { mode = "private" } = $$props;
+	let { state = null } = $$props;
+	let { busy = false } = $$props;
+	const dispatch = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.createEventDispatcher)();
+
+	// ── Анимация прокрутки 0,5 с: пока крутится — случайные символы, затем новые значения
+	let anim = null; // { what: "digits" | "letters" | "all" }
+
+	let animText = null; // текст таблички во время анимации
+	let timer = null, stopTimer = null;
+	let lastDigits = null, lastLetters = null;
+
+	const mainOf = d => !d
+	? ""
+	: d.kind === "legal"
+		? `${d.digits} ${d.letters}`
+		: `${d.letters[0]} ${d.digits} ${d.letters.slice(1)}`;
+
+	const rndDigits = () => String(Math.floor(Math.random() * 1000)).padStart(3, "0");
+
+	const rndLetters = n => {
+		let s = "";
+		for (let i = 0; i < n; i++) s += LETTERS[Math.floor(Math.random() * LETTERS.length)];
+		return s;
+	};
+
+	const startAnim = (what, d) => {
+		stopAnim();
+		$$invalidate(6, anim = { what });
+
+		const tick = () => {
+			const digits = what === "letters" ? d.digits : rndDigits();
+			const letters = what === "digits" ? d.letters : rndLetters(3);
+			$$invalidate(7, animText = mainOf({ kind: d.kind, digits, letters }));
+		};
+
+		tick();
+		timer = setInterval(tick, 60);
+		stopTimer = setTimeout(stopAnim, 500);
+	};
+
+	const stopAnim = () => {
+		if (timer) clearInterval(timer);
+		if (stopTimer) clearTimeout(stopTimer);
+		timer = stopTimer = null;
+		$$invalidate(6, anim = null);
+		$$invalidate(7, animText = null);
+	};
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(stopAnim);
+	const can = price => !busy && !anim && balance >= price;
+
+	const onRegion = e => {
+		if (draft && e.detail !== draft.region) dispatch("region", e.detail);
+	};
+
+	const spin = what => {
+		if (can(what === "letters" ? spinLettersPrice : spinDigitsPrice)) dispatch("spin", what);
+	};
+
+	const save = () => {
+		if (can(savePrice)) dispatch("save");
+	};
+
+	const start = (code, price) => {
+		if (!busy && balance >= price) dispatch("start", code);
+	};
+
+	const click_handler = l => start(l.code, l.price);
+	const click_handler_1 = l => start(l.code, l.price);
+	const click_handler_2 = () => spin("digits");
+	const click_handler_3 = () => spin("letters");
+
+	$$self.$$set = $$props => {
+		if ('mode' in $$props) $$invalidate(23, mode = $$props.mode);
+		if ('state' in $$props) $$invalidate(24, state = $$props.state);
+		if ('busy' in $$props) $$invalidate(0, busy = $$props.busy);
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty[0] & /*mode*/ 8388608) {
+			$: $$invalidate(4, legal = mode === "legal");
+		}
+
+		if ($$self.$$.dirty[0] & /*state*/ 16777216) {
+			$: $$invalidate(1, draft = state && state.draft);
+		}
+
+		if ($$self.$$.dirty[0] & /*state*/ 16777216) {
+			$: $$invalidate(5, regions = state && state.regions && state.regions.length
+			? state.regions
+			: _ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_5__.REGIONS);
+		}
+
+		if ($$self.$$.dirty[0] & /*state*/ 16777216) {
+			$: $$invalidate(27, prices = state && state.prices || {});
+		}
+
+		if ($$self.$$.dirty[0] & /*state*/ 16777216) {
+			$: $$invalidate(2, letterSets = state && state.letterSets || []);
+		}
+
+		if ($$self.$$.dirty[0] & /*state, legal*/ 16777232) {
+			$: $$invalidate(8, balance = state
+			? legal
+				? Number(state.redbucks) || 0
+				: Number(state.money) || 0
+			: 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*legal*/ 16) {
+			$: $$invalidate(16, cur = legal ? _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE : "$");
+		}
+
+		if ($$self.$$.dirty[0] & /*regions*/ 32) {
+			$: $$invalidate(15, regionOptions = regions.map(r => ({
+				value: r.code,
+				label: `${r.code} · ${r.name}`
+			})));
+		}
+
+		if ($$self.$$.dirty[0] & /*prices*/ 134217728) {
+			$: $$invalidate(10, spinDigitsPrice = Number(prices.spinDigits) || 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*prices*/ 134217728) {
+			$: $$invalidate(11, spinLettersPrice = Number(prices.spinLetters) || 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*legal, prices*/ 134217744) {
+			$: $$invalidate(14, regionPrice = legal ? 0 : Number(prices.regionChange) || 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*legal, prices*/ 134217744) {
+			$: $$invalidate(9, savePrice = legal ? 0 : Number(prices.registration) || 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*letterSets*/ 4) {
+			$: $$invalidate(3, premiumFrom = letterSets.length
+			? Math.max.apply(null, letterSets.map(l => Number(l.price) || 0))
+			: 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*letterSets, premiumFrom*/ 12) {
+			$: $$invalidate(13, commonSets = letterSets.filter(l => (Number(l.price) || 0) < premiumFrom || letterSets.length === 1));
+		}
+
+		if ($$self.$$.dirty[0] & /*letterSets, premiumFrom*/ 12) {
+			$: $$invalidate(12, premiumSets = letterSets.filter(l => (Number(l.price) || 0) >= premiumFrom && letterSets.length > 1));
+		}
+
+		if ($$self.$$.dirty[0] & /*draft, lastDigits, lastLetters*/ 100663298) {
+			// Черновик обновился с сервера → крутим ту часть, что изменилась
+			$: if (draft) {
+				if (lastDigits !== null && (draft.digits !== lastDigits || draft.letters !== lastLetters)) {
+					const what = draft.letters !== lastLetters && draft.digits !== lastDigits
+					? "all"
+					: draft.letters !== lastLetters ? "letters" : "digits";
+
+					startAnim(what, draft);
+				}
+
+				$$invalidate(25, lastDigits = draft.digits);
+				$$invalidate(26, lastLetters = draft.letters);
+			} else {
+				$$invalidate(25, lastDigits = $$invalidate(26, lastLetters = null));
+			}
+		}
+	};
+
+	return [
+		busy,
+		draft,
+		letterSets,
+		premiumFrom,
+		legal,
+		regions,
+		anim,
+		animText,
+		balance,
+		savePrice,
+		spinDigitsPrice,
+		spinLettersPrice,
+		premiumSets,
+		commonSets,
+		regionPrice,
+		regionOptions,
+		cur,
+		mainOf,
+		can,
+		onRegion,
+		spin,
+		save,
+		start,
+		mode,
+		state,
+		lastDigits,
+		lastLetters,
+		prices,
+		click_handler,
+		click_handler_1,
+		click_handler_2,
+		click_handler_3
+	];
+}
+
+class PlateEditor extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { mode: 23, state: 24, busy: 0 }, null, [-1, -1]);
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (PlateEditor);
+
+
+/***/ }),
+
+/***/ "./src/views/plates/index.svelte":
+/*!***************************************!*\
+  !*** ./src/views/plates/index.svelte ***!
+  \***************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/ui/ds/tokens.css */ "./src/ui/ds/tokens.css");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _ui_ds_bundle_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/ui/ds/bundle.css */ "./src/ui/ds/bundle.css");
+/* harmony import */ var _ui_ds_bundle_css__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_bundle_css__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _plates_scss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./plates.scss */ "./src/views/plates/plates.scss");
+/* harmony import */ var _plates_scss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_plates_scss__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var api_events__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/events */ "./src/api/events.js");
+/* harmony import */ var api_events__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(api_events__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @/ui/ds/Icon.svelte */ "./src/ui/ds/Icon.svelte");
+/* harmony import */ var _ui_ds_SrvDropdown_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @/ui/ds/SrvDropdown.svelte */ "./src/ui/ds/SrvDropdown.svelte");
+/* harmony import */ var _ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @/ui/ds/fmt.js */ "./src/ui/ds/fmt.js");
+/* harmony import */ var _ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @/ui/ds/plate.js */ "./src/ui/ds/plate.js");
+/* harmony import */ var _Plate_svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./Plate.svelte */ "./src/views/plates/Plate.svelte");
+/* harmony import */ var _PlateEditor_svelte__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./PlateEditor.svelte */ "./src/views/plates/PlateEditor.svelte");
+/* src/views/plates/index.svelte generated by Svelte v3.59.2 */
+
+
+const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.globals;
+
+
+
+
+
+
+
+
+
+
+
+
+
+function get_each_context(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[21] = list[i];
+	return child_ctx;
+}
+
+// (113:16) {:else}
+function create_else_block(ctx) {
+	let div;
+	let icon;
+	let span;
+	let current;
+	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { name: "info", size: "sm" } });
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Сохраните номер — он появится в инвентаре, и его можно будет поставить";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "pl-side__pick is-muted");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			current = true;
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+		}
+	};
+}
+
+// (111:48) 
+function create_if_block_2(ctx) {
+	let div;
+	let span;
+	let plate;
+	let current;
+
+	plate = new _Plate_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
+			props: {
+				size: "s",
+				number: /*myPlates*/ ctx[2][0]
+			}
+		});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Поставить номер:";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "pl-side__pick");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate, div, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const plate_changes = {};
+			if (dirty & /*myPlates*/ 4) plate_changes.number = /*myPlates*/ ctx[2][0];
+			plate.$set(plate_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate);
+		}
+	};
+}
+
+// (106:16) {#if myPlates.length > 1}
+function create_if_block_1(ctx) {
+	let div;
+	let span;
+	let t1;
+	let srvdropdown;
+	let updating_value;
+	let current;
+
+	function srvdropdown_value_binding(value) {
+		/*srvdropdown_value_binding*/ ctx[15](value);
+	}
+
+	let srvdropdown_props = {
+		options: /*plateOptions*/ ctx[4],
+		width: "calc(11 * var(--srv-rem))"
+	};
+
+	if (/*pick*/ ctx[1] !== void 0) {
+		srvdropdown_props.value = /*pick*/ ctx[1];
+	}
+
+	srvdropdown = new _ui_ds_SrvDropdown_svelte__WEBPACK_IMPORTED_MODULE_8__.default({ props: srvdropdown_props });
+	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(srvdropdown, 'value', srvdropdown_value_binding));
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Поставить номер:";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(srvdropdown.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "pl-side__pick");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(srvdropdown, div, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const srvdropdown_changes = {};
+			if (dirty & /*plateOptions*/ 16) srvdropdown_changes.options = /*plateOptions*/ ctx[4];
+
+			if (!updating_value && dirty & /*pick*/ 2) {
+				updating_value = true;
+				srvdropdown_changes.value = /*pick*/ ctx[1];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_flush_callback)(() => updating_value = false);
+			}
+
+			srvdropdown.$set(srvdropdown_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(srvdropdown.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(srvdropdown.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(srvdropdown);
+		}
+	};
+}
+
+// (118:20) {#each myCars as car (car.sqlId)}
+function create_each_block(key_1, ctx) {
+	let div2;
+	let div1;
+	let div0;
+	let t0_value = /*modelName*/ ctx[12](/*car*/ ctx[21]) + "";
+	let t0;
+	let t1;
+	let plate;
+	let t2;
+	let button;
+	let t3;
+	let button_disabled_value;
+	let current;
+	let mounted;
+	let dispose;
+
+	plate = new _Plate_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
+			props: {
+				size: "s",
+				number: /*car*/ ctx[21].number
+			}
+		});
+
+	function click_handler() {
+		return /*click_handler*/ ctx[16](/*car*/ ctx[21]);
+	}
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plate.$$.fragment);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Поставить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pl-car__model");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl-car__info");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--secondary ui-btn--s");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			button.disabled = button_disabled_value = !/*pick*/ ctx[1] || /*busy*/ ctx[3];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "pl-car");
+			this.first = div2;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plate, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t3);
+			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if ((!current || dirty & /*myCars*/ 64) && t0_value !== (t0_value = /*modelName*/ ctx[12](/*car*/ ctx[21]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			const plate_changes = {};
+			if (dirty & /*myCars*/ 64) plate_changes.number = /*car*/ ctx[21].number;
+			plate.$set(plate_changes);
+
+			if (!current || dirty & /*pick, busy*/ 10 && button_disabled_value !== (button_disabled_value = !/*pick*/ ctx[1] || /*busy*/ ctx[3])) {
+				button.disabled = button_disabled_value;
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plate.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plate.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plate);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (127:20) {#if !myCars.length}
+function create_if_block(ctx) {
+	let div2;
+
+	return {
+		c() {
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div2.innerHTML = `<div class="ui-empty__title">У вас нет машин</div> 
+                            <div class="ui-empty__text">Номер всё равно можно сохранить в инвентарь — и поставить позже или продать</div>`;
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ui-empty pl-cars__empty");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div8;
+	let div7;
+	let header;
+	let span0;
+	let icon0;
+	let t0;
+	let div2;
+	let t4;
+	let span2;
+	let span1;
+	let icon1;
+	let t5_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_9__.fmt)(/*money*/ ctx[5]) + "";
+	let t5;
+	let t6;
+	let t7;
+	let button;
+	let icon2;
+	let t8;
+	let div6;
+	let section;
+	let plateeditor;
+	let t9;
+	let aside;
+	let div3;
+	let icon3;
+	let span3;
+	let span4;
+	let t11_value = /*myCars*/ ctx[6].length + "";
+	let t11;
+	let t12;
+	let current_block_type_index;
+	let if_block0;
+	let t13;
+	let div4;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let t14;
+	let t15;
+	let div5;
+	let t17;
+	let footer;
+	let current;
+	let mounted;
+	let dispose;
+	icon0 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { name: "car" } });
+	icon1 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { name: "banknote", size: "sm" } });
+	icon2 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { name: "x" } });
+
+	plateeditor = new _PlateEditor_svelte__WEBPACK_IMPORTED_MODULE_12__.default({
+			props: {
+				mode: "private",
+				state: /*state*/ ctx[0],
+				busy: /*busy*/ ctx[3]
+			}
+		});
+
+	plateeditor.$on("region", /*onRegion*/ ctx[8]);
+	plateeditor.$on("spin", /*onSpin*/ ctx[9]);
+	plateeditor.$on("save", /*onSave*/ ctx[10]);
+	icon3 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { name: "car", size: "sm" } });
+	const if_block_creators = [create_if_block_1, create_if_block_2, create_else_block];
+	const if_blocks = [];
+
+	function select_block_type(ctx, dirty) {
+		if (/*myPlates*/ ctx[2].length > 1) return 0;
+		if (/*myPlates*/ ctx[2].length === 1) return 1;
+		return 2;
+	}
+
+	current_block_type_index = select_block_type(ctx, -1);
+	if_block0 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+	let each_value = /*myCars*/ ctx[6];
+	const get_key = ctx => /*car*/ ctx[21].sqlId;
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
+	}
+
+	let if_block1 = !/*myCars*/ ctx[6].length && create_if_block(ctx);
+
+	return {
+		c() {
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			header = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("header");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			div2.innerHTML = `<div class="pl-head__title">Регистрация автономеров</div> 
+                <div class="pl-head__sub">Номер физлица · 01 D 899 RB · оплата наличными</div>`;
+
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon2.$$.fragment);
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			section = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(plateeditor.$$.fragment);
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			aside = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("aside");
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon3.$$.fragment);
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span3.textContent = "Мои машины";
+			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block0.c();
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5.textContent = "Старый номер машины вернётся в инвентарь предметом. Поставить можно и из инвентаря — сидя за рулём своей машины.";
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			footer = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("footer");
+			footer.innerHTML = `<span class="ui-kbd">Esc</span><span>закрыть</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "pl-head__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "pl-head__text");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ui-price ui-price--money");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "ui-balance ui-balance--money");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "title", "Наличные");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--ghost ui-btn--icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", "Закрыть (Esc)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", "Закрыть (Esc)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(header, "class", "pl-head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section, "class", "pl-main");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "ui-badge ui-badge--count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "pl-side__head");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "pl-cars");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "pl-side__hint");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(aside, "class", "pl-side");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "pl-body");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(footer, "class", "pl-foot");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "pl-win");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "role", "dialog");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "aria-label", "Регистрация автономеров");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "srv-ui pl-root");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div8, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, header);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, span0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, span1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(header, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon2, button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, section);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(plateeditor, section, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, aside);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon3, div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t12);
+			if_blocks[current_block_type_index].m(aside, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div4);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div4, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t14);
+			if (if_block1) if_block1.m(div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, footer);
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*onKey*/ ctx[13]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*close*/ ctx[7])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, [dirty]) {
+			if ((!current || dirty & /*money*/ 32) && t5_value !== (t5_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_9__.fmt)(/*money*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+			const plateeditor_changes = {};
+			if (dirty & /*state*/ 1) plateeditor_changes.state = /*state*/ ctx[0];
+			if (dirty & /*busy*/ 8) plateeditor_changes.busy = /*busy*/ ctx[3];
+			plateeditor.$set(plateeditor_changes);
+			if ((!current || dirty & /*myCars*/ 64) && t11_value !== (t11_value = /*myCars*/ ctx[6].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
+			let previous_block_index = current_block_type_index;
+			current_block_type_index = select_block_type(ctx, dirty);
+
+			if (current_block_type_index === previous_block_index) {
+				if_blocks[current_block_type_index].p(ctx, dirty);
+			} else {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_blocks[previous_block_index], 1, 1, () => {
+					if_blocks[previous_block_index] = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+				if_block0 = if_blocks[current_block_type_index];
+
+				if (!if_block0) {
+					if_block0 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+					if_block0.c();
+				} else {
+					if_block0.p(ctx, dirty);
+				}
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
+				if_block0.m(aside, t13);
+			}
+
+			if (dirty & /*pick, busy, install, myCars, modelName*/ 6218) {
+				each_value = /*myCars*/ ctx[6];
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div4, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, t14, get_each_context);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if (!/*myCars*/ ctx[6].length) {
+				if (if_block1) {
+					
+				} else {
+					if_block1 = create_if_block(ctx);
+					if_block1.c();
+					if_block1.m(div4, null);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(plateeditor.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon3.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0);
+
+			for (let i = 0; i < each_value.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
+			}
+
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(plateeditor.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon3.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(each_blocks[i]);
+			}
+
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(plateeditor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon3);
+			if_blocks[current_block_type_index].d();
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+
+			if (if_block1) if_block1.d();
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+function instance($$self, $$props, $$invalidate) {
+	let myCars;
+	let myPlates;
+	let money;
+	let plateOptions;
+	let { viewData = null } = $$props;
+
+	const parse = json => {
+		if (!json) return null;
+		if (typeof json !== "string") return json;
+
+		try {
+			return JSON.parse(json);
+		} catch(e) {
+			return null;
+		}
+	};
+
+	let state = parse(viewData);
+	let busy = false;
+	let busyTimer = null;
+	let pick = ""; // какой номер-предмет ставить (если их несколько)
+	let models = {}; // sqlId → отображаемое имя модели
+
+	const setBusy = () => {
+		$$invalidate(3, busy = true);
+		clearTimeout(busyTimer);
+		busyTimer = setTimeout(() => $$invalidate(3, busy = false), 3000);
+	};
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_4__.onMount)(() => {
+		window.events.addEvent("cef.plates.update", json => {
+			const next = parse(json);
+			if (next) $$invalidate(0, state = next);
+			$$invalidate(3, busy = false);
+			clearTimeout(busyTimer);
+		});
+	});
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_4__.onDestroy)(() => {
+		window.events.removeEvent("cef.plates.update");
+		clearTimeout(busyTimer);
+	});
+
+	const close = () => (0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClient)("client.plates.request.close");
+
+	const onRegion = e => {
+		setBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClient)("client.plates.request.region", e.detail);
+	};
+
+	const onSpin = e => {
+		setBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClient)("client.plates.request.spin", e.detail);
+	};
+
+	const onSave = () => {
+		setBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClient)("client.plates.request.save");
+	};
+
+	const install = car => {
+		if (!pick || busy) return;
+		setBusy();
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClient)("client.plates.request.install", car.sqlId, pick);
+	};
+
+	const modelName = car => {
+		const m = String(car.model || "");
+		if (window.mp && window.mp.invoke && (/^\d+$/).test(m)) return m; // хэш — имя даст клиент при необходимости
+		return m.charAt(0).toUpperCase() + m.slice(1);
+	};
+
+	const onKey = e => {
+		const tag = e.target && e.target.tagName || "";
+		if (tag === "INPUT" || tag === "TEXTAREA") return;
+		if (e.keyCode === 27) close();
+	};
+
+	function srvdropdown_value_binding(value) {
+		pick = value;
+		(($$invalidate(1, pick), $$invalidate(2, myPlates)), $$invalidate(0, state));
+	}
+
+	const click_handler = car => install(car);
+
+	$$self.$$set = $$props => {
+		if ('viewData' in $$props) $$invalidate(14, viewData = $$props.viewData);
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*state*/ 1) {
+			$: $$invalidate(6, myCars = state && state.myCars || []);
+		}
+
+		if ($$self.$$.dirty & /*state*/ 1) {
+			$: $$invalidate(2, myPlates = state && state.myPlates || []);
+		}
+
+		if ($$self.$$.dirty & /*state*/ 1) {
+			$: $$invalidate(5, money = state ? Number(state.money) || 0 : 0);
+		}
+
+		if ($$self.$$.dirty & /*myPlates*/ 4) {
+			$: $$invalidate(4, plateOptions = myPlates.map(p => ({ value: p, label: (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_10__.formatPlate)(p) })));
+		}
+
+		if ($$self.$$.dirty & /*myPlates, pick*/ 6) {
+			$: if (myPlates.length && !myPlates.includes(pick)) $$invalidate(1, pick = myPlates[0]);
+		}
+
+		if ($$self.$$.dirty & /*myPlates*/ 4) {
+			$: if (!myPlates.length) $$invalidate(1, pick = "");
+		}
+	};
+
+	return [
+		state,
+		pick,
+		myPlates,
+		busy,
+		plateOptions,
+		money,
+		myCars,
+		close,
+		onRegion,
+		onSpin,
+		onSave,
+		install,
+		modelName,
+		onKey,
+		viewData,
+		srvdropdown_value_binding,
+		click_handler
+	];
+}
+
+class Plates extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
+	constructor(options) {
+		super();
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { viewData: 14 });
+	}
+}
+
+
+if (false) {}
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (Plates);
 
 
 /***/ }),
@@ -129675,7 +133981,7 @@ function instance($$self, $$props, $$invalidate) {
 				count += "$";
 				break;
 			case 3:
-				count += " RB";
+				count += " UZC";
 				break;
 		}
 
@@ -130230,8 +134536,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _stores_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../stores.js */ "./src/views/player/battlepass/stores.js");
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
 /* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* src/views/player/battlepass/components/battlepass/popupBuyLvl.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -130242,22 +134550,22 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[5] = list[i];
-	child_ctx[7] = i;
+	child_ctx[7] = list[i];
+	child_ctx[9] = i;
 	return child_ctx;
 }
 
-// (47:8) {#each prices as item, index}
+// (34:8) {#each prices as item, index}
 function create_each_block(ctx) {
 	let div4;
 	let div0;
-	let t0_value = /*item*/ ctx[5].name + "";
+	let t0_value = /*item*/ ctx[7].name + "";
 	let t0;
 	let div0_data_text_value;
 	let t1;
 	let div3;
 	let div1;
-	let t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*item*/ ctx[5].priceRB) + "";
+	let t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*item*/ ctx[7].priceRB) + "";
 	let t2;
 	let t3;
 	let t4;
@@ -130265,7 +134573,7 @@ function create_each_block(ctx) {
 	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'Приобрести') + "";
 	let t5;
 	let t6;
-	let t7_value = /*item*/ ctx[5].lvl + "";
+	let t7_value = /*item*/ ctx[7].lvl + "";
 	let t7;
 	let t8;
 	let t9_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ур') + "";
@@ -130276,7 +134584,7 @@ function create_each_block(ctx) {
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[3](/*index*/ ctx[7]);
+		return /*click_handler*/ ctx[4](/*index*/ ctx[9]);
 	}
 
 	return {
@@ -130288,7 +134596,7 @@ function create_each_block(ctx) {
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
@@ -130299,7 +134607,7 @@ function create_each_block(ctx) {
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__buylevels_title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "data-text", div0_data_text_value = /*item*/ ctx[5].name);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "data-text", div0_data_text_value = /*item*/ ctx[7].name);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__buylevels_price");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "battlepass__button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "battlepass__buylevels_content");
@@ -130331,6 +134639,14 @@ function create_each_block(ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
+			if (dirty & /*prices*/ 1 && t0_value !== (t0_value = /*item*/ ctx[7].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+
+			if (dirty & /*prices*/ 1 && div0_data_text_value !== (div0_data_text_value = /*item*/ ctx[7].name)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "data-text", div0_data_text_value);
+			}
+
+			if (dirty & /*prices*/ 1 && t2_value !== (t2_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*item*/ ctx[7].priceRB) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty & /*prices*/ 1 && t7_value !== (t7_value = /*item*/ ctx[7].lvl + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
@@ -130442,36 +134758,36 @@ function create_fragment(ctx) {
 }
 
 function instance($$self, $$props, $$invalidate) {
+	let prices;
 	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(4, $accountRedbucks = $$value));
+	let $serverDonatePrices;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(5, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDonatePrices, $$value => $$invalidate(3, $serverDonatePrices = $$value));
 
-	const prices = [
-		{
-			name: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', '1 УРОВЕНЬ'),
-			lvl: 1,
-			priceRB: 1600
-		},
-		{
-			name: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', '5 УРОВНЕЙ'),
-			lvl: 5,
-			priceRB: 6666
-		},
-		{
-			name: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', '25 УРОВНЕЙ'),
-			lvl: 25,
-			priceRB: 29999
-		}
-	];
+	const lvlName = lvl => lvl === 1
+	? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', '1 УРОВЕНЬ')
+	: `${lvl} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'УРОВНЕЙ')}`;
 
 	const onBuyLvl = index => {
-		if (!window.loaderData.delay("battlePass.onBuyLvl", 1)) return; else if ($accountRedbucks < prices.priceRB) return window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'Недостаточно Redbucks!'), 3000);
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClientToGroup)("buyLvl", index);
+		if (!window.loaderData.delay("battlePass.onBuyLvl", 1)) return; else if (!prices[index] || $accountRedbucks < prices[index].priceRB) return window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'Недостаточно UZC!'), 3000);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_6__.executeClientToGroup)("buyLvl", index);
 		onClose();
 	};
 
 	const onClose = () => _stores_js__WEBPACK_IMPORTED_MODULE_2__.isPopupLvlOpened.set(false);
 	const click_handler = index => onBuyLvl(index);
-	return [prices, onBuyLvl, onClose, click_handler];
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$serverDonatePrices*/ 8) {
+			$: $$invalidate(0, prices = ($serverDonatePrices && $serverDonatePrices.BattlePassLevels || []).map(p => ({
+				name: lvlName(p.Levels),
+				lvl: p.Levels,
+				priceRB: p.Price
+			})));
+		}
+	};
+
+	return [prices, onBuyLvl, onClose, $serverDonatePrices, click_handler];
 }
 
 class PopupBuyLvl extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
@@ -130505,8 +134821,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _stores_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../stores.js */ "./src/views/player/battlepass/stores.js");
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
 /* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* src/views/player/battlepass/components/battlepass/popupBuyPremium.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -130629,23 +134947,32 @@ function create_fragment(ctx) {
 	};
 }
 
-const pricePremium = 19999;
-
-function instance($$self) {
+function instance($$self, $$props, $$invalidate) {
+	let pricePremium;
+	let $serverDonatePrices;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_5__.serverDonatePrices, $$value => $$invalidate(2, $serverDonatePrices = $$value));
 	let isPremium = 0;
 
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClientAsyncToGroup)("getPremium").then(result => {
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_6__.executeClientAsyncToGroup)("getPremium").then(result => {
 		isPremium = result;
 	});
 
 	const onBuyPremium = () => {
 		if (isPremium) return; else if (!window.loaderData.delay("battlePass.onBuyPremium", 1)) return;
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_5__.executeClientToGroup)("buyPremium");
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_6__.executeClientToGroup)("buyPremium");
 		onClose();
 	};
 
 	const onClose = () => _stores_js__WEBPACK_IMPORTED_MODULE_2__.isPopupBuyOpened.set(false);
-	return [onBuyPremium, onClose];
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty & /*$serverDonatePrices*/ 4) {
+			// Цена премиум-пропуска (UZC) — из settings/donatePrices.json
+			$: pricePremium = Number($serverDonatePrices.BattlePassPremium) || 2799;
+		}
+	};
+
+	return [onBuyPremium, onClose, $serverDonatePrices];
 }
 
 class PopupBuyPremium extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
@@ -130700,7 +135027,7 @@ function create_fragment(ctx) {
 	let b;
 	let t8;
 	let html_tag;
-	let raw_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'это уровневая система вознаграждений за выполнение заданий в течение определенного времени (“сезона”). Повышается уровень засчет XP. <br> <br> <b>XP</b> - это опыт, который вы получаете за каждое задание. Чем больше XP, тем выше уровень, а с каждым новым уровнем можно забрать новые крутые награды!<br> <br> Существует два вида пропуска - <b>обычный и премиум</b>. Премиум опция приобретается за RedBucks и позволяет получать дополнительные награды за выполнение уровней, обычная - абсолютно бесплатна для каждого. <br> <br> <b>Сеть заданий</b> - это дополнительная ветка заданий, за выполненение которых вы так же сможете получить дополнительные XP и награды. Обратите внимание, что выполнение засчитывается, если вы выбрали задание, перед тем как выполнить его.') + "";
+	let raw_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'это уровневая система вознаграждений за выполнение заданий в течение определенного времени (“сезона”). Повышается уровень засчет XP. <br> <br> <b>XP</b> - это опыт, который вы получаете за каждое задание. Чем больше XP, тем выше уровень, а с каждым новым уровнем можно забрать новые крутые награды!<br> <br> Существует два вида пропуска - <b>обычный и премиум</b>. Премиум опция приобретается за UZC и позволяет получать дополнительные награды за выполнение уровней, обычная - абсолютно бесплатна для каждого. <br> <br> <b>Сеть заданий</b> - это дополнительная ветка заданий, за выполненение которых вы так же сможете получить дополнительные XP и награды. Обратите внимание, что выполнение засчитывается, если вы выбрали задание, перед тем как выполнить его.') + "";
 	let mounted;
 	let dispose;
 
@@ -131284,12 +135611,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var progressbar_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! progressbar.js */ "./node_modules/progressbar.js/dist/progressbar.js");
-/* harmony import */ var progressbar_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(progressbar_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var svelte_motion__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! svelte/motion */ "./node_modules/svelte/motion/index.mjs");
-/* harmony import */ var api_functions__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/functions */ "./src/api/functions.js");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! lang */ "./lang/index.js");
+/* harmony import */ var progressbar_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! progressbar.js */ "./node_modules/progressbar.js/dist/progressbar.js");
+/* harmony import */ var progressbar_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(progressbar_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var svelte_motion__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! svelte/motion */ "./node_modules/svelte/motion/index.mjs");
+/* harmony import */ var api_functions__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/functions */ "./src/api/functions.js");
 /* src/views/player/battlepass/components/missions.svelte generated by Svelte v3.59.2 */
 
 
@@ -131300,14 +135628,15 @@ const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.global
 
 
 
+
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[30] = list[i];
-	child_ctx[32] = i;
+	child_ctx[31] = list[i];
+	child_ctx[33] = i;
 	return child_ctx;
 }
 
-// (293:0) {#if hoverMission !== false}
+// (294:0) {#if hoverMission !== false}
 function create_if_block_3(ctx) {
 	let div11;
 	let div4;
@@ -131352,13 +135681,13 @@ function create_if_block_3(ctx) {
 	function select_block_type(ctx, dirty) {
 		if (dirty[0] & /*hoverMission*/ 2) show_if = null;
 		if (dirty[0] & /*hoverMission*/ 2) show_if_1 = null;
-		if (/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[6].selected && /*hoverMission*/ ctx[1].isDone) return create_if_block_4;
-		if (/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[6].selected && !/*hoverMission*/ ctx[1].isDone) return create_if_block_5;
-		if (show_if == null) show_if = !!(/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[6].closed && /*isActiveBox*/ ctx[14](/*hoverMission*/ ctx[1].i));
+		if (/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[7].selected && /*hoverMission*/ ctx[1].isDone) return create_if_block_4;
+		if (/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[7].selected && !/*hoverMission*/ ctx[1].isDone) return create_if_block_5;
+		if (show_if == null) show_if = !!(/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[7].closed && /*isActiveBox*/ ctx[15](/*hoverMission*/ ctx[1].i));
 		if (show_if) return create_if_block_6;
-		if (show_if_1 == null) show_if_1 = !!(/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[6].closed && !/*isActiveBox*/ ctx[14](/*hoverMission*/ ctx[1].i));
+		if (show_if_1 == null) show_if_1 = !!(/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[7].closed && !/*isActiveBox*/ ctx[15](/*hoverMission*/ ctx[1].i));
 		if (show_if_1) return create_if_block_7;
-		if (/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[6].done) return create_if_block_8;
+		if (/*hoverMission*/ ctx[1].status == /*statusData*/ ctx[7].done) return create_if_block_8;
 	}
 
 	let current_block_type = select_block_type(ctx, [-1, -1]);
@@ -131396,7 +135725,7 @@ function create_if_block_3(ctx) {
 			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" 2 XP");
 			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10.textContent = `+ ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'открывает следующее задание')}`;
+			div10.textContent = `+ ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'открывает следующее задание')}`;
 			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block) if_block.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__missions_romb");
@@ -131413,7 +135742,7 @@ function create_if_block_3(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "battlepass__missions_prise");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "battlepass__missions_gray");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "battlepass__missions_popup");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "style", div11_style_value = `top:${/*$coords*/ ctx[5].y - /*offsetInElementY*/ ctx[3]}px;left:${/*fixOutToX*/ ctx[17](/*$coords*/ ctx[5].x, /*offsetInElementX*/ ctx[2], /*boxPopup*/ ctx[4])}px;`);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "style", div11_style_value = `top:${/*$coords*/ ctx[5].y - /*offsetInElementY*/ ctx[3]}px;left:${/*fixOutToX*/ ctx[18](/*$coords*/ ctx[5].x, /*offsetInElementX*/ ctx[2], /*boxPopup*/ ctx[4])}px;`);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div11, anchor);
@@ -131447,7 +135776,7 @@ function create_if_block_3(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t19);
 			if (if_block) if_block.m(div11, null);
-			/*div11_binding*/ ctx[21](div11);
+			/*div11_binding*/ ctx[22](div11);
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*hoverMission*/ 2 && t1_value !== (t1_value = /*hoverMission*/ ctx[1].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
@@ -131474,7 +135803,7 @@ function create_if_block_3(ctx) {
 				}
 			}
 
-			if (dirty[0] & /*$coords, offsetInElementY, offsetInElementX, boxPopup*/ 60 && div11_style_value !== (div11_style_value = `top:${/*$coords*/ ctx[5].y - /*offsetInElementY*/ ctx[3]}px;left:${/*fixOutToX*/ ctx[17](/*$coords*/ ctx[5].x, /*offsetInElementX*/ ctx[2], /*boxPopup*/ ctx[4])}px;`)) {
+			if (dirty[0] & /*$coords, offsetInElementY, offsetInElementX, boxPopup*/ 60 && div11_style_value !== (div11_style_value = `top:${/*$coords*/ ctx[5].y - /*offsetInElementY*/ ctx[3]}px;left:${/*fixOutToX*/ ctx[18](/*$coords*/ ctx[5].x, /*offsetInElementX*/ ctx[2], /*boxPopup*/ ctx[4])}px;`)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "style", div11_style_value);
 			}
 		},
@@ -131485,12 +135814,12 @@ function create_if_block_3(ctx) {
 				if_block.d();
 			}
 
-			/*div11_binding*/ ctx[21](null);
+			/*div11_binding*/ ctx[22](null);
 		}
 	};
 }
 
-// (330:57) 
+// (331:57) 
 function create_if_block_8(ctx) {
 	let div1;
 	let div0;
@@ -131499,7 +135828,7 @@ function create_if_block_8(ctx) {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ВЫ ВЫПОЛНИЛИ ЭТО ЗАДАНИЕ И ЗАБРАЛИ НАГРАДУ')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'ВЫ ВЫПОЛНИЛИ ЭТО ЗАДАНИЕ И ЗАБРАЛИ НАГРАДУ')}`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__missions_footer");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "trans", true);
 		},
@@ -131514,7 +135843,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (326:92) 
+// (327:92) 
 function create_if_block_7(ctx) {
 	let div1;
 	let div0;
@@ -131523,7 +135852,7 @@ function create_if_block_7(ctx) {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ПРОЙДИТЕ ПРОШЛЫЕ ЗАДАНИЯ, ЧТОБЫ ОТКРЫТЬ ЭТО')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'ПРОЙДИТЕ ПРОШЛЫЕ ЗАДАНИЯ, ЧТОБЫ ОТКРЫТЬ ЭТО')}`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__missions_footer");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "trans", true);
 		},
@@ -131538,7 +135867,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (321:91) 
+// (322:91) 
 function create_if_block_6(ctx) {
 	let div2;
 	let div0;
@@ -131551,7 +135880,7 @@ function create_if_block_6(ctx) {
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ЗАЖМИТЕ ЛКМ, ЧТОБЫ ВЫБРАТЬ ЗАДАНИЕ')}`;
+			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'ЗАЖМИТЕ ЛКМ, ЧТОБЫ ВЫБРАТЬ ЗАДАНИЕ')}`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__missions_mouse");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "battlepass__missions_footer");
 		},
@@ -131568,7 +135897,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (317:85) 
+// (318:85) 
 function create_if_block_5(ctx) {
 	let div1;
 	let div0;
@@ -131577,7 +135906,7 @@ function create_if_block_5(ctx) {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'В ПРОЦЕССЕ ВЫПОЛНЕНИЯ')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'В ПРОЦЕССЕ ВЫПОЛНЕНИЯ')}`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__missions_footer");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "trans", true);
 		},
@@ -131592,7 +135921,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (312:8) {#if hoverMission.status == statusData.selected && hoverMission.isDone}
+// (313:8) {#if hoverMission.status == statusData.selected && hoverMission.isDone}
 function create_if_block_4(ctx) {
 	let div2;
 	let div0;
@@ -131605,7 +135934,7 @@ function create_if_block_4(ctx) {
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ЗАЖМИТЕ ЛКМ, ЧТОБЫ ЗАБРАТЬ НАГРАДЫ')}`;
+			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'ЗАЖМИТЕ ЛКМ, ЧТОБЫ ЗАБРАТЬ НАГРАДЫ')}`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__missions_mouse");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "battlepass__missions_footer");
 		},
@@ -131622,10 +135951,16 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (343:99) 
+// (344:99) 
 function create_if_block_2(ctx) {
 	let div1;
 	let div0;
+	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'ВЫПОЛНИТЬ ЗА') + "";
+	let t0;
+	let t1;
+	let t2_value = (/*$serverDonatePrices*/ ctx[6].BattlePassSkipTask || 19) + "";
+	let t2;
+	let t3;
 	let mounted;
 	let dispose;
 
@@ -131633,20 +135968,29 @@ function create_if_block_2(ctx) {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ВЫПОЛНИТЬ ЗА')} 150 RB`;
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__button battlepass__block_unpremium skip");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__missions_column");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div0, "click", /*onSkip*/ ctx[18]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div0, "click", /*onSkip*/ ctx[19]);
 				mounted = true;
 			}
 		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		p(ctx, dirty) {
+			if (dirty[0] & /*$serverDonatePrices*/ 64 && t2_value !== (t2_value = (/*$serverDonatePrices*/ ctx[6].BattlePassSkipTask || 19) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
 			mounted = false;
@@ -131655,10 +135999,16 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (339:4) {#if missionsArray.filter((mission) => isStatusActive (mission.status)).length === missionsArray.length}
+// (340:4) {#if missionsArray.filter((mission) => isStatusActive (mission.status)).length === missionsArray.length}
 function create_if_block_1(ctx) {
 	let div1;
 	let div0;
+	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'ОБНОВИТЬ ЗА') + "";
+	let t0;
+	let t1;
+	let t2_value = (/*$serverDonatePrices*/ ctx[6].BattlePassRefreshTasks || 69) + "";
+	let t2;
+	let t3;
 	let mounted;
 	let dispose;
 
@@ -131666,20 +136016,29 @@ function create_if_block_1(ctx) {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'ОБНОВИТЬ ЗА')} 500 RB`;
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__button battlepass__block_unpremium skip");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__missions_column");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div0, "click", /*onSkip*/ ctx[18]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div0, "click", /*onSkip*/ ctx[19]);
 				mounted = true;
 			}
 		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		p(ctx, dirty) {
+			if (dirty[0] & /*$serverDonatePrices*/ 64 && t2_value !== (t2_value = (/*$serverDonatePrices*/ ctx[6].BattlePassRefreshTasks || 69) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
 			mounted = false;
@@ -131688,14 +136047,14 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (356:12) {:else}
+// (357:12) {:else}
 function create_else_block(ctx) {
 	let div;
 	let mounted;
 	let dispose;
 
 	function mouseenter_handler_1(...args) {
-		return /*mouseenter_handler_1*/ ctx[24](/*index*/ ctx[32], ...args);
+		return /*mouseenter_handler_1*/ ctx[25](/*index*/ ctx[33], ...args);
 	}
 
 	return {
@@ -131709,7 +136068,7 @@ function create_else_block(ctx) {
 			if (!mounted) {
 				dispose = [
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "mouseenter", mouseenter_handler_1),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "mouseleave", /*handleFavoriteSlotMouseLeave*/ ctx[10])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "mouseleave", /*handleFavoriteSlotMouseLeave*/ ctx[11])
 				];
 
 				mounted = true;
@@ -131726,7 +136085,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (350:12) {#if (mission.status === statusData.closed && isActiveBox (index)) || (hoverMission.status == statusData.selected && hoverMission.isDone)}
+// (351:12) {#if (mission.status === statusData.closed && isActiveBox (index)) || (hoverMission.status == statusData.selected && hoverMission.isDone)}
 function create_if_block(ctx) {
 	let div0;
 	let div0_id_value;
@@ -131736,11 +136095,11 @@ function create_if_block(ctx) {
 	let dispose;
 
 	function mousedown_handler() {
-		return /*mousedown_handler*/ ctx[22](/*index*/ ctx[32], /*mission*/ ctx[30]);
+		return /*mousedown_handler*/ ctx[23](/*index*/ ctx[33], /*mission*/ ctx[31]);
 	}
 
 	function mouseenter_handler(...args) {
-		return /*mouseenter_handler*/ ctx[23](/*index*/ ctx[32], ...args);
+		return /*mouseenter_handler*/ ctx[24](/*index*/ ctx[33], ...args);
 	}
 
 	return {
@@ -131749,7 +136108,7 @@ function create_if_block(ctx) {
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "battlepass__missions_element_progress");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "id", div0_id_value = "progressBarKey" + /*index*/ ctx[32]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "id", div0_id_value = "progressBarKey" + /*index*/ ctx[33]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "battlepass__missions_element_info");
 		},
 		m(target, anchor) {
@@ -131761,7 +136120,7 @@ function create_if_block(ctx) {
 				dispose = [
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "mousedown", mousedown_handler),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "mouseenter", mouseenter_handler),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "mouseleave", /*handleFavoriteSlotMouseLeave*/ ctx[10])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "mouseleave", /*handleFavoriteSlotMouseLeave*/ ctx[11])
 				];
 
 				mounted = true;
@@ -131780,7 +136139,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (348:4) {#each missionsArray as mission, index}
+// (349:4) {#each missionsArray as mission, index}
 function create_each_block(ctx) {
 	let div0;
 	let show_if;
@@ -131791,7 +136150,7 @@ function create_each_block(ctx) {
 
 	function select_block_type_2(ctx, dirty) {
 		if (dirty[0] & /*missionsArray, hoverMission*/ 3) show_if = null;
-		if (show_if == null) show_if = !!(/*mission*/ ctx[30].status === /*statusData*/ ctx[6].closed && /*isActiveBox*/ ctx[14](/*index*/ ctx[32]) || /*hoverMission*/ ctx[1].status == /*statusData*/ ctx[6].selected && /*hoverMission*/ ctx[1].isDone);
+		if (show_if == null) show_if = !!(/*mission*/ ctx[31].status === /*statusData*/ ctx[7].closed && /*isActiveBox*/ ctx[15](/*index*/ ctx[33]) || /*hoverMission*/ ctx[1].status == /*statusData*/ ctx[7].selected && /*hoverMission*/ ctx[1].isDone);
 		if (show_if) return create_if_block;
 		return create_else_block;
 	}
@@ -131805,13 +136164,13 @@ function create_each_block(ctx) {
 			if_block.c();
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", div0_class_value = "battlepass__missions_element position" + (/*index*/ ctx[32] + 1));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "closed", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].closed && !/*isActiveBox*/ ctx[14](/*index*/ ctx[32]));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "active", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].closed && /*isActiveBox*/ ctx[14](/*index*/ ctx[32]));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "done", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].done);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "selected", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].selected);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "" + (/*lineData*/ ctx[7][/*index*/ ctx[32]] + " battlepass__line_" + (/*index*/ ctx[32] + 1)));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*isActiveLine*/ ctx[13](/*index*/ ctx[32], /*missionsArray*/ ctx[0]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", div0_class_value = "battlepass__missions_element position" + (/*index*/ ctx[33] + 1));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "closed", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].closed && !/*isActiveBox*/ ctx[15](/*index*/ ctx[33]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "active", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].closed && /*isActiveBox*/ ctx[15](/*index*/ ctx[33]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "done", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].done);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "selected", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].selected);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "" + (/*lineData*/ ctx[8][/*index*/ ctx[33]] + " battlepass__line_" + (/*index*/ ctx[33] + 1)));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*isActiveLine*/ ctx[14](/*index*/ ctx[33], /*missionsArray*/ ctx[0]));
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
@@ -131832,24 +136191,24 @@ function create_each_block(ctx) {
 				}
 			}
 
-			if (dirty[0] & /*missionsArray, statusData, isActiveBox*/ 16449) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "closed", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].closed && !/*isActiveBox*/ ctx[14](/*index*/ ctx[32]));
+			if (dirty[0] & /*missionsArray, statusData, isActiveBox*/ 32897) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "closed", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].closed && !/*isActiveBox*/ ctx[15](/*index*/ ctx[33]));
 			}
 
-			if (dirty[0] & /*missionsArray, statusData, isActiveBox*/ 16449) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "active", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].closed && /*isActiveBox*/ ctx[14](/*index*/ ctx[32]));
+			if (dirty[0] & /*missionsArray, statusData, isActiveBox*/ 32897) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "active", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].closed && /*isActiveBox*/ ctx[15](/*index*/ ctx[33]));
 			}
 
-			if (dirty[0] & /*missionsArray, statusData*/ 65) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "done", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].done);
+			if (dirty[0] & /*missionsArray, statusData*/ 129) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "done", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].done);
 			}
 
-			if (dirty[0] & /*missionsArray, statusData*/ 65) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "selected", /*mission*/ ctx[30].status === /*statusData*/ ctx[6].selected);
+			if (dirty[0] & /*missionsArray, statusData*/ 129) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "selected", /*mission*/ ctx[31].status === /*statusData*/ ctx[7].selected);
 			}
 
-			if (dirty[0] & /*isActiveLine, missionsArray*/ 8193) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*isActiveLine*/ ctx[13](/*index*/ ctx[32], /*missionsArray*/ ctx[0]));
+			if (dirty[0] & /*isActiveLine, missionsArray*/ 16385) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*isActiveLine*/ ctx[14](/*index*/ ctx[33], /*missionsArray*/ ctx[0]));
 			}
 		},
 		d(detaching) {
@@ -131872,7 +136231,7 @@ function create_fragment(ctx) {
 	let div0;
 	let span0;
 	let t4;
-	let t5_value = /*missionsArray*/ ctx[0].filter(/*func_2*/ ctx[25]).length + "";
+	let t5_value = /*missionsArray*/ ctx[0].filter(/*func_2*/ ctx[26]).length + "";
 	let t5;
 	let t6;
 	let t7_value = /*missionsArray*/ ctx[0].length + "";
@@ -131890,9 +136249,9 @@ function create_fragment(ctx) {
 	function select_block_type_1(ctx, dirty) {
 		if (dirty[0] & /*missionsArray*/ 1) show_if = null;
 		if (dirty[0] & /*missionsArray*/ 1) show_if_1 = null;
-		if (show_if == null) show_if = !!(/*missionsArray*/ ctx[0].filter(/*func*/ ctx[19]).length === /*missionsArray*/ ctx[0].length);
+		if (show_if == null) show_if = !!(/*missionsArray*/ ctx[0].filter(/*func*/ ctx[20]).length === /*missionsArray*/ ctx[0].length);
 		if (show_if) return create_if_block_1;
-		if (show_if_1 == null) show_if_1 = !!(/*missionsArray*/ ctx[0].filter(/*func_1*/ ctx[20]).length > 0);
+		if (show_if_1 == null) show_if_1 = !!(/*missionsArray*/ ctx[0].filter(/*func_1*/ ctx[21]).length > 0);
 		if (show_if_1) return create_if_block_2;
 	}
 
@@ -131921,7 +136280,7 @@ function create_fragment(ctx) {
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'Пройдено')}`;
+			span0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'Пройдено')}`;
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("/");
@@ -131929,10 +136288,10 @@ function create_fragment(ctx) {
 			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'Награда за прохождение всех')}`;
+			span1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'Награда за прохождение всех')}`;
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" 2000$ ");
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player', 'и')}`;
+			span2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player', 'и')}`;
 			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" 10 XP");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "red");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "red");
@@ -131970,8 +136329,8 @@ function create_fragment(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "mousemove", /*handleGlobalMouseMove*/ ctx[11]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "mouseup", /*Clear*/ ctx[16])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "mousemove", /*handleGlobalMouseMove*/ ctx[12]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "mouseup", /*Clear*/ ctx[17])
 				];
 
 				mounted = true;
@@ -132003,7 +136362,7 @@ function create_fragment(ctx) {
 				}
 			}
 
-			if (dirty[0] & /*lineData, isActiveLine, missionsArray, statusData, isActiveBox, CreateProgressBar, handleFavoriteSlotMouseEnter, handleFavoriteSlotMouseLeave, hoverMission*/ 59075) {
+			if (dirty[0] & /*lineData, isActiveLine, missionsArray, statusData, isActiveBox, CreateProgressBar, handleFavoriteSlotMouseEnter, handleFavoriteSlotMouseLeave, hoverMission*/ 118147) {
 				each_value = /*missionsArray*/ ctx[0];
 				let i;
 
@@ -132026,7 +136385,7 @@ function create_fragment(ctx) {
 				each_blocks.length = each_value.length;
 			}
 
-			if (dirty[0] & /*missionsArray*/ 1 && t5_value !== (t5_value = /*missionsArray*/ ctx[0].filter(/*func_2*/ ctx[25]).length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+			if (dirty[0] & /*missionsArray*/ 1 && t5_value !== (t5_value = /*missionsArray*/ ctx[0].filter(/*func_2*/ ctx[26]).length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
 			if (dirty[0] & /*missionsArray*/ 1 && t7_value !== (t7_value = /*missionsArray*/ ctx[0].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
 		},
 		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
@@ -132049,10 +136408,12 @@ function create_fragment(ctx) {
 
 function instance($$self, $$props, $$invalidate) {
 	let $coords;
+	let $serverDonatePrices;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_1__.serverDonatePrices, $$value => $$invalidate(6, $serverDonatePrices = $$value));
 	let missionsArray = [];
 
 	const getMissions = index => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClientAsyncToGroup)("getMissions", index).then(result => {
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClientAsyncToGroup)("getMissions", index).then(result => {
 			if (result && typeof result === "string") $$invalidate(0, missionsArray = JSON.parse(result));
 		});
 	};
@@ -132090,7 +136451,7 @@ function instance($$self, $$props, $$invalidate) {
 	];
 
 	let hoverMission = false;
-	let coords = (0,svelte_motion__WEBPACK_IMPORTED_MODULE_4__.spring)({ x: 0, y: 0 }, { stiffness: 1.0, damping: 1.0 });
+	let coords = (0,svelte_motion__WEBPACK_IMPORTED_MODULE_5__.spring)({ x: 0, y: 0 }, { stiffness: 1.0, damping: 1.0 });
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, coords, value => $$invalidate(5, $coords = value));
 	let offsetInElementX = 0;
 	let offsetInElementY = 0;
@@ -132171,7 +136532,7 @@ function instance($$self, $$props, $$invalidate) {
 		if (!window.loaderData.delay("battlePass.CreateProgressBar", 1)) return;
 		if (progressBarId !== null) progressBarId.destroy();
 
-		progressBarId = new (progressbar_js__WEBPACK_IMPORTED_MODULE_2___default().Circle)("#progressBarKey" + index,
+		progressBarId = new (progressbar_js__WEBPACK_IMPORTED_MODULE_3___default().Circle)("#progressBarKey" + index,
 		{
 				color: '#6495ED',
 				strokeWidth: 6,
@@ -132211,14 +136572,14 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const Clear = (id = -1) => {
-		if (typeof id === "number") (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClientToGroup)("setMissions", id);
+		if (typeof id === "number") (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClientToGroup)("setMissions", id);
 		if (intervalId !== null) clearInterval(intervalId);
 		intervalId = null;
 		if (progressBarId !== null) progressBarId.destroy();
 		progressBarId = null;
 	};
 
-	(0,api_functions__WEBPACK_IMPORTED_MODULE_5__.addListernEvent)("updateMissions", () => {
+	(0,api_functions__WEBPACK_IMPORTED_MODULE_6__.addListernEvent)("updateMissions", () => {
 		getMissions(0);
 	});
 
@@ -132237,7 +136598,7 @@ function instance($$self, $$props, $$invalidate) {
 
 	const onSkip = () => {
 		if (!window.loaderData.delay("battlePass.onSkip", 1)) return;
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClientToGroup)("skip");
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClientToGroup)("skip");
 	};
 
 	const func = mission => isStatusActive(mission.status);
@@ -132262,6 +136623,7 @@ function instance($$self, $$props, $$invalidate) {
 		offsetInElementY,
 		boxPopup,
 		$coords,
+		$serverDonatePrices,
 		statusData,
 		lineData,
 		coords,
@@ -141696,7 +146058,7 @@ function create_fragment(ctx) {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			p0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
-			p0.innerHTML = `<font size="6">Ежедневные награды</font> - это БЕЗУМНО крутая система, позволяющая КАЖДОМУ игроку получать что-нибудь вкусненькое каждый день! Кейсы, машины, деньги, редбаксы - всё для тебя!`;
+			p0.innerHTML = `<font size="6">Ежедневные награды</font> - это БЕЗУМНО крутая система, позволяющая КАЖДОМУ игроку получать что-нибудь вкусненькое каждый день! Кейсы, машины, деньги, UZC - всё для тебя!`;
 			br0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("br");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			p1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
@@ -141725,10 +146087,10 @@ function create_fragment(ctx) {
 			center3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("center");
 
 			center3.innerHTML = `<p><strong><br/>Какие награды еще есть?</strong><strong><br/></strong></p> 
-    <blockquote><p><strong><span style="font-weight: 400;">Каждый день за определенное количество часов, помимо ежедневных наград - выдаются кейсы и редбаксы (донат валюта).</span></strong></p><br/> 
-    <ul><li><strong><span style="font-weight: 400;">Отыграв 2/4/8 часов вы получаете 1/2/4 редбакса.</span></strong></li> 
+    <blockquote><p><strong><span style="font-weight: 400;">Каждый день за определенное количество часов, помимо ежедневных наград - выдаются кейсы и UZC (донат валюта).</span></strong></p><br/> 
+    <ul><li><strong><span style="font-weight: 400;">Отыграв 2/4/8 часов вы получаете по 1 UZC.</span></strong></li> 
     <li><strong><span style="font-weight: 400;">Отыграв 3/5/8 часов вы получаете бесплатные кейсы, которые можно открыть через меню F9.</span></strong></li> 
-    <li><strong><span style="font-weight: 400;">За 300 отыграннах часов в месяц вы получите дополнительную награду в виде 500 редбаксов.</span></strong></li></ul></blockquote>`;
+    <li><strong><span style="font-weight: 400;">За 300 отыграннах часов в месяц вы получите дополнительную награду в виде 70 UZC.</span></strong></li></ul></blockquote>`;
 
 			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = (_images_everyday_jpg__WEBPACK_IMPORTED_MODULE_1___default()))) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "alt", "Интерьер");
@@ -143627,7 +147989,7 @@ function create_fragment(ctx) {
 			div.innerHTML = `<p><span style="font-weight: 400;"><strong>Для домов доступны улучшения</strong>, с помощью которых вы сможете складывать и прятать вещи и оружие. В списке доступных улучшений можно найти:</span></p> 
     <p><span style="font-weight: 400;"><strong>Сейф</strong> - предназначен для хранения оружия<br/></span><span style="font-weight: 400;"><strong>Аптечка</strong> - позволяет вылечиться, находясь дома.<br/></span><span style="font-weight: 400;"><strong>Шкаф для хранения одежды</strong><br/></span><strong>Шкаф для хранения предметов</strong><br/><span style="font-weight: 400;"><strong>Взломостойкий сейф</strong> — его невозможно взломать, максимум можно купить 1 штуку, в нем можно хранить только оружие<br/></span><span style="font-weight: 400;"><strong>Сигнализация</strong> - срабатывает при взломе дома и вызывает полицию</span></p> 
     <p><span style="font-weight: 400;"><strong>Если не хватает гаражных мест</strong>, можно увеличить их, купив улучшение гаража:</span></p> 
-    <p><span style="font-weight: 400;">С <strong>1</strong> гаражного места до <strong>2</strong> гаражных мест - 16.000\$<br/></span><span style="font-weight: 400;">С <strong>2</strong> гаражных мест до <strong>3</strong> гаражных мест - 24.000\$<br/></span><span style="font-weight: 400;">С <strong>3</strong> гаражных мест до <strong>4</strong> гаражных мест - 36.000\$<br/></span><span style="font-weight: 400;">С <strong>4</strong> гаражных мест до <strong>5</strong> гаражных мест - 48.000\$<br/></span><span style="font-weight: 400;">С <strong>5</strong> гаражных мест до <strong>6</strong> гаражных мест - 80.000\$<br/></span><span style="font-weight: 400;">С <strong>6</strong> гаражных мест до <strong>10</strong> гаражных мест - 250.000\$<br/></span><span style="font-weight: 400;">С <strong>10</strong> гаражных мест до <strong>15</strong> гаражных мест - 15.000 RedBucks<br/></span><span style="font-weight: 400;">С <strong>15</strong> гаражных мест до <strong>23</strong> гаражных мест - 30.000 RedBucks<br/></span><span style="font-weight: 400;">С <strong>23</strong> гаражных мест до <strong>38</strong> гаражных мест - 60.000 RedBucks</span></p>`;
+    <p><span style="font-weight: 400;">С <strong>1</strong> гаражного места до <strong>2</strong> гаражных мест - 16.000\$<br/></span><span style="font-weight: 400;">С <strong>2</strong> гаражных мест до <strong>3</strong> гаражных мест - 24.000\$<br/></span><span style="font-weight: 400;">С <strong>3</strong> гаражных мест до <strong>4</strong> гаражных мест - 36.000\$<br/></span><span style="font-weight: 400;">С <strong>4</strong> гаражных мест до <strong>5</strong> гаражных мест - 48.000\$<br/></span><span style="font-weight: 400;">С <strong>5</strong> гаражных мест до <strong>6</strong> гаражных мест - 80.000\$<br/></span><span style="font-weight: 400;">С <strong>6</strong> гаражных мест до <strong>10</strong> гаражных мест - 250.000\$<br/></span><span style="font-weight: 400;">С <strong>10</strong> гаражных мест до <strong>15</strong> гаражных мест - 1 399 UZC<br/></span><span style="font-weight: 400;">С <strong>15</strong> гаражных мест до <strong>23</strong> гаражных мест - 3 499 UZC<br/></span><span style="font-weight: 400;">С <strong>23</strong> гаражных мест до <strong>38</strong> гаражных мест - 6 999 UZC</span></p>`;
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "text");
 		},
@@ -198275,7 +202637,7 @@ function create_fragment(ctx) {
 			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
 			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player2', 'Скучно? Самое время собрать 160 коробок от Санты! Отправляйся на поиски по всему штату и обменивай полученные подарки на крутые призы в этом меню, либо на RedBucks у NPC Санта.')}`;
+			div7.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player2', 'Скучно? Самое время собрать 160 коробок от Санты! Отправляйся на поиски по всему штату и обменивай полученные подарки на крутые призы в этом меню, либо на UZC у NPC Санта.')}`;
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
@@ -220896,7 +225258,7 @@ function create_if_block(ctx) {
 
 	let t6_value = (!/*selectItem*/ ctx[1].isRb
 	? `$${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*selectItem*/ ctx[1].price)}`
-	: `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*selectItem*/ ctx[1].price)} RB`) + "";
+	: `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*selectItem*/ ctx[1].price)} UZC`) + "";
 
 	let t6;
 	let t7;
@@ -220973,7 +225335,7 @@ function create_if_block(ctx) {
 
 			if (dirty & /*selectItem*/ 2 && t6_value !== (t6_value = (!/*selectItem*/ ctx[1].isRb
 			? `$${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*selectItem*/ ctx[1].price)}`
-			: `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*selectItem*/ ctx[1].price)} RB`) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+			: `${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*selectItem*/ ctx[1].price)} UZC`) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
@@ -221018,7 +225380,7 @@ function create_else_block_1(ctx) {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "gray");
 		},
 		m(target, anchor) {
@@ -221415,27 +225777,29 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! json/itemsInfo.js */ "./src/json/itemsInfo.js");
-/* harmony import */ var _functions_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./functions.js */ "./src/views/player/menu/elements/inventory/functions.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var _wComponents_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./wComponents.js */ "./src/views/player/menu/elements/inventory/wComponents.js");
-/* harmony import */ var _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./wMaxHP.js */ "./src/views/player/menu/elements/inventory/wMaxHP.js");
-/* harmony import */ var components_rangeslider_index__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! components/rangeslider/index */ "./src/components/rangeslider/index.js");
-/* harmony import */ var components_rangeslider_index__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(components_rangeslider_index__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var _slot_svelte__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./slot.svelte */ "./src/views/player/menu/elements/inventory/slot.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var svelte_motion__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! svelte/motion */ "./node_modules/svelte/motion/index.mjs");
-/* harmony import */ var _fonts_newinv_style_css__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../../fonts/newinv/style.css */ "./src/views/player/menu/fonts/newinv/style.css");
-/* harmony import */ var _fonts_newinv_style_css__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_fonts_newinv_style_css__WEBPACK_IMPORTED_MODULE_13__);
-/* harmony import */ var _getPng_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./getPng.js */ "./src/views/player/menu/elements/inventory/getPng.js");
-/* harmony import */ var json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! json/inventoryweapons.js */ "./src/json/inventoryweapons.js");
+/* harmony import */ var _ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/ui/ds/plate.js */ "./src/ui/ds/plate.js");
+/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! lang */ "./lang/index.js");
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! json/itemsInfo.js */ "./src/json/itemsInfo.js");
+/* harmony import */ var _functions_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./functions.js */ "./src/views/player/menu/elements/inventory/functions.js");
+/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
+/* harmony import */ var _wComponents_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./wComponents.js */ "./src/views/player/menu/elements/inventory/wComponents.js");
+/* harmony import */ var _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./wMaxHP.js */ "./src/views/player/menu/elements/inventory/wMaxHP.js");
+/* harmony import */ var components_rangeslider_index__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! components/rangeslider/index */ "./src/components/rangeslider/index.js");
+/* harmony import */ var components_rangeslider_index__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(components_rangeslider_index__WEBPACK_IMPORTED_MODULE_10__);
+/* harmony import */ var _slot_svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./slot.svelte */ "./src/views/player/menu/elements/inventory/slot.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var svelte_motion__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! svelte/motion */ "./node_modules/svelte/motion/index.mjs");
+/* harmony import */ var _fonts_newinv_style_css__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../../fonts/newinv/style.css */ "./src/views/player/menu/fonts/newinv/style.css");
+/* harmony import */ var _fonts_newinv_style_css__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(_fonts_newinv_style_css__WEBPACK_IMPORTED_MODULE_14__);
+/* harmony import */ var _getPng_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./getPng.js */ "./src/views/player/menu/elements/inventory/getPng.js");
+/* harmony import */ var json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! json/inventoryweapons.js */ "./src/json/inventoryweapons.js");
 /* src/views/player/menu/elements/inventory/inventory.svelte generated by Svelte v3.59.2 */
 
 
 const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.globals;
+
 
 
 
@@ -221497,7 +225861,7 @@ function get_each_context_5(ctx, list, i) {
 	return child_ctx;
 }
 
-// (1760:0) {#if visible}
+// (1765:0) {#if visible}
 function create_if_block(ctx) {
 	let div27;
 	let t0;
@@ -221506,7 +225870,7 @@ function create_if_block(ctx) {
 	let div1;
 	let div0;
 	let t4;
-	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Скрыть') + "";
+	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Скрыть') + "";
 	let t5;
 	let t6;
 	let div21;
@@ -221567,7 +225931,7 @@ function create_if_block(ctx) {
 	let t33;
 	let div16;
 	let span;
-	let t34_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Предметы, которые находятся у персонажа') + "";
+	let t34_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Предметы, которые находятся у персонажа') + "";
 	let t34;
 	let t35;
 	let t36;
@@ -221587,24 +225951,24 @@ function create_if_block(ctx) {
 	let current;
 	let mounted;
 	let dispose;
-	let if_block0 = /*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move && create_if_block_28(ctx);
-	let if_block1 = /*infoItem*/ ctx[10] !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem && /*selectItem*/ ctx[9].use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move && create_if_block_25(ctx);
+	let if_block0 = /*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move && create_if_block_28(ctx);
+	let if_block1 = /*infoItem*/ ctx[10] !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem && /*selectItem*/ ctx[9].use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move && create_if_block_25(ctx);
 
 	function select_block_type(ctx, dirty) {
-		if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem && /*selectItem*/ ctx[9].tent && !/*OtherInfo*/ ctx[14].IsMyTent) return create_if_block_7;
-		if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem && /*ItemStack*/ ctx[5] === -1) return create_if_block_9;
-		if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem && /*ItemStack*/ ctx[5] !== -1) return create_if_block_23;
+		if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem && /*selectItem*/ ctx[9].tent && !/*OtherInfo*/ ctx[14].IsMyTent) return create_if_block_7;
+		if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem && /*ItemStack*/ ctx[5] === -1) return create_if_block_9;
+		if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem && /*ItemStack*/ ctx[5] !== -1) return create_if_block_23;
 	}
 
 	let current_block_type = select_block_type(ctx, [-1, -1, -1, -1, -1, -1, -1]);
 	let if_block2 = current_block_type && current_block_type(ctx);
 
-	slot0 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot0 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'маска')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'маска')
 			}
 		});
 
@@ -221613,12 +225977,12 @@ function create_if_block(ctx) {
 	slot0.$on("mouseenter", /*mouseenter_handler_3*/ ctx[74]);
 	slot0.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot1 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot1 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'бронежилет')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'бронежилет')
 			}
 		});
 
@@ -221627,12 +225991,12 @@ function create_if_block(ctx) {
 	slot1.$on("mouseenter", /*mouseenter_handler_4*/ ctx[76]);
 	slot1.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot2 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot2 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'рюкзак')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'рюкзак')
 			}
 		});
 
@@ -221641,12 +226005,12 @@ function create_if_block(ctx) {
 	slot2.$on("mouseenter", /*mouseenter_handler_5*/ ctx[78]);
 	slot2.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot3 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot3 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'уши')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'уши')
 			}
 		});
 
@@ -221655,12 +226019,12 @@ function create_if_block(ctx) {
 	slot3.$on("mouseenter", /*mouseenter_handler_6*/ ctx[80]);
 	slot3.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot4 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot4 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'шапка')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'шапка')
 			}
 		});
 
@@ -221669,12 +226033,12 @@ function create_if_block(ctx) {
 	slot4.$on("mouseenter", /*mouseenter_handler_7*/ ctx[82]);
 	slot4.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot5 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot5 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'очки')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'очки')
 			}
 		});
 
@@ -221683,12 +226047,12 @@ function create_if_block(ctx) {
 	slot5.$on("mouseenter", /*mouseenter_handler_8*/ ctx[84]);
 	slot5.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot6 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot6 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'шея')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'шея')
 			}
 		});
 
@@ -221697,12 +226061,12 @@ function create_if_block(ctx) {
 	slot6.$on("mouseenter", /*mouseenter_handler_9*/ ctx[86]);
 	slot6.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot7 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot7 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'футболка')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'футболка')
 			}
 		});
 
@@ -221711,12 +226075,12 @@ function create_if_block(ctx) {
 	slot7.$on("mouseenter", /*mouseenter_handler_10*/ ctx[88]);
 	slot7.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot8 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot8 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'верх')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'верх')
 			}
 		});
 
@@ -221725,12 +226089,12 @@ function create_if_block(ctx) {
 	slot8.$on("mouseenter", /*mouseenter_handler_11*/ ctx[90]);
 	slot8.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot9 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot9 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'часы')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'часы')
 			}
 		});
 
@@ -221739,12 +226103,12 @@ function create_if_block(ctx) {
 	slot9.$on("mouseenter", /*mouseenter_handler_12*/ ctx[92]);
 	slot9.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot10 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot10 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'штаны')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'штаны')
 			}
 		});
 
@@ -221753,12 +226117,12 @@ function create_if_block(ctx) {
 	slot10.$on("mouseenter", /*mouseenter_handler_13*/ ctx[94]);
 	slot10.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot11 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot11 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'браслет')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'браслет')
 			}
 		});
 
@@ -221767,12 +226131,12 @@ function create_if_block(ctx) {
 	slot11.$on("mouseenter", /*mouseenter_handler_14*/ ctx[96]);
 	slot11.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot12 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot12 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Torsos.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Torsos.slotId].ItemId),
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Torsos.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Torsos.slotId].ItemId),
 				defaultIcon: "inv-item-hand-right",
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'перчатки')
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'перчатки')
 			}
 		});
 
@@ -221781,12 +226145,12 @@ function create_if_block(ctx) {
 	slot12.$on("mouseenter", /*mouseenter_handler_15*/ ctx[98]);
 	slot12.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot13 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot13 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'обувь')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'обувь')
 			}
 		});
 
@@ -221795,12 +226159,12 @@ function create_if_block(ctx) {
 	slot13.$on("mouseenter", /*mouseenter_handler_16*/ ctx[100]);
 	slot13.$on("mouseleave", /*handleSlotMouseLeave*/ ctx[25]);
 
-	slot14 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot14 = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
-				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.slotId],
-				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.slotId].ItemId),
-				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.icon,
-				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'украшения')
+				item: /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.slotId],
+				iconInfo: window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.slotId].ItemId),
+				defaultIcon: _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.icon,
+				defaultName: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'украшения')
 			}
 		});
 
@@ -221867,10 +226231,10 @@ function create_if_block(ctx) {
 			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Персонаж')}`;
+			div4.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Персонаж')}`;
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Одежда, надетая на персонажа')}.`;
+			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Одежда, надетая на персонажа')}.`;
 			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(slot0.$$.fragment);
@@ -221913,7 +226277,7 @@ function create_if_block(ctx) {
 			div19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div15.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Инвентарь')}`;
+			div15.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Инвентарь')}`;
 			t33 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
@@ -222106,7 +226470,7 @@ function create_if_block(ctx) {
 			}
 		},
 		p(ctx, dirty) {
-			if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move) {
+			if (/*selectItem*/ ctx[9].use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 
@@ -222129,7 +226493,7 @@ function create_if_block(ctx) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (/*infoItem*/ ctx[10] !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem && /*selectItem*/ ctx[9].use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move) {
+			if (/*infoItem*/ ctx[10] !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem && /*selectItem*/ ctx[9].use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
@@ -222159,64 +226523,64 @@ function create_if_block(ctx) {
 			}
 
 			const slot0_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot0_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot0_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot0_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot0_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.slotId].ItemId);
 			slot0.$set(slot0_changes);
 			const slot1_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot1_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot1_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot1_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot1_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.slotId].ItemId);
 			slot1.$set(slot1_changes);
 			const slot2_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot2_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot2_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot2_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot2_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.slotId].ItemId);
 			slot2.$set(slot2_changes);
 			const slot3_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot3_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot3_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot3_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot3_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.slotId].ItemId);
 			slot3.$set(slot3_changes);
 			const slot4_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot4_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot4_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot4_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot4_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.slotId].ItemId);
 			slot4.$set(slot4_changes);
 			const slot5_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot5_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot5_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot5_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot5_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.slotId].ItemId);
 			slot5.$set(slot5_changes);
 			const slot6_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot6_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot6_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot6_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot6_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.slotId].ItemId);
 			slot6.$set(slot6_changes);
 			const slot7_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot7_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot7_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot7_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot7_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.slotId].ItemId);
 			slot7.$set(slot7_changes);
 			const slot8_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot8_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot8_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot8_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot8_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.slotId].ItemId);
 			slot8.$set(slot8_changes);
 			const slot9_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot9_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot9_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot9_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot9_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.slotId].ItemId);
 			slot9.$set(slot9_changes);
 			const slot10_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot10_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot10_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot10_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot10_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.slotId].ItemId);
 			slot10.$set(slot10_changes);
 			const slot11_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot11_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot11_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot11_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot11_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.slotId].ItemId);
 			slot11.$set(slot11_changes);
 			const slot12_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot12_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Torsos.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot12_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Torsos.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot12_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Torsos.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot12_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Torsos.slotId].ItemId);
 			slot12.$set(slot12_changes);
 			const slot13_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot13_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot13_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot13_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot13_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.slotId].ItemId);
 			slot13.$set(slot13_changes);
 			const slot14_changes = {};
-			if (dirty[0] & /*ItemsData*/ 4096) slot14_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.slotId];
-			if (dirty[0] & /*ItemsData*/ 4096) slot14_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.slotId].ItemId);
+			if (dirty[0] & /*ItemsData*/ 4096) slot14_changes.item = /*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.slotId];
+			if (dirty[0] & /*ItemsData*/ 4096) slot14_changes.iconInfo = window.getItem(/*ItemsData*/ ctx[12]["accessories"][_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.slotId].ItemId);
 			slot14.$set(slot14_changes);
 
 			if (!current || dirty[0] & /*moveBlock*/ 2048) {
@@ -222455,13 +226819,13 @@ function create_if_block(ctx) {
 	};
 }
 
-// (1762:4) {#if (selectItem.use === stageItem.move)}
+// (1767:4) {#if (selectItem.use === stageItem.move)}
 function create_if_block_28(ctx) {
 	let div;
 	let slot;
 	let current;
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				item: /*selectItem*/ ctx[9],
 				iconInfo: window.getItem(/*selectItem*/ ctx[9].ItemId)
@@ -222521,17 +226885,17 @@ function create_if_block_28(ctx) {
 	};
 }
 
-// (1771:4) {#if (infoItem !== defaulHoverItem && selectItem.use !== stageItem.move)}
+// (1776:4) {#if (infoItem !== defaulHoverItem && selectItem.use !== stageItem.move)}
 function create_if_block_25(ctx) {
 	let div2;
 	let div1;
 	let div0;
 	let raw_value = /*getName*/ ctx[46](/*infoItem*/ ctx[10], /*infoItem*/ ctx[10].arrayName) + "";
 	let t0;
-	let show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*infoItem*/ ctx[10].ItemId] && /*infoItem*/ ctx[10].Data && /*infoItem*/ ctx[10].Data.split("_") && /*infoItem*/ ctx[10].Data.split("_").length > 1 && /*infoItem*/ ctx[10].Data.split("_")[1] != undefined;
+	let show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*infoItem*/ ctx[10].ItemId] && /*infoItem*/ ctx[10].Data && /*infoItem*/ ctx[10].Data.split("_") && /*infoItem*/ ctx[10].Data.split("_").length > 1 && /*infoItem*/ ctx[10].Data.split("_")[1] != undefined;
 	let t1;
 	let if_block0 = show_if && create_if_block_27(ctx);
-	let if_block1 = /*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && /*infoItem*/ ctx[10].Price && create_if_block_26(ctx);
+	let if_block1 = /*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && /*infoItem*/ ctx[10].Price && create_if_block_26(ctx);
 
 	return {
 		c() {
@@ -222561,7 +226925,7 @@ function create_if_block_25(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*infoItem*/ 1024 && raw_value !== (raw_value = /*getName*/ ctx[46](/*infoItem*/ ctx[10], /*infoItem*/ ctx[10].arrayName) + "")) div0.innerHTML = raw_value;;
-			if (dirty[0] & /*infoItem*/ 1024) show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*infoItem*/ ctx[10].ItemId] && /*infoItem*/ ctx[10].Data && /*infoItem*/ ctx[10].Data.split("_") && /*infoItem*/ ctx[10].Data.split("_").length > 1 && /*infoItem*/ ctx[10].Data.split("_")[1] != undefined;
+			if (dirty[0] & /*infoItem*/ 1024) show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*infoItem*/ ctx[10].ItemId] && /*infoItem*/ ctx[10].Data && /*infoItem*/ ctx[10].Data.split("_") && /*infoItem*/ ctx[10].Data.split("_").length > 1 && /*infoItem*/ ctx[10].Data.split("_")[1] != undefined;
 
 			if (show_if) {
 				if (if_block0) {
@@ -222576,7 +226940,7 @@ function create_if_block_25(ctx) {
 				if_block0 = null;
 			}
 
-			if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && /*infoItem*/ ctx[10].Price) {
+			if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && /*infoItem*/ ctx[10].Price) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
@@ -222606,11 +226970,11 @@ function create_if_block_25(ctx) {
 	};
 }
 
-// (1775:16) {#if wMaxHP [infoItem.ItemId] && infoItem.Data && infoItem.Data.split("_") && infoItem.Data.split("_").length > 1 && infoItem.Data.split("_")[1] != undefined}
+// (1780:16) {#if wMaxHP [infoItem.ItemId] && infoItem.Data && infoItem.Data.split("_") && infoItem.Data.split("_").length > 1 && infoItem.Data.split("_")[1] != undefined}
 function create_if_block_27(ctx) {
 	let div;
 	let t0;
-	let t1_value = /*weaponCondition*/ ctx[54](/*infoItem*/ ctx[10].Data.split("_")[1], _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*infoItem*/ ctx[10].ItemId]) + "";
+	let t1_value = /*weaponCondition*/ ctx[54](/*infoItem*/ ctx[10].Data.split("_")[1], _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*infoItem*/ ctx[10].ItemId]) + "";
 	let t1;
 	let t2;
 
@@ -222630,7 +226994,7 @@ function create_if_block_27(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*infoItem*/ 1024 && t1_value !== (t1_value = /*weaponCondition*/ ctx[54](/*infoItem*/ ctx[10].Data.split("_")[1], _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*infoItem*/ ctx[10].ItemId]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*infoItem*/ 1024 && t1_value !== (t1_value = /*weaponCondition*/ ctx[54](/*infoItem*/ ctx[10].Data.split("_")[1], _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*infoItem*/ ctx[10].ItemId]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
@@ -222638,11 +227002,11 @@ function create_if_block_27(ctx) {
 	};
 }
 
-// (1781:16) {#if OtherInfo.Id == otherType.Tent && infoItem.Price}
+// (1786:16) {#if OtherInfo.Id == otherType.Tent && infoItem.Price}
 function create_if_block_26(ctx) {
 	let div;
 	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*infoItem*/ ctx[10].Price) + "";
+	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*infoItem*/ ctx[10].Price) + "";
 	let t1;
 
 	return {
@@ -222659,7 +227023,7 @@ function create_if_block_26(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*infoItem*/ 1024 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*infoItem*/ ctx[10].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*infoItem*/ 1024 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*infoItem*/ ctx[10].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
@@ -222667,16 +227031,16 @@ function create_if_block_26(ctx) {
 	};
 }
 
-// (1910:71) 
+// (1915:71) 
 function create_if_block_23(ctx) {
 	let div5;
 	let div0;
 	let span;
-	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Разделение предмета') + "";
+	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Разделение предмета') + "";
 	let t0;
 	let t1;
 	let div1;
-	let t2_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Кол-во') + "";
+	let t2_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Кол-во') + "";
 	let t2;
 	let t3;
 	let input;
@@ -222686,10 +227050,10 @@ function create_if_block_23(ctx) {
 	let div2;
 
 	let t6_value = (!/*ItemStack*/ ctx[5]
-	? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Разделить')
+	? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Разделить')
 	: /*ItemStack*/ ctx[5] == 1
-		? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Выбросить')
-		: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Передать')) + "";
+		? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Выбросить')
+		: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Передать')) + "";
 
 	let t6;
 	let t7;
@@ -222717,7 +227081,7 @@ function create_if_block_23(ctx) {
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Отмена')}`;
+			div3.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Отмена')}`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "icon inv-slap");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "box-text");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "type", "number");
@@ -222785,10 +227149,10 @@ function create_if_block_23(ctx) {
 			}
 
 			if (dirty[0] & /*ItemStack*/ 32 && t6_value !== (t6_value = (!/*ItemStack*/ ctx[5]
-			? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Разделить')
+			? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Разделить')
 			: /*ItemStack*/ ctx[5] == 1
-				? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Выбросить')
-				: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Передать')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+				? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Выбросить')
+				: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Передать')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 
 			if (dirty[0] & /*$coords, boxPopup*/ 262148) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "top", /*fixOutToY*/ ctx[42](/*$coords*/ ctx[2].y, /*boxPopup*/ ctx[18]) + "px");
@@ -222808,7 +227172,7 @@ function create_if_block_23(ctx) {
 	};
 }
 
-// (1806:71) 
+// (1811:71) 
 function create_if_block_9(ctx) {
 	let div9;
 	let div8;
@@ -222822,16 +227186,16 @@ function create_if_block_9(ctx) {
 	let raw_value = /*getName*/ ctx[46](/*selectItem*/ ctx[9], /*selectItem*/ ctx[9].arrayName) + "";
 	let t2;
 	let div3;
-	let t3_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Type + "";
+	let t3_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Type + "";
 	let t3;
 	let t4;
 	let div5;
 	let t6;
 	let div6;
-	let t7_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Description + "";
+	let t7_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Description + "";
 	let t7;
 	let t8;
-	let t9_value = (0,_getPng_js__WEBPACK_IMPORTED_MODULE_14__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId]).replace(document.cloud, '').replace(".png", '') + "";
+	let t9_value = (0,_getPng_js__WEBPACK_IMPORTED_MODULE_15__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId]).replace(document.cloud, '').replace(".png", '') + "";
 	let t9;
 	let t10;
 	let t11;
@@ -222839,18 +227203,18 @@ function create_if_block_9(ctx) {
 	let t13;
 	let mounted;
 	let dispose;
-	let if_block0 = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId] && create_if_block_19(ctx);
+	let if_block0 = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId] && create_if_block_19(ctx);
 
 	function select_block_type_1(ctx, dirty) {
-		if (json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons) return create_if_block_17;
-		if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && /*selectItem*/ ctx[9].Price) return create_if_block_18;
+		if (json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons) return create_if_block_17;
+		if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && /*selectItem*/ ctx[9].Price) return create_if_block_18;
 	}
 
 	let current_block_type = select_block_type_1(ctx, [-1, -1, -1, -1, -1, -1, -1]);
 	let if_block1 = current_block_type && current_block_type(ctx);
 
 	function select_block_type_2(ctx, dirty) {
-		if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && /*OtherInfo*/ ctx[14].IsMyTent && /*selectItem*/ ctx[9].arrayName === "other") return create_if_block_10;
+		if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && /*OtherInfo*/ ctx[14].IsMyTent && /*selectItem*/ ctx[9].arrayName === "other") return create_if_block_10;
 		return create_else_block_2;
 	}
 
@@ -222873,7 +227237,7 @@ function create_if_block_9(ctx) {
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Описание')}`;
+			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Описание')}`;
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
@@ -222887,7 +227251,7 @@ function create_if_block_9(ctx) {
 			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if_block2.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "box-item-weapon__image");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_14__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId]) + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_15__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId]) + ")");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "box-item-weapon__line");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "title");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "type");
@@ -222941,15 +227305,15 @@ function create_if_block_9(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*selectItem*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_14__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId]) + ")");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_15__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId]) + ")");
 			}
 
 			if (dirty[0] & /*selectItem*/ 512 && raw_value !== (raw_value = /*getName*/ ctx[46](/*selectItem*/ ctx[9], /*selectItem*/ ctx[9].arrayName) + "")) div2.innerHTML = raw_value;;
-			if (dirty[0] & /*selectItem*/ 512 && t3_value !== (t3_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Type + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-			if (dirty[0] & /*selectItem*/ 512 && t7_value !== (t7_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Description + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
-			if (dirty[0] & /*selectItem*/ 512 && t9_value !== (t9_value = (0,_getPng_js__WEBPACK_IMPORTED_MODULE_14__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId]).replace(document.cloud, '').replace(".png", '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
+			if (dirty[0] & /*selectItem*/ 512 && t3_value !== (t3_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Type + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+			if (dirty[0] & /*selectItem*/ 512 && t7_value !== (t7_value = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].Description + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
+			if (dirty[0] & /*selectItem*/ 512 && t9_value !== (t9_value = (0,_getPng_js__WEBPACK_IMPORTED_MODULE_15__.getPng)(/*selectItem*/ ctx[9], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId]).replace(document.cloud, '').replace(".png", '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
 
-			if (json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*selectItem*/ ctx[9].ItemId].functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId]) {
+			if (json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[/*selectItem*/ ctx[9].ItemId].functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId]) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
@@ -223010,7 +227374,7 @@ function create_if_block_9(ctx) {
 	};
 }
 
-// (1788:4) {#if selectItem.use === stageItem.useItem && selectItem.tent && !OtherInfo.IsMyTent}
+// (1793:4) {#if selectItem.use === stageItem.useItem && selectItem.tent && !OtherInfo.IsMyTent}
 function create_if_block_7(ctx) {
 	let div4;
 	let div0;
@@ -223020,7 +227384,7 @@ function create_if_block_7(ctx) {
 	let raw_value = /*getName*/ ctx[46](/*selectItem*/ ctx[9], /*selectItem*/ ctx[9].arrayName) + "";
 	let t0;
 	let div1;
-	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Кол-во') + "";
+	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Кол-во') + "";
 	let t1;
 	let t2;
 	let input;
@@ -223142,7 +227506,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (1920:8) {#if selectItem.Count > 2}
+// (1925:8) {#if selectItem.Count > 2}
 function create_if_block_24(ctx) {
 	let div;
 
@@ -223161,11 +227525,11 @@ function create_if_block_24(ctx) {
 	};
 }
 
-// (1823:16) {#if itemsInfo [selectItem.ItemId].functionType === ItemType.Weapons && inventoryWeapons [selectItem.ItemId]}
+// (1828:16) {#if itemsInfo [selectItem.ItemId].functionType === ItemType.Weapons && inventoryWeapons [selectItem.ItemId]}
 function create_if_block_19(ctx) {
 	let div0;
 	let t1;
-	let show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectItem*/ ctx[9].ItemId] && /*selectItem*/ ctx[9].Data && /*selectItem*/ ctx[9].Data.split("_") && /*selectItem*/ ctx[9].Data.split("_").length > 1 && /*selectItem*/ ctx[9].Data.split("_")[1] != undefined;
+	let show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*selectItem*/ ctx[9].ItemId] && /*selectItem*/ ctx[9].Data && /*selectItem*/ ctx[9].Data.split("_") && /*selectItem*/ ctx[9].Data.split("_").length > 1 && /*selectItem*/ ctx[9].Data.split("_")[1] != undefined;
 	let t2;
 	let div4;
 	let div1;
@@ -223188,26 +227552,26 @@ function create_if_block_19(ctx) {
 	let t12;
 	let if_block2_anchor;
 	let if_block0 = show_if && create_if_block_22(ctx);
-	let if_block1 = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].accuracy && create_if_block_21(ctx);
-	let if_block2 = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].ammo && create_if_block_20(ctx);
+	let if_block1 = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].accuracy && create_if_block_21(ctx);
+	let if_block2 = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].ammo && create_if_block_20(ctx);
 
 	return {
 		c() {
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Характеристики')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Характеристики')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block0) if_block0.c();
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Урон')}`;
+			div1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Урон')}`;
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Скорость')}`;
+			div5.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Скорость')}`;
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
@@ -223216,7 +227580,7 @@ function create_if_block_19(ctx) {
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Дальность')}`;
+			div9.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Дальность')}`;
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
@@ -223225,15 +227589,15 @@ function create_if_block_19(ctx) {
 			if_block2_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "title left");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "weapon__progress-line");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].damage + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].damage + "%");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "weapon__progress");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "box-item-weapon__element");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "weapon__progress-line");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].firerate + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].firerate + "%");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "weapon__progress");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "box-item-weapon__element");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "weapon__progress-line");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div10, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].range + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div10, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].range + "%");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "weapon__progress");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "box-item-weapon__element");
 		},
@@ -223266,7 +227630,7 @@ function create_if_block_19(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block2_anchor, anchor);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*selectItem*/ 512) show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectItem*/ ctx[9].ItemId] && /*selectItem*/ ctx[9].Data && /*selectItem*/ ctx[9].Data.split("_") && /*selectItem*/ ctx[9].Data.split("_").length > 1 && /*selectItem*/ ctx[9].Data.split("_")[1] != undefined;
+			if (dirty[0] & /*selectItem*/ 512) show_if = _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*selectItem*/ ctx[9].ItemId] && /*selectItem*/ ctx[9].Data && /*selectItem*/ ctx[9].Data.split("_") && /*selectItem*/ ctx[9].Data.split("_").length > 1 && /*selectItem*/ ctx[9].Data.split("_")[1] != undefined;
 
 			if (show_if) {
 				if (if_block0) {
@@ -223282,14 +227646,14 @@ function create_if_block_19(ctx) {
 			}
 
 			if (dirty[0] & /*selectItem*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].damage + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].damage + "%");
 			}
 
 			if (dirty[0] & /*selectItem*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].firerate + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].firerate + "%");
 			}
 
-			if (json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].accuracy) {
+			if (json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].accuracy) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
@@ -223303,10 +227667,10 @@ function create_if_block_19(ctx) {
 			}
 
 			if (dirty[0] & /*selectItem*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div10, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].range + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div10, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].range + "%");
 			}
 
-			if (json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].ammo) {
+			if (json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].ammo) {
 				if (if_block2) {
 					if_block2.p(ctx, dirty);
 				} else {
@@ -223338,7 +227702,7 @@ function create_if_block_19(ctx) {
 	};
 }
 
-// (1825:20) {#if wMaxHP [selectItem.ItemId] && selectItem.Data && selectItem.Data.split("_") && selectItem.Data.split("_").length > 1 && selectItem.Data.split("_")[1] != undefined}
+// (1830:20) {#if wMaxHP [selectItem.ItemId] && selectItem.Data && selectItem.Data.split("_") && selectItem.Data.split("_").length > 1 && selectItem.Data.split("_")[1] != undefined}
 function create_if_block_22(ctx) {
 	let div3;
 	let div0;
@@ -223350,12 +227714,12 @@ function create_if_block_22(ctx) {
 		c() {
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Состояние')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Состояние')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "weapon__progress-line");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", Math.floor(/*selectItem*/ ctx[9].Data.split("_")[1] / _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectItem*/ ctx[9].ItemId] * 100) + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", Math.floor(/*selectItem*/ ctx[9].Data.split("_")[1] / _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*selectItem*/ ctx[9].ItemId] * 100) + "%");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "weapon__progress");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box-item-weapon__element");
 		},
@@ -223368,7 +227732,7 @@ function create_if_block_22(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*selectItem*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", Math.floor(/*selectItem*/ ctx[9].Data.split("_")[1] / _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[/*selectItem*/ ctx[9].ItemId] * 100) + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", Math.floor(/*selectItem*/ ctx[9].Data.split("_")[1] / _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[/*selectItem*/ ctx[9].ItemId] * 100) + "%");
 			}
 		},
 		d(detaching) {
@@ -223377,7 +227741,7 @@ function create_if_block_22(ctx) {
 	};
 }
 
-// (1845:20) {#if inventoryWeapons [selectItem.ItemId].accuracy}
+// (1850:20) {#if inventoryWeapons [selectItem.ItemId].accuracy}
 function create_if_block_21(ctx) {
 	let div3;
 	let div0;
@@ -223389,12 +227753,12 @@ function create_if_block_21(ctx) {
 		c() {
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Точность')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Точность')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "weapon__progress-line");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].accuracy + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].accuracy + "%");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "weapon__progress");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box-item-weapon__element");
 		},
@@ -223407,7 +227771,7 @@ function create_if_block_21(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*selectItem*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].accuracy + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "width", json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].accuracy + "%");
 			}
 		},
 		d(detaching) {
@@ -223416,20 +227780,20 @@ function create_if_block_21(ctx) {
 	};
 }
 
-// (1859:20) {#if inventoryWeapons [selectItem.ItemId].ammo}
+// (1864:20) {#if inventoryWeapons [selectItem.ItemId].ammo}
 function create_if_block_20(ctx) {
 	let div2;
 	let div0;
 	let t1;
 	let div1;
-	let t2_value = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].ammo + "";
+	let t2_value = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].ammo + "";
 	let t2;
 
 	return {
 		c() {
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Патронов в магазине')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Патронов в магазине')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
@@ -223443,7 +227807,7 @@ function create_if_block_20(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*selectItem*/ 512 && t2_value !== (t2_value = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_15__.default[/*selectItem*/ ctx[9].ItemId].ammo + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*selectItem*/ 512 && t2_value !== (t2_value = json_inventoryweapons_js__WEBPACK_IMPORTED_MODULE_16__.default[/*selectItem*/ ctx[9].ItemId].ammo + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
@@ -223451,21 +227815,21 @@ function create_if_block_20(ctx) {
 	};
 }
 
-// (1878:73) 
+// (1883:73) 
 function create_if_block_18(ctx) {
 	let div2;
 	let div0;
 	let t1;
 	let div1;
 	let t2;
-	let t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*selectItem*/ ctx[9].Price) + "";
+	let t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*selectItem*/ ctx[9].Price) + "";
 	let t3;
 
 	return {
 		c() {
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Цена за 1 ед')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Цена за 1 ед')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("$");
@@ -223483,7 +227847,7 @@ function create_if_block_18(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*selectItem*/ 512 && t3_value !== (t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*selectItem*/ ctx[9].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+			if (dirty[0] & /*selectItem*/ 512 && t3_value !== (t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*selectItem*/ ctx[9].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
@@ -223491,7 +227855,7 @@ function create_if_block_18(ctx) {
 	};
 }
 
-// (1873:12) {#if itemsInfo [selectItem.ItemId].functionType === ItemType.Weapons}
+// (1878:12) {#if itemsInfo [selectItem.ItemId].functionType === ItemType.Weapons}
 function create_if_block_17(ctx) {
 	let div2;
 	let div0;
@@ -223504,7 +227868,7 @@ function create_if_block_17(ctx) {
 		c() {
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Серийный номер')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Серийный номер')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
@@ -223528,7 +227892,7 @@ function create_if_block_17(ctx) {
 	};
 }
 
-// (1887:8) {:else}
+// (1892:8) {:else}
 function create_else_block_2(ctx) {
 	let show_if_2 = /*getItemsUse*/ ctx[49](/*selectItem*/ ctx[9]) !== false;
 	let t0;
@@ -223542,8 +227906,8 @@ function create_else_block_2(ctx) {
 	let if_block1 = show_if_1 && create_if_block_15(ctx);
 
 	function select_block_type_3(ctx, dirty) {
-		if (/*OtherInfo*/ ctx[14].Id != _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && (/*OtherInfo*/ ctx[14].Id > _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None || /*maxSlotBackpack*/ ctx[15] > 0 && /*ItemsData*/ ctx[12]["backpack"].length || /*tradeInfo*/ ctx[13].Active === true) && /*selectItem*/ ctx[9].arrayName !== "fastSlots" && /*selectItem*/ ctx[9].arrayName !== "accessories") return create_if_block_13;
-		if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && /*OtherInfo*/ ctx[14].IsMyTent && (/*selectItem*/ ctx[9].arrayName === "inventory" || /*selectItem*/ ctx[9].arrayName === "backpack")) return create_if_block_14;
+		if (/*OtherInfo*/ ctx[14].Id != _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && (/*OtherInfo*/ ctx[14].Id > _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None || /*maxSlotBackpack*/ ctx[15] > 0 && /*ItemsData*/ ctx[12]["backpack"].length || /*tradeInfo*/ ctx[13].Active === true) && /*selectItem*/ ctx[9].arrayName !== "fastSlots" && /*selectItem*/ ctx[9].arrayName !== "accessories") return create_if_block_13;
+		if (/*OtherInfo*/ ctx[14].Id == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && /*OtherInfo*/ ctx[14].IsMyTent && (/*selectItem*/ ctx[9].arrayName === "inventory" || /*selectItem*/ ctx[9].arrayName === "backpack")) return create_if_block_14;
 	}
 
 	let current_block_type = select_block_type_3(ctx, [-1, -1, -1, -1, -1, -1, -1]);
@@ -223666,11 +228030,11 @@ function create_else_block_2(ctx) {
 	};
 }
 
-// (1885:8) {#if OtherInfo.Id == otherType.Tent && OtherInfo.IsMyTent && selectItem.arrayName === "other"}
+// (1890:8) {#if OtherInfo.Id == otherType.Tent && OtherInfo.IsMyTent && selectItem.arrayName === "other"}
 function create_if_block_10(ctx) {
 	let div;
 	let span;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'забрать') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'забрать') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -223702,7 +228066,7 @@ function create_if_block_10(ctx) {
 	};
 }
 
-// (1888:12) {#if getItemsUse (selectItem) !== false}
+// (1893:12) {#if getItemsUse (selectItem) !== false}
 function create_if_block_16(ctx) {
 	let div;
 	let raw_value = /*getItemsClickInfo*/ ctx[50](/*selectItem*/ ctx[9]) + "";
@@ -223734,11 +228098,11 @@ function create_if_block_16(ctx) {
 	};
 }
 
-// (1891:12) {#if getToPut (selectItem.ItemId) !== false && getDropItem (selectItem.arrayName, selectItem.ItemId) !== false && selectItem.arrayName === "inventory"}
+// (1896:12) {#if getToPut (selectItem.ItemId) !== false && getDropItem (selectItem.arrayName, selectItem.ItemId) !== false && selectItem.arrayName === "inventory"}
 function create_if_block_15(ctx) {
 	let div;
 	let span;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'поставить') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'поставить') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -223770,11 +228134,11 @@ function create_if_block_15(ctx) {
 	};
 }
 
-// (1896:157) 
+// (1901:157) 
 function create_if_block_14(ctx) {
 	let div;
 	let span;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'продать') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'продать') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -223806,14 +228170,14 @@ function create_if_block_14(ctx) {
 	};
 }
 
-// (1894:12) {#if OtherInfo.Id != otherType.Tent && (OtherInfo.Id > otherType.None || (maxSlotBackpack > 0 && ItemsData["backpack"].length) || tradeInfo.Active === true) && selectItem.arrayName !== "fastSlots" && selectItem.arrayName !== "accessories"}
+// (1899:12) {#if OtherInfo.Id != otherType.Tent && (OtherInfo.Id > otherType.None || (maxSlotBackpack > 0 && ItemsData["backpack"].length) || tradeInfo.Active === true) && selectItem.arrayName !== "fastSlots" && selectItem.arrayName !== "accessories"}
 function create_if_block_13(ctx) {
 	let div;
 	let span;
 
 	let t_value = (/*selectItem*/ ctx[9].arrayName === "other" || /*selectItem*/ ctx[9].arrayName === "backpack" || /*selectItem*/ ctx[9].arrayName === "trade"
-	? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'взять')
-	: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'передать')) + "";
+	? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'взять')
+	: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'передать')) + "";
 
 	let t;
 	let mounted;
@@ -223839,8 +228203,8 @@ function create_if_block_13(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*selectItem*/ 512 && t_value !== (t_value = (/*selectItem*/ ctx[9].arrayName === "other" || /*selectItem*/ ctx[9].arrayName === "backpack" || /*selectItem*/ ctx[9].arrayName === "trade"
-			? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'взять')
-			: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'передать')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'взять')
+			: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'передать')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
@@ -223850,11 +228214,11 @@ function create_if_block_13(ctx) {
 	};
 }
 
-// (1899:12) {#if selectItem.Count > 1 && selectItem.arrayName !== "fastSlots"}
+// (1904:12) {#if selectItem.Count > 1 && selectItem.arrayName !== "fastSlots"}
 function create_if_block_12(ctx) {
 	let div;
 	let span;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'разделить') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'разделить') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -223886,11 +228250,11 @@ function create_if_block_12(ctx) {
 	};
 }
 
-// (1905:12) {#if getDropItem (selectItem.arrayName, selectItem.ItemId) !== false}
+// (1910:12) {#if getDropItem (selectItem.arrayName, selectItem.ItemId) !== false}
 function create_if_block_11(ctx) {
 	let div;
 	let span;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'выбросить') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'выбросить') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -223922,7 +228286,7 @@ function create_if_block_11(ctx) {
 	};
 }
 
-// (1798:12) {#if selectItem.Count > 1}
+// (1803:12) {#if selectItem.Count > 1}
 function create_if_block_8(ctx) {
 	let div;
 
@@ -223941,7 +228305,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (2102:20) {#each ItemsData["inventory"] as item, index}
+// (2107:20) {#each ItemsData["inventory"] as item, index}
 function create_each_block_5(ctx) {
 	let slot;
 	let current;
@@ -223954,7 +228318,7 @@ function create_each_block_5(ctx) {
 		return /*mouseenter_handler_19*/ ctx[107](/*index*/ ctx[186], ...args);
 	}
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				key: /*index*/ ctx[186],
 				item: /*item*/ ctx[184],
@@ -223997,7 +228361,7 @@ function create_each_block_5(ctx) {
 	};
 }
 
-// (2113:16) {#if maxSlotBackpack > 0 && ItemsData["backpack"].length && ItemsData["backpack"][0] !== undefined && ItemsData["backpack"][0].use !== undefined}
+// (2118:16) {#if maxSlotBackpack > 0 && ItemsData["backpack"].length && ItemsData["backpack"][0] !== undefined && ItemsData["backpack"][0].use !== undefined}
 function create_if_block_6(ctx) {
 	let div5;
 	let div2;
@@ -224005,7 +228369,7 @@ function create_if_block_6(ctx) {
 	let t1;
 	let div1;
 	let span;
-	let t2_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Переносное хранилище предметов') + "";
+	let t2_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Переносное хранилище предметов') + "";
 	let t2;
 	let t3;
 	let t4;
@@ -224030,7 +228394,7 @@ function create_if_block_6(ctx) {
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Рюкзак')}`;
+			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Рюкзак')}`;
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
@@ -224146,7 +228510,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (2121:28) {#each ItemsData["backpack"] as item, index}
+// (2126:28) {#each ItemsData["backpack"] as item, index}
 function create_each_block_4(ctx) {
 	let slot;
 	let current;
@@ -224159,7 +228523,7 @@ function create_each_block_4(ctx) {
 		return /*mouseenter_handler_21*/ ctx[111](/*index*/ ctx[186], ...args);
 	}
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				key: /*index*/ ctx[186],
 				item: /*item*/ ctx[184],
@@ -224202,14 +228566,14 @@ function create_each_block_4(ctx) {
 	};
 }
 
-// (2179:8) {:else}
+// (2184:8) {:else}
 function create_else_block(ctx) {
 	let div19;
 	let div18;
 	let div5;
 	let div2;
 	let div0;
-	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Обмен с') + "";
+	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Обмен с') + "";
 	let t0;
 	let t1;
 	let t2_value = /*tradeInfo*/ ctx[13].WithName + "";
@@ -224223,8 +228587,8 @@ function create_else_block(ctx) {
 	: "&#10003;") + "";
 
 	let t4_value = (!/*tradeInfo*/ ctx[13].YourStatus
-	? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Не готов к обмену')
-	: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Готов к обмену')) + "";
+	? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Не готов к обмену')
+	: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Готов к обмену')) + "";
 
 	let t4;
 	let t5;
@@ -224234,7 +228598,7 @@ function create_else_block(ctx) {
 	let div3;
 	let span2;
 	let t7;
-	let t8_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы отдаёте') + "";
+	let t8_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы отдаёте') + "";
 	let t8;
 	let t9;
 	let div6;
@@ -224248,7 +228612,7 @@ function create_else_block(ctx) {
 	let div14;
 	let div11;
 	let div9;
-	let t13_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Предметы') + "";
+	let t13_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Предметы') + "";
 	let t13;
 	let t14;
 	let t15_value = /*tradeInfo*/ ctx[13].WithName + "";
@@ -224262,8 +228626,8 @@ function create_else_block(ctx) {
 	: "&#10003;") + "";
 
 	let t17_value = (!/*tradeInfo*/ ctx[13].WithStatus
-	? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Не готов к обмену')
-	: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Готов к обмену')) + "";
+	? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Не готов к обмену')
+	: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Готов к обмену')) + "";
 
 	let t17;
 	let t18;
@@ -224273,7 +228637,7 @@ function create_else_block(ctx) {
 	let div12;
 	let span6;
 	let t20;
-	let t21_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы получите') + "";
+	let t21_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы получите') + "";
 	let t21;
 	let t22;
 	let div15;
@@ -224529,8 +228893,8 @@ function create_else_block(ctx) {
 			}
 
 			if ((!current || dirty[0] & /*tradeInfo*/ 8192) && t4_value !== (t4_value = (!/*tradeInfo*/ ctx[13].YourStatus
-			? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Не готов к обмену')
-			: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Готов к обмену')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+			? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Не готов к обмену')
+			: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Готов к обмену')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
 
 			if (dirty[0] & /*ItemsData, handleMouseDown, handleSlotMouseUp, handleSlotMouseEnter, handleSlotMouseLeave*/ 385880064) {
 				each_value_3 = /*ItemsData*/ ctx[12]["trade"];
@@ -224578,8 +228942,8 @@ function create_else_block(ctx) {
 			}
 
 			if ((!current || dirty[0] & /*tradeInfo*/ 8192) && t17_value !== (t17_value = (!/*tradeInfo*/ ctx[13].WithStatus
-			? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Не готов к обмену')
-			: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Готов к обмену')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t17, t17_value);
+			? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Не готов к обмену')
+			: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Готов к обмену')) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t17, t17_value);
 
 			if (dirty[0] & /*ItemsData, handleSlotMouseEnter, handleSlotMouseLeave*/ 50335744) {
 				each_value_2 = /*ItemsData*/ ctx[12]["with_trade"];
@@ -224664,12 +229028,12 @@ function create_else_block(ctx) {
 	};
 }
 
-// (2137:8) {#if tradeInfo.Active === false}
+// (2142:8) {#if tradeInfo.Active === false}
 function create_if_block_2(ctx) {
 	let div1;
 	let div0;
 	let current;
-	let if_block = /*OtherInfo*/ ctx[14].Id > _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None && create_if_block_3(ctx);
+	let if_block = /*OtherInfo*/ ctx[14].Id > _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None && create_if_block_3(ctx);
 
 	return {
 		c() {
@@ -224686,7 +229050,7 @@ function create_if_block_2(ctx) {
 			current = true;
 		},
 		p(ctx, dirty) {
-			if (/*OtherInfo*/ ctx[14].Id > _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None) {
+			if (/*OtherInfo*/ ctx[14].Id > _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 
@@ -224725,7 +229089,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (2196:20) {#each ItemsData["trade"] as item, index}
+// (2201:20) {#each ItemsData["trade"] as item, index}
 function create_each_block_3(ctx) {
 	let slot;
 	let current;
@@ -224738,7 +229102,7 @@ function create_each_block_3(ctx) {
 		return /*mouseenter_handler_26*/ ctx[122](/*index*/ ctx[186], ...args);
 	}
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				key: /*index*/ ctx[186],
 				item: /*item*/ ctx[184],
@@ -224781,7 +229145,7 @@ function create_each_block_3(ctx) {
 	};
 }
 
-// (2228:20) {#each ItemsData["with_trade"] as item, index}
+// (2233:20) {#each ItemsData["with_trade"] as item, index}
 function create_each_block_2(ctx) {
 	let slot;
 	let current;
@@ -224790,7 +229154,7 @@ function create_each_block_2(ctx) {
 		return /*mouseenter_handler_30*/ ctx[131](/*index*/ ctx[186], ...args);
 	}
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				key: /*index*/ ctx[186],
 				item: /*item*/ ctx[184],
@@ -224831,12 +229195,12 @@ function create_each_block_2(ctx) {
 	};
 }
 
-// (2243:16) {#if tradeInfo.Active}
+// (2248:16) {#if tradeInfo.Active}
 function create_if_block_4(ctx) {
 	let div1;
 	let t0;
 	let div0;
-	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Отменить') + "";
+	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Отменить') + "";
 	let t1;
 	let mounted;
 	let dispose;
@@ -224909,10 +229273,10 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (2247:24) {:else}
+// (2252:24) {:else}
 function create_else_block_1(ctx) {
 	let div;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Готов') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Готов') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -224946,10 +229310,10 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (2245:24) {#if tradeInfo.YourStatus === true && tradeInfo.WithStatus === true}
+// (2250:24) {#if tradeInfo.YourStatus === true && tradeInfo.WithStatus === true}
 function create_if_block_5(ctx) {
 	let div;
-	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Подтвердить') + "";
+	let t_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Подтвердить') + "";
 	let t;
 	let mounted;
 	let dispose;
@@ -224983,19 +229347,19 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (2141:20) {#if OtherInfo.Id > otherType.None}
+// (2146:20) {#if OtherInfo.Id > otherType.None}
 function create_if_block_3(ctx) {
 	let div5;
 	let div3;
 	let div2;
 	let div0;
-	let t0_value = _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherName[/*OtherInfo*/ ctx[14].Id].name + "";
+	let t0_value = _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherName[/*OtherInfo*/ ctx[14].Id].name + "";
 	let t0;
 	let t1;
 	let div1;
 	let span;
 	let span_class_value;
-	let t2_value = _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherName[/*OtherInfo*/ ctx[14].Id].descr + "";
+	let t2_value = _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherName[/*OtherInfo*/ ctx[14].Id].descr + "";
 	let t2;
 	let t3;
 	let div4;
@@ -225032,7 +229396,7 @@ function create_if_block_3(ctx) {
 			}
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "inventory__title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "" + (_functions_js__WEBPACK_IMPORTED_MODULE_5__.otherName[/*OtherInfo*/ ctx[14].Id].icon + " inventory__icon"));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "" + (_functions_js__WEBPACK_IMPORTED_MODULE_6__.otherName[/*OtherInfo*/ ctx[14].Id].icon + " inventory__icon"));
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "inventory__text");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "box-column height-box");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box-between height-box");
@@ -225070,13 +229434,13 @@ function create_if_block_3(ctx) {
 			}
 		},
 		p(ctx, dirty) {
-			if ((!current || dirty[0] & /*OtherInfo*/ 16384) && t0_value !== (t0_value = _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherName[/*OtherInfo*/ ctx[14].Id].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if ((!current || dirty[0] & /*OtherInfo*/ 16384) && t0_value !== (t0_value = _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherName[/*OtherInfo*/ ctx[14].Id].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
 
-			if (!current || dirty[0] & /*OtherInfo*/ 16384 && span_class_value !== (span_class_value = "" + (_functions_js__WEBPACK_IMPORTED_MODULE_5__.otherName[/*OtherInfo*/ ctx[14].Id].icon + " inventory__icon"))) {
+			if (!current || dirty[0] & /*OtherInfo*/ 16384 && span_class_value !== (span_class_value = "" + (_functions_js__WEBPACK_IMPORTED_MODULE_6__.otherName[/*OtherInfo*/ ctx[14].Id].icon + " inventory__icon"))) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
 			}
 
-			if ((!current || dirty[0] & /*OtherInfo*/ 16384) && t2_value !== (t2_value = _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherName[/*OtherInfo*/ ctx[14].Id].descr + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if ((!current || dirty[0] & /*OtherInfo*/ 16384) && t2_value !== (t2_value = _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherName[/*OtherInfo*/ ctx[14].Id].descr + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
 
 			if (dirty[0] & /*ItemsData, handleMouseDown, handleSlotMouseUp, handleSlotMouseEnter, handleSlotMouseLeave*/ 385880064) {
 				each_value_1 = /*ItemsData*/ ctx[12]["other"];
@@ -225132,7 +229496,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (2164:32) {#each ItemsData["other"] as item, index}
+// (2169:32) {#each ItemsData["other"] as item, index}
 function create_each_block_1(ctx) {
 	let slot;
 	let current;
@@ -225145,7 +229509,7 @@ function create_each_block_1(ctx) {
 		return /*mouseenter_handler_23*/ ctx[116](/*index*/ ctx[186], ...args);
 	}
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				key: /*index*/ ctx[186],
 				item: /*item*/ ctx[184],
@@ -225188,7 +229552,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (2263:24) {#if index != -1}
+// (2268:24) {#if index != -1}
 function create_if_block_1(ctx) {
 	let div;
 	let t_value = /*index*/ ctx[186] + 1 + "";
@@ -225210,7 +229574,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (2261:16) {#each ItemsData["fastSlots"] as item, index}
+// (2266:16) {#each ItemsData["fastSlots"] as item, index}
 function create_each_block(ctx) {
 	let div;
 	let t0;
@@ -225227,7 +229591,7 @@ function create_each_block(ctx) {
 		return /*mouseenter_handler_34*/ ctx[139](/*index*/ ctx[186], ...args);
 	}
 
-	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
+	slot = new _slot_svelte__WEBPACK_IMPORTED_MODULE_11__.default({
 			props: {
 				key: /*index*/ ctx[186],
 				index: /*fastSlots*/ ctx[3][/*index*/ ctx[186]],
@@ -225361,8 +229725,8 @@ function instance($$self, $$props, $$invalidate) {
 	let $coords;
 	let $charGender;
 	let $charMoney;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_2__.charGender, $$value => $$invalidate(19, $charGender = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_2__.charMoney, $$value => $$invalidate(152, $charMoney = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_3__.charGender, $$value => $$invalidate(19, $charGender = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_3__.charMoney, $$value => $$invalidate(152, $charMoney = $$value));
 	let { visible } = $$props;
 
 	let fastSlots = [1, 2, 3, 4, 5],
@@ -225375,9 +229739,9 @@ function instance($$self, $$props, $$invalidate) {
 		useInventoryArea = false,
 		mouseLeaveSelectedItem = false,
 		mainInventoryArea = false,
-		selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem,
-		hoverItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem,
-		infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem,
+		selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem,
+		hoverItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem,
+		infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem,
 		isMoveBlock = false,
 		moveBlock = {
 			accessories: [null, null],
@@ -225389,13 +229753,13 @@ function instance($$self, $$props, $$invalidate) {
 			with_trade: [null, null]
 		},
 		ItemsData = {
-			accessories: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.accessories).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot),
-			inventory: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.inventory).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot),
-			backpack: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.backpack).fill({ ..._functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot, use: false }),
-			other: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.other).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot),
-			fastSlots: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.fastSlots).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot),
-			trade: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot),
-			with_trade: Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.with_trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot)
+			accessories: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.accessories).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot),
+			inventory: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.inventory).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot),
+			backpack: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.backpack).fill({ ..._functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot, use: false }),
+			other: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.other).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot),
+			fastSlots: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.fastSlots).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot),
+			trade: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot),
+			with_trade: Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.with_trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot)
 		},
 		SlotToPrice = [],
 		tradeInfo = {
@@ -225416,7 +229780,7 @@ function instance($$self, $$props, $$invalidate) {
 		isInVehicle = false;
 
 	/* Functions */
-	let coords = (0,svelte_motion__WEBPACK_IMPORTED_MODULE_12__.spring)({ x: 0, y: 0 }, { stiffness: 1.0, damping: 1.0 });
+	let coords = (0,svelte_motion__WEBPACK_IMPORTED_MODULE_13__.spring)({ x: 0, y: 0 }, { stiffness: 1.0, damping: 1.0 });
 
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, coords, value => $$invalidate(2, $coords = value));
 
@@ -225432,11 +229796,11 @@ function instance($$self, $$props, $$invalidate) {
 			WithMoney: ""
 		});
 
-		$$invalidate(14, OtherInfo.Id = _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None, OtherInfo);
+		$$invalidate(14, OtherInfo.Id = _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None, OtherInfo);
 		$$invalidate(14, OtherInfo.Name = "", OtherInfo);
-		$$invalidate(12, ItemsData.other = Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.other).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot), ItemsData);
-		$$invalidate(12, ItemsData.trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot), ItemsData);
-		$$invalidate(12, ItemsData.with_trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.with_trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot), ItemsData);
+		$$invalidate(12, ItemsData.other = Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.other).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot), ItemsData);
+		$$invalidate(12, ItemsData.trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot), ItemsData);
+		$$invalidate(12, ItemsData.with_trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.with_trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot), ItemsData);
 
 		if (invOldOpacity != -1) {
 			$$invalidate(4, invOpacity = invOldOpacity);
@@ -225477,10 +229841,10 @@ function instance($$self, $$props, $$invalidate) {
 		}
 
 		if (rItemId.length > 0) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.inventory.GetItem", JSON.stringify(rItemId), true);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.inventory.GetItem", JSON.stringify(rItemId), true);
 			return true;
 		} else {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.inventory.GetItem", _ItemsId, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.inventory.GetItem", _ItemsId, false);
 			return false;
 		}
 	};
@@ -225494,7 +229858,7 @@ function instance($$self, $$props, $$invalidate) {
 		let itemsArray = JSON.parse(json);
 
 		for (let arrayName in itemsArray) {
-			$$invalidate(12, ItemsData[arrayName] = LoadData(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots[arrayName], itemsArray[arrayName], use), ItemsData);
+			$$invalidate(12, ItemsData[arrayName] = LoadData(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots[arrayName], itemsArray[arrayName], use), ItemsData);
 		}
 	};
 
@@ -225525,9 +229889,9 @@ function instance($$self, $$props, $$invalidate) {
 
 			if (indexItem === index) {
 				itemsIndex++;
-				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot, ...item, use }];
+				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot, ...item, use }];
 			} else {
-				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot, use }];
+				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot, use }];
 			}
 		});
 
@@ -225539,8 +229903,8 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const InitOtherData = (otherId, otherName, json, maxSlot = 20, selectItemId = 0, isArmyCar_info = false, _isMyTent = false, _SlotToPrice = "[]") => {
-		if (otherId == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None) {
-			if (OtherInfo.Id == _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None) return;
+		if (otherId == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None) {
+			if (OtherInfo.Id == _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None) return;
 			closeOther();
 			return;
 		}
@@ -225578,9 +229942,9 @@ function instance($$self, $$props, $$invalidate) {
 
 			if (indexItem === index) {
 				itemsIndex++;
-				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot, ...item }];
+				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot, ...item }];
 			} else {
-				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot }];
+				returnArray = [...returnArray, { ..._functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot }];
 			}
 		});
 
@@ -225594,13 +229958,13 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(13, tradeInfo.Active = true, tradeInfo);
 		$$invalidate(13, tradeInfo.YourStatus = false, tradeInfo);
 		$$invalidate(13, tradeInfo.YourStatusChange = false, tradeInfo);
-		$$invalidate(12, ItemsData.trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot), ItemsData);
+		$$invalidate(12, ItemsData.trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot), ItemsData);
 		$$invalidate(13, tradeInfo.YourMoney = "", tradeInfo);
 		$$invalidate(13, tradeInfo.WithStatus = false, tradeInfo);
 		$$invalidate(13, tradeInfo.WithStatusChange = false, tradeInfo);
 		$$invalidate(13, tradeInfo.WithName = Name, tradeInfo);
 		$$invalidate(13, tradeInfo.WithMoney = "", tradeInfo);
-		$$invalidate(12, ItemsData.with_trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.with_trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot), ItemsData);
+		$$invalidate(12, ItemsData.with_trade = Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.with_trade).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot), ItemsData);
 	};
 
 	const UpdateSlot = (inventoryType, inventoryIndex, json, isInfo) => {
@@ -225615,13 +229979,13 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(12, ItemsData[inventoryType][inventoryIndex] = { ...oldItem, ...item }, ItemsData);
 		let hoverIndex = -1, hoverArrayName = -1;
 
-		if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) {
+		if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) {
 			hoverIndex = hoverItem.index;
 			hoverArrayName = hoverItem.arrayName;
 		}
 
 		//hoverItem = defaulHoverItem;
-		if (hoverIndex === -1 && hoverArrayName === -1) $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem); else {
+		if (hoverIndex === -1 && hoverArrayName === -1) $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem); else {
 			const _Item = getItemToIndex(hoverIndex, hoverArrayName);
 
 			if (_Item.ItemId != 0) {
@@ -225630,7 +229994,7 @@ function instance($$self, $$props, $$invalidate) {
 					index: hoverIndex,
 					arrayName: hoverArrayName
 				});
-			} else $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem);
+			} else $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem);
 		}
 	}; /*if (res.name === "weapons" && temsArray["fastSlots"][res.index].active) {
     dataUser.updateCharName ("weapon", {
@@ -225640,8 +230004,8 @@ function instance($$self, $$props, $$invalidate) {
 }*/
 
 	window.getItem = item => {
-		if (json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[item]) {
-			return json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[item];
+		if (json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[item]) {
+			return json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.itemsInfo[item];
 		}
 
 		return {
@@ -225657,7 +230021,7 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(3, fastSlots = JSON.parse(json));
 	};
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_11__.onMount)(() => {
+	(0,svelte__WEBPACK_IMPORTED_MODULE_12__.onMount)(() => {
 		// Инициализация инвентаря игрока
 		window.events.addEvent("cef.inventory.InitData", InitData);
 
@@ -225688,7 +230052,7 @@ function instance($$self, $$props, $$invalidate) {
 		window.events.addEvent("cef.inventory.SlotToPrice", InitSlotToPrice);
 	});
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_11__.onDestroy)(() => {
+	(0,svelte__WEBPACK_IMPORTED_MODULE_12__.onDestroy)(() => {
 		// Инициализация инвентаря игрока
 		window.events.removeEvent("cef.inventory.InitData", InitData);
 
@@ -225742,11 +230106,11 @@ function instance($$self, $$props, $$invalidate) {
 
 	// Слот
 	const handleSlotMouseEnter = (event, index, arrayName) => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move && hoverItem === _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move && hoverItem === _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) {
 			hoverItem = { index, arrayName };
 		}
 
-		if (selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem && selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move && getItemToIndex(index, arrayName).ItemId) {
+		if (selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem && selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move && getItemToIndex(index, arrayName).ItemId) {
 			const target = event.target.getBoundingClientRect();
 
 			coords.set({
@@ -225764,23 +230128,23 @@ function instance($$self, $$props, $$invalidate) {
 
 	// Когда выходим из зоны ячейки
 	const handleSlotMouseLeave = e => {
-		if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) hoverItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem;
-		if (infoItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem);
+		if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) hoverItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem;
+		if (infoItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem);
 		if (mouseLeaveSelectedItem === false) mouseLeaveSelectedItem = true;
 	};
 
 	//
 	const closeOther = () => {
-		$$invalidate(14, OtherInfo.Id = _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None, OtherInfo);
+		$$invalidate(14, OtherInfo.Id = _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None, OtherInfo);
 		OtherItemId = 0;
 		OtherSqlId = 0;
 		$$invalidate(14, OtherInfo.Name = "", OtherInfo);
-		$$invalidate(12, ItemsData.other = Array(_functions_js__WEBPACK_IMPORTED_MODULE_5__.maxSlots.other).fill(_functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot), ItemsData);
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.inventory.OtherClose");
+		$$invalidate(12, ItemsData.other = Array(_functions_js__WEBPACK_IMPORTED_MODULE_6__.maxSlots.other).fill(_functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot), ItemsData);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.inventory.OtherClose");
 	};
 
 	const handleSlotMouseUp = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.info && clickTime >= new Date().getTime()) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.info && clickTime >= new Date().getTime()) {
 			const index = selectItem.index;
 			const arrayName = selectItem.arrayName;
 			const _sItem = getItemToIndex(index, arrayName);
@@ -225794,14 +230158,14 @@ function instance($$self, $$props, $$invalidate) {
 					return;
 				}
 
-				if (MaxStakcItems > 0) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.stack", arrayName, index, 2, MaxStakcItems); else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.stack", arrayName, index, 2, _sItem.Count);
+				if (MaxStakcItems > 0) (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.stack", arrayName, index, 2, MaxStakcItems); else (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.stack", arrayName, index, 2, _sItem.Count);
 			} else if (OtherSqlId && Number(OtherSqlId) === Number(_sItem.SqlId)) {
 				closeOther();
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.use", arrayName, index);
-			} else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.use", arrayName, index);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.use", arrayName, index);
+			} else (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.use", arrayName, index);
 
 			itemNoUse(3);
-		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.get || selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.info) {
+		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.get || selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.info) {
 			//if (getItemsUse (selectItem) !== false && (arrayName === "accessories" || arrayName === "inventory" || arrayName === "backpack" || arrayName === "other" || arrayName === "other")) {
 			const index = selectItem.index;
 
@@ -225810,16 +230174,16 @@ function instance($$self, $$props, $$invalidate) {
 			if (updateItem(index, arrayName, "hover")) {
 				$$invalidate(9, selectItem = {
 					...getItemToIndex(index, arrayName),
-					use: _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.info,
+					use: _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.info,
 					index,
 					arrayName
 				});
-			} else $$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem);
+			} else $$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem);
 		} //} else itemNoUse (4);
 	};
 
 	const setAccessories = () => {
-		if (selectItem === _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem) return; else if (hoverItem === _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem && selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move && selectItem.arrayName !== "accessories") {
+		if (selectItem === _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem) return; else if (hoverItem === _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem && selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move && selectItem.arrayName !== "accessories") {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
 			const _sItem = getItemToIndex(selectIndex, selectArrayName);
@@ -225827,7 +230191,7 @@ function instance($$self, $$props, $$invalidate) {
 
 			if (selectArrayName !== "inventory") {
 				itemNoUse(5);
-				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Сначала переложите предмет в собственный инвентарь!'), 3000);
+				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Сначала переложите предмет в собственный инвентарь!'), 3000);
 				return;
 			}
 
@@ -225843,7 +230207,7 @@ function instance($$self, $$props, $$invalidate) {
 				return;
 			}
 
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.move", selectArrayName, selectIndex, hoverArrayName, hoverIndex);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.move", selectArrayName, selectIndex, hoverArrayName, hoverIndex);
 
 			//{"Name":"Маска","Description":"","Icon":"item-pizza","Type":"Одежда","Model":3887136870,"Stack":1,"functionType":1}
 			if (_hItem.ItemId === _sItem.ItemId && Number(_hInfoItem.Stack) > 1) {
@@ -225854,7 +230218,7 @@ function instance($$self, $$props, $$invalidate) {
 				if (Number(_hInfoItem.Stack) >= amount + _sItem.Count) {
 					_sItem.Count += amount;
 					setItem(hoverIndex, hoverArrayName, _sItem);
-					setItem(selectIndex, selectArrayName, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot);
+					setItem(selectIndex, selectArrayName, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot);
 				} else {
 					_hItem.Count = amount + _sItem.Count - _hInfoItem.Stack;
 					_sItem.Count = _hInfoItem.Stack;
@@ -225871,23 +230235,23 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const UpdateClothes = (event, componentId, drawableId, textureId) => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)(event, componentId, drawableId, textureId);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)(event, componentId, drawableId, textureId);
 	};
 
 	const handleMouseDown = (event, index, arrayName) => {
 		if (event.which == 1) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("sounds.playInterface", "inventory/keys", 0.005);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("sounds.playInterface", "inventory/keys", 0.005);
 			const item = getItemToIndex(index, arrayName);
 
-			if ((selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.info && (selectItem.index !== index || selectItem.arrayName !== arrayName) || selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.info) && item.ItemId != 0 && item.use) {
-				if (arrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Nearby) {
-					if (OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Nearby && item.remoteId) return (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.nearby", item.remoteId);
-				} else if (arrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent) {
+			if ((selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.info && (selectItem.index !== index || selectItem.arrayName !== arrayName) || selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.info) && item.ItemId != 0 && item.use) {
+				if (arrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Nearby) {
+					if (OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Nearby && item.remoteId) return (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.nearby", item.remoteId);
+				} else if (arrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent) {
 					let _infoItem = window.getItem(item.ItemId);
 
 					const _selectItem = {
 						...item,
-						use: _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem,
+						use: _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem,
 						index,
 						arrayName,
 						tent: true,
@@ -225896,7 +230260,7 @@ function instance($$self, $$props, $$invalidate) {
 
 					unHoverAll();
 					updateItem(index, arrayName, "hover", true);
-					$$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem);
+					$$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem);
 					coords.set({ x: event.clientX, y: event.clientY });
 					clickTime = new Date().getTime() + 200;
 					$$invalidate(6, StackValue = 1);
@@ -225922,7 +230286,7 @@ function instance($$self, $$props, $$invalidate) {
 
 				$$invalidate(9, selectItem = {
 					...getItemToIndex(index, arrayName),
-					use: _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.get,
+					use: _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.get,
 					width: target.width,
 					height: target.height,
 					offsetInElementX,
@@ -225935,20 +230299,20 @@ function instance($$self, $$props, $$invalidate) {
 
 				mouseLeaveSelectedItem = false;
 			}
-		} else if (event.which == 3 && (arrayName !== "other" || arrayName === "other" && OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Nearby && OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent) && ItemsData[arrayName][index].ItemId != 0 && getItemToIndex(index, arrayName).use) {
+		} else if (event.which == 3 && (arrayName !== "other" || arrayName === "other" && OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Nearby && OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent) && ItemsData[arrayName][index].ItemId != 0 && getItemToIndex(index, arrayName).use) {
 			const item = getItemToIndex(index, arrayName);
 
 			const _selectItem = {
 				...item,
-				use: _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem,
+				use: _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem,
 				index,
 				arrayName
 			};
 
-			if (getItemsUse(selectItem) === false && OtherInfo.Id <= _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None && item.Count <= 0 && getDropItem(arrayName, item.ItemId) === false) return;
+			if (getItemsUse(selectItem) === false && OtherInfo.Id <= _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None && item.Count <= 0 && getDropItem(arrayName, item.ItemId) === false) return;
 			unHoverAll();
 			updateItem(index, arrayName, "hover", true);
-			$$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem);
+			$$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem);
 			coords.set({ x: event.clientX, y: event.clientY });
 			$$invalidate(9, selectItem = _selectItem);
 		}
@@ -225958,22 +230322,22 @@ function instance($$self, $$props, $$invalidate) {
 		value = Math.round(value.replace(/\D+/g, ""));
 		if (value < 0) value = 0; else if (value > 9999999) value = 9999999;
 		$$invalidate(13, tradeInfo[name] = value, tradeInfo);
-		if (name === "YourMoney") (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.tradeMoney", value);
+		if (name === "YourMoney") (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.tradeMoney", value);
 	};
 
 	const onBlur = () => {
 		if (tradeInfo.YourMoney < 0) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Сумма не может быть меньше 0.'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Сумма не может быть меньше 0.'), 3000);
 			$$invalidate(13, tradeInfo.YourMoney = 0, tradeInfo);
 		} else if (tradeInfo.YourMoney > 9999999) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Сумма не может быть больше $9.999.999.'), 3000); //return;
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Сумма не может быть больше $9.999.999.'), 3000); //return;
 			$$invalidate(13, tradeInfo.YourMoney = 9999999, tradeInfo);
 		} else if (Number($charMoney) < tradeInfo.YourMoney) {
 			$$invalidate(13, tradeInfo.YourMoney = Number($charMoney), tradeInfo); //return;
-			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Сумма не может быть больше')} ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", tradeInfo.YourMoney)}.`, 3000);
+			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Сумма не может быть больше')} ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", tradeInfo.YourMoney)}.`, 3000);
 		} //return;
 
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.tradeMoney", Math.round(tradeInfo.YourMoney));
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.tradeMoney", Math.round(tradeInfo.YourMoney));
 	};
 
 	//Глобальные
@@ -225990,18 +230354,18 @@ function instance($$self, $$props, $$invalidate) {
 
 			if (moveBlock[isMoveBlock][0] + selectItem.height > window.innerHeight) $$invalidate(11, moveBlock[isMoveBlock][0] = window.innerHeight - selectItem.height, moveBlock); else if (moveBlock[isMoveBlock][0] < 0) $$invalidate(11, moveBlock[isMoveBlock][0] = 0, moveBlock);
 			if (moveBlock[isMoveBlock][1] + selectItem.width > window.innerWidth) $$invalidate(11, moveBlock[isMoveBlock][1] = window.innerWidth - selectItem.width, moveBlock); else if (moveBlock[isMoveBlock][1] < 0) $$invalidate(11, moveBlock[isMoveBlock][1] = 0, moveBlock);
-		} else if (infoItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) {
+		} else if (infoItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) {
 			$$invalidate(16, boxInfoLeft = fixOutToCenter($coords.x, boxItemInfo));
 			$$invalidate(17, boxInfoTop = fixOutToTop($coords.y, boxItemInfo));
-		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move && infoItem === _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem || selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem && selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.get && infoItem === _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) {
+		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move && infoItem === _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem || selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem && selectItem.use !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.get && infoItem === _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) {
 			let clientX = event.clientX;
 			let clientY = event.clientY;
 			if (clientY + selectItem.height > window.innerHeight) clientY = window.innerHeight - selectItem.height; else if (clientY < 0) clientY = 0;
 			if (clientX + selectItem.width > window.innerWidth) clientX = window.innerWidth - selectItem.width; else if (clientX < 0) clientX = 0;
 			coords.set({ x: clientX, y: clientY });
-		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.get && (selectItem.clientX !== event.clientX || selectItem.clientY !== event.clientY)) {
+		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.get && (selectItem.clientX !== event.clientX || selectItem.clientY !== event.clientY)) {
 			unHoverAll();
-			$$invalidate(9, selectItem = { ...selectItem, use: _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move });
+			$$invalidate(9, selectItem = { ...selectItem, use: _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move });
 			let clientX = event.clientX;
 			let clientY = event.clientY;
 			if (clientY + selectItem.height > window.innerHeight) clientY = window.innerHeight - selectItem.height; else if (clientY < 0) clientY = 0;
@@ -226011,7 +230375,7 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const onUseItem = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
 			const Item = getItemToIndex(selectIndex, selectArrayName);
@@ -226020,7 +230384,7 @@ function instance($$self, $$props, $$invalidate) {
 			if (OtherSqlId && Number(OtherSqlId) === Number(Item.SqlId)) {
 				closeOther();
 			} else {
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.use", selectArrayName, selectIndex);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.use", selectArrayName, selectIndex);
 			}
 
 			itemNoUse(10);
@@ -226028,7 +230392,7 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const onDropItem = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
 
@@ -226037,13 +230401,13 @@ function instance($$self, $$props, $$invalidate) {
 				rangeslidercreate(selectItem.Count);
 			} else {
 				itemNoUse(11);
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.drop", selectArrayName, selectIndex);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.drop", selectArrayName, selectIndex);
 			}
 		}
 	};
 
 	const onTransfer = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
 
@@ -226062,7 +230426,7 @@ function instance($$self, $$props, $$invalidate) {
 					return;
 				}
 
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.stack", selectArrayName, selectIndex, 2, 1);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.stack", selectArrayName, selectIndex, 2, 1);
 				itemNoUse(14);
 			}
 		}
@@ -226079,7 +230443,7 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const onStack = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
 
@@ -226102,31 +230466,31 @@ function instance($$self, $$props, $$invalidate) {
 				if (MaxStakcItems > 0) $$invalidate(6, StackValue = MaxStakcItems);
 			}
 
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.stack", selectArrayName, selectIndex, ItemStack, StackValue);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.stack", selectArrayName, selectIndex, ItemStack, StackValue);
 			itemNoUse(17);
 		}
 	};
 
 	const onBuy = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.buy", selectArrayName, selectIndex, StackValue);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.buy", selectArrayName, selectIndex, StackValue);
 			itemNoUse(17);
 		}
 	};
 
 	const setClothes = ItemId => {
 		if (ItemId === 12 || ItemId === 15) {
-			return _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags;
+			return _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags;
 		} else if (ItemId === -15) {
-			return _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches;
+			return _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches;
 		}
 
 		let returnSlotId = -2;
 
-		_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothesId.forEach(item => {
-			if (_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes[item].itemId === ItemId) returnSlotId = _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes[item];
+		_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothesId.forEach(item => {
+			if (_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes[item].itemId === ItemId) returnSlotId = _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes[item];
 		});
 
 		return returnSlotId;
@@ -226138,53 +230502,53 @@ function instance($$self, $$props, $$invalidate) {
 		if (item.ItemId != 0 && item.Data.split("_").length) dataParse = item.Data.split("_");
 
 		if (arrayName === "accessories" && index === 8 && (getItemToIndex(8, "accessories").ItemId === 12 || getItemToIndex(8, "accessories").ItemId === 15)) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Это действие недоступно'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Это действие недоступно'), 3000);
 			return -2;
-		} else if (arrayName === "accessories" && item.ItemId != 0 && item.ItemId != -9 && item.ItemId != -5 && item.ItemId != -1 && itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Clothes && dataParse && dataParse.length >= 2 && Bool(dataParse[2]) !== Bool($charGender)) {
+		} else if (arrayName === "accessories" && item.ItemId != 0 && item.ItemId != -9 && item.ItemId != -5 && item.ItemId != -1 && itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Clothes && dataParse && dataParse.length >= 2 && Bool(dataParse[2]) !== Bool($charGender)) {
 			window.notificationAdd(
 				4,
 				9,
 				`Это ${Bool(dataParse[2])
-				? (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'мужская')
-				: (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'женская')} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'одежда')}`,
+				? (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'мужская')
+				: (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'женская')} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'одежда')}`,
 				3000
 			);
 
 			return -2;
-		} else if (arrayName === "accessories" && item.ItemId != 0 && (_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes[_functions_js__WEBPACK_IMPORTED_MODULE_5__.clothesId[index]].itemId !== item.ItemId || index === 8 && item.ItemId !== 12 && item.ItemId !== 15 || index === 11 && item.ItemId !== -15)) {
+		} else if (arrayName === "accessories" && item.ItemId != 0 && (_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes[_functions_js__WEBPACK_IMPORTED_MODULE_6__.clothesId[index]].itemId !== item.ItemId || index === 8 && item.ItemId !== 12 && item.ItemId !== 15 || index === 11 && item.ItemId !== -15)) {
 			const _id = setClothes(item.ItemId);
 
 			if (_id == -2) {
-				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Данный слот не доступен!'), 3000);
+				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Данный слот не доступен!'), 3000);
 				return -2;
 			}
 
 			//else if (_id.itemId == item.ItemId) return -2;
 			return _id.slotId;
 		} else if (arrayName === "accessories" && item.ItemId != 0 && index === 1 && !$charGender && (item.Data === "127_0_True" || item.Data === "127_2_True")) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы не можете надеть этот уникальный аксессуар'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы не можете надеть этот уникальный аксессуар'), 3000);
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Safe && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.MeleeWeapons) {
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Safe && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.MeleeWeapons) {
 			//Оружейный сейф
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'В данный сейф можно положить только оружие'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'В данный сейф можно положить только оружие'), 3000);
 
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Chiffonier && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Clothes) {
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Chiffonier && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Clothes) {
 			//Cейф под одежду
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'В данный шкаф можно положить только одежду'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'В данный шкаф можно положить только одежду'), 3000);
 
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Wardrobe && item.ItemId != 0 && (item.ItemId == 109 || item.ItemId == 12 || item.ItemId == 15 || item.ItemId == 19 || item.ItemId == 40 || item.ItemId == 41 || itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Clothes || itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons)) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Эта вещь не предназначена для этого шкафа'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Wardrobe && item.ItemId != 0 && (item.ItemId == 109 || item.ItemId == 12 || item.ItemId == 15 || item.ItemId == 19 || item.ItemId == 40 || item.ItemId == 41 || itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Clothes || itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons)) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Эта вещь не предназначена для этого шкафа'), 3000);
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Fraction && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Ammo && item.ItemId != -9) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'На склад можно положить только оружие или патроны'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Fraction && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Ammo && item.ItemId != -9) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'На склад можно положить только оружие или патроны'), 3000);
 			return -2;
-		} else if ((arrayName === "inventory" || arrayName === "backpack") && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Fraction && item.ItemId != 0) {
+		} else if ((arrayName === "inventory" || arrayName === "backpack") && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Fraction && item.ItemId != 0) {
 			let checkItem = getItemToIndex(index, arrayName);
 
 			if (checkItem.ItemId != 0) {
-				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Переложить можно только в пустой слот'), 3000);
+				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Переложить можно только в пустой слот'), 3000);
 				return -2;
 			}
 
@@ -226200,49 +230564,49 @@ ItemsData[arrayName].forEach((i) => {
     }
 })*/
 			if (getMaxStakcItems(item, itemInfo) === -1) return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Organization && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Ammo && item.ItemId != -9) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'На склад можно положить только оружие или патроны'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Organization && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Ammo && item.ItemId != -9) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'На склад можно положить только оружие или патроны'), 3000);
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Key && item.ItemId != 0 && item.ItemId != 19) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Только ключи от т/c'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Key && item.ItemId != 0 && item.ItemId != 19) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Только ключи от т/c'), 3000);
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Nearby) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Данное действие недоступно!'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Nearby) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Данное действие недоступно!'), 3000);
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && !OtherInfo.IsMyTent) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Данное действие недоступно!'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && !OtherInfo.IsMyTent) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Данное действие недоступно!'), 3000);
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && OtherInfo.IsMyTent && item.ItemId != 0 && item.ItemId == 19) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Нельзя продавать этот предмет.'), 3000);
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && OtherInfo.IsMyTent && item.ItemId != 0 && item.ItemId == 19) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Нельзя продавать этот предмет.'), 3000);
 			return -2;
-		} else if (OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Vehicle && isArmyCar === true && item.ItemId != 0 && (item.ItemId == 237 || item.ItemId == 238 || item.ItemId == 239 || item.ItemId == 240 || item.ItemId == 241 || item.ItemId == 242)) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Нельзя перекладывать этот предмет.'), 3000);
+		} else if (OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Vehicle && isArmyCar === true && item.ItemId != 0 && (item.ItemId == 237 || item.ItemId == 238 || item.ItemId == 239 || item.ItemId == 240 || item.ItemId == 241 || item.ItemId == 242)) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Нельзя перекладывать этот предмет.'), 3000);
 			return -2;
 		} else if ((arrayName === "inventory" || arrayName === "accessories") && item.ItemId == -9 && isInVehicle === true) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Невозможно снять бронежилет находясь в транспорте.'), 3000);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("checkClientSpecialVars");
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Невозможно снять бронежилет находясь в транспорте.'), 3000);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("checkClientSpecialVars");
 			return -2;
-		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.wComponents && item.ItemId != 0) {
-			const weaponHash = _functions_js__WEBPACK_IMPORTED_MODULE_5__.ItemToWeaponHash[OtherItemId];
+		} else if (arrayName === "other" && OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.wComponents && item.ItemId != 0) {
+			const weaponHash = _functions_js__WEBPACK_IMPORTED_MODULE_6__.ItemToWeaponHash[OtherItemId];
 			let success = 0;
 
 			if (!(item.ItemId >= 206 && 217 >= item.ItemId)) {
-				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Этот слот предназначен только для модификаций'), 3000);
+				window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Этот слот предназначен только для модификаций'), 3000);
 				return -2;
 			} else if (item.ItemId >= 206 && 217 >= item.ItemId) {
 				if (Number(dataParse[0]) == Number(weaponHash)) {
 					success = 1;
 				}
 
-				if (_wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[weaponHash] && _wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[weaponHash].Components) {
+				if (_wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[weaponHash] && _wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[weaponHash].Components) {
 					let componentHash;
 					let typeId = -1;
 
 					//Сначала проверяем есть ли он в списке компонентов
-					for (componentHash in _wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[weaponHash].Components) {
+					for (componentHash in _wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[weaponHash].Components) {
 						if (Number(dataParse[1]) == Number(componentHash)) {
 							success = 1;
-							typeId = _wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[weaponHash].Components[dataParse[1]].Type;
+							typeId = _wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[weaponHash].Components[dataParse[1]].Type;
 						}
 					}
 
@@ -226252,7 +230616,7 @@ ItemsData[arrayName].forEach((i) => {
 							if (success != -1 && i.ItemId != 0 && i.Data.split("_").length) {
 								let dParse = i.Data.split("_");
 
-								if (_wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[weaponHash].Components[dParse[1]] && _wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[weaponHash].Components[dParse[1]].Type == typeId) {
+								if (_wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[weaponHash].Components[dParse[1]] && _wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[weaponHash].Components[dParse[1]].Type == typeId) {
 									success = -1;
 								}
 							}
@@ -226261,16 +230625,16 @@ ItemsData[arrayName].forEach((i) => {
 				}
 			}
 
-			if (success == 1) return -1; else if (success == -1) window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Модификация такого типа уже установлена на данномм оружие!'), 3000); else window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Данная модификация не подходит к этому оружию!'), 3000);
+			if (success == 1) return -1; else if (success == -1) window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Модификация такого типа уже установлена на данномм оружие!'), 3000); else window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Данная модификация не подходит к этому оружию!'), 3000);
 			return -2;
 		} else if (arrayName === "fastSlots" && index === 4 && item.ItemId != 0 && item.ItemId != -1) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Этот слот предназначен только для масок'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Этот слот предназначен только для масок'), 3000);
 			return -2;
-		} else if (arrayName === "fastSlots" && index !== 4 && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.MeleeWeapons && item.ItemId != 6 && item.ItemId != 7 && item.ItemId != 8 && item.ItemId != 3 && item.ItemId != 5 && item.ItemId != 9 && item.ItemId != 10 && item.ItemId != 1 && item.ItemId != 280 && item.ItemId != 225 && item.ItemId != 226 && item.ItemId != 227 && item.ItemId != 228 && item.ItemId != 229 && item.ItemId != 230 && item.ItemId != 231 && item.ItemId != 232 && item.ItemId != 233 && item.ItemId != 388 && item.ItemId != 389 && item.ItemId != json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemId.VehicleNumber) {
-			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы не можете положить сюда')} ${itemInfo.Name}`, 3000);
+		} else if (arrayName === "fastSlots" && index !== 4 && item.ItemId != 0 && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && itemInfo.functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.MeleeWeapons && item.ItemId != 6 && item.ItemId != 7 && item.ItemId != 8 && item.ItemId != 3 && item.ItemId != 5 && item.ItemId != 9 && item.ItemId != 10 && item.ItemId != 1 && item.ItemId != 280 && item.ItemId != 225 && item.ItemId != 226 && item.ItemId != 227 && item.ItemId != 228 && item.ItemId != 229 && item.ItemId != 230 && item.ItemId != 231 && item.ItemId != 232 && item.ItemId != 233 && item.ItemId != 388 && item.ItemId != 389 && item.ItemId != json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.VehicleNumber) {
+			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы не можете положить сюда')} ${itemInfo.Name}`, 3000);
 			return -2;
 		} else if (arrayName === "backpack" && (item.ItemId == -5 || item.ItemId == 12) || arrayName === "other" && (item.ItemId === -5 && Number(item.Data.split("_")[0]) == 40 || item.ItemId == 12)) {
-			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы не можете положить сюда')} ${itemInfo.Name}`, 3000); /* else if (arrayName === "other" && !getMaxStakcItems (item, itemInfo)) {
+			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы не можете положить сюда')} ${itemInfo.Name}`, 3000); /* else if (arrayName === "other" && !getMaxStakcItems (item, itemInfo)) {
     window.notificationAdd(4, 9, `Вы не можете больше вместить ${itemInfo.Name}`, 3000);
     return -2;
 }*/
@@ -226286,14 +230650,14 @@ ItemsData[arrayName].forEach((i) => {
 
 					if (count >= itemInfo.Stack) {
 						success = false;
-						window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы не можете положить')} ${itemInfo.Name}`, 3000);
+						window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы не можете положить')} ${itemInfo.Name}`, 3000);
 					}
 				}
 			});
 
 			if (success) return -1; else return -2;
-		} else if (arrayName === "other" && (OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Storage || OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Case) && item.ItemId != 0) {
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Данный склад предназначен лишь для изъятия предметов из него.'), 3000);
+		} else if (arrayName === "other" && (OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Storage || OtherInfoId === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Case) && item.ItemId != 0) {
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Данный склад предназначен лишь для изъятия предметов из него.'), 3000);
 			return -2;
 		}
 
@@ -226310,7 +230674,7 @@ ItemsData[arrayName].forEach((i) => {
 		let maxStack = itemInfo.Stack;
 
 		if (itemInfo.Stack <= 1) {
-			if (itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons && item.ItemId != 109 && item.ItemId != 150) {
+			if (itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons && item.ItemId != 109 && item.ItemId != 150) {
 				const WeaponsAmmoTypes = {
 					"100": 200,
 					"101": 200,
@@ -226392,7 +230756,7 @@ ItemsData[arrayName].forEach((i) => {
 				}
 
 				return success;
-			} else if (itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.MeleeWeapons || item.ItemId == -5 || item.ItemId == 41 || item.ItemId == 109 || item.ItemId == 150) {
+			} else if (itemInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.MeleeWeapons || item.ItemId == -5 || item.ItemId == 41 || item.ItemId == 109 || item.ItemId == 150) {
 				let success = 0;
 
 				for (let arrayName in ItemsData) {
@@ -226400,7 +230764,7 @@ ItemsData[arrayName].forEach((i) => {
 						ItemsData[arrayName].forEach(i => {
 							if (!success && item.ItemId == i.ItemId) {
 								success = -1;
-								window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'У Вас уже есть')} ${itemInfo.Name}`, 3000);
+								window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'У Вас уже есть')} ${itemInfo.Name}`, 3000);
 							}
 						});
 					}
@@ -226415,7 +230779,7 @@ ItemsData[arrayName].forEach((i) => {
 						ItemsData[arrayName].forEach(i => {
 							if (!success && (i.ItemId == 12 || i.ItemId == 15)) {
 								success = -1;
-								window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'У Вас уже есть')} ${itemInfo.Name}`, 3000);
+								window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'У Вас уже есть')} ${itemInfo.Name}`, 3000);
 							}
 						});
 					}
@@ -226453,7 +230817,7 @@ ItemsData[arrayName].forEach((i) => {
 				}
 			}
 
-			if (itemInfo.functionType == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Ammo) maxStack *= maxItemCount;
+			if (itemInfo.functionType == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Ammo) maxStack *= maxItemCount;
 
 			if (Math.round(maxStack) === Math.round(count)) {
 				window.notificationAdd(4, 9, `Нет места для ${itemInfo.Name}, максимум можно иметь при себе - ${maxStack} шт. | У вас ${count} шт.`, 3000);
@@ -226470,22 +230834,22 @@ ItemsData[arrayName].forEach((i) => {
 		if (!visible) return; else if (event.which !== 1) return;
 
 		if (isMoveBlock) {
-			$$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem);
+			$$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem);
 			isMoveBlock = false;
 			return;
-		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.move) {
-			if (hoverItem === _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem && tradeInfo.Active === false && selectItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem && getDropItem(selectItem.arrayName, selectItem.ItemId) !== false) {
+		} else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.move) {
+			if (hoverItem === _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem && tradeInfo.Active === false && selectItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem && getDropItem(selectItem.arrayName, selectItem.ItemId) !== false) {
 				const selectIndex = selectItem.index;
 				const selectArrayName = selectItem.arrayName;
 
 				//const _Item = window.getItem (id, arrayName);
 				// Если мышка покинула первоначальную ячейку, и перенос был в несуществубщую ячейку, то дропаем
 				if (mouseLeaveSelectedItem === true && mainInventoryArea === false) {
-					(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.drop", selectArrayName, selectIndex); /* && (selectArrayName === "inventory" || selectArrayName === "backpack")*/
+					(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.drop", selectArrayName, selectIndex); /* && (selectArrayName === "inventory" || selectArrayName === "backpack")*/
 				}
 
 				itemNoUse(18);
-			} else if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem && (hoverItem.index !== selectItem.index || hoverItem.arrayName !== selectItem.arrayName)) {
+			} else if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem && (hoverItem.index !== selectItem.index || hoverItem.arrayName !== selectItem.arrayName)) {
 				//Item на который наводимся
 				let hoverIndex = hoverItem.index;
 
@@ -226503,18 +230867,18 @@ ItemsData[arrayName].forEach((i) => {
 
 				if (!_hItem.use || hoverArrayName === "with_trade") {
 					itemNoUse(19);
-					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Данный слот не доступен!'), 3000);
+					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Данный слот не доступен!'), 3000);
 					return;
 				} else if ((hoverArrayName === "accessories" || hoverArrayName === "fastSlots") && selectArrayName !== "inventory") {
 					itemNoUse(20);
-					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Сначала переложите предмет в собственный инвентарь!'), 3000);
+					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Сначала переложите предмет в собственный инвентарь!'), 3000);
 					return;
 				} else if ((selectArrayName === "accessories" || selectArrayName === "fastSlots") && hoverArrayName !== "inventory") {
 					itemNoUse(21);
-					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Сначала переложите предмет в собственный инвентарь!'), 3000);
+					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Сначала переложите предмет в собственный инвентарь!'), 3000);
 					return;
-				} else if (hoverArrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Nearby) {
-					(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.drop", selectArrayName, selectIndex);
+				} else if (hoverArrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Nearby) {
+					(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.drop", selectArrayName, selectIndex);
 					itemNoUse(18);
 					return;
 				}
@@ -226524,8 +230888,8 @@ ItemsData[arrayName].forEach((i) => {
 					return;
 				}
 
-				if (hoverArrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Tent && OtherInfo.IsMyTent) {
-					(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.stack", selectArrayName, selectIndex, 2, _sItem.Count);
+				if (hoverArrayName === "other" && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Tent && OtherInfo.IsMyTent) {
+					(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.stack", selectArrayName, selectIndex, 2, _sItem.Count);
 					itemNoUse(18);
 					return;
 				}
@@ -226570,7 +230934,7 @@ ItemsData[arrayName].forEach((i) => {
 
 				if (MaxStakcItems > 0) {
 					if (_hItem.ItemId === _sItem.ItemId || _hItem.ItemId === 0) {
-						(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.move.stack", selectArrayName, selectIndex, hoverArrayName, hoverIndex, MaxStakcItems);
+						(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.move.stack", selectArrayName, selectIndex, hoverArrayName, hoverIndex, MaxStakcItems);
 
 						/*if (_hItem.ItemId === _sItem.ItemId && _hItem.Count === _sInfoItem.Stack) {                            
     setItem (hoverIndex, hoverArrayName, _sItem);
@@ -226582,16 +230946,16 @@ else */
 							_sItem.Count -= MaxStakcItems;
 							setItem(hoverIndex, hoverArrayName, _hItem);
 							setItem(selectIndex, selectArrayName, _sItem);
-							(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
+							(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
 						} else {
 							_sItem.Count -= MaxStakcItems;
 							setItem(selectIndex, selectArrayName, _sItem);
 							_hItem = _sItem;
 							_hItem.Count = MaxStakcItems;
 							setItem(hoverIndex, hoverArrayName, _hItem);
-							(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
+							(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
 						}
-					} else window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Нет места для')} ${_sInfoItem.Name}, ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'максимум можно иметь при себе')} - ${_sInfoItem.Stack} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'шт.')}`, 3000);
+					} else window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Нет места для')} ${_sInfoItem.Name}, ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'максимум можно иметь при себе')} - ${_sInfoItem.Stack} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'шт.')}`, 3000);
 
 					itemNoUse(27);
 					return;
@@ -226611,19 +230975,19 @@ else */
     setItem (selectIndex, selectArrayName, _hItem);
 } else */
 					if (_hItem.ItemId === _sItem.ItemId) {
-						(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.move.stack", selectArrayName, selectIndex, hoverArrayName, hoverIndex, MaxStakcItems);
+						(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.move.stack", selectArrayName, selectIndex, hoverArrayName, hoverIndex, MaxStakcItems);
 						_sItem.Count += MaxStakcItems;
 						_hItem.Count -= MaxStakcItems;
 						setItem(hoverIndex, hoverArrayName, _hItem);
 						setItem(selectIndex, selectArrayName, _sItem);
-						(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
-					} else window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Нет места для')} ${_sInfoItem.Name}, ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'максимум можно иметь при себе')} - ${_sInfoItem.Stack} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'шт.')}`, 3000);
+						(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
+					} else window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Нет места для')} ${_sInfoItem.Name}, ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'максимум можно иметь при себе')} - ${_sInfoItem.Stack} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'шт.')}`, 3000);
 
 					itemNoUse(29);
 					return;
 				}
 
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.move", selectArrayName, selectIndex, hoverArrayName, hoverIndex);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.move", selectArrayName, selectIndex, hoverArrayName, hoverIndex);
 
 				//{"Name":"Маска","Description":"","Icon":"item-pizza","Type":"Одежда","Model":3887136870,"Stack":1,"functionType":1}                
 				if (_hItem.ItemId === _sItem.ItemId && Number(_hInfoItem.Stack) > 1 && Number(_hInfoItem.Stack) > _sItem.Count && Number(_hInfoItem.Stack) > _hItem.Count) {
@@ -226634,7 +230998,7 @@ else */
 					if (Number(_hInfoItem.Stack) >= amount + _sItem.Count) {
 						_sItem.Count += amount;
 						setItem(hoverIndex, hoverArrayName, _sItem);
-						setItem(selectIndex, selectArrayName, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clearSlot);
+						setItem(selectIndex, selectArrayName, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clearSlot);
 					} else {
 						_hItem.Count = amount + _sItem.Count - _hInfoItem.Stack;
 						_sItem.Count = _hInfoItem.Stack;
@@ -226646,7 +231010,7 @@ else */
 					setItem(selectIndex, selectArrayName, _hItem);
 				}
 
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("sounds.playInterface", "inventory/drag_drop", 0.05);
 			}
 
 			itemNoUse(30, true);
@@ -226654,7 +231018,7 @@ else */
 	};
 
 	const handleGlobalMouseDown = event => {
-		if (!visible) return; else if (event.which !== 1) return; else if (selectItem.tent && clickTime >= new Date().getTime()) return; else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem && !useInventoryArea) {
+		if (!visible) return; else if (event.which !== 1) return; else if (selectItem.tent && clickTime >= new Date().getTime()) return; else if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem && !useInventoryArea) {
 			itemNoUse(31);
 		}
 	};
@@ -226698,17 +231062,17 @@ else */
 
 	const itemNoUse = (hash, toggled = false) => {
 		let hoverIndex = -1, hoverArrayName = -1;
-		if (selectItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem) updateItem(selectItem.index, selectItem.arrayName, "hover", false);
+		if (selectItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem) updateItem(selectItem.index, selectItem.arrayName, "hover", false);
 		clickTime = 0;
-		$$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem);
+		$$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem);
 
-		if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem) {
+		if (hoverItem !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem) {
 			hoverIndex = hoverItem.index;
 			hoverArrayName = hoverItem.arrayName;
 		}
 
 		//hoverItem = defaulHoverItem;
-		if (hoverIndex === -1 && hoverArrayName === -1) $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem); else {
+		if (hoverIndex === -1 && hoverArrayName === -1) $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem); else {
 			const _Item = getItemToIndex(hoverIndex, hoverArrayName);
 
 			if (_Item.ItemId != 0) {
@@ -226717,7 +231081,7 @@ else */
 					index: hoverIndex,
 					arrayName: hoverArrayName
 				});
-			} else $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulHoverItem);
+			} else $$invalidate(10, infoItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulHoverItem);
 		}
 
 		//toggledSplitter = false;
@@ -226795,7 +231159,7 @@ else */
 				$$invalidate(12, ItemsData.trade[index] = { ...ItemsData.trade[index], use: true }, ItemsData);
 			});
 
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.trade", 0);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.trade", 0);
 		}
 	};
 
@@ -226819,15 +231183,15 @@ else */
 
 				if (!seccuss) {
 					//Если у второго тоже пустые слото то выдаем ошибку
-					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Для начала выберите предмет!'), 3000);
+					window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Для начала выберите предмет!'), 3000);
 
 					return;
 				}
 			}
 
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.trade", 1);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.trade", 1);
 		} else if (tradeInfo.YourStatus && tradeInfo.WithStatus && !tradeInfo.YourStatusChange) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.trade", 2);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.trade", 2);
 		}
 	};
 
@@ -226844,7 +231208,7 @@ else */
 
 		if (status == -2) {
 			$$invalidate(13, tradeInfo.YourStatusChange = true, tradeInfo);
-			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы подтвердили свою готовность!'), 3000);
+			window.notificationAdd(4, 9, (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы подтвердили свою готовность!'), 3000);
 			return;
 		}
 
@@ -226868,7 +231232,7 @@ else */
 		});
 
 		if (lastWithStatus !== tradeInfo.WithStatus) {
-			$$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem);
+			$$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem);
 			isMoveBlock = false;
 
 			if (!tradeInfo.YourStatus) {
@@ -226886,13 +231250,13 @@ else */
 		}
 
 		if (status === 1 && !tradeInfo.YourStatus) {
-			window.notificationAdd(4, 9, `${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'выбрал предметы для трейда')}!`, 3000);
+			window.notificationAdd(4, 9, `${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'выбрал предметы для трейда')}!`, 3000);
 		} else if (status === 1 && tradeInfo.YourStatus) {
-			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вы и')} ${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'выбрали предметы для трейда')}`, 3000);
+			window.notificationAdd(4, 9, `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вы и')} ${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'выбрали предметы для трейда')}`, 3000);
 		} else if (status === 0) {
-			window.notificationAdd(4, 9, `${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'выбирает предметы')}`, 3000);
+			window.notificationAdd(4, 9, `${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'выбирает предметы')}`, 3000);
 		} else if (status === 2) {
-			window.notificationAdd(4, 9, `${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'готов к обмену')}`, 3000);
+			window.notificationAdd(4, 9, `${tradeInfo.WithName} ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'готов к обмену')}`, 3000);
 		}
 	};
 
@@ -226901,7 +231265,7 @@ else */
 
 		setTimeout(
 			() => {
-				components_rangeslider_index__WEBPACK_IMPORTED_MODULE_9___default().create(document.getElementById("stack"), {
+				components_rangeslider_index__WEBPACK_IMPORTED_MODULE_10___default().create(document.getElementById("stack"), {
 					min: 1,
 					max,
 					value: Math.round(max / 2),
@@ -226916,7 +231280,7 @@ else */
 	};
 
 	const createRangeSlider = () => {
-		components_rangeslider_index__WEBPACK_IMPORTED_MODULE_9___default().create(document.getElementById("invOpacity"), {
+		components_rangeslider_index__WEBPACK_IMPORTED_MODULE_10___default().create(document.getElementById("invOpacity"), {
 			min: 0,
 			max: 1,
 			value: invOpacity,
@@ -226954,9 +231318,9 @@ else */
 			name += `<span>${Item.Data.split("_")[0]} | ${Item.Data.split("_")[1]}</span>`;
 		} else if (_infoItem.Stack > 1 && Item.Count > 1) {
 			name += ` | ${Item.Count} шт.`;
-		} else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Modification && Item.Data.split("_").length) {
+		} else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Modification && Item.Data.split("_").length) {
 			let dataParse = Item.Data.split("_");
-			if (_functions_js__WEBPACK_IMPORTED_MODULE_5__.WeaponHashToItem[dataParse[0]]) name += `<span>Weapon: ${window.getItem(_functions_js__WEBPACK_IMPORTED_MODULE_5__.WeaponHashToItem[dataParse[0]]).Name}</span>`;
+			if (_functions_js__WEBPACK_IMPORTED_MODULE_6__.WeaponHashToItem[dataParse[0]]) name += `<span>Weapon: ${window.getItem(_functions_js__WEBPACK_IMPORTED_MODULE_6__.WeaponHashToItem[dataParse[0]]).Name}</span>`;
 		} else if (Item.ItemId == 220) {
 			name += `<span>${Item.Data}</span>`;
 		} else if (Item.ItemId == 234 || Item.ItemId == 235 || Item.ItemId == 236 || Item.ItemId == 244 || Item.ItemId == 225 || Item.ItemId == 229 || Item.ItemId == 249) {
@@ -226986,8 +231350,8 @@ else */
 					break;
 			}
 
-			name += `<span>${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Состояние')}: ${weaponCondition(Item.Data, _wMaxHP_js__WEBPACK_IMPORTED_MODULE_8__.default[Item.ItemId])}%</span>`;
-		} else if (Item.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemId.SimCard || Item.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemId.VehicleNumber) name += `<span>${Item.Data}</span>`;
+			name += `<span>${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Состояние')}: ${weaponCondition(Item.Data, _wMaxHP_js__WEBPACK_IMPORTED_MODULE_9__.default[Item.ItemId])}%</span>`;
+		} else if (Item.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.SimCard) name += `<span>${Item.Data}</span>`; else if (Item.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.VehicleNumber) name += `<span>${(0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__.formatPlate)(Item.Data)}</span>`;
 
 		return name;
 	};
@@ -226996,7 +231360,7 @@ else */
 		const _infoItem = window.getItem(Item.ItemId);
 		let name = "";
 
-		if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons) {
+		if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons) {
 			return Item.Data;
 		}
 
@@ -227017,7 +231381,7 @@ else */
 	const getItemsUse = Item => {
 		if (Item.arrayName !== "inventory" && Item.arrayName !== "accessories" && Item.arrayName !== "fastSlots") return false; else if (Item.arrayName === "accessories" && (Item.ItemId === 12 || Item.ItemId === 15)) return false;
 		const _infoItem = window.getItem(Item.ItemId);
-		if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Clothes || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.MeleeWeapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Alco || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Cases) return true; else if (Item.ItemId == 41 && (OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None && OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Key || tradeInfo.Active)) return false;
+		if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Clothes || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.MeleeWeapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Alco || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Cases) return true; else if (Item.ItemId == 41 && (OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None && OtherInfo.Id !== _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Key || tradeInfo.Active)) return false;
 
 		switch (Item.ItemId) {
 			case 220:
@@ -227044,7 +231408,8 @@ else */
 			case 15:
 			case 248:
 			case 229:
-			case json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemId.SimCard:
+			case json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.SimCard:
+			case json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.VehicleNumber:
 				return true;
 		} //case 249: return true;
 
@@ -227053,15 +231418,15 @@ else */
 
 	const getItemsClickInfo = info => {
 		let _infoItem = window.getItem(info.ItemId);
-		if (info.arrayName === "accessories") return `<span class="inventoryicons-shipment inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'снять')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Clothes) return `<span class="inventoryicons-fashion inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'надеть')}`; else if (info.arrayName !== "fastSlots" && (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.MeleeWeapons) && _functions_js__WEBPACK_IMPORTED_MODULE_5__.ItemToWeaponHash[info.ItemId] && _wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[_functions_js__WEBPACK_IMPORTED_MODULE_5__.ItemToWeaponHash[info.ItemId]] && _wComponents_js__WEBPACK_IMPORTED_MODULE_7__.default[_functions_js__WEBPACK_IMPORTED_MODULE_5__.ItemToWeaponHash[info.ItemId]].Components) return `<span class="inventoryicons-rifle inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'модификации')}`; else if (info.arrayName !== "fastSlots" && (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Weapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.MeleeWeapons)) return `<span class="inventoryicons-hand inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'взять')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Alco || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Water) return `<span class="inventoryicons-soft-drink inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'выпить')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Eat) return `<span class="inventoryicons-restaurant inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'съесть')}`; else if (info.ItemId == 41 && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'открыть')}`; else if ((OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.wComponents || OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.Key) && OtherSqlId && Number(OtherSqlId) === Number(info.SqlId)) return `<span class="inventoryicons-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'закрыть')}`; else if ((info.ItemId == 225 || info.ItemId == 229) && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_5__.otherType.None) return `<span class="inventoryicons-smoking inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'курить')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemType.Cases) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'открыть')}`; else if (info.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.ItemId.SimCard) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Вставить')}`;
-		return `<span class="inventoryicons-settings inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'использовать')}`;
+		if (info.arrayName === "accessories") return `<span class="inventoryicons-shipment inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'снять')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Clothes) return `<span class="inventoryicons-fashion inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'надеть')}`; else if (info.arrayName !== "fastSlots" && (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.MeleeWeapons) && _functions_js__WEBPACK_IMPORTED_MODULE_6__.ItemToWeaponHash[info.ItemId] && _wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[_functions_js__WEBPACK_IMPORTED_MODULE_6__.ItemToWeaponHash[info.ItemId]] && _wComponents_js__WEBPACK_IMPORTED_MODULE_8__.default[_functions_js__WEBPACK_IMPORTED_MODULE_6__.ItemToWeaponHash[info.ItemId]].Components) return `<span class="inventoryicons-rifle inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'модификации')}`; else if (info.arrayName !== "fastSlots" && (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Weapons || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.MeleeWeapons)) return `<span class="inventoryicons-hand inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'взять')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Alco || _infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Water) return `<span class="inventoryicons-soft-drink inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'выпить')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Eat) return `<span class="inventoryicons-restaurant inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'съесть')}`; else if (info.ItemId == 41 && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'открыть')}`; else if ((OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.wComponents || OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.Key) && OtherSqlId && Number(OtherSqlId) === Number(info.SqlId)) return `<span class="inventoryicons-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'закрыть')}`; else if ((info.ItemId == 225 || info.ItemId == 229) && OtherInfo.Id === _functions_js__WEBPACK_IMPORTED_MODULE_6__.otherType.None) return `<span class="inventoryicons-smoking inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'курить')}`; else if (_infoItem.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemType.Cases) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'открыть')}`; else if (info.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.SimCard) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Вставить')}`; else if (info.ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_5__.ItemId.VehicleNumber) return `<span class="inventoryicons-settings inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'Установить на машину')}`;
+		return `<span class="inventoryicons-settings inventoryicon-use"></span> ${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('player1', 'использовать')}`;
 	};
 
 	const onItemsHands = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.hands", selectArrayName, selectIndex);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.hands", selectArrayName, selectIndex);
 			itemNoUse(32);
 		}
 	};
@@ -227086,10 +231451,10 @@ else */
 	};
 
 	const onToPut = () => {
-		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_5__.stageItem.useItem) {
+		if (selectItem.use === _functions_js__WEBPACK_IMPORTED_MODULE_6__.stageItem.useItem) {
 			const selectIndex = selectItem.index;
 			const selectArrayName = selectItem.arrayName;
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.gamemenu.inventory.toput", selectArrayName, selectIndex);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.gamemenu.inventory.toput", selectArrayName, selectIndex);
 			itemNoUse(33);
 		}
 	};
@@ -227139,7 +231504,7 @@ else */
 	};
 
 	const onOpenBattlePass = () => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.battlepass.open");
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.battlepass.open");
 	};
 
 	function div2_binding($$value) {
@@ -227155,7 +231520,7 @@ else */
 	}
 
 	const input_handler = event => handleInputStackChange(event.target.value);
-	const click_handler = e => $$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_5__.defaulSelectItem);
+	const click_handler = e => $$invalidate(9, selectItem = _functions_js__WEBPACK_IMPORTED_MODULE_6__.defaulSelectItem);
 
 	function div4_binding($$value) {
 		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks[$$value ? 'unshift' : 'push'](() => {
@@ -227199,36 +231564,36 @@ else */
 
 	const mouseenter_handler_2 = e => $$invalidate(7, useInventoryArea = true);
 	const mouseleave_handler_2 = e => $$invalidate(7, useInventoryArea = false);
-	const mousedown_handler = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.slotId, "accessories");
-	const mouseenter_handler_3 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Masks.slotId, "accessories");
-	const mousedown_handler_1 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.slotId, "accessories");
-	const mouseenter_handler_4 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Armors.slotId, "accessories");
-	const mousedown_handler_2 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.slotId, "accessories");
-	const mouseenter_handler_5 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bags.slotId, "accessories");
-	const mousedown_handler_3 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.slotId, "accessories");
-	const mouseenter_handler_6 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Ears.slotId, "accessories");
-	const mousedown_handler_4 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.slotId, "accessories");
-	const mouseenter_handler_7 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Hats.slotId, "accessories");
-	const mousedown_handler_5 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.slotId, "accessories");
-	const mouseenter_handler_8 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Glasses.slotId, "accessories");
-	const mousedown_handler_6 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.slotId, "accessories");
-	const mouseenter_handler_9 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Accessories.slotId, "accessories");
-	const mousedown_handler_7 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.slotId, "accessories");
-	const mouseenter_handler_10 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Undershirts.slotId, "accessories");
-	const mousedown_handler_8 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.slotId, "accessories");
-	const mouseenter_handler_11 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Tops.slotId, "accessories");
-	const mousedown_handler_9 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.slotId, "accessories");
-	const mouseenter_handler_12 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Watches.slotId, "accessories");
-	const mousedown_handler_10 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.slotId, "accessories");
-	const mouseenter_handler_13 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Legs.slotId, "accessories");
-	const mousedown_handler_11 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.slotId, "accessories");
-	const mouseenter_handler_14 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Bracelets.slotId, "accessories");
-	const mousedown_handler_12 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Torsos.slotId, "accessories");
-	const mouseenter_handler_15 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Torsos.slotId, "accessories");
-	const mousedown_handler_13 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.slotId, "accessories");
-	const mouseenter_handler_16 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Shoes.slotId, "accessories");
-	const mousedown_handler_14 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.slotId, "accessories");
-	const mouseenter_handler_17 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_5__.clothes.Suit.slotId, "accessories");
+	const mousedown_handler = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.slotId, "accessories");
+	const mouseenter_handler_3 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Masks.slotId, "accessories");
+	const mousedown_handler_1 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.slotId, "accessories");
+	const mouseenter_handler_4 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Armors.slotId, "accessories");
+	const mousedown_handler_2 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.slotId, "accessories");
+	const mouseenter_handler_5 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bags.slotId, "accessories");
+	const mousedown_handler_3 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.slotId, "accessories");
+	const mouseenter_handler_6 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Ears.slotId, "accessories");
+	const mousedown_handler_4 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.slotId, "accessories");
+	const mouseenter_handler_7 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Hats.slotId, "accessories");
+	const mousedown_handler_5 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.slotId, "accessories");
+	const mouseenter_handler_8 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Glasses.slotId, "accessories");
+	const mousedown_handler_6 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.slotId, "accessories");
+	const mouseenter_handler_9 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Accessories.slotId, "accessories");
+	const mousedown_handler_7 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.slotId, "accessories");
+	const mouseenter_handler_10 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Undershirts.slotId, "accessories");
+	const mousedown_handler_8 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.slotId, "accessories");
+	const mouseenter_handler_11 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Tops.slotId, "accessories");
+	const mousedown_handler_9 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.slotId, "accessories");
+	const mouseenter_handler_12 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Watches.slotId, "accessories");
+	const mousedown_handler_10 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.slotId, "accessories");
+	const mouseenter_handler_13 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Legs.slotId, "accessories");
+	const mousedown_handler_11 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.slotId, "accessories");
+	const mouseenter_handler_14 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Bracelets.slotId, "accessories");
+	const mousedown_handler_12 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Torsos.slotId, "accessories");
+	const mouseenter_handler_15 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Torsos.slotId, "accessories");
+	const mousedown_handler_13 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.slotId, "accessories");
+	const mouseenter_handler_16 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Shoes.slotId, "accessories");
+	const mousedown_handler_14 = event => handleMouseDown(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.slotId, "accessories");
+	const mouseenter_handler_17 = event => handleSlotMouseEnter(event, _functions_js__WEBPACK_IMPORTED_MODULE_6__.clothes.Suit.slotId, "accessories");
 	const mousedown_handler_15 = event => handleMouseDownBlock(event, "box-accessories", "accessories");
 	const mouseenter_handler_18 = e => $$invalidate(8, mainInventoryArea = true);
 	const mouseleave_handler_3 = e => $$invalidate(8, mainInventoryArea = false);
@@ -227460,9 +231825,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! json/itemsInfo.js */ "./src/json/itemsInfo.js");
-/* harmony import */ var _getPng_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./getPng.js */ "./src/views/player/menu/elements/inventory/getPng.js");
+/* harmony import */ var _ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/ui/ds/plate.js */ "./src/ui/ds/plate.js");
+/* harmony import */ var json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! json/itemsInfo.js */ "./src/json/itemsInfo.js");
+/* harmony import */ var _getPng_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./getPng.js */ "./src/views/player/menu/elements/inventory/getPng.js");
 /* src/views/player/menu/elements/inventory/slot.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -227568,7 +231935,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (27:0) {#if item && item.ItemId != 0}
+// (28:0) {#if item && item.ItemId != 0}
 function create_if_block(ctx) {
 	let div;
 	let span;
@@ -227583,12 +231950,12 @@ function create_if_block(ctx) {
 	let div_class_value;
 	let mounted;
 	let dispose;
-	let if_block0 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].Count > 1 && /*item*/ ctx[0].ItemId !== 19 && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemType.Clothes && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemType.Weapons && create_if_block_6(ctx);
+	let if_block0 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].Count > 1 && /*item*/ ctx[0].ItemId !== 19 && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemType.Clothes && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemType.Weapons && create_if_block_6(ctx);
 	let if_block1 = show_if_1 && create_if_block_5(ctx);
 	let if_block2 = show_if && create_if_block_4(ctx);
 	let if_block3 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == -9 && create_if_block_3(ctx);
-	let if_block4 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemId.SimCard && create_if_block_2(ctx);
-	let if_block5 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemId.VehicleNumber && create_if_block_1(ctx);
+	let if_block4 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemId.SimCard && create_if_block_2(ctx);
+	let if_block5 = /*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemId.VehicleNumber && create_if_block_1(ctx);
 
 	return {
 		c() {
@@ -227607,7 +231974,7 @@ function create_if_block(ctx) {
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block5) if_block5.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "item-png");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_2__.getPng)(/*item*/ ctx[0], /*iconInfo*/ ctx[4]) + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_3__.getPng)(/*item*/ ctx[0], /*iconInfo*/ ctx[4]) + ")");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", div_class_value = "box-item " + /*defaultStyle*/ ctx[3] + " " + /*GetClothesClass*/ ctx[6](/*iconInfo*/ ctx[4], /*item*/ ctx[0]));
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*item*/ ctx[0].active);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "anim", /*item*/ ctx[0].anim);
@@ -227643,10 +232010,10 @@ function create_if_block(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty & /*item, iconInfo*/ 17) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_2__.getPng)(/*item*/ ctx[0], /*iconInfo*/ ctx[4]) + ")");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span, "background-image", "url(" + (0,_getPng_js__WEBPACK_IMPORTED_MODULE_3__.getPng)(/*item*/ ctx[0], /*iconInfo*/ ctx[4]) + ")");
 			}
 
-			if (/*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].Count > 1 && /*item*/ ctx[0].ItemId !== 19 && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemType.Clothes && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemType.Weapons) {
+			if (/*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].Count > 1 && /*item*/ ctx[0].ItemId !== 19 && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemType.Clothes && /*iconInfo*/ ctx[4].functionType !== json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemType.Weapons) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
@@ -227702,7 +232069,7 @@ function create_if_block(ctx) {
 				if_block3 = null;
 			}
 
-			if (/*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemId.SimCard) {
+			if (/*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemId.SimCard) {
 				if (if_block4) {
 					if_block4.p(ctx, dirty);
 				} else {
@@ -227715,7 +232082,7 @@ function create_if_block(ctx) {
 				if_block4 = null;
 			}
 
-			if (/*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemId.VehicleNumber) {
+			if (/*defaultIcon*/ ctx[1] === undefined && /*item*/ ctx[0].ItemId == json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemId.VehicleNumber) {
 				if (if_block5) {
 					if_block5.p(ctx, dirty);
 				} else {
@@ -227762,7 +232129,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (42:8) {#if defaultIcon != undefined}
+// (43:8) {#if defaultIcon != undefined}
 function create_if_block_8(ctx) {
 	let span;
 	let span_class_value;
@@ -227786,7 +232153,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (43:8) {#if defaultName != undefined}
+// (44:8) {#if defaultName != undefined}
 function create_if_block_7(ctx) {
 	let div;
 	let t;
@@ -227810,7 +232177,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (32:8) {#if defaultIcon === undefined && item.Count > 1 && item.ItemId !== 19 && iconInfo.functionType !== ItemType.Clothes && iconInfo.functionType !== ItemType.Weapons}
+// (33:8) {#if defaultIcon === undefined && item.Count > 1 && item.ItemId !== 19 && iconInfo.functionType !== ItemType.Clothes && iconInfo.functionType !== ItemType.Weapons}
 function create_if_block_6(ctx) {
 	let div;
 	let t_value = /*item*/ ctx[0].Count + "";
@@ -227835,7 +232202,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (33:8) {#if (item.ItemId === 19) && item.Data.split("_") && item.Data.split("_").length >= 1}
+// (34:8) {#if (item.ItemId === 19) && item.Data.split("_") && item.Data.split("_").length >= 1}
 function create_if_block_5(ctx) {
 	let div;
 	let t_value = /*item*/ ctx[0].Data.split("_")[0] + "";
@@ -227860,7 +232227,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (34:8) {#if defaultIcon === undefined && iconInfo.functionType === 1 && item.ItemId != -5 && item.ItemId != -9 && item.ItemId != -1 && item.Data.split("_").length >= 2}
+// (35:8) {#if defaultIcon === undefined && iconInfo.functionType === 1 && item.ItemId != -5 && item.ItemId != -9 && item.ItemId != -1 && item.Data.split("_").length >= 2}
 function create_if_block_4(ctx) {
 	let div;
 
@@ -227891,7 +232258,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (35:8) {#if defaultIcon === undefined && item.ItemId == -9}
+// (36:8) {#if defaultIcon === undefined && item.ItemId == -9}
 function create_if_block_3(ctx) {
 	let div;
 	let t0;
@@ -227919,7 +232286,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (36:8) {#if defaultIcon === undefined && item.ItemId == ItemId.SimCard}
+// (37:8) {#if defaultIcon === undefined && item.ItemId == ItemId.SimCard}
 function create_if_block_2(ctx) {
 	let div;
 	let t_value = /*item*/ ctx[0].Data + "";
@@ -227944,24 +232311,24 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (37:8) {#if defaultIcon === undefined && item.ItemId == ItemId.VehicleNumber}
+// (38:8) {#if defaultIcon === undefined && item.ItemId == ItemId.VehicleNumber}
 function create_if_block_1(ctx) {
 	let div;
-	let t_value = /*item*/ ctx[0].Data + "";
+	let t_value = (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__.formatPlate)(/*item*/ ctx[0].Data) + "";
 	let t;
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "count");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "count plate");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
 		},
 		p(ctx, dirty) {
-			if (dirty & /*item*/ 1 && t_value !== (t_value = /*item*/ ctx[0].Data + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			if (dirty & /*item*/ 1 && t_value !== (t_value = (0,_ui_ds_plate_js__WEBPACK_IMPORTED_MODULE_1__.formatPlate)(/*item*/ ctx[0].Data) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
@@ -228016,14 +232383,14 @@ function instance($$self, $$props, $$invalidate) {
 	let { defaultIcon } = $$props;
 	let { defaultName } = $$props;
 	let { defaultStyle } = $$props;
-	let iconInfo = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.itemsInfo[item.ItemId];
+	let iconInfo = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.itemsInfo[item.ItemId];
 
 	const Bool = text => {
 		return String(text).toLowerCase() === "true";
 	};
 
 	const GetClothesClass = (_iconInfo, _item) => {
-		if (_iconInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.ItemType.Clothes && _item.ItemId != -5 && _item.ItemId != -9 && _item.ItemId != -1 && _item.Data.split("_").length >= 2) {
+		if (_iconInfo.functionType === json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.ItemType.Clothes && _item.ItemId != -5 && _item.ItemId != -9 && _item.ItemId != -1 && _item.Data.split("_").length >= 2) {
 			return Bool(item.Data.split("_")[2]) ? "clothesM" : "clothesF";
 		}
 
@@ -228071,7 +232438,7 @@ function instance($$self, $$props, $$invalidate) {
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty & /*item*/ 1) {
-			$: if (item) $$invalidate(4, iconInfo = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_1__.itemsInfo[item.ItemId]);
+			$: if (item) $$invalidate(4, iconInfo = json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_2__.itemsInfo[item.ItemId]);
 		}
 	};
 
@@ -229793,7 +234160,7 @@ function create_if_block_2(ctx) {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "reward__element_button time");
 		},
 		m(target, anchor) {
@@ -229903,7 +234270,7 @@ function create_fragment(ctx) {
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" RB");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
@@ -262200,7 +266567,7 @@ const actorData = {
         name: "Дмитрий"
     },
     npc_donateautoroom: {
-        name: "Доната Редбаксовна"
+        name: "Доната Узкоиновна"
     },
     npc_cityhall: {
         name: "Эльнара Каримова"
@@ -263797,7 +268164,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "serverDonatMultiplier": () => (/* binding */ serverDonatMultiplier),
 /* harmony export */   "serverDonateDoubleConvert": () => (/* binding */ serverDonateDoubleConvert),
 /* harmony export */   "serverDateTime": () => (/* binding */ serverDateTime),
-/* harmony export */   "isEvent": () => (/* binding */ isEvent)
+/* harmony export */   "isEvent": () => (/* binding */ isEvent),
+/* harmony export */   "serverDonatePrices": () => (/* binding */ serverDonatePrices)
 /* harmony export */ });
 /* harmony import */ var svelte_store__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/store */ "./node_modules/svelte/store/index.mjs");
 /* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
@@ -263835,6 +268203,18 @@ window.serverStore.getDateTime = () => {
 
 const isEvent = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(false);
 window.serverStore.isEvent = (value) => isEvent.set (value);
+// Цены и суммы в UZC (settings/donatePrices.json) — приходят после client.init событием client.donatePrices.
+// Интерфейс берёт цены отсюда, а не из зашитых таблиц; пока не пришли — {} (экраны показывают «—»).
+const serverDonatePrices = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)({});
+window.serverStore.serverDonatePrices = (json) => {
+    try {
+        const data = typeof json === 'string' ? JSON.parse(json) : json;
+        if (data && typeof data === 'object') serverDonatePrices.set(data);
+    } catch (e) {
+        // некорректный JSON — оставляем прежние цены
+    }
+};
+
 
 /***/ }),
 
@@ -263912,6 +268292,30 @@ const storeSettings = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)({
 window.settingsStore.init = (json) => {
     storeSettings.set (JSON.parse (json));
 }
+
+/***/ }),
+
+/***/ "./src/ui/ds/currency.js":
+/*!*******************************!*\
+  !*** ./src/ui/ds/currency.js ***!
+  \*******************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "DONATE": () => (/* binding */ DONATE),
+/* harmony export */   "DONATE_NAME": () => (/* binding */ DONATE_NAME),
+/* harmony export */   "isDonateCurrency": () => (/* binding */ isDonateCurrency)
+/* harmony export */ });
+// Донат-валюта интерфейса. Единственное место, где задаётся её подпись:
+// DONATE — короткая метка в ценах и балансах («UZC»), DONATE_NAME — полное имя («UzCoin», 1 UZC = 1 000 сум).
+// Имена сторов/полей (accountRedbucks, Redbucks, PriceRB) и события сервера не меняются — это только отображение.
+const DONATE = "UZC";
+const DONATE_NAME = "UzCoin";
+// Сервер и старые данные могут присылать валюту как "RB" — считаем её той же донат-валютой.
+const isDonateCurrency = (cur) => cur !== "$" && cur !== "money";
+
 
 /***/ }),
 
@@ -264020,6 +268424,63 @@ const ALIASES = {"money": "banknote", "donate": "gem", "bank": "landmark", "home
 
 /***/ }),
 
+/***/ "./src/ui/ds/plate.js":
+/*!****************************!*\
+  !*** ./src/ui/ds/plate.js ***!
+  \****************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "REGIONS": () => (/* binding */ REGIONS),
+/* harmony export */   "normalizePlate": () => (/* binding */ normalizePlate),
+/* harmony export */   "parsePlate": () => (/* binding */ parsePlate),
+/* harmony export */   "formatPlate": () => (/* binding */ formatPlate),
+/* harmony export */   "regionName": () => (/* binding */ regionName)
+/* harmony export */ });
+// Автономера РУз — общий форматтер для всех экранов (инвентарь, админка, окно номеров).
+// Хранение без пробелов (8 символов): физлицо RRLDDDLL → «01 D 899 RB», юрлицо RRDDDLLL → «01 899 UZB».
+// Служебные / старые номера не по формату возвращаются как есть.
+const PRIVATE_RX = /^(\d{2})([A-Z])(\d{3})([A-Z]{2})$/;
+const LEGAL_RX = /^(\d{2})(\d{3})([A-Z0-9]{3})$/;
+
+const REGIONS = [
+    { code: "01", name: "Ташкент" }, { code: "10", name: "Ташкентская область" }, { code: "20", name: "Сырдарьинская область" },
+    { code: "25", name: "Джизакская область" }, { code: "30", name: "Самаркандская область" }, { code: "40", name: "Ферганская область" },
+    { code: "50", name: "Наманганская область" }, { code: "60", name: "Андижанская область" }, { code: "70", name: "Кашкадарьинская область" },
+    { code: "75", name: "Сурхандарьинская область" }, { code: "80", name: "Бухарская область" }, { code: "85", name: "Навоийская область" },
+    { code: "90", name: "Хорезмская область" }, { code: "95", name: "Каракалпакстан" },
+];
+
+const normalizePlate = (text) => String(text == null ? "" : text).toUpperCase().replace(/\s+/g, "");
+
+// → { kind: "private" | "legal", region, letters, digits, main } | null
+const parsePlate = (text) => {
+    const t = normalizePlate(text);
+    let m = t.match(PRIVATE_RX);
+    if (m) return { kind: "private", region: m[1], letters: m[2] + m[4], digits: m[3], main: `${m[2]} ${m[3]} ${m[4]}` };
+    m = t.match(LEGAL_RX);
+    if (m) return { kind: "legal", region: m[1], letters: m[3], digits: m[2], main: `${m[2]} ${m[3]}` };
+    return null;
+};
+
+// formatPlate("01D899RB") → "01 D 899 RB"; formatPlate("01899UZB") → "01 899 UZB"; не по формату — как есть
+const formatPlate = (text) => {
+    const p = parsePlate(text);
+    if (!p) return normalizePlate(text);
+    return `${p.region} ${p.main}`;
+};
+
+const regionName = (code, regions) => {
+    const list = regions && regions.length ? regions : REGIONS;
+    const r = list.find(x => x.code === code);
+    return r ? r.name : code;
+};
+
+
+/***/ }),
+
 /***/ "./src/views/admin/panel/access.js":
 /*!*****************************************!*\
   !*** ./src/views/admin/panel/access.js ***!
@@ -264088,12 +268549,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "state": () => (/* binding */ state),
 /* harmony export */   "local": () => (/* binding */ local),
 /* harmony export */   "vehicles": () => (/* binding */ vehicles),
+/* harmony export */   "curveh": () => (/* binding */ curveh),
 /* harmony export */   "items": () => (/* binding */ items),
 /* harmony export */   "fractions": () => (/* binding */ fractions),
 /* harmony export */   "points": () => (/* binding */ points),
 /* harmony export */   "logs": () => (/* binding */ logs),
 /* harmony export */   "mypos": () => (/* binding */ mypos),
 /* harmony export */   "selectedId": () => (/* binding */ selectedId),
+/* harmony export */   "prices": () => (/* binding */ prices),
 /* harmony export */   "request": () => (/* binding */ request),
 /* harmony export */   "action": () => (/* binding */ action),
 /* harmony export */   "localToggle": () => (/* binding */ localToggle),
@@ -264113,12 +268576,14 @@ const card = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const state = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)({});
 const local = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)({ noclip: false, esp: 0 });
 const vehicles = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
+const curveh = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null); // текущий / ближайший транспорт: { number, formatted, model, holder, sqlId, access, inVehicle }
 const items = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const fractions = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const points = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)([]);
 const logs = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const mypos = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const selectedId = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(-1);
+const prices = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 
 const parse = (json) => {
     try {
@@ -264152,6 +268617,9 @@ window.events.addEvent('cef.adminpanel.data', (type, json) => {
         case 'vehicles':
             vehicles.set(Array.isArray(data) ? data : []);
             break;
+        case 'curveh':
+            curveh.set(data || false);
+            break;
         case 'items':
             items.set(data || { items: [], weapons: [] });
             break;
@@ -264166,6 +268634,9 @@ window.events.addEvent('cef.adminpanel.data', (type, json) => {
             break;
         case 'mypos':
             mypos.set(data);
+            break;
+        case 'prices':
+            prices.set(data);
             break;
     }
 });
@@ -264205,10 +268676,12 @@ const resetAll = () => {
     card.set(null);
     selectedId.set(-1);
     vehicles.set(null);
+    curveh.set(null);
     items.set(null);
     fractions.set(null);
     logs.set(null);
     mypos.set(null);
+    prices.set(null);
 };
 
 
@@ -266432,7 +270905,7 @@ const toast = {
     info: (text, ttl) => push("info", text, ttl),
 };
 
-// Отслеживание покупки: если после отправки запроса баланс RB уменьшился — показываем успех.
+// Отслеживание покупки: если после отправки запроса баланс UZC уменьшился — показываем успех.
 let pending = null;
 const trackPurchase = (title) => {
     pending = { title, until: Date.now() + 10000 };
@@ -266491,7 +270964,7 @@ __webpack_require__.r(__webpack_exports__);
 // Данные главного меню — только то, что CEF уже получает (без изменений сервера):
 //  • charData — ответ «server.gamemenu.updatestats» → client.inventory.stats (src_client/player/hud.js, getStatsData);
 //    тот же источник, что у старого меню (views/player/menu/elements/stats.svelte).
-//  • живые сторы char*/account* — обновляются событиями client.charStore.* / client.accountStore.* (деньги, уровень, VIP, RB).
+//  • живые сторы char*/account* — обновляются событиями client.charStore.* / client.accountStore.* (деньги, уровень, VIP, UZC).
 //  • serverDateTime — серверное время (PayDay каждый час в :00, Main.cs payDayTrigger).
 
 
@@ -267923,7 +272396,7 @@ const getTypeToTitle = (type, itemId) => {
         case 2:
             return "Игровая валюта";
         case 3:
-            return "RedBucks";
+            return "UZC";
     }
     return "";
 }
@@ -272109,7 +276582,7 @@ const getTypeToTitle = (type, itemId) => {
         case 2:
             return "Игровая валюта";
         case 3:
-            return "RedBucks";
+            return "UZC";
     }
     return "";
 }

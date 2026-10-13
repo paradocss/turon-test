@@ -1,4 +1,4 @@
-using GTANetworkAPI;
+﻿using GTANetworkAPI;
 using NeptuneEvo.Handles;
 using Redage.SDK;
 using System;
@@ -973,7 +973,7 @@ namespace NeptuneEvo.Chars
             Red     9.10% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case3, "Стандартный кейс", 99, new List<RouletteItemData>(), "keys_3", "Стандартный кейс со стандартными призами."),             
+            new RouletteCaseData(ItemId.Case3, "Стандартный кейс", 15, new List<RouletteItemData>(), "keys_3", "Стандартный кейс со стандартными призами."),             
             /* 
             Case 'VIP' - 19 items 
             Blue    40.00% 
@@ -982,7 +982,7 @@ namespace NeptuneEvo.Chars
             Red     10.20% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case4, "Странный кейс", 249, new List<RouletteItemData>(), "keys_4", "Неплохой кейс для начинающих."), 
+            new RouletteCaseData(ItemId.Case4, "Странный кейс", 35, new List<RouletteItemData>(), "keys_4", "Неплохой кейс для начинающих."), 
             /* 
             Case 'Premium' - 20 items 
             Blue    40.00% 
@@ -991,7 +991,7 @@ namespace NeptuneEvo.Chars
             Red     12.80% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case5, "Особенный кейс", 499, new List<RouletteItemData>(), "keys_5", "Сочный кейс, есть возможность серьёзно окупиться!"), 
+            new RouletteCaseData(ItemId.Case5, "Особенный кейс", 69, new List<RouletteItemData>(), "keys_5", "Сочный кейс, есть возможность серьёзно окупиться!"), 
             /* 
             Case 'Rare' - 15 items 
             Blue    29.00% 
@@ -1000,7 +1000,7 @@ namespace NeptuneEvo.Chars
             Red     6.00% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case6, "Редкий кейс", 999, new List<RouletteItemData>(), "keys_6", "Кейс с вещами и автомобилями повышенной редкости."), 
+            new RouletteCaseData(ItemId.Case6, "Редкий кейс", 139, new List<RouletteItemData>(), "keys_6", "Кейс с вещами и автомобилями повышенной редкости."), 
             /* 
             Case 'Exclusive' - 16 items 
             Blue    38.00% 
@@ -1009,7 +1009,7 @@ namespace NeptuneEvo.Chars
             Red     11.25% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case7, "Лютый кейс", 2499, new List<RouletteItemData>(), "keys_7", "Очень лютый кейс. Суперприз - Bugatti, самый быстрый автомобиль."), 
+            new RouletteCaseData(ItemId.Case7, "Лютый кейс", 349, new List<RouletteItemData>(), "keys_7", "Очень лютый кейс. Суперприз - Bugatti, самый быстрый автомобиль."), 
                         /* 
             Case 'Case M' - 12 items 
             Blue    38.00% 
@@ -1018,7 +1018,7 @@ namespace NeptuneEvo.Chars
             Red     11.25% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case8, "Мужской кейс", 2999, new List<RouletteItemData>(), "keys_9", "Кейс с МУЖСКОЙ одеждой из донатного магазина одежды. Испытай удачу и будь стильным, или продай кому-то и будь богатым. А можешь и подарить..."), 
+            new RouletteCaseData(ItemId.Case8, "Мужской кейс", 419, new List<RouletteItemData>(), "keys_9", "Кейс с МУЖСКОЙ одеждой из донатного магазина одежды. Испытай удачу и будь стильным, или продай кому-то и будь богатым. А можешь и подарить..."), 
                         /* 
             Case 'Case JE' - 12 items 
             Blue    38.00% 
@@ -1027,7 +1027,7 @@ namespace NeptuneEvo.Chars
             Red     11.25% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case9, "Женский кейс", 2999, new List<RouletteItemData>(), "keys_10", "Кейс с ЖЕНСКОЙ одеждой из донатного магазина одежды. Отличный вариант, если хочется что-нибудь подарить."), 
+            new RouletteCaseData(ItemId.Case9, "Женский кейс", 419, new List<RouletteItemData>(), "keys_10", "Кейс с ЖЕНСКОЙ одеждой из донатного магазина одежды. Отличный вариант, если хочется что-нибудь подарить."), 
                         /* 
             Case 'Exotic' - 12 items 
             Blue    38.00% 
@@ -1036,18 +1036,18 @@ namespace NeptuneEvo.Chars
             Red     11.25% 
             Total   10000 - 100.00% 
             */ 
-            new RouletteCaseData(ItemId.Case10, "Экзотический кейс", 7777, new List<RouletteItemData>(), "keys_8", "Кейс с автомобилями из DonateRoom Autoroom. Доната Редбаксовна одобряет!"),              
-            new RouletteCaseData(ItemId.Case11, "Легендарный кейс", 5555, new List<RouletteItemData>(), "keys_11", "Все или ничего! Хочешь рискнуть и стать обладателем легендарной кофты RedAge? Тогда крути кейс!"), 
-            new RouletteCaseData(ItemId.Case12, "Интересный кейс", 3999, new List<RouletteItemData>(), "keys_12", "Давно хочешь себе уникальную машину которая нигде не продается? Пожалуйста! Dodge Charger - стоит на вооружении у полиции, обладает довольно высокими характеристиками."), 
-            new RouletteCaseData(ItemId.Case13, "Вертолетный кейс", 8888, new List<RouletteItemData>(), "keys_13", "Любишь смотреть на людей свысока? Пожалуй, для этого идеально подойдет вертолёт!"), 
-            new RouletteCaseData(ItemId.Case14, "Бронированный кейс", 5000, new List<RouletteItemData>(), "keys_14", "Классный новый кейс с модными бронированными тачками!"),
-            new RouletteCaseData(ItemId.Case15, "Эксклюзивный кейс", 100, new List<RouletteItemData>(), "keys_15", "Классный новый с размещаемыми предметами!"),
-            new RouletteCaseData(ItemId.Case16, "Снежный кейс [М]", 5000, new List<RouletteItemData>(), "keys_16", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),   
-            new RouletteCaseData(ItemId.Case17, "Аметистовый кейс [М]", 5000, new List<RouletteItemData>(), "keys_17", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),   
-            new RouletteCaseData(ItemId.Case18, "Праздничный кейс [М]", 5000, new List<RouletteItemData>(), "keys_18", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),   
-            new RouletteCaseData(ItemId.Case19, "Снежный кейс [Ж]", 5000, new List<RouletteItemData>(), "keys_19", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),  
-            new RouletteCaseData(ItemId.Case20, "Аметистовый кейс [Ж]", 5000, new List<RouletteItemData>(), "keys_20", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),  
-            new RouletteCaseData(ItemId.Case21, "Праздничный кейс [Ж]", 5000, new List<RouletteItemData>(), "keys_21", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),  
+            new RouletteCaseData(ItemId.Case10, "Экзотический кейс", 1099, new List<RouletteItemData>(), "keys_8", "Кейс с автомобилями из DonateRoom Autoroom. Доната Узкоиновна одобряет!"),              
+            new RouletteCaseData(ItemId.Case11, "Легендарный кейс", 779, new List<RouletteItemData>(), "keys_11", "Все или ничего! Хочешь рискнуть и стать обладателем легендарной кофты RedAge? Тогда крути кейс!"), 
+            new RouletteCaseData(ItemId.Case12, "Интересный кейс", 559, new List<RouletteItemData>(), "keys_12", "Давно хочешь себе уникальную машину которая нигде не продается? Пожалуйста! Dodge Charger - стоит на вооружении у полиции, обладает довольно высокими характеристиками."), 
+            new RouletteCaseData(ItemId.Case13, "Вертолетный кейс", 1199, new List<RouletteItemData>(), "keys_13", "Любишь смотреть на людей свысока? Пожалуй, для этого идеально подойдет вертолёт!"), 
+            new RouletteCaseData(ItemId.Case14, "Бронированный кейс", 699, new List<RouletteItemData>(), "keys_14", "Классный новый кейс с модными бронированными тачками!"),
+            new RouletteCaseData(ItemId.Case15, "Эксклюзивный кейс", 15, new List<RouletteItemData>(), "keys_15", "Классный новый с размещаемыми предметами!"),
+            new RouletteCaseData(ItemId.Case16, "Снежный кейс [М]", 699, new List<RouletteItemData>(), "keys_16", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),   
+            new RouletteCaseData(ItemId.Case17, "Аметистовый кейс [М]", 699, new List<RouletteItemData>(), "keys_17", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),   
+            new RouletteCaseData(ItemId.Case18, "Праздничный кейс [М]", 699, new List<RouletteItemData>(), "keys_18", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),   
+            new RouletteCaseData(ItemId.Case19, "Снежный кейс [Ж]", 699, new List<RouletteItemData>(), "keys_19", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),  
+            new RouletteCaseData(ItemId.Case20, "Аметистовый кейс [Ж]", 699, new List<RouletteItemData>(), "keys_20", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),  
+            new RouletteCaseData(ItemId.Case21, "Праздничный кейс [Ж]", 699, new List<RouletteItemData>(), "keys_21", "Эксклюзивный кейс из Battle Pass, в нем находится несколько комплектов одежды с одинаковым шансов выпадения. Насколько быстро ты сможешь собрать свой сет?"),  
         };
 
         public static List<List<object>> RouletteCasesDataJson = new List<List<object>>();
@@ -1266,7 +1266,8 @@ namespace NeptuneEvo.Chars
                         Commands.RPChat("sb", player, "выиграл «" + RouletteItemColorByCase(RouletteItem.Color) + RouletteItem.Name + "!{#d4d4d4}» в количестве " + Wallet.Format(amount) + $"$ из {RouletteCasesData[caseid].Name}."); // NE SMOG
                         break;
                     case "RedBucks":
-                        Commands.RPChat("sb", player, "выиграл «" + RouletteItemColorByCase(RouletteItem.Color) + RouletteItem.Name + "!{#d4d4d4}» в количестве " + Wallet.Format(amount) + $"RB из {RouletteCasesData[caseid].Name}.");
+                    case "UzCoin":
+                        Commands.RPChat("sb", player, "выиграл «" + RouletteItemColorByCase(RouletteItem.Color) + RouletteItem.Name + "!{#d4d4d4}» в количестве " + Wallet.Format(amount) + $" UZC из {RouletteCasesData[caseid].Name}.");
                         break;
                     default:
                         Commands.RPChat("sb", player, "выиграл «" + RouletteItemColorByCase(RouletteItem.Color) + RouletteItem.Name + "!{#d4d4d4}» из " + $"{RouletteCasesData[caseid].Name}.");
@@ -1284,7 +1285,8 @@ namespace NeptuneEvo.Chars
                             NAPI.Chat.SendChatMessageToAll($"~g~[ПРИЗ С КЕЙСА] Ура! {player.Name} получает крайне редкий приз - {Wallet.Format(amount)} {RouletteItem.Name} из {RouletteCasesData[caseid].Name}!");
                             break;
                         case "RedBucks":
-                            NAPI.Chat.SendChatMessageToAll($"~g~[ПРИЗ С КЕЙСА] Вот это да! Кармашек {player.Name} пополнился хрустящими редбаксами на сумму {Wallet.Format(amount)} {RouletteItem.Name}! Всему виной {RouletteCasesData[caseid].Name}!");
+                        case "UzCoin":
+                            NAPI.Chat.SendChatMessageToAll($"~g~[ПРИЗ С КЕЙСА] Вот это да! Кармашек {player.Name} пополнился на {Wallet.Format(amount)} UZC! Всему виной {RouletteCasesData[caseid].Name}!");
                             break;
                         default:
                             NAPI.Chat.SendChatMessageToAll($"~g~[ПРИЗ С КЕЙСА] Невероятно! {player.Name} получает редкий приз - {RouletteItem.Name} из {RouletteCasesData[caseid].Name}!");
@@ -1296,10 +1298,11 @@ namespace NeptuneEvo.Chars
                     switch (RouletteItem.Name)
                     {
                         case "Игровая валюта":
-                            SupperWin($"{Wallet.Format(amount)} RedBucks из {RouletteCasesData[caseid].Name}!", RouletteItem.Name, RouletteItem.Image, player.Name);
+                            SupperWin($"{Wallet.Format(amount)}$ из {RouletteCasesData[caseid].Name}!", RouletteItem.Name, RouletteItem.Image, player.Name);
                             break;
                         case "RedBucks":
-                            SupperWin($"{Wallet.Format(amount)} RedBucks из {RouletteCasesData[caseid].Name}!", RouletteItem.Name, RouletteItem.Image, player.Name);// NE SMOG
+                        case "UzCoin":
+                            SupperWin($"{Wallet.Format(amount)} UZC из {RouletteCasesData[caseid].Name}!", RouletteItem.Name, RouletteItem.Image, player.Name);
                             break;
                         default:
                             SupperWin($"{RouletteItem.Name} из {RouletteCasesData[caseid].Name}!", RouletteItem.Name, RouletteItem.Image, player.Name);
@@ -1347,7 +1350,7 @@ namespace NeptuneEvo.Chars
         }
 
         /// <summary>
-        /// Выдать выигрыш кейса (type = false) или продать его за RedBucks (type = true).
+        /// Выдать выигрыш кейса (type = false) или продать его за UZC (type = true).
         /// Используется системой кейсов (NeptuneEvo.Cases).
         /// </summary>
         public static void RouletteGrant(ExtPlayer player, RouletteData returnPlayerData, bool type)
@@ -1369,6 +1372,7 @@ namespace NeptuneEvo.Chars
                             Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouWonMoneyAmount, MoneySystem.Wallet.Format(returnPlayerData.Amount)), 3000);
                             break;
                         case "RedBucks":
+                        case "UzCoin":
                             RouletteUpdateWallet(player, returnPlayerData.Amount, returnPlayerData.TypeCurrency);
                             Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouWonRbAmount, MoneySystem.Wallet.Format(returnPlayerData.Amount)), 3000);
                             break;
@@ -1427,6 +1431,7 @@ namespace NeptuneEvo.Chars
                             Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouGetVipAmount, returnPlayerData.Item.Name, returnPlayerData.Amount), 3000);
                             break;
                         case "RedBucks":
+                        case "UzCoin":
                             RouletteUpdateWallet(player, returnPlayerData.Amount, returnPlayerData.TypeCurrency);
                             Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouWonRbAmount, MoneySystem.Wallet.Format(returnPlayerData.Amount)), 3000);
                             break;
@@ -1525,7 +1530,7 @@ namespace NeptuneEvo.Chars
                                 int mycars = VehicleManager.getAllPlayerVehicles(player.Name).Count;
                                 if (mycars >= GarageManager.MaxGarageCars)
                                 {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"У Вас уже максимальное количество машин, приз будет продан в систему за {returnPlayerData.Price} RedBucks.", 6000);
+                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"У Вас уже максимальное количество машин, приз будет продан в систему за {returnPlayerData.Price} UZC.", 6000);
                                     RouletteUpdateWallet(player, returnPlayerData.Price, returnPlayerData.TypeCurrency);
                                     return;
                                 }
@@ -1535,7 +1540,7 @@ namespace NeptuneEvo.Chars
                                     var garage = house.GetGarageData();
                                     if (mycars >= GarageManager.GarageTypes[garage.Type].MaxCars)
                                     {
-                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"У Вас уже максимальное количество машин в гараже, приз будет продан в систему за {returnPlayerData.Price} RedBucks.", 3000);
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"У Вас уже максимальное количество машин в гараже, приз будет продан в систему за {returnPlayerData.Price} UZC.", 3000);
                                         RouletteUpdateWallet(player, returnPlayerData.Price, returnPlayerData.TypeCurrency);
                                         return;
                                     }
@@ -1618,22 +1623,22 @@ namespace NeptuneEvo.Chars
         #region Реффералка
         public static readonly RefferalData[] RefferalsData = new RefferalData[16]
         {
-            new RefferalData("Время начать?", 0, 0, 0, true, 200, 5), // Первый, нулевой человек
-            new RefferalData("Первые шаги", 1, 4, 1, true, 250, 7), // 1 - 4 человек
-            new RefferalData("Начинающий", 5, 4, 1, true, 300, 10), // 5 - 9
-            new RefferalData("Минивэнщик", 10, 4, 1, true, 375, 13), // 10 - 14
-            new RefferalData("Каптурщик младший", 15, 4, 1, true, 400, 15), // 15 - 19
-            new RefferalData("Мясовозчик", 20, 4, 1, true, 425, 17), // 20 - 29
-            new RefferalData("Дикий коршун", 30, 4, 1, true, 500, 20), // 30 - 39
-            new RefferalData("Боевая единица", 40, 4, 1, true, 550, 22), // 40 - 49
-            new RefferalData("Василий мафиозник", 50, 4, 1, true, 600, 25), // 50 - 60
-            new RefferalData("Спелый торговец", 60, 4, 1, true, 625, 27), // 60 - 70
-            new RefferalData("Владимир II", 70, 4, 1, true, 700, 30), // 70 - 89
-            new RefferalData("Известность", 80, 4, 1, true, 750, 32), // 80 - 99
-            new RefferalData("Генеральный директор", 100, 4, 1, true, 800, 35), // 100 - 119
-            new RefferalData("Генералиссимус", 120, 4, 1, true, 850, 37), // 120 - 149
-            new RefferalData("Вице-Эль Президенте", 150, 4, 2, true, 900, 40), // 150 - 200
-            new RefferalData("Эль Президенте", 200, 4, 3, true, 1000, 50), // 201+
+            new RefferalData("Время начать?", 0, 0, 0, true, 200, 1), // Первый, нулевой человек
+            new RefferalData("Первые шаги", 1, 4, 1, true, 250, 1), // 1 - 4 человек
+            new RefferalData("Начинающий", 5, 4, 1, true, 300, 1), // 5 - 9
+            new RefferalData("Минивэнщик", 10, 4, 1, true, 375, 2), // 10 - 14
+            new RefferalData("Каптурщик младший", 15, 4, 1, true, 400, 2), // 15 - 19
+            new RefferalData("Мясовозчик", 20, 4, 1, true, 425, 2), // 20 - 29
+            new RefferalData("Дикий коршун", 30, 4, 1, true, 500, 3), // 30 - 39
+            new RefferalData("Боевая единица", 40, 4, 1, true, 550, 3), // 40 - 49
+            new RefferalData("Василий мафиозник", 50, 4, 1, true, 600, 4), // 50 - 60
+            new RefferalData("Спелый торговец", 60, 4, 1, true, 625, 4), // 60 - 70
+            new RefferalData("Владимир II", 70, 4, 1, true, 700, 4), // 70 - 89
+            new RefferalData("Известность", 80, 4, 1, true, 750, 4), // 80 - 99
+            new RefferalData("Генеральный директор", 100, 4, 1, true, 800, 5), // 100 - 119
+            new RefferalData("Генералиссимус", 120, 4, 1, true, 850, 5), // 120 - 149
+            new RefferalData("Вице-Эль Президенте", 150, 4, 2, true, 900, 6), // 150 - 200
+            new RefferalData("Эль Президенте", 200, 4, 3, true, 1000, 7), // 201+
         };
         #endregion
 
@@ -1793,7 +1798,7 @@ namespace NeptuneEvo.Chars
                 ChangeAutoNumberClear(player);
                 var vehicle1Data = VehicleManager.GetVehicleToNumber(changeAutoNumber.Number1);
                 var vehicle2Data = VehicleManager.GetVehicleToNumber(changeAutoNumber.Number2);
-                if (vehicle1Data == null || vehicle2Data == null)
+                if (vehicle1Data == null || vehicle2Data == null || vehicle1Data.Holder != player.Name || vehicle2Data.Holder != player.Name)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.VehDoesntExist), 3000);
                     return;
@@ -1804,9 +1809,18 @@ namespace NeptuneEvo.Chars
 
                 var house = HouseManager.GetHouse(player, true);
                 var garage = house?.GetGarageData();
-                garage?.DeleteCar(changeAutoNumber.Number1);
-                garage?.DeleteCar(changeAutoNumber.Number2);     
 
+                // Обе машины убираем с карты (как раньше), иначе RenameNumber посчитает номер второй машины занятым
+                foreach (var num in new[] { changeAutoNumber.Number1, changeAutoNumber.Number2 })
+                {
+                    if (garage != null) garage.DeleteCar(num);
+                    var spawned = NeptuneEvo.VehicleData.LocalData.Repository.GetVehicleToNumber(VehicleAccess.Personal, num);
+                    if (spawned != null) VehicleStreaming.DeleteVehicle(spawned);
+                }
+
+                // Обмен A<->B: обе записи временно убираем из словаря, чтобы RenameNumber не счёл номера занятыми
+                VehicleManager.Vehicles.TryRemove(changeAutoNumber.Number1, out _);
+                VehicleManager.Vehicles.TryRemove(changeAutoNumber.Number2, out _);
                 ChangeAutoNumberUpdate(changeAutoNumber.Number2, vehicle1Data, garage);
                 ChangeAutoNumberUpdate(changeAutoNumber.Number1, vehicle2Data, garage);
 
@@ -1817,19 +1831,20 @@ namespace NeptuneEvo.Chars
                 Log.Write($"ChangeAutoNumberConfirm Exception: {e.ToString()}");
             }
         }
+        /// <summary>Половина обмена номерами: машина vehicleData получает номер newNum (оба номера остаются занятыми — они меняются местами)</summary>
         public static void ChangeAutoNumberUpdate(string newNum, VehicleData.Models.VehicleData vehicleData, Garage garage)
         {
             try
             {
-                if (!VehicleManager.IsVehicleToNumber(newNum)) return;
-
-                vehicleData.Number = newNum;
-                VehicleManager.Vehicles[newNum] = vehicleData;
-                VehicleManager.VehiclesSqlIdToNumber[vehicleData.SqlId] = newNum;
-                
+                var error = VehicleManager.RenameNumber(vehicleData, newNum, freeOld: false, allowReserved: true, requireFormat: false);
+                if (error != null)
+                {
+                    // Откат словаря, если переименование не прошло (номер остаётся прежним)
+                    VehicleManager.Vehicles[vehicleData.Number] = vehicleData;
+                    Log.Write($"ChangeAutoNumberUpdate: {vehicleData.Number} -> {newNum}: {error}");
+                    return;
+                }
                 garage?.SpawnCar(newNum);
-                
-                VehicleManager.SaveNumber(newNum);
             }
             catch (Exception e)
             {
@@ -2145,7 +2160,7 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
             { ItemId.Case7, new ItemsInfo(RouletteCasesData[7].Name, "Очень лютый кейс. Суперприз - Bugatti, самый быстрый автомобиль.", "inv-item-case7", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
             { ItemId.Case8, new ItemsInfo(RouletteCasesData[8].Name, "Кейс с МУЖСКОЙ одеждой из донатного магазина одежды. Испытай удачу и будь стильным, или продай кому-то и будь богатым. А можешь и подарить...", "inv-item-case8", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
             { ItemId.Case9, new ItemsInfo(RouletteCasesData[9].Name, "Кейс с ЖЕНСКОЙ одеждой из донатного магазина одежды. Отличный вариант, если хочется что-нибудь подарить.", "inv-item-case9", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
-            { ItemId.Case10, new ItemsInfo(RouletteCasesData[10].Name, "Кейс с автомобилями из Exotic DonateRoom. Доната Редбаксовна одобряет!", "inv-item-case10", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
+            { ItemId.Case10, new ItemsInfo(RouletteCasesData[10].Name, "Кейс с автомобилями из Exotic DonateRoom. Доната Узкоиновна одобряет!", "inv-item-case10", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
             { ItemId.Case11, new ItemsInfo(RouletteCasesData[11].Name, "Все или ничего! Хочешь рискнуть и стать обладателем легендарной кофты RedAge? Тогда крути кейс!", "inv-item-case11", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
             { ItemId.Case12, new ItemsInfo(RouletteCasesData[12].Name, "Давно хочешь себе уникальную машину которая нигде не продается? Dodge Charger в этом кейсике!", "inv-item-case12", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
             { ItemId.Case13, new ItemsInfo(RouletteCasesData[13].Name, "Любишь смотреть на людей свысока? Пожалуй, для этого идеально подойдет вертолёт!", "inv-item-case13", "Особое", NAPI.Util.GetHashKey("prop_idol_case_02"), 100, new Vector3(0.0,0.0,-1.0), new Vector3(90, 0, 0), newItemType.Cases) },
@@ -5113,6 +5128,15 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
 
                 switch (Item.ItemId)
                 {
+                    case ItemId.VehicleNumber:
+                        // Номер-предмет: установить на свою машину, если игрок за рулём (старый номер — в этот же предмет)
+                        if (!player.IsInVehicle || player.VehicleSeat != (int)VehicleSeat.Driver)
+                        {
+                            Notify.Send(player, NotifyType.Warning, NotifyPosition.BottomCenter, "Сядьте за руль своей машины, чтобы установить номер", 3000);
+                            return;
+                        }
+                        PlateShop.InstallFromItem(player, ArrayName, Index, (ExtVehicle) player.Vehicle);
+                        return;
                     
                     case ItemId.KeyRing:
                         if (sessionData.InventoryOtherLocationName == $"CarKey_{Item.SqlId}") OtherClose(player);
@@ -7935,7 +7959,7 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
         // Мины генерируются RandomNumberGenerator и до конца партии клиенту не отправляются
         // (раскрывается только мина уже пройденного ряда).
         // Протокол:
-        //   C->S server.sapper.start(bet)      — проверка ставки, списание RB, генерация мин
+        //   C->S server.sapper.start(bet)      — проверка ставки, списание UZC, генерация мин
         //   C->S server.sapper.open(cellIndex) — cellIndex = row * Columns + col, разрешён только текущий ряд
         //   C->S server.sapper.cashout()       — забрать выигрыш (если не пройдено ни одного ряда — возврат ставки)
         //   S->C client.sapper.game(bet)
@@ -7943,9 +7967,9 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
         //   S->C client.sapper.end(result, win, minesCsv, row, col) — result: 0 проигрыш, 1 выигрыш, 2 возврат ставки
         // Смерть/выход с активной партией: пройден хотя бы один ряд — автоматически «Забрать»,
         // иначе ставка возвращается (о поле клиент ещё ничего не узнал, риска не было).
-        private const int SapperBetMin = 10;
-        private const int SapperBetMax = 5000;
-        private const int SapperMaxPayout = 15000;
+        private static int SapperBetMin => Main.DonatePrices.SapperBetMin;
+        private static int SapperBetMax => Main.DonatePrices.SapperBetMax;
+        private static int SapperMaxPayout => Main.DonatePrices.SapperMaxPayout;
         private const int SapperCooldownMs = 200;
 
         // Множитель после N пройденных рядов (шанс пройти ряд 4/5, т.е. честный x1.25 за ряд — таблица ниже честной)
@@ -7991,7 +8015,7 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 }
                 if (bet < SapperBetMin || bet > SapperBetMax)
                 {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Ставка должна быть от {SapperBetMin} до {SapperBetMax} RB", 3000);
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Ставка должна быть от {SapperBetMin} до {SapperBetMax} UZC", 3000);
                     return;
                 }
                 if (accountData.RedBucks < bet)

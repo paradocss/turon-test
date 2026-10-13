@@ -47,7 +47,7 @@ export const getTypeToTitle = (type, itemId) => {
         case 2:
             return "Игровая валюта";
         case 3:
-            return "RedBucks";
+            return "UZC";
     }
     return "";
 }

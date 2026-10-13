@@ -60,7 +60,7 @@
         if (o.type === "lower" || o.type === "max") return;
         const price = days === 90 ? o.price90 : o.price30;
         const full = days === 90 ? o.full90 : o.full30;
-        if ($accountRedbucks < price) return toast.error("Недостаточно RB на балансе");
+        if ($accountRedbucks < price) return toast.error("Недостаточно UZC на балансе");
         const what = o.type === "extend" ? `Продление VIP ${item.name} на ${days} дней`
             : o.type === "upgrade" ? `Повышение до VIP ${item.name} на ${days} дней`
             : `VIP ${item.name} на ${days} дней`;
@@ -86,9 +86,9 @@
     const showPopup = (item) => {
         if (item.id === 0) {
             if (Bool($accountSubscribe) && $accountRedbucks < item.price)
-                return toast.error("Недостаточно RB на балансе");
+                return toast.error("Недостаточно UZC на балансе");
         } else if ($accountRedbucks < item.price)
-            return toast.error("Недостаточно RB на балансе");
+            return toast.error("Недостаточно UZC на балансе");
 
         const price = getPrice(item.price, item.id, $accountSubscribe);
         ds.openBuy({
@@ -204,7 +204,7 @@
                     </div>
                 {:else}
                     <div class="ds-status__title">Не активна</div>
-                    <div class="ds-status__sub">Ежедневно деньги, RB и кейс — оформите ниже</div>
+                    <div class="ds-status__sub">Ежедневно деньги, UZC и кейс — оформите ниже</div>
                 {/if}
             </div>
         </div>

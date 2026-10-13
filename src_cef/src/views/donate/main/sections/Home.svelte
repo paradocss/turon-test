@@ -67,7 +67,7 @@
         { id: "cases", title: "Кейсы", text: "Испытайте удачу — автомобили, одежда, оружие", icon: "gift" },
         { id: "services", title: "Персонаж", text: "Смена имени, внешности, снятие предупреждения", icon: "user" },
         { id: "numbers", title: "Номера", text: "Уникальный номер авто и SIM-карты", icon: "car" },
-        { id: "exchange", title: "Обмен валюты", text: "Конвертация RB в игровые деньги", icon: "exchange" },
+        { id: "exchange", title: "Обмен валюты", text: "Конвертация UZC в игровые деньги", icon: "exchange" },
     ];
 </script>
 

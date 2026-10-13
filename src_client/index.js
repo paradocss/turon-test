@@ -389,6 +389,7 @@ require('./vehicle/rentcar.js');
 require('./vehicle/drone.js');
 require('./vehicle/flatbed.js');
 require('./vehicle/ticket.js');
+require('./vehicle/plates.js');
 require('./vehicle/mileage.js');
 
 

@@ -569,6 +569,16 @@
             @include fluid("bottom", 8)
             @include fluid("right", 8)
             @include fluid("font-size", 12)
+            // Номер на автомобиль: табличка «01 D 899 RB» (ui/ds/plate.js formatPlate)
+            &.plate
+                @include fluid("font-size", 10)
+                @include fluid("padding", 2)
+                @include fluid("border-radius", 2)
+                background: #fff
+                color: #111
+                font-weight: 700
+                letter-spacing: 0.04em
+                white-space: nowrap
 
         &:hover, &.hover
             &.count

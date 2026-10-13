@@ -62,6 +62,7 @@
 	import PlayerRestart from '@/views/player/restart/index.svelte';
 	// Новое главное меню (дизайн-система, фаза 1) — пока только как отдельный view, старое меню не заменяет
 	import MainMenu from '@/views/mainmenu/index.svelte';
+	import PlateShop from '@/views/plates/index.svelte';
 
 	//Администрации
 
@@ -154,6 +155,7 @@
 		PlayerTickets,
 		PlayerRestart,
 		MainMenu,//Новое главное меню (window.router.setView('MainMenu', { tab, sub }))
+		PlateShop,//Регистрация автономеров у полиции (client.plates.open → setView('PlateShop', json))
 
 		BusinessAutoShop,
 		BusinessWeaponShop,

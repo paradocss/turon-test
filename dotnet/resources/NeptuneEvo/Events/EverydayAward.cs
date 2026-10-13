@@ -45,7 +45,7 @@ namespace NeptuneEvo.Events
             -5, "Exclusive Case", 1, null),
             -4, "Premium Case", 1, null),
             -3, "VIP Diamond", 2, null),
-            -2, "RedBucks", 100, null),
+            -2, "UzCoin", 14, null),
             -1, "Игровая валюта", 150000, null),
         */
 
@@ -101,7 +101,7 @@ namespace NeptuneEvo.Events
                 case 2:
                     return "Игровая валюта";
                 case 3:
-                    return "RedBucks";
+                    return "UzCoin";
             }
             return "";
         }
@@ -224,14 +224,18 @@ namespace NeptuneEvo.Events
         private static int GameTime = 60 * 6; //Проверка на показ интерфеса при каждом входе
         private static int WeekGameTime = 60 * 70; //Проверка на показ интерфеса при каждом входе
 
-        public static IReadOnlyDictionary<int, int> DonateToBonus = new Dictionary<int, int>()
+        /// <summary>Слоты 9..13 → порог суммы пополнений (UZC) из Main.DonatePrices.WeeklyTopupThresholds</summary>
+        public static IReadOnlyDictionary<int, int> DonateToBonus
         {
-            { 9, 15000 },
-            { 10, 30000 },
-            { 11, 60000 },
-            { 12, 100000 },
-            { 13, 140000 },
-        };
+            get
+            {
+                var result = new Dictionary<int, int>();
+                var thresholds = Main.DonatePrices.WeeklyTopupThresholds ?? new int[0];
+                for (int i = 0; i < thresholds.Length; i++)
+                    result[9 + i] = thresholds[i];
+                return result;
+            }
+        }
 
         //Новое
 
@@ -817,7 +821,7 @@ namespace NeptuneEvo.Events
                 {
                     var acc = player.GetAccountData();
                     UpdateData.RedBucks(player, Amount);
-                    GameLog.AccountLog(acc.Login, acc.HWID, acc.IP, acc.SocialClub, $"Получение награды за ежедневный онлайн (+{Amount} RedBucks)");
+                    GameLog.AccountLog(acc.Login, acc.HWID, acc.IP, acc.SocialClub, $"Получение награды за ежедневный онлайн (+{Amount} UZC)");
                     success = true;
                 }
                 else if (ItemId == -1)

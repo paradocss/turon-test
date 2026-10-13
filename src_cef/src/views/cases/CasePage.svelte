@@ -56,7 +56,7 @@
     const doBuy = (then) => {
         if (!c || $busy.buy || waiting) return;
         if (balance < total) {
-            toast("error", "Недостаточно RB", `Нужно ${fmt(total)} RB, на счёте ${fmt(balance)}. Пополните баланс.`);
+            toast("error", "Недостаточно UZC", `Нужно ${fmt(total)} UZC, на счёте ${fmt(balance)}. Пополните баланс.`);
             return;
         }
         buy(caseId, qty, then, fast);
@@ -127,7 +127,7 @@
 
                 {#if c.price > 0}
                     <div class="cs-act cs-act--buy">
-                        <div class="cs-act__head"><span class="t-overline">Купить</span><span class="cs-act__meta">{fmt(finalPrice(c.price, caseId, $accountUnique))} RB за штуку</span></div>
+                        <div class="cs-act__head"><span class="t-overline">Купить</span><span class="cs-act__meta">{fmt(finalPrice(c.price, caseId, $accountUnique))} UZC за штуку</span></div>
                         <div class="cs-act__mid">
                             <button class="cs-cnt" class:is-selected={qty === 1} type="button" on:click={() => qty = 1}>×1</button>
                             <button class="cs-cnt" class:is-selected={qty === 10} type="button" on:click={() => qty = 10}>×10</button>
@@ -140,7 +140,7 @@
                             <button class="ui-btn ui-btn--secondary ui-btn--l" class:is-loading={$busy.buy} type="button" on:click={() => doBuy(null)}>Купить</button>
                             <button class="ui-btn ui-btn--donate ui-btn--l" class:is-loading={$busy.buy || waiting} type="button" on:click={() => doBuy("open")}>Купить и открыть{qty === 10 ? " ×10" : ""}</button>
                         </div>
-                        <div class="cs-act__foot">На счёте {fmt(balance)} RB</div>
+                        <div class="cs-act__foot">На счёте {fmt(balance)} UZC</div>
                     </div>
                 {:else}
                     <div class="cs-act">
@@ -182,7 +182,7 @@
                     <div class="cs-loot {rarity(i.rarity).cls}" title={i.desc || i.name}>
                         <div class="cs-loot__art"><Art image={i.image} alt={i.name} /></div>
                         <span class="cs-loot__name t-clamp">{i.name}{i.max > i.min && i.min > 1 ? ` ${fmt(i.min)}–${fmt(i.max)}` : ""}</span>
-                        <span class="cs-loot__meta"><span>{pct(i.chance)}</span><span>{i.sell > 0 ? fmt(i.sell) + " RB" : "только забрать"}</span></span>
+                        <span class="cs-loot__meta"><span>{pct(i.chance)}</span><span>{i.sell > 0 ? fmt(i.sell) + " UZC" : "только забрать"}</span></span>
                     </div>
                 {/each}
             </div>

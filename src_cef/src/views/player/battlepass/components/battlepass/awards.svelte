@@ -90,7 +90,7 @@
                 count += "$"
                 break;
             case 3:
-                count += " RB"
+                count += " UZC"
                 break;
         }
 

@@ -97,8 +97,8 @@ namespace NeptuneEvo.NewCasino
                         GiveOutPrizeCostume(player);
                         break;
                     case 4:
-                        int donateCoins = Rnd.Next(50, 100);
-                        resultName = $"Донат валюта в размере {donateCoins}";
+                        int donateCoins = Rnd.Next(Main.DonatePrices.LuckyWheelMin, Main.DonatePrices.LuckyWheelMax + 1);
+                        resultName = $"{donateCoins} UZC";
                         Chars.UpdateData.RedBucks(player, donateCoins, "Выдача коинов казино");
                         break;
                 }

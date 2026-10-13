@@ -125,7 +125,7 @@
             {#each list as value, index}
                 <div class="box-item" class:active={select === index} on:click={() => setItem (index)}>
                     {@html value.modelName}
-                    <span>{format("money", value.price)}{isDonateAutoroom === true ? 'RB' : '$'}</span>
+                    <span>{format("money", value.price)}{isDonateAutoroom === true ? ' UZC' : '$'}</span>
                 </div>
             {/each}
             </div>
@@ -192,8 +192,8 @@
     </div>
     <div class="box-KeyInfo relative" on:mouseenter={() => executeClient ("client.camera.toggled", false)} on:mouseleave={() => executeClient ("client.camera.toggled", true)}>
         {#if (select !== -1 && list [select])}
-            <button class="btn-footer" on:click={() => executeClient ('buyAuto', 1)}>{translateText('business', 'Купить за')} {isDonateAutoroom === true ? `${format("money", list [select].price)}RB` : `$${format("money", list [select].price)}`}</button>
-            <button class="btn-footer" on:click={() => executeClient ('buyAuto', 2)}>{translateText('business', 'Купить для семьи за')} {isDonateAutoroom === true ? `${format("money", list [select].price)}RB` : `$${format("money", list [select].gosPrice)}`}</button>
+            <button class="btn-footer" on:click={() => executeClient ('buyAuto', 1)}>{translateText('business', 'Купить за')} {isDonateAutoroom === true ? `${format("money", list [select].price)} UZC` : `$${format("money", list [select].price)}`}</button>
+            <button class="btn-footer" on:click={() => executeClient ('buyAuto', 2)}>{translateText('business', 'Купить для семьи за')} {isDonateAutoroom === true ? `${format("money", list [select].price)} UZC` : `$${format("money", list [select].gosPrice)}`}</button>
         {/if}
         <button class="btn-footer" on:click={() => executeClient ('closeAuto')}>{translateText('business', 'Выйти')}</button>
     </div>

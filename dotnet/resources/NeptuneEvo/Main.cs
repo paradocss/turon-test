@@ -71,6 +71,18 @@ namespace NeptuneEvo
         public static LumberjackPrice LumberjackPrice = new LumberjackPrice();
         public static DonatePack DonatePack = new DonatePack();
         public static PricesSettings PricesSettings = new PricesSettings();
+        /// <summary>Цены и суммы в UZC (settings/donatePrices.json)</summary>
+        public static DonatePrices DonatePrices = new DonatePrices();
+        /// <summary>JSON DonatePrices для клиента (client.donatePrices)</summary>
+        public static string DonatePricesJson = "{}";
+        public static void RefreshDonatePricesJson()
+        {
+            DonatePricesJson = JsonConvert.SerializeObject(DonatePrices);
+        }
+        public static void SendDonatePrices(ExtPlayer player)
+        {
+            Trigger.ClientEvent(player, "client.donatePrices", DonatePricesJson);
+        }
         public static void LoadServerSettings()
         {
             ServerSettings = Settings.ReadAsync("serverSettings", ServerSettings);
@@ -79,7 +91,8 @@ namespace NeptuneEvo
             MoneySettings = Settings.ReadAsync("moneySettings", MoneySettings);
             LumberjackPrice = Settings.ReadAsync("lumberjackPrice", LumberjackPrice);
             DonatePack = Settings.ReadAsync("donatePack", DonatePack);
-            
+            DonatePrices = Settings.ReadAsync("donatePrices", DonatePrices);
+            RefreshDonatePricesJson();
             
             //
             
@@ -180,6 +193,7 @@ namespace NeptuneEvo
                         Main.DonateSettings.Multiplier,
                         Main.DonateSettings.Convert,
                         Main.ServerSettings.IsMerger);
+                    SendDonatePrices(foreachPlayer);
                     
                     Trigger.SetTask(async () =>
                     {           
@@ -219,6 +233,7 @@ namespace NeptuneEvo
             Settings.Save("moneySettings", MoneySettings);
             Settings.Save("pricesSettings", PricesSettings);
             Settings.Save("donatePack", DonatePack);
+            Settings.Save("donatePrices", DonatePrices);
             Settings.Save("lumberjackPrice", LumberjackPrice);
             Settings.Save("donatesPremiumData", Donate.DonatesPremiumData);
             Settings.Save("fractionDataMats", Manager.FractionDataMats);
@@ -1931,7 +1946,7 @@ namespace NeptuneEvo
                         string prefix = "";
                         if (limit == 2 || limit == 3 || limit == 4) prefix = "а";
                         else if (limit > 4) prefix = "ов";
-                        int rb = Convert.ToInt32(limit / 3);
+                        int rb = Convert.ToInt32(limit / Math.Max(1, Main.DonatePrices.FestiveCoinsPerUnit));
                         Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SucTradeCoins, limit, prefix, rb), 3000);
                         UpdateData.RedBucks(player, rb, msg:LangFunc.GetText(LangType.Ru, DataName.ExchangeCoins, Festive.EventCoinsName));
                         break;
@@ -3419,6 +3434,7 @@ namespace NeptuneEvo
                 NewCasino.Blackjack.Init();
                 NewCasino.Horses.init();
                 Chars.Repository.ChangeAutoNumberInit();
+                Core.PlateShop.Init();
                 ElectionsSystem.OnResourceStart();
 
                 Island.Init();
@@ -3522,7 +3538,7 @@ namespace NeptuneEvo
                         }
                         if (compensation.Donate > 0)
                         {
-                            UpdateData.RedBucks(player, compensation.Donate, msg: $"получил компенсацию в виде ({compensation.Donate})");
+                            UpdateData.RedBucks(player, compensation.Donate, msg: $"получил компенсацию в виде ({compensation.Donate} UZC)");
                             GameLog.Money("system", $"player({characterData.UUID})", compensation.Donate, "CompensationDonate");
                         }
                         if (compensation.ItemID != (int)ItemId.Debug)
@@ -3559,8 +3575,8 @@ namespace NeptuneEvo
                 if (!characterData.Achievements[16])
                 {
                     characterData.Achievements[16] = true;
-                    Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbBonus1), 30000);
-                    Notify.SendToKey(player, NotifyType.Alert, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbBonus2), 30000, 21);
+                    Notify.Send(player, NotifyType.Alert, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbBonus1, Main.DonatePrices.OnlineRewards[0] + Main.DonatePrices.OnlineRewards[1] + Main.DonatePrices.OnlineRewards[2], Main.DonatePrices.OnlineRewards[0], Main.DonatePrices.OnlineRewards[1], Main.DonatePrices.OnlineRewards[2]), 30000);
+                    Notify.SendToKey(player, NotifyType.Alert, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbBonus2, Main.DonatePrices.MonthlyOnlineReward), 30000, 21);
                 }
             }
             catch (Exception e)
@@ -3749,10 +3765,10 @@ namespace NeptuneEvo
                         switch (foreachCharacterData.Time.TodayTime)
                         {
                             case 120:
-                                OnlineReward(foreachPlayer, 2, 1);
+                                OnlineReward(foreachPlayer, 2, Main.DonatePrices.OnlineRewards[0]);
                                 break;
                             case 240:
-                                OnlineReward(foreachPlayer, 4, 2);
+                                OnlineReward(foreachPlayer, 4, Main.DonatePrices.OnlineRewards[1]);
                                 break;
                             case 300:
                                 Chars.Repository.AddNewItemWarehouse(foreachPlayer, ItemId.Case1, 1);
@@ -3763,7 +3779,7 @@ namespace NeptuneEvo
                                 }
                                 break;
                             case 480:
-                                OnlineReward(foreachPlayer, 8, 4);
+                                OnlineReward(foreachPlayer, 8, Main.DonatePrices.OnlineRewards[2]);
                                 Chars.Repository.AddNewItemWarehouse(foreachPlayer, ItemId.Case2, 1);
                                 if (!foreachCharacterData.Achievements[24])
                                 {
@@ -3775,7 +3791,7 @@ namespace NeptuneEvo
                     }
                     if (foreachCharacterData.Time.MonthTime == 18000)
                     {
-                        UpdateData.RedBucks(foreachPlayer, 500, msg: "Вознаграждение за месячный онлайн");
+                        UpdateData.RedBucks(foreachPlayer, Main.DonatePrices.MonthlyOnlineReward, msg: "Вознаграждение за месячный онлайн");
                         Notify.Send(foreachPlayer, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.Case2get), 5000);
                     }
                     if (foreachAccountData.VipLvl > 0 && foreachAccountData.VipDate <= DateTime.Now)
@@ -4185,8 +4201,8 @@ namespace NeptuneEvo
                         Chars.Repository.AddNewItemWarehouse(player, ItemId.Case0, 1);
                         Chars.Repository.AddNewItemWarehouse(player, ItemId.Case1, 1);
                         Chars.Repository.AddNewItemWarehouse(player, ItemId.Case2, 1);
-                        UpdateData.RedBucks(player, 100, msg:"Подарок за ввод реф-кода");
-                        Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RefBonus, characterData.LVL), 15000);
+                        UpdateData.RedBucks(player, Main.DonatePrices.RefCodeActivationReward, msg:"Подарок за ввод реф-кода");
+                        Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RefBonus, characterData.LVL, Main.DonatePrices.RefCodeActivationReward), 15000);
                         ExtPlayer target = GetPlayerByUUID(accountData.RefferalId);
 
                         Trigger.SetTask(async () =>
@@ -4232,7 +4248,7 @@ namespace NeptuneEvo
                                     }
                                     if (refferalData.RB > 0)
                                     {
-                                        successText += $" RedBucks (+{MoneySystem.Wallet.Format(refferalData.RB)}RB);";
+                                        successText += $" UZC (+{MoneySystem.Wallet.Format(refferalData.RB)} UZC);";
                                         UpdateData.RedBucks(target, refferalData.RB, msg:"Бонус за рефферала.");
                                     }
                                     //Chars.Repository.PlayerStats(RefferalClient);
@@ -4446,15 +4462,16 @@ namespace NeptuneEvo
                             Notify.Send(foreachPlayer, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.MustPlay15MinForPd), 3000);
                             continue;
                         }
-                        if (foreachAccountData.VipLvl == 3)
+                        // VIP-бонус в UZC: без состояния, по часу сервера (Platinum — каждый 4-й PayDay, Diamond/Media — каждый 2-й)
+                        if (foreachAccountData.VipLvl == 3 && Main.DonatePrices.PlatinumPaydayEvery > 0 && DateTime.Now.Hour % Main.DonatePrices.PlatinumPaydayEvery == 0)
                         {
-                            UpdateData.RedBucks(foreachPlayer, 2, msg:String.Empty);
-                            Notify.Send(foreachPlayer, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.Platinum2RB), 3000);
+                            UpdateData.RedBucks(foreachPlayer, Main.DonatePrices.PlatinumPaydayAmount, msg:String.Empty);
+                            Notify.Send(foreachPlayer, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.Platinum2RB, Main.DonatePrices.PlatinumPaydayAmount), 3000);
                         }
-                        if (foreachAccountData.VipLvl == 4)
+                        if ((foreachAccountData.VipLvl == 4 || foreachAccountData.VipLvl == 5) && Main.DonatePrices.DiamondPaydayEvery > 0 && DateTime.Now.Hour % Main.DonatePrices.DiamondPaydayEvery == 0)
                         {
-                            UpdateData.RedBucks(foreachPlayer, 5, msg:String.Empty);
-                            Notify.Send(foreachPlayer, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.Diamond5RB), 3000);
+                            UpdateData.RedBucks(foreachPlayer, Main.DonatePrices.DiamondPaydayAmount, msg:String.Empty);
+                            Notify.Send(foreachPlayer, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.Diamond5RB, Main.DonatePrices.DiamondPaydayAmount), 3000);
                         }
                         int payment = 0;
                         byte type = 0;

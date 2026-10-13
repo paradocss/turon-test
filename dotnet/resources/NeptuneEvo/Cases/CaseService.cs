@@ -37,8 +37,8 @@ namespace NeptuneEvo.Cases
         public Dictionary<int, PityConfig> Pity = new Dictionary<int, PityConfig>();
         public int DefaultPityEvery = 25;
         public int DefaultPityMinRank = (int) RouletteColor.Red;
-        /// <summary>Порог «дорогого» предмета для бесплатных кейсов (цена продажи, RB)</summary>
-        public int FreeCaseExpensiveRB = 250;
+        /// <summary>Порог «дорогого» предмета для бесплатных кейсов (цена продажи, UZC)</summary>
+        public int FreeCaseExpensiveRB = 35;
         /// <summary>Сколько последних выпадений хранить в ленте</summary>
         public int FeedSize = 30;
         /// <summary>С какой редкости выпадение рассылается всем онлайн</summary>
@@ -423,7 +423,7 @@ namespace NeptuneEvo.Cases
             var finalPrice = Donate.GetPrice(accountData.Unique, "cases", caseId, price);
             if (accountData.RedBucks < finalPrice)
             {
-                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Недостаточно RedBucks", 3000);
+                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Недостаточно UZC", 3000);
                 return;
             }
 
@@ -616,14 +616,14 @@ namespace NeptuneEvo.Cases
                     CharsRepository.RouletteGrant(player, data, true);
                 }
                 total += win.Price;
-                Admin.WinLog($"[{Cases[win.CaseId].Name}] {player.Name} ({player.Value}) продал {win.Name} за {win.Price} RB");
+                Admin.WinLog($"[{Cases[win.CaseId].Name}] {player.Name} ({player.Value}) продал {win.Name} за {win.Price} UZC");
             }
 
             if (skipped > 0)
                 Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter,
                     sellAll ? $"Дорогие призы ({skipped} шт.) не проданы - продайте их по одному" : "Подтвердите продажу дорогого приза", 3000);
             if (total > 0 && sellAll)
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Продано на {total} RB", 3000);
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Продано на {total} UZC", 3000);
             SendWins(player);
         }
 

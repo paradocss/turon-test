@@ -74,7 +74,7 @@
         <div class="event-icon-sun"/>
         </div>
         <ul class="event-list">
-            <div class="event__main_title">{translateText('player2', 'Скучно? Самое время собрать 160 коробок от Санты! Отправляйся на поиски по всему штату и обменивай полученные подарки на крутые призы в этом меню, либо на RedBucks у NPC Санта.')}</div>
+            <div class="event__main_title">{translateText('player2', 'Скучно? Самое время собрать 160 коробок от Санты! Отправляйся на поиски по всему штату и обменивай полученные подарки на крутые призы в этом меню, либо на UZC у NPC Санта.')}</div>
             {#each items as item, index}
                 {#if item.gender === "all" || Bool($charGender) === item.gender}
                 <li>

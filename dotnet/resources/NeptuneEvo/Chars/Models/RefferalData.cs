@@ -37,7 +37,7 @@ namespace NeptuneEvo.Chars.Models
         /// </summary>
         public int Money { get; set; } = 0;
         /// <summary>
-        /// RB
+        /// UZC (имя свойства RB сохранено)
         /// </summary>
         public int RB { get; set; } = 0;
 

@@ -1,0 +1,344 @@
+// Автономера РУз на дизайн-системе SERVER NAME (src/ui/ds). Всё внутри .srv-ui, классы экрана — с префиксом pl-.
+// Табличка (Plate.svelte): белый фон, чёрный шрифт, регион | номер | флаг UZ; размеры S / M / L.
+// Chromium 80: без gap у flex (отступы через > * + *), без inset / aspect-ratio / :is / :has. Базовый режим: без свечений.
+
+@function r($n) {
+    @return calc(#{$n} * var(--srv-rem));
+}
+
+// ───────── Табличка (во всех экранах) ─────────
+.srv-ui .pl-plate,
+.pl-plate {
+    --pl-h: #{r(2.25)};
+    --pl-fs: #{r(1.25)};
+    display: inline-flex;
+    align-items: stretch;
+    height: var(--pl-h);
+    box-sizing: border-box;
+    background: #fff;
+    color: #111;
+    border: 2px solid #111;
+    border-radius: r(0.3);
+    font-family: "Arial Narrow", "Roboto Condensed", var(--font-display), Arial, sans-serif;
+    font-weight: 700;
+    font-size: var(--pl-fs);
+    line-height: 1;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    vertical-align: middle;
+    user-select: none;
+    overflow: hidden;
+
+    &__region,
+    &__main,
+    &__flag {
+        display: inline-flex;
+        align-items: center;
+        padding: 0 0.45em;
+    }
+    &__region {
+        border-right: 2px solid #111;
+        font-size: 0.9em;
+    }
+    &__main {
+        flex: 1;
+        justify-content: center;
+        padding: 0 0.55em;
+    }
+    &__flag {
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 0.35em;
+        border-left: 2px solid #111;
+        background: #1e58c8;
+        color: #fff;
+        > * + * { margin-top: 0.15em; }
+    }
+    &__stripes {
+        display: block;
+        width: 1.2em;
+        height: 0.75em;
+        border-radius: 1px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        i {
+            display: block;
+            height: 33.4%;
+            &:nth-child(1) { background: #1eb5ec; }
+            &:nth-child(2) { background: #fff; border-top: 1px solid #ce1126; border-bottom: 1px solid #ce1126; box-sizing: border-box; }
+            &:nth-child(3) { background: #1eb53a; }
+        }
+    }
+    &__uz {
+        font-size: 0.5em;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+    }
+
+    &--s { --pl-h: #{r(1.5)}; --pl-fs: #{r(0.8125)}; border-width: 1px; .pl-plate__region, .pl-plate__flag { border-width: 1px; } }
+    &--m { --pl-h: #{r(2.25)}; --pl-fs: #{r(1.25)}; }
+    &--l { --pl-h: #{r(5.5)}; --pl-fs: #{r(3.25)}; border-width: 3px; border-radius: r(0.5); box-shadow: var(--elevation-2); .pl-plate__region, .pl-plate__flag { border-width: 3px; } }
+
+    &.is-spinning .pl-plate__main {
+        color: #555;
+        animation: pl-shake 0.12s linear infinite;
+    }
+}
+
+@keyframes pl-shake {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-1px); }
+    100% { transform: translateY(1px); }
+}
+
+// ───────── Окно у полиции ─────────
+.srv-ui.pl-root {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 10;
+    background: rgba(4, 6, 10, 0.35);
+    font-family: var(--font-text);
+    color: var(--text-primary);
+    font-size: r(0.9375);
+    line-height: 1.5;
+    user-select: none;
+}
+
+.srv-ui {
+    .pl-win {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: r(72);
+        height: r(42);
+        margin-left: r(-36);
+        margin-top: r(-21);
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        background: var(--glass-bg);
+        -webkit-backdrop-filter: blur(var(--blur-md));
+        backdrop-filter: blur(var(--blur-md));
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--elevation-3);
+        overflow: hidden;
+    }
+
+    .pl-head {
+        flex: none;
+        display: flex;
+        align-items: center;
+        height: r(4.25);
+        padding: 0 r(1) 0 r(1.25);
+        background: var(--bg-elevated);
+        border-bottom: 1px solid var(--border);
+        > * + * { margin-left: r(0.75); }
+    }
+    .pl-head__icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: r(2.5);
+        height: r(2.5);
+        border-radius: var(--radius-md);
+        background: var(--accent-soft);
+        color: var(--accent);
+    }
+    .pl-head__text { flex: 1; min-width: 0; }
+    .pl-head__title { font-family: var(--font-display); font-size: r(1.125); font-weight: 800; line-height: 1.2; }
+    .pl-head__sub { font-size: r(0.75); color: var(--text-muted); }
+
+    .pl-body {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        > * + * { margin-left: r(1); }
+        padding: r(1.25);
+    }
+    .pl-main {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .pl-side {
+        flex: none;
+        width: r(23);
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        background: var(--surface-1);
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-lg);
+        padding: r(1);
+        box-sizing: border-box;
+        > * + * { margin-top: r(0.75); }
+    }
+    .pl-side__head {
+        display: flex;
+        align-items: center;
+        font-weight: 700;
+        > * + * { margin-left: r(0.5); }
+    }
+    .pl-side__pick {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        font-size: r(0.8125);
+        color: var(--text-secondary);
+        > * + * { margin-left: r(0.5); }
+        &.is-muted { color: var(--text-muted); flex-wrap: nowrap; align-items: flex-start; }
+    }
+    .pl-cars {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        > * + * { margin-top: r(0.5); }
+    }
+    .pl-car {
+        display: flex;
+        align-items: center;
+        padding: r(0.625) r(0.75);
+        background: var(--surface-2);
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-md);
+        > * + * { margin-left: r(0.5); }
+    }
+    .pl-car__info { flex: 1; min-width: 0; > * + * { margin-top: r(0.25); } }
+    .pl-car__model { font-weight: 700; font-size: r(0.875); overflow: hidden; text-overflow: ellipsis; }
+    .pl-cars__empty { padding: r(1.5) r(0.5); }
+    .pl-side__hint { font-size: r(0.75); color: var(--text-muted); line-height: 1.4; }
+
+    .pl-foot {
+        flex: none;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: r(2.25);
+        padding: 0 r(1.25);
+        border-top: 1px solid var(--border);
+        font-size: r(0.75);
+        color: var(--text-muted);
+        > * + * { margin-left: r(0.375); }
+    }
+
+    // ───────── Редактор (общий с донат-разделом) ─────────
+    .pl-editor {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        > * + * { margin-top: r(1); }
+    }
+    .pl-step {
+        display: flex;
+        align-items: center;
+        > * + * { margin-left: r(0.75); }
+    }
+    .pl-step__num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: r(1.75);
+        height: r(1.75);
+        border-radius: var(--radius-pill);
+        background: var(--donate-soft);
+        color: var(--donate);
+        font-weight: 800;
+        font-size: r(0.875);
+    }
+    .pl-step__title { font-family: var(--font-display); font-weight: 800; font-size: r(1.0625); line-height: 1.2; }
+    .pl-step__sub { font-size: r(0.75); color: var(--text-muted); }
+
+    .pl-hero {
+        display: flex;
+        justify-content: center;
+        padding: r(1.5) 0 r(0.5);
+    }
+    .pl-region {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        font-size: r(0.875);
+        color: var(--text-secondary);
+        > * + * { margin-left: r(0.75); }
+        b { color: var(--text-primary); }
+    }
+    .pl-region__price { font-size: r(0.75); color: var(--text-muted); &.is-short { color: var(--danger); } }
+
+    .pl-actions {
+        display: flex;
+        justify-content: center;
+        > * + * { margin-left: r(0.75); }
+    }
+    .pl-btn__price { opacity: 0.8; font-weight: 600; &.is-short { color: var(--danger); opacity: 1; } }
+    .pl-save {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        > * + * { margin-top: r(0.5); }
+    }
+    .pl-save__warn {
+        display: inline-flex;
+        align-items: center;
+        color: var(--danger);
+        font-size: r(0.8125);
+        > * + * { margin-left: r(0.375); }
+    }
+    .pl-hint {
+        display: flex;
+        align-items: flex-start;
+        padding: r(0.625) r(0.75);
+        border-radius: var(--radius-md);
+        background: var(--surface-2);
+        color: var(--text-muted);
+        font-size: r(0.75);
+        line-height: 1.4;
+        > * + * { margin-left: r(0.5); }
+        .ui-icon { flex: none; margin-top: 0.1em; }
+    }
+
+    // Шаг 1 юрлица: сетка буквосочетаний
+    .pl-sets__head {
+        display: flex;
+        align-items: center;
+        font-size: r(0.8125);
+        font-weight: 700;
+        color: var(--text-secondary);
+        > * + * { margin-left: r(0.375); }
+    }
+    .pl-sets {
+        display: flex;
+        flex-wrap: wrap;
+        margin: r(-0.25) r(-0.3125) 0;
+    }
+    .pl-set {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: calc(20% - #{r(0.625)});
+        box-sizing: border-box;
+        margin: r(0.3125);
+        padding: r(0.625);
+        background: var(--surface-1);
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-md);
+        color: var(--text-primary);
+        cursor: pointer;
+        transition: border-color var(--duration-fast) var(--ease-standard), transform var(--duration-fast) var(--ease-standard);
+        > * + * { margin-top: r(0.5); }
+        .pl-plate { align-self: center; }
+        &:hover:not(:disabled) { border-color: var(--border-control); transform: translateY(-1px); }
+        &:disabled { opacity: 0.5; cursor: not-allowed; }
+        &:focus { outline: none; }
+        &:focus-visible { box-shadow: var(--focus-ring); }
+        &--premium { border-color: var(--donate-soft); background: var(--surface-2); }
+    }
+    .pl-set__row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        > * + * { margin-left: r(0.375); }
+    }
+}

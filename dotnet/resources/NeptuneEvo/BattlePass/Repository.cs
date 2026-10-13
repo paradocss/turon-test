@@ -36,7 +36,8 @@ namespace NeptuneEvo.BattlePass
         
         private static List<BattlePassReward> BattlePassAwardsPremium = Season4Models.Repository.BattlePassAwardsPremium;
         
-        public static readonly int PricePremium = 19999;
+        /// <summary>Цена премиум Battle Pass в UZC (donatePrices.json)</summary>
+        public static int PricePremium => Main.DonatePrices.BattlePassPremium;
 
         public static async void Init()
         {
@@ -947,12 +948,9 @@ namespace NeptuneEvo.BattlePass
 
         //
 
-        private static List<BattlePassBuyLvl> BattlePassBuyLvls = new List<BattlePassBuyLvl>
-        {
-            new BattlePassBuyLvl(1600, 1),
-            new BattlePassBuyLvl(6666, 5),
-            new BattlePassBuyLvl(29999, 25),
-        };
+        /// <summary>Пакеты уровней (UZC) из Main.DonatePrices.BattlePassLevels</summary>
+        private static List<BattlePassBuyLvl> BattlePassBuyLvls =>
+            (Main.DonatePrices.BattlePassLevels ?? new Redage.SDK.Models.DonateLevelPack[0]).Select(p => new BattlePassBuyLvl(p.Price, p.Levels)).ToList();
 
 
         [RemoteEvent("server.battlepass.buyLvl")]
@@ -963,7 +961,10 @@ namespace NeptuneEvo.BattlePass
             if (accountData == null)
                 return;
 
-            var buyLvl = BattlePassBuyLvls[index];
+            var buyLvls = BattlePassBuyLvls;
+            if (index < 0 || index >= buyLvls.Count)
+                return;
+            var buyLvl = buyLvls[index];
             
             if (accountData.RedBucks < buyLvl.PriceRB)
             {
@@ -1156,13 +1157,13 @@ namespace NeptuneEvo.BattlePass
 
                 if (missionData.Select != -1)
                 {
-                    if (accountData.RedBucks < 150)
+                    if (accountData.RedBucks < Main.DonatePrices.BattlePassSkipTask)
                     {
                         Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
                         return;
                     }
             
-                    UpdateData.RedBucks(player, -150, msg:"BPOnSkip");
+                    UpdateData.RedBucks(player, -Main.DonatePrices.BattlePassSkipTask, msg:"BPOnSkip");
                     Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouCompleteQuest), 3000);
                     
                     UpdateReward(player, missionData.Select, isEnd: true);
@@ -1177,13 +1178,13 @@ namespace NeptuneEvo.BattlePass
                         Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.CantRefreshMissons), 3000);
                         return;
                     }
-                    if (accountData.RedBucks < 500)
+                    if (accountData.RedBucks < Main.DonatePrices.BattlePassRefreshTasks)
                     {
                         Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
                         return;
                     }
             
-                    UpdateData.RedBucks(player, -500, msg:"BPOnSkip");
+                    UpdateData.RedBucks(player, -Main.DonatePrices.BattlePassRefreshTasks, msg:"BPOnSkip");
                     Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RefreshMissions), 3000);
                     
                     UpdateMission(player);         

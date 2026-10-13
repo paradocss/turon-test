@@ -125,49 +125,23 @@ namespace NeptuneEvo.Core
             try
             {
                 if (!CommandsAccess.CanUseCmd(player, AdminCommands.Givecarnumber)) return;
-                var vehicleData = VehicleManager.GetVehicleToNumber(oldNum);
+                var vehicleData = VehicleManager.GetVehicleToNumber(Plates.Normalize(oldNum));
                 if (vehicleData == null)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.VehDoesntExist), 3000);
                     return;
                 }
-                if (VehicleManager.IsVehicleToNumber(newNum))
+                oldNum = vehicleData.Number;
+                newNum = Plates.Normalize(newNum);
+                // Единый путь смены номера: словари, заспавненная машина, штрафы, очередь владельца, БД
+                var error = VehicleManager.RenameNumber(vehicleData, newNum);
+                if (error != null)
                 {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NumberExists), 3000);
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, error, 3000);
                     return;
                 }
-                Regex rg = new Regex(@"^[a-z0-9]+$", RegexOptions.IgnoreCase);
-                if (!rg.IsMatch(newNum))
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.IncorrectInputNewNumber), 3000);
-                    return;
-                }
-
-                VehicleManager.RemoveVehicleNumber(oldNum);
-                VehicleManager.Vehicles.TryRemove(oldNum, out _);
-
-                vehicleData.Number = newNum;
-                VehicleManager.Vehicles[newNum] = vehicleData;
-                VehicleManager.AddVehicleNumber(newNum);
-                VehicleManager.VehiclesSqlIdToNumber[vehicleData.SqlId] = newNum;
-
-                var house = HouseManager.GetHouse(vehicleData.Holder, true);
-                if (house != null)
-                {
-                    var garage = house.GetGarageData();
-                    if (garage != null)
-                    {
-                        garage.DeleteCar(oldNum);
-                        
-                        if (garage.Type != -1 && garage.Type != 6) 
-                            garage.SpawnCar(newNum);
-                        else 
-                            garage.GetVehicleFromGarage(newNum);
-                    }
-                }
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NewvNum, oldNum, newNum), 3000);
-
-                VehicleManager.SaveNumber(newNum);
+                GameLog.Admin($"{player.Name}", $"givecarnumber({oldNum} -> {newNum})", $"#{vehicleData.SqlId}");
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NewvNum, Plates.Format(oldNum), Plates.Format(newNum)), 3000);
             }
             catch (Exception e)
             {
@@ -312,9 +286,9 @@ namespace NeptuneEvo.Core
             {
                 if (!CommandsAccess.CanUseCmd(player, AdminCommands.Giveredsall)) return;
 
-                if (amount < 1 || amount > 500)
+                if (amount < 1 || amount > Main.DonatePrices.AdminGiveAllMax)
                 {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Выдать можно минимум 1 RB и максимум 500 RB.", 3000);
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Выдать можно минимум 1 UZC и максимум {Main.DonatePrices.AdminGiveAllMax} UZC.", 3000);
                     return;
                 }
                 
@@ -329,11 +303,11 @@ namespace NeptuneEvo.Core
                     if (foreachAccountData.RedBucks + correctValue < 0)
                         correctValue = 0;
                     
-                    UpdateData.RedBucks(foreachPlayer, correctValue, msg: "Отправка RB");
+                    UpdateData.RedBucks(foreachPlayer, correctValue, msg: "Отправка UZC");
                     Players.Phone.Messages.Repository.AddSystemMessage(foreachPlayer, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.RbIncome, amount, player.Name.Replace('_', ' ')), DateTime.Now);
                 }
                 
-                NAPI.Chat.SendChatMessageToAll($"{CommandsAccess.AdminPrefixChat}{player.Name.Replace('_', ' ')} выдал всем игрокам {amount} RedBucks.");
+                NAPI.Chat.SendChatMessageToAll($"{CommandsAccess.AdminPrefixChat}{player.Name.Replace('_', ' ')} выдал всем игрокам {amount} UZC.");
                 GameLog.Admin(player.Name, $"giveredsall({amount})", "allOnlinePlayers");
             }
             catch (Exception e)
@@ -1076,8 +1050,8 @@ namespace NeptuneEvo.Core
                 }
                 if (pcdata.DonatePercent != 0)
                 {
-                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Помимо прочего Вы получаете {pcdata.DonatePercent * 100}% от доната в виде RedBucks на аккаунт {pcdata.DonateLogin}, когда игрок с Вашим промо-кодом пополнит свой счёт (Пример: при 1% за пополнение игроком 100RB Вы получите 1RB).", 15000);
-                    if (pcdata.DonateReceivedByStreamer != 0) Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"За всё время Вы получили {pcdata.DonateReceivedByStreamer} RedBucks за других игроков.", 15000);
+                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Помимо прочего Вы получаете {pcdata.DonatePercent * 100}% от доната в виде UZC на аккаунт {pcdata.DonateLogin}, когда игрок с Вашим промо-кодом пополнит свой счёт (Пример: при 1% за пополнение игроком 100 UZC Вы получите 1 UZC).", 15000);
+                    if (pcdata.DonateReceivedByStreamer != 0) Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"За всё время Вы получили {pcdata.DonateReceivedByStreamer} UZC за других игроков.", 15000);
                 }
             }
             catch (Exception e)
@@ -5314,7 +5288,7 @@ namespace NeptuneEvo.Core
                     Notify.Send(player, NotifyType.Warning, NotifyPosition.BottomCenter, "Игрок был онлайн, поэтому offgivereds был заменён на givereds", 3000);
                     return;
                 }
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы успешно выдали {amount} RedBucks игроку с логином {name}", 3000);
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы успешно выдали {amount} UZC игроку с логином {name}", 3000);
 		
                 Trigger.SetTask(async () =>
                 {
@@ -7321,7 +7295,7 @@ namespace NeptuneEvo.Core
                 }
 
                 sessionData.TempNewRefCode = code;
-                Trigger.ClientEvent(player, "openDialog", "CREATE_REF_CODE", LangFunc.GetText(LangType.Ru, DataName.CodeCreateYes));
+                Trigger.ClientEvent(player, "openDialog", "CREATE_REF_CODE", LangFunc.GetText(LangType.Ru, DataName.CodeCreateYes, Main.DonatePrices.RefCodeCreate));
             }
             catch (Exception e)
             {
@@ -7353,7 +7327,7 @@ namespace NeptuneEvo.Core
                 }
 
                 var accountData = player.GetAccountData();
-                if (accountData.RedBucks < 228)
+                if (accountData.RedBucks < Main.DonatePrices.RefCodeCreate)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
                     return;
@@ -7368,13 +7342,13 @@ namespace NeptuneEvo.Core
                 Main.RefCodes.TryAdd(code, characterData.UUID);
                 characterData.RefCode = code;
 
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SucRefCreated), 5000);
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SucRefCreated, Main.DonatePrices.RefCodeCreate), 5000);
 
                 GameLog.AddInfo($"(ref_code) player({characterData.UUID}) {code}");
                 
-                Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.RefCreate, code), DateTime.Now);
+                Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.RefCreate, code, Main.DonatePrices.RefCodeCreate), DateTime.Now);
                 
-                UpdateData.RedBucks(player, -228, msg: $"Создание реф.кода {code}");
+                UpdateData.RedBucks(player, -Main.DonatePrices.RefCodeCreate, msg: $"Создание реф.кода {code}");
                 
                 Trigger.SetTask(async () =>
                 {

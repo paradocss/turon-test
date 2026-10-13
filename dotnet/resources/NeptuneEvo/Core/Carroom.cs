@@ -488,7 +488,7 @@ namespace NeptuneEvo.Core
                 }
 
                 player.Position = positionData.Item1;
-                var number = VehicleManager.GenerateNumber(VehicleAccess.AutoRoom, "AUTOROOM");
+                var number = VehicleManager.GenerateNumber(VehicleAccess.AutoRoom, "SAL");
                 var veh = (ExtVehicle) VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(vName), positionData.Item1, positionData.Item2.Z, 1, 1, number, acc: VehicleAccess.AutoRoom, workdriv: characterData.UUID, petrol: 9999, dimension: 555, engine: true);
                 veh.CustomPrimaryColor = carColors[color];
                 veh.CustomSecondaryColor = carColors[color];

@@ -76,9 +76,9 @@ namespace Redage.SDK.Models
             35000,
             50000,
             175000,
-            10000,
-            25000,
-            50000
+            1399, // UZC (было 10 000 RB)
+            3499, // UZC (было 25 000 RB)
+            6999  // UZC (было 50 000 RB)
         };
         
         public int[] DalnoboyMoney = new int[]
@@ -89,13 +89,13 @@ namespace Redage.SDK.Models
         
         public int CreateOrgPrice = 250000; // 2.5kk $
         public int FirstOrgPrice = 100000; // 1kk $
-        public int SecondOrgPrice = 5000; // 5000 RB
+        public int SecondOrgPrice = 6999; // UZC (было 50 000 RB)
         public int CustomsPrice = 75000; // 750k $
         public int StockPrice = 50000; // 500k $
         public int CrimeOptionsPrice = 1999; // 600k $
         
-        public int UpdateTypeOrganization = 1999; // 1999 RB
-        public int UpdateOrganizationLeader = 250; // 1999 RB
+        public int UpdateTypeOrganization = 279; // UZC (было 1 999 RB)
+        public int UpdateOrganizationLeader = 35; // UZC (было 250 RB)
         
         public int AirdropInfoPrice = 25000;
         public int AirdropOrderPrice = 100000;

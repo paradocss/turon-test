@@ -15,7 +15,7 @@
         const { win, onDone } = m;
         sell(win.id, true);
         closeModal();
-        toast("success", "Продано", `${itemTitle(win)} · +${fmt(win.sell)} RB`);
+        toast("success", "Продано", `${itemTitle(win)} · +${fmt(win.sell)} UZC`);
         if (onDone) onDone();
     };
     const confirmAll = () => {
@@ -43,7 +43,7 @@
                                 <td class="t-clamp" title={i.name}><span class="cs-sw"></span>{i.name}</td>
                                 <td style="color: var(--r);">{rarity(i.rarity).name}</td>
                                 <td class="is-num">{pct(i.chance)}</td>
-                                <td class="is-num t-secondary">{i.sell > 0 ? fmt(i.sell) + " RB" : "только забрать"}</td>
+                                <td class="is-num t-secondary">{i.sell > 0 ? fmt(i.sell) + " UZC" : "только забрать"}</td>
                             </tr>
                         {/each}
                     </tbody>
@@ -66,11 +66,11 @@
             <div class="ui-modal__icon ui-modal__icon--danger"><Icon name="hand-coins" /></div>
             <h2 class="ui-modal__title" style="font-size: 1.25em;">Продать всё?</h2>
             <div class="ui-modal__body">
-                <p>Будет продано {m.count} шт. за {fmt(m.sum)} RB.{m.skipped ? ` Дорогие призы (${m.skipped}) и призы без цены продажи останутся в списке.` : " Призы без цены продажи останутся в списке."}</p>
+                <p>Будет продано {m.count} шт. за {fmt(m.sum)} UZC.{m.skipped ? ` Дорогие призы (${m.skipped}) и призы без цены продажи останутся в списке.` : " Призы без цены продажи останутся в списке."}</p>
             </div>
             <div class="ui-modal__foot">
                 <button class="ui-btn ui-btn--ghost" type="button" on:click={closeModal}>Отмена</button>
-                <button class="ui-btn ui-btn--danger" type="button" on:click={confirmAll}>Продать за {fmt(m.sum)} RB</button>
+                <button class="ui-btn ui-btn--danger" type="button" on:click={confirmAll}>Продать за {fmt(m.sum)} UZC</button>
             </div>
         </div>
     </div>

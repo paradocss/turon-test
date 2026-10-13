@@ -905,35 +905,35 @@ namespace NeptuneEvo.Core
                 switch (rentCarsData.Job)
                 {
                     case JobsId.None:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Rent, "RCAR");
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Rent, "RNT");
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Rent, petrol: 9999);
                         break;
                     case JobsId.Lawnmower:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "LAWN-");//$"LAWN-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "LWN");//$"LAWN-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Work, work: JobsId.Lawnmower, petrol: 9999, workdriv: characterData.UUID);
                         break;
                     case JobsId.Taxi:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "TAXI-");//$"TAXI-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "TAX");//$"TAXI-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Work, work: JobsId.Taxi, petrol: 9999, workdriv: characterData.UUID);
                         break;
                     case JobsId.Bus:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "BUS-");//$"BUS-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "BUS");//$"BUS-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Work, work: JobsId.Bus, petrol: 9999, workdriv: characterData.UUID);
                         break;
                     case JobsId.Trucker:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "TRUCK-");//$"TRUCK-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "TRK");//$"TRUCK-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Work, work: JobsId.Trucker, petrol: 9999, workdriv: characterData.UUID);
                         break;
                     case JobsId.CashCollector:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "CLR-");//$"COLLECTOR-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "CLR");//$"COLLECTOR-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Work, work: JobsId.CashCollector, petrol: 9999, workdriv: characterData.UUID);
                         break;
                     case JobsId.CarMechanic:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "MECH-");//$"MECH-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "MEC");//$"MECH-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 1, 1, number, acc: VehicleAccess.Work, work: JobsId.CarMechanic, petrol: 9999, workdriv: characterData.UUID);
                         break;
                     case JobsId.Postman:
-                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "POST-");//$"POSTAL-{player.Value}";
+                        number = VehicleManager.GenerateNumber(VehicleAccess.Work, "PST");//$"POSTAL-{player.Value}";
                         vehicleCreate = VehicleStreaming.CreateVehicle(NAPI.Util.GetHashKey(rentCarsData.Model), rentCarsSpawn.Position, rentCarsSpawn.Rotation.Z, 111, 111, number, acc: VehicleAccess.Work, work: JobsId.Postman, petrol: 9999, workdriv: characterData.UUID);
                         break;
                 }

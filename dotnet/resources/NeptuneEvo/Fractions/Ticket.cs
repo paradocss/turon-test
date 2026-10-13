@@ -839,6 +839,37 @@ namespace NeptuneEvo.Fractions
             return VehicleTickets.Any(vt => vt.Type == type && vt.VehNumber == number && vt.IsEvac);
         }
 
+        /// <summary>Машина игрока сменила номер (VehicleManager.RenameNumber): штрафы ищутся по строке номера — переносим их на новый</summary>
+        public static void OnVehicleRenamed(int vehSqlId, string newNumber)
+        {
+            try
+            {
+                var changed = VehicleTickets.Where(vt => vt.Type == VehicleTicketType.Player && vt.VehAutoId == vehSqlId).ToList();
+                foreach (var vt in changed) vt.VehNumber = newNumber;
+                if (changed.Count == 0) return;
+
+                Trigger.SetTask(async () =>
+                {
+                    try
+                    {
+                        await using var db = new ServerBD("MainDB");//В отдельном потоке
+                        await db.Vehicleticket
+                            .Where(v => v.VehAutoId == vehSqlId && v.Type == (sbyte)VehicleTicketType.Player)
+                            .Set(v => v.VehNumber, newNumber)
+                            .UpdateAsync();
+                    }
+                    catch (Exception e)
+                    {
+                        Log.Write($"OnVehicleRenamed Exception: {e.ToString()}");
+                    }
+                });
+            }
+            catch (Exception e)
+            {
+                Log.Write($"OnVehicleRenamed Exception: {e.ToString()}");
+            }
+        }
+
         private static List<string> GetMyVehicleNumber(ExtPlayer player)
         {
             var vehiclesNumber = new List<string>();

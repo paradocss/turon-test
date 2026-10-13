@@ -829,50 +829,16 @@ namespace NeptuneEvo.Core
                                 Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "В руках должен быть номерной знак", 2000);
                                 return;
                             }
-                            
+
                             var Item = Chars.Repository.GetItemData(player, "fastSlots", sessionData.ActiveWeap.Index);
-                            if (Item.ItemId != ItemId.VehicleNumber)
+                            if (Item == null || Item.ItemId != ItemId.VehicleNumber)
                             {
                                 Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "В руках должен быть номерной знак", 2000);
                                 return;
                             }
 
-                            var newNum = Item.Data;
-                            
-                            Item.Data = number;
-                            Chars.Repository.SetItemData(player, "fastSlots", sessionData.ActiveWeap.Index, Item, true);
-                            
-                            NAPI.Vehicle.SetVehicleNumberPlate(vehicle, newNum);
-
-                            if (VehicleManager.Vehicles.ContainsKey(number))
-                                VehicleManager.Vehicles.TryRemove(number, out _);
-                            
-                            vehicleData.Number = newNum;
-                            VehicleManager.Vehicles[newNum] = vehicleData;
-                            
-                            VehicleManager.VehiclesSqlIdToNumber[vehicleData.SqlId] = newNum;
-                            
-                            VehicleData.LocalData.Repository.Delete(vehicleLocalData.Access, number);
-                            VehicleData.LocalData.Repository.VehicleNumberToHandle[vehicleLocalData.Access][newNum] = vehicle;
-                            
-                            vehicleLocalData.NumberPlate = newNum;
-                            
-                            VehicleManager.SaveNumber(newNum);
-
-                            Trigger.PlayAnimation(player, "mini@safe_cracking", "idle_base", 39);
-                            // Trigger.ClientEventInRange(player.Position, 250f, "PlayAnimToKey", player, false, "vzlomsafe");
-                            Commands.RPChat("sme", player, "меняет номера");
-                            Trigger.ClientEvent(player, "fullblockMove", true);
-                            Trigger.ClientEvent(player, "freeze", true);
-                            NAPI.Task.Run(() =>
-                            {
-                                if (!player.IsCharacterData()) return;
-                                Trigger.StopAnimation(player);
-                                Trigger.ClientEvent(player, "fullblockMove", false);
-                                Trigger.ClientEvent(player, "freeze", false);
-                                
-                                
-                            }, 3500);
+                            // Установка через общий VehicleManager.RenameNumber (старый номер — в этот же предмет)
+                            PlateShop.InstallFromItem(player, "fastSlots", sessionData.ActiveWeap.Index, vehicle);
                         }
                         break;
                 }

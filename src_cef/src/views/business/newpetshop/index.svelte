@@ -47,7 +47,7 @@
         },
         {
             name: "Ротвеллер",
-            price: "42.000 RB",
+            price: "979 UZC",
             description: [
                 {
                     text: "Может следовать за тобой",
@@ -82,7 +82,7 @@
         },
         {
             name: "Хаски",
-            price: "50.000 RB",
+            price: "1 099 UZC",
             description: [
                 {
                     text: "Может следовать за тобой",
@@ -257,7 +257,7 @@
         },
         {
             name: "Болонка",
-            price: "15.000 RB",
+            price: "349 UZC",
             description: [
                 {
                     text: "Может следовать за тобой",
@@ -394,7 +394,7 @@
         },
         {
             name: "Черная пантера",
-            price: "100.000 RB",
+            price: "2 099 UZC",
             description: [
                 {
                     text: "Может следовать за тобой",
@@ -546,7 +546,7 @@
     <div class="newpetshop__main">
         <div class="newpetshop__features">
             <div class="newpetshop__title">{Select.name}</div>
-            <div class="newpetshop__subtitle">{format("money", viewData [currentPed].Price)} {viewData [currentPed].isDonate ? "RB" : "$"}</div>
+            <div class="newpetshop__subtitle">{format("money", viewData [currentPed].Price)} {viewData [currentPed].isDonate ? "UZC" : "$"}</div>
             {#each Select.description as descr, index}
                 <div class="newpetshop__feature">
                     <div class="newpetshop__circle {descr.isPlus ? "" : "none"}"><div class="newpetshop__circle_circle"></div></div>

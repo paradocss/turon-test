@@ -23,6 +23,7 @@
     import Give from './tabs/Give.svelte';
     import Server from './tabs/Server.svelte';
     import Logs from './tabs/Logs.svelte';
+    import Prices from './tabs/Prices.svelte';
     import { reportsData } from '@/views/player/reports/index';
 
     const tabs = [
@@ -35,6 +36,7 @@
         { id: 'fractions', name: 'Фракции', icon: 'flag', comp: Fractions, cmds: ['setleader', 'setfracrank', 'delleader', 'delfrac'] },
         { id: 'logs', name: 'Логи', icon: 'terminal', comp: Logs, cmds: ['alog'] },
         { id: 'give', name: 'Выдача', icon: 'gift', comp: Give, cmds: ['givemoney', 'givereds', 'giveexp', 'givelvl', 'givecase'] },
+        { id: 'prices', name: 'Цены', icon: 'hand-coins', comp: Prices, cmds: ['prices'] },
     ];
 
     let LS_KEY = 'adminpanel.tab';

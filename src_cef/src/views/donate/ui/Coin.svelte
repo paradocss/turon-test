@@ -1,5 +1,5 @@
 <script>
-    // Иконка донат-валюты (RB). Нейтральная, без брендинга.
+    // Иконка донат-валюты (UZC, UzCoin): буква U. Нейтральная, без брендинга.
     export let size = null;
     const id = "dsCoin" + Math.random().toString(36).slice(2, 8);
 </script>
@@ -13,5 +13,5 @@
     </defs>
     <circle cx="12" cy="12" r="11" fill="url(#{id})"/>
     <circle cx="12" cy="12" r="8.2" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
-    <path d="M9.6 16.5V7.5h3.2c1.9 0 3 1 3 2.6 0 1.2-.7 2.1-1.8 2.4l2.1 4h-1.9l-1.9-3.8H11.3v3.8z M11.3 11.3h1.4c.9 0 1.4-.4 1.4-1.2 0-.7-.5-1.1-1.4-1.1h-1.4z" fill="#fff"/>
+    <path d="M8.4 7.5h1.9v5.4c0 1.3.7 2 1.7 2s1.7-.7 1.7-2V7.5h1.9v5.5c0 2.3-1.4 3.7-3.6 3.7S8.4 15.3 8.4 13z" fill="#fff"/>
 </svg>

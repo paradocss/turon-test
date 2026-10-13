@@ -25,7 +25,7 @@ namespace NeptuneEvo.VehicleModel
         {
  
             Main.CreateBlip(new Main.BlipData(595, "Exotic DonateRoom", NpcBuyPosition, 1, true));
-            PedSystem.Repository.CreateQuest("a_f_m_fatbla_01", NpcBuyPosition, NpcBuyRotation, title: "~y~NPC~w~ Доната Редбаксовна", colShapeEnums: ColShapeEnums.DonateAutoroom);
+            PedSystem.Repository.CreateQuest("a_f_m_fatbla_01", NpcBuyPosition, NpcBuyRotation, title: "~y~NPC~w~ Доната Узкоиновна", colShapeEnums: ColShapeEnums.DonateAutoroom);
         }
         [Interaction(ColShapeEnums.DonateAutoroom)]
         public static void OpenDialog(ExtPlayer player, int index)

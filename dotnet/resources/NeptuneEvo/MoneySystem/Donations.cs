@@ -183,7 +183,7 @@ namespace NeptuneEvo.MoneySystem
                                 var accountData = player.GetAccountData();
                                 if (accountData == null)
                                 {
-                                    GameLog.AccountLog(name, "-", "-", "-", $"Пополнение (+{reds} RedBucks)");
+                                    GameLog.AccountLog(name, "-", "-", "-", $"Пополнение (+{reds} UZC)");
                                     using MySqlCommand cmd = new MySqlCommand
                                     {
                                         CommandText = "update `accounts` set `redbucks`=`redbucks`+@val0, `ReceivedAwardDonate`=`ReceivedAwardDonate`+@val0 where `login`=@val1"
@@ -262,9 +262,9 @@ namespace NeptuneEvo.MoneySystem
                 if (characterData == null) return;
                 login = login.ToLower();
                 if (login.Equals(accountData.Login)) return;
-                if (sum < 25 || sum > 9999)
+                if (sum < Main.DonatePrices.GiftMin || sum > Main.DonatePrices.GiftMax)
                 {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbTransferLimit), 3000);
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.RbTransferLimit, Main.DonatePrices.GiftMin, MoneySystem.Wallet.Format(Main.DonatePrices.GiftMax)), 3000);
                     return;
                 }
                 if (accountData.RedBucks < sum)
@@ -306,7 +306,7 @@ namespace NeptuneEvo.MoneySystem
                     UpdateData.RedBucks(target, sum, msg: $"Подарок от {accountData.Login}");
                     cmdAccounts.Parameters.AddWithValue("@val2", targetAccountData.RedBucks);
                     cmdAccounts.Parameters.AddWithValue("@val3", targetAccountData.Login);
-                    Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы получили подарок: {sum} RedBucks от {player.Name.Replace('_', ' ')} ({player.Value})!", 5000);
+                    Notify.Send(target, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы получили подарок: {sum} UZC от {player.Name.Replace('_', ' ')} ({player.Value})!", 5000);
                 }
                 else
                 {
@@ -349,12 +349,12 @@ namespace NeptuneEvo.MoneySystem
                                 Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.Already3Slot), 3000);
                                 return;
                             }
-                            if (accountData.RedBucks < 1000)
+                            if (accountData.RedBucks < Main.DonatePrices.CharSlot)
                             {
                                 Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
                                 return;
                             }
-                            UpdateData.RedBucks(player, -1000, msg: LangFunc.GetText(LangType.Ru, DataName.Buy3Slot));
+                            UpdateData.RedBucks(player, -Main.DonatePrices.CharSlot, msg: LangFunc.GetText(LangType.Ru, DataName.Buy3Slot));
                             if (accountData.VipLvl <= 3)
                             {
                                 accountData.VipDate = (accountData.VipLvl == 0) ? DateTime.Now.AddDays(30) : accountData.VipDate.AddDays(30);
@@ -399,14 +399,16 @@ namespace NeptuneEvo.MoneySystem
         }
         #endregion
 
+        /// <summary>Бонус к пополнению (UZC): пороги и проценты из Main.DonatePrices.TopupBonusFrom / TopupBonusPercent</summary>
         public static long SaleEvent(long input)
         {
-            if (input < 1000) return input;
-            if (input < 3000) return input + (input / 100 * 10);
-            if (input < 10000) return input + (input / 100 * 20);
-            if (input < 20000) return input + (input / 100 * 30);
-            if (input >= 20000) return input + (input / 100 * 50);
-            return input;
+            var from = Main.DonatePrices.TopupBonusFrom;
+            var percent = Main.DonatePrices.TopupBonusPercent;
+            if (from == null || percent == null) return input;
+            int bonus = 0;
+            for (int i = 0; i < from.Length && i < percent.Length; i++)
+                if (input >= from[i]) bonus = percent[i];
+            return input + input * bonus / 100;
         }
     }
 }

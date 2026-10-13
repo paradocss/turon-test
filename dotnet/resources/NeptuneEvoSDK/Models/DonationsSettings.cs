@@ -12,18 +12,18 @@ namespace Redage.SDK.Models
         /// </summary>
         public bool IsSaleEnable = false;
         /// <summary>
-        /// Множетель конвертации
+        /// Курс обмена: 1 UZC = 10 × Convert $ (35 → 350 $)
         /// </summary>
-        public short Convert = 5;
+        public short Convert = 35;
         /// <summary>
         /// Множетель доната
         /// </summary>
         public short Multiplier = 2;
         // Деньги с донат 
         /// <summary>
-        /// Рб в часах счастливых
+        /// UZC в счастливых часах (было 50 RB)
         /// </summary>
-        public int HappyHoursRB = 250;
+        public int HappyHoursRB = 7;
     }
     
 }

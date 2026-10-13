@@ -1,4 +1,4 @@
-using GTANetworkAPI;
+﻿using GTANetworkAPI;
 using NeptuneEvo.Handles;
 using NeptuneEvo.Accounts;
 
@@ -16,8 +16,10 @@ using NeptuneEvo.Core;
 using NeptuneEvo.MoneySystem;
 using Newtonsoft.Json;
 using Redage.SDK;
+using Redage.SDK.Models;
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Text.RegularExpressions;
 using GTANetworkMethods;
 using Localization;
@@ -103,31 +105,31 @@ namespace NeptuneEvo.Chars
         public static DonatePremiumData[] DonatesPremiumData = {
             new DonatePremiumData
             {
-                Price = 15000,
-                GiveRb = 150,
+                Price = 349,   // подписка, UZC (было 2 499 RB)
+                GiveRb = 5,    // UZC в день
                 GiveMoney = 20000
             },
             new DonatePremiumData
             {
-                Price = 1500,
+                Price = 39,    // VIP Bronze, UZC
                 GiveRb = 0,
                 GiveMoney = 50
             },
             new DonatePremiumData
             {
-                Price = 3500,
+                Price = 69,    // VIP Silver, UZC
                 GiveRb = 0,
                 GiveMoney = 70
             },
             new DonatePremiumData
             {
-                Price = 5000,
+                Price = 99,    // VIP Gold, UZC
                 GiveRb = 0,
                 GiveMoney = 110
             },
             new DonatePremiumData
             {
-                Price = 10000,
+                Price = 139,   // VIP Platinum, UZC
                 GiveRb = 0,
                 GiveMoney = 200
             },
@@ -1161,7 +1163,7 @@ namespace NeptuneEvo.Chars
                             return;
                         }
 
-                        if (accountData.RedBucks < 1000)
+                        if (accountData.RedBucks < Main.DonatePrices.ChangeAppearance)
 
                         {
 
@@ -1181,7 +1183,7 @@ namespace NeptuneEvo.Chars
 
                         }
 
-                        UpdateData.RedBucks(player, -1000, msg:LangFunc.GetText(LangType.Ru, DataName.SendCreator));
+                        UpdateData.RedBucks(player, -Main.DonatePrices.ChangeAppearance, msg:LangFunc.GetText(LangType.Ru, DataName.SendCreator));
 
                         Character.Friend.Repository.ClearFriends(player, player.Name);
 
@@ -1191,7 +1193,7 @@ namespace NeptuneEvo.Chars
 
                     case 0:
 
-                        if (accountData.RedBucks < 800)
+                        if (accountData.RedBucks < Main.DonatePrices.ChangeName)
 
                         {
 
@@ -1273,7 +1275,7 @@ namespace NeptuneEvo.Chars
 
                             Admin.AdminsLog(1, LangFunc.GetText(LangType.Ru, DataName.ChangeNameAdmins, player.Name, player.Value, name), 1);
 
-                            UpdateData.RedBucks(player, -800, msg: LangFunc.GetText(LangType.Ru, DataName.ChangeName));
+                            UpdateData.RedBucks(player, -Main.DonatePrices.ChangeName, msg: LangFunc.GetText(LangType.Ru, DataName.ChangeName));
 
                             Character.Change.Repository.ChangeName(player, name);
 
@@ -1295,7 +1297,7 @@ namespace NeptuneEvo.Chars
 
                         }
 
-                        if (accountData.RedBucks < 1000)
+                        if (accountData.RedBucks < Main.DonatePrices.Unwarn)
 
                         {
 
@@ -1305,7 +1307,7 @@ namespace NeptuneEvo.Chars
 
                         }
 
-                        UpdateData.RedBucks(player, -1000, msg: LangFunc.GetText(LangType.Ru, DataName.SnyatieWarn));
+                        UpdateData.RedBucks(player, -Main.DonatePrices.Unwarn, msg: LangFunc.GetText(LangType.Ru, DataName.SnyatieWarn));
 
                         characterData.Warns -= 1;
 
@@ -1397,7 +1399,7 @@ namespace NeptuneEvo.Chars
                     return;
                 }
 
-                if (accountData.RedBucks < 1000)
+                if (accountData.RedBucks < Main.DonatePrices.CharSlot)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
 
@@ -1405,7 +1407,7 @@ namespace NeptuneEvo.Chars
 
                 }
 
-                UpdateData.RedBucks(player, -1000, msg: LangFunc.GetText(LangType.Ru, DataName.Buy3Slot));
+                UpdateData.RedBucks(player, -Main.DonatePrices.CharSlot, msg: LangFunc.GetText(LangType.Ru, DataName.Buy3Slot));
 
                 if (accountData.VipLvl <= 3)
 
@@ -1448,55 +1450,65 @@ namespace NeptuneEvo.Chars
 
         class DonateClothesData
         {
-            public int PriceRB { get; set; } = 0;
+            /// <summary>Индекс в Main.DonatePrices.DonateClothes (цена в UZC)</summary>
+            public int Index { get; set; } = 0;
+            /// <summary>Цена в UZC из donatePrices.json (старое значение в RB — в комментарии списка)</summary>
+            public int Price
+            {
+                get
+                {
+                    var prices = Main.DonatePrices.DonateClothes;
+                    return (prices != null && Index >= 0 && Index < prices.Length) ? prices[Index] : int.MaxValue;
+                }
+            }
             public ItemId ItemId { get; set; } = ItemId.Debug;
             public string Data { get; set; } = "";
-            public DonateClothesData(int PriceRB, ItemId ItemId, string Data)
+            public DonateClothesData(int Index, ItemId ItemId, string Data)
             {
-                this.PriceRB = PriceRB;
+                this.Index = Index;
                 this.ItemId = ItemId;
                 this.Data = Data;
             }
         }
         private static IReadOnlyDictionary<int, DonateClothesData> DonateClothesList = new Dictionary<int, DonateClothesData>()
         {
-            {0, new DonateClothesData(30000, ItemId.Mask, "127_0_True")},
-            {1, new DonateClothesData(1000, ItemId.Mask, "182_0_True")},
-            {2, new DonateClothesData(2000, ItemId.Mask, "183_0_True")},
-            {3, new DonateClothesData(35000, ItemId.Mask, "190_0_True")},
-            {4, new DonateClothesData(10000, ItemId.Glasses, "30_0_True")},
-            {5, new DonateClothesData(30000, ItemId.Hat, "91_0_True")},
-            {6, new DonateClothesData(1500, ItemId.Hat, "149_0_True")},
-            {7, new DonateClothesData(4200, ItemId.Hat, "153_0_True")},
-            {8, new DonateClothesData(25000, ItemId.Leg, "77_0_True")},
-            {9, new DonateClothesData(20000, ItemId.Leg, "85_0_True")},
-            {10, new DonateClothesData(20000, ItemId.Leg, "106_4_True")},
-            {11, new DonateClothesData(5000, ItemId.Leg, "132_0_True")},
-            {12, new DonateClothesData(30000, ItemId.Leg, "138_0_True")},
-            {13, new DonateClothesData(25000, ItemId.Feet, "55_0_True")},
-            {14, new DonateClothesData(3000, ItemId.Feet, "67_4_True")},
-            {15, new DonateClothesData(15000, ItemId.Top, "178_0_True")},
-            {16, new DonateClothesData(10000, ItemId.Top, "201_0_True")},
-            {17, new DonateClothesData(10000, ItemId.Top, "274_4_True")},
-            {18, new DonateClothesData(30000, ItemId.Top, "362_0_True")},            
-            {19, new DonateClothesData(5000, ItemId.Top, "381_2_True")},
+            {0, new DonateClothesData(0, ItemId.Mask, "127_0_True")}, // было 30000 RB
+            {1, new DonateClothesData(1, ItemId.Mask, "182_0_True")}, // было 1000 RB
+            {2, new DonateClothesData(2, ItemId.Mask, "183_0_True")}, // было 2000 RB
+            {3, new DonateClothesData(3, ItemId.Mask, "190_0_True")}, // было 35000 RB
+            {4, new DonateClothesData(4, ItemId.Glasses, "30_0_True")}, // было 10000 RB
+            {5, new DonateClothesData(5, ItemId.Hat, "91_0_True")}, // было 30000 RB
+            {6, new DonateClothesData(6, ItemId.Hat, "149_0_True")}, // было 1500 RB
+            {7, new DonateClothesData(7, ItemId.Hat, "153_0_True")}, // было 4200 RB
+            {8, new DonateClothesData(8, ItemId.Leg, "77_0_True")}, // было 25000 RB
+            {9, new DonateClothesData(9, ItemId.Leg, "85_0_True")}, // было 20000 RB
+            {10, new DonateClothesData(10, ItemId.Leg, "106_4_True")}, // было 20000 RB
+            {11, new DonateClothesData(11, ItemId.Leg, "132_0_True")}, // было 5000 RB
+            {12, new DonateClothesData(12, ItemId.Leg, "138_0_True")}, // было 30000 RB
+            {13, new DonateClothesData(13, ItemId.Feet, "55_0_True")}, // было 25000 RB
+            {14, new DonateClothesData(14, ItemId.Feet, "67_4_True")}, // было 3000 RB
+            {15, new DonateClothesData(15, ItemId.Top, "178_0_True")}, // было 15000 RB
+            {16, new DonateClothesData(16, ItemId.Top, "201_0_True")}, // было 10000 RB
+            {17, new DonateClothesData(17, ItemId.Top, "274_4_True")}, // было 10000 RB
+            {18, new DonateClothesData(18, ItemId.Top, "362_0_True")},             // было 30000 RB
+            {19, new DonateClothesData(19, ItemId.Top, "381_2_True")}, // было 5000 RB
             //
-            {20, new DonateClothesData(1000, ItemId.Mask, "182_0_False")},
-            {21, new DonateClothesData(2000, ItemId.Mask, "183_0_False")},
-            {22, new DonateClothesData(35000, ItemId.Mask, "190_0_False")},
-            {23, new DonateClothesData(10000, ItemId.Glasses, "32_0_False")},
-            {24, new DonateClothesData(30000, ItemId.Hat, "90_0_False")},
-            {25, new DonateClothesData(1500, ItemId.Hat, "148_0_False")},
-            {26, new DonateClothesData(25000, ItemId.Leg, "79_0_False")},
-            {27, new DonateClothesData(20000, ItemId.Leg, "88_0_False")},
-            {28, new DonateClothesData(20000, ItemId.Leg, "113_5_False")},
-            {29, new DonateClothesData(10000, ItemId.Feet, "58_0_False")},
-            {30, new DonateClothesData(3000, ItemId.Feet, "70_0_False")},
-            {31, new DonateClothesData(15000, ItemId.Top, "180_0_False")},
-            {32, new DonateClothesData(10000, ItemId.Top, "203_0_False")},
-            {33, new DonateClothesData(10000, ItemId.Top, "287_5_False")},
-            {34, new DonateClothesData(2000, ItemId.Top, "372_0_False")},
-            {35, new DonateClothesData(4000, ItemId.Top, "400_22_False")},
+            {20, new DonateClothesData(20, ItemId.Mask, "182_0_False")}, // было 1000 RB
+            {21, new DonateClothesData(21, ItemId.Mask, "183_0_False")}, // было 2000 RB
+            {22, new DonateClothesData(22, ItemId.Mask, "190_0_False")}, // было 35000 RB
+            {23, new DonateClothesData(23, ItemId.Glasses, "32_0_False")}, // было 10000 RB
+            {24, new DonateClothesData(24, ItemId.Hat, "90_0_False")}, // было 30000 RB
+            {25, new DonateClothesData(25, ItemId.Hat, "148_0_False")}, // было 1500 RB
+            {26, new DonateClothesData(26, ItemId.Leg, "79_0_False")}, // было 25000 RB
+            {27, new DonateClothesData(27, ItemId.Leg, "88_0_False")}, // было 20000 RB
+            {28, new DonateClothesData(28, ItemId.Leg, "113_5_False")}, // было 20000 RB
+            {29, new DonateClothesData(29, ItemId.Feet, "58_0_False")}, // было 10000 RB
+            {30, new DonateClothesData(30, ItemId.Feet, "70_0_False")}, // было 3000 RB
+            {31, new DonateClothesData(31, ItemId.Top, "180_0_False")}, // было 15000 RB
+            {32, new DonateClothesData(32, ItemId.Top, "203_0_False")}, // было 10000 RB
+            {33, new DonateClothesData(33, ItemId.Top, "287_5_False")}, // было 10000 RB
+            {34, new DonateClothesData(34, ItemId.Top, "372_0_False")}, // было 2000 RB
+            {35, new DonateClothesData(35, ItemId.Top, "400_22_False")}, // было 4000 RB
         };
         [RemoteEvent("server.donate.buy.clothes")]
         public void BuyClothes(ExtPlayer player, int id)
@@ -1516,7 +1528,7 @@ namespace NeptuneEvo.Chars
 
                 if (accountData == null) return;
 
-                if (accountData.RedBucks < cData.PriceRB)
+                if (accountData.RedBucks < cData.Price)
 
                 {
 
@@ -1534,7 +1546,7 @@ namespace NeptuneEvo.Chars
 
                 Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", cData.ItemId, 1, cData.Data);
 
-                UpdateData.RedBucks(player, -cData.PriceRB, msg: LangFunc.GetText(LangType.Ru, DataName.LKLogBuyClothes, id));
+                UpdateData.RedBucks(player, -cData.Price, msg: LangFunc.GetText(LangType.Ru, DataName.LKLogBuyClothes, id));
 
                 Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.PremiumClothesBuy), 3000);
 
@@ -1549,124 +1561,225 @@ namespace NeptuneEvo.Chars
             }
         }
 
-        private List<List<object>> VehicleNumberData = new List<List<object>>
+        #region Номера юрлица (01 899 UZB) за UZC
+        // Буквы — из списка DonatePrices.Plates.LetterSets (фиксированная цена), затем прокрутка цифр за SpinDigitsUzc, регион бесплатно.
+        // Черновик — SessionData.DonatePlateDraft; незавершённый черновик при закрытии UZC не возвращает.
+        // События: server.donate.plate.state / start(letters) / region(code) / spin / save → client.donate.plate(json)
+
+        private static Redage.SDK.Models.PlatesPrices PlatePrices => Plates.Config;
+
+        private static object PlateState(ExtPlayer player)
         {
-            new List<object>{500000, "$", "Обычный"},//0
-            new List<object>{5000, "RB", "Редкий"},//1
-            new List<object>{7000, "RB", "Уникальный"},//2
-            new List<object>{10000, "RB", "Уникальный"},//3
-            new List<object>{15000, "RB", "Люкс"},//4
-            new List<object>{35000, "RB", "Люкс"}//5
-            
-        };
-        public static int GetVehicleNumberPrice(string number)
-        {
-            object[] test = {30000, "RB", "Люкс"};
-            
-            var rg = new Regex(@"([A-Za-z]{1,1})([0-9]{1,1})([0-9]{1,1})([0-9]{1,1})([A-Za-z]{1,1})", RegexOptions.IgnoreCase);
-            
-            if (rg.IsMatch(number))
+            var sessionData = player.GetSessionData();
+            var draft = sessionData?.DonatePlateDraft;
+            var prices = PlatePrices;
+            return new
             {
-                var coincidence = 0;
-                for (var i = 1; i < 4; i++) {
-                    for (var x = i + 1; x < 4; x++) {
-                        if (number[i] == number[x]) coincidence++;
-                    }
-                }
-
-                if (number[0] != number[4]) {
-                    if (coincidence == 0)
-                        return 0;//вирты
-                    if (coincidence == 1 && number[1] != number[3])
-                        return 1;
-                    if (coincidence == 1 && number[1] == number[3])
-                        return 2;
-                    if (coincidence == 3)
-                        return 3;
-                } else if (number[0] == number[4]) {
-                    if (coincidence == 0)
-                        return 1;
-                    if (coincidence == 1 && number[1] != number[3])
-                        return 2;
-                    if (coincidence == 1 && number[1] == number[3])
-                        return 3;
-                    if (coincidence == 3)
-                        return 4;
-                }
-            }
-
-            return 5;
+                draft = draft == null ? null : new
+                {
+                    kind = "legal",
+                    region = draft.Region,
+                    letters = draft.Letters,
+                    digits = draft.Digits,
+                    number = draft.Number,
+                    spins = draft.Spins,
+                    paid = draft.Paid,
+                },
+                regions = (prices.Regions ?? new string[0][]).Where(r => r != null && r.Length > 1).Select(r => new { code = r[0], name = r[1] }).ToList(),
+                letterSets = (prices.LetterSets ?? new Redage.SDK.Models.PlateLetterSet[0]).Select(l => new { code = l.Code, price = l.Price }).ToList(),
+                prices = new { spinDigits = prices.SpinDigitsUzc },
+                redbucks = player.GetAccountData()?.RedBucks ?? 0,
+            };
         }
-        [RemoteEvent("server.donate.buyVehNumber")]
-        public void BuyVehNumber(ExtPlayer player, string number)
+
+        private static void SendPlateState(ExtPlayer player)
         {
-            var accountData = player.GetAccountData();
-            if (accountData == null) return;
-            
-            var characterData = player.GetCharacterData();
-            if (characterData == null) return;
-            
+            Trigger.ClientEvent(player, "client.donate.plate", JsonConvert.SerializeObject(PlateState(player)));
+        }
+
+        private static bool PlateAccess(ExtPlayer player)
+        {
+            if (!player.IsCharacterData()) return false;
             if (!FunctionsAccess.IsWorking("donatebuyVehNumber"))
             {
                 Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.FunctionOffByAdmins), 3000);
-                return;
+                return false;
             }
-            number = number.ToUpper();
-            
-            var rg = new Regex(@"^[A-Z0-9]+$", RegexOptions.IgnoreCase);
-            if (!rg.IsMatch(number))
-            {
-                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.IncorrectInputNewNumber), 3000);
-                return;
-            }
-            
-            if (VehicleManager.VehicleNumbers.Contains(number))
-            {
-                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Номер уже существует", 3000);
-                return;
-            }
-            var numberData = VehicleNumberData[GetVehicleNumberPrice(number)];
-
-            var money = Convert.ToInt32(numberData[0]);
-            
-            if (numberData[1].ToString() == "$" && UpdateData.CanIChange(player, money, true) != 255) return;
-            if (numberData[1].ToString() == "RB" && accountData.RedBucks < money)
-            {
-                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
-                return;
-            }
-            if (Chars.Repository.isFreeSlots(player, ItemId.VehicleNumber, 1) != 0) 
-                return; 
-            
-            Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.VehicleNumber, 1, number);
-            
-            if (numberData[1].ToString() == "$")
-            {
-                GameLog.Money($"player({characterData.UUID})", $"buyVehNumber", money, $"buyVehNumber");
-                Wallet.Change(player, -money);
-            }
-            else
-            {
-                Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.DonNumBuy, number, money), DateTime.Now);
-                UpdateData.RedBucks(player, -money, LangFunc.GetText(LangType.Ru, DataName.DonNumBuy, number, money));
-            }
-            //client.donate.close
-            Trigger.ClientEvent(player, "client.donate.close");
+            return true;
         }
-        
-        private List<List<object>> SimData = new List<List<object>>
+
+        [RemoteEvent("server.donate.plate.state")]
+        public void DonatePlateState(ExtPlayer player)
         {
-            new List<object>{55000, "RB", "Люкс"},//0
-            new List<object>{45000, "RB", "Люкс"},//1
-            new List<object>{35000, "RB", "Люкс"},//2
-            new List<object>{25000, "RB", "Редкий"},//3
-            new List<object>{20000, "RB", "Редкий"},//4
-            new List<object>{15000, "RB", "Уникальный"},//5
-            new List<object>{10000, "RB", "Уникальный"},//6
-            new List<object>{7500, "RB", "Уникальный"},//7
-            new List<object>{5000, "RB", "Обычный"},//8
-            
-        };
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                SendPlateState(player);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"DonatePlateState Exception: {e.ToString()}");
+            }
+        }
+
+        [RemoteEvent("server.donate.plate.start")]
+        public void DonatePlateStart(ExtPlayer player, string letters)
+        {
+            try
+            {
+                if (!PlateAccess(player)) return;
+                var accountData = player.GetAccountData();
+                var sessionData = player.GetSessionData();
+                if (accountData == null || sessionData == null) return;
+
+                letters = Plates.Normalize(letters);
+                var set = (PlatePrices.LetterSets ?? new Redage.SDK.Models.PlateLetterSet[0]).FirstOrDefault(l => Plates.Normalize(l.Code) == letters);
+                if (set == null || letters.Length != 3)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Такого буквосочетания нет в списке", 3000);
+                    return;
+                }
+                if (sessionData.DonatePlateDraft != null)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Сначала сохраните текущий номер в инвентарь", 3000);
+                    return;
+                }
+                var number = Plates.Generate(PlateKind.Legal, Plates.DefaultRegion, letters);
+                if (number == null)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Свободных номеров с этими буквами нет", 3000);
+                    return;
+                }
+                if (accountData.RedBucks < set.Price)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
+                    return;
+                }
+
+                UpdateData.RedBucks(player, -set.Price, $"donatePlateLetters({letters})");
+                var parts = Plates.Parse(number);
+                sessionData.DonatePlateDraft = new PlateDraft { Kind = PlateKind.Legal, Region = parts.Region, Letters = parts.Letters, Digits = parts.Digits, Paid = set.Price };
+                SendPlateState(player);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"DonatePlateStart Exception: {e.ToString()}");
+            }
+        }
+
+        private static PlateDraft GetDonateDraft(ExtPlayer player)
+        {
+            if (!PlateAccess(player)) return null;
+            var draft = player.GetSessionData()?.DonatePlateDraft;
+            if (draft == null)
+            {
+                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Сначала выберите буквы номера", 3000);
+                return null;
+            }
+            return draft;
+        }
+
+        [RemoteEvent("server.donate.plate.region")]
+        public void DonatePlateRegion(ExtPlayer player, string code)
+        {
+            try
+            {
+                var draft = GetDonateDraft(player);
+                if (draft == null) return;
+                code = Plates.Normalize(code);
+                if (!Plates.IsRegion(code) || code == draft.Region) return;
+
+                var digits = draft.Digits;
+                if (Plates.IsTaken(Plates.Build(PlateKind.Legal, code, draft.Letters, digits)))
+                {
+                    var number = Plates.Generate(PlateKind.Legal, code, draft.Letters);
+                    if (number == null) return;
+                    digits = Plates.Parse(number).Digits;
+                }
+                draft.Region = code;
+                draft.Digits = digits;
+                SendPlateState(player);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"DonatePlateRegion Exception: {e.ToString()}");
+            }
+        }
+
+        [RemoteEvent("server.donate.plate.spin")]
+        public void DonatePlateSpin(ExtPlayer player)
+        {
+            try
+            {
+                var draft = GetDonateDraft(player);
+                if (draft == null) return;
+                var accountData = player.GetAccountData();
+                if (accountData == null) return;
+                var price = PlatePrices.SpinDigitsUzc;
+                if (accountData.RedBucks < price)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
+                    return;
+                }
+                var number = Plates.Generate(PlateKind.Legal, draft.Region, draft.Letters);
+                if (number == null)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Свободных вариантов нет, попробуйте другой регион", 3000);
+                    return;
+                }
+                UpdateData.RedBucks(player, -price, $"donatePlateSpin({draft.Letters})");
+                draft.Digits = Plates.Parse(number).Digits;
+                draft.Spins++;
+                draft.Paid += price;
+                SendPlateState(player);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"DonatePlateSpin Exception: {e.ToString()}");
+            }
+        }
+
+        [RemoteEvent("server.donate.plate.save")]
+        public void DonatePlateSave(ExtPlayer player)
+        {
+            try
+            {
+                var draft = GetDonateDraft(player);
+                if (draft == null) return;
+                var characterData = player.GetCharacterData();
+                var sessionData = player.GetSessionData();
+                if (characterData == null || sessionData == null) return;
+
+                var number = draft.Number;
+                if (!Plates.IsValid(number, PlateKind.Legal) || Plates.IsTaken(number))
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Этот номер уже занят — перекрутите цифры", 3000);
+                    return;
+                }
+                if (Chars.Repository.isFreeSlots(player, ItemId.VehicleNumber, 1) != 0) return;
+
+                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.VehicleNumber, 1, number);
+                sessionData.DonatePlateDraft = null;
+                Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.DonNumBuy, Plates.Format(number), draft.Paid), DateTime.Now);
+                GameLog.Money($"player({characterData.UUID})", "donatePlate", draft.Paid, $"donatePlateSave({number}, spins {draft.Spins})");
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Номер {Plates.Format(number)} добавлен в инвентарь", 4000);
+                SendPlateState(player);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"DonatePlateSave Exception: {e.ToString()}");
+            }
+        }
+        #endregion
+        
+        /// <summary>Цены SIM-номеров по длине (UZC) — Main.DonatePrices.SimNumbers[len - 1]</summary>
+        private static DonatePriceTier SimTier(int length)
+        {
+            var tiers = Main.DonatePrices.SimNumbers;
+            if (tiers == null || tiers.Length == 0) return null;
+            var index = Math.Min(Math.Max(length - 1, 0), tiers.Length - 1);
+            return tiers[index];
+        }
         
         [RemoteEvent("server.donate.buySim")]
         public void BuyVehNumber(ExtPlayer player, int sim)
@@ -1695,9 +1808,10 @@ namespace NeptuneEvo.Chars
                 return;
             }
 
-            var numberData = SimData[sim.ToString().Length - 1];
+            var numberData = SimTier(sim.ToString().Length);
+            if (numberData == null) return;
 
-            var money = Convert.ToInt32(numberData[0]);
+            var money = numberData.Price;
             
             if (accountData.RedBucks < money)
             {

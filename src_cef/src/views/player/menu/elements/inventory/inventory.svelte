@@ -1,4 +1,5 @@
 <script>
+    import { formatPlate } from '@/ui/ds/plate.js';
     import { translateText } from 'lang'
     export let visible;
     import { charGender, charMoney } from 'store/chars'
@@ -1587,8 +1588,10 @@
             
             name += `<span>${translateText('player1', 'Состояние')}: ${weaponCondition (Item.Data, wMaxHP [Item.ItemId])}%</span>`;
         }
-        else if (Item.ItemId == ItemId.SimCard || Item.ItemId == ItemId.VehicleNumber)
+        else if (Item.ItemId == ItemId.SimCard)
             name += `<span>${Item.Data}</span>`;
+        else if (Item.ItemId == ItemId.VehicleNumber)
+            name += `<span>${formatPlate(Item.Data)}</span>`;
         return name;
     }
 
@@ -1642,7 +1645,8 @@
             case 15:
             case 248:
             case 229:
-            case ItemId.SimCard:return true;
+            case ItemId.SimCard:
+            case ItemId.VehicleNumber:return true;
             //case 249: return true;
         }
         return false;
@@ -1661,6 +1665,7 @@
         else if ((info.ItemId == 225 || info.ItemId == 229) && OtherInfo.Id === otherType.None) return `<span class="inventoryicons-smoking inventoryicon-use"></span> ${translateText('player1', 'курить')}`;
         else if (_infoItem.functionType === ItemType.Cases) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${translateText('player1', 'открыть')}`;
         else if (info.ItemId == ItemId.SimCard) return `<span class="inventoryicons-open-padlock inventoryicon-use"></span> ${translateText('player1', 'Вставить')}`;
+        else if (info.ItemId == ItemId.VehicleNumber) return `<span class="inventoryicons-settings inventoryicon-use"></span> ${translateText('player1', 'Установить на машину')}`;
         return `<span class="inventoryicons-settings inventoryicon-use"></span> ${translateText('player1', 'использовать')}`;
     }
 

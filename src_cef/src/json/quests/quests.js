@@ -149,7 +149,7 @@ const actorData = {
         name: "Дмитрий"
     },
     npc_donateautoroom: {
-        name: "Доната Редбаксовна"
+        name: "Доната Узкоиновна"
     },
     npc_cityhall: {
         name: "Эльнара Каримова"

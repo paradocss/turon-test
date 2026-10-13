@@ -4,11 +4,14 @@
     import Btn from '../Btn.svelte';
     import Num from '../Num.svelte';
     import Icon from '@/ui/ds/Icon.svelte';
-    import { init, vehicles, action, request } from '../store';
+    import { init, vehicles, curveh, action, request } from '../store';
+    import Plate from '@/views/plates/Plate.svelte';
+    import '@/views/plates/plates.scss';
     import dlcData from '../dlcVehicles.json';
 
     onMount(() => {
         if (!$vehicles) request('vehicles');
+        request('curveh');
     });
 
     let search = '';
@@ -115,7 +118,18 @@
     </section>
     <section class="acol" style="width: calc(25 * var(--srv-rem)); flex: none">
         <div class="box" use:autohide>
-            <div class="box__h"><Icon name="car" /><span>Текущий / ближайший</span></div>
+            <div class="box__h"><Icon name="car" /><span>Текущий / ближайший</span><span class="agrow"></span><button class="ui-btn ui-btn--ghost ui-btn--icon ui-btn--s" type="button" title="Обновить" aria-label="Обновить" on:click={() => request('curveh')}><Icon name="rotate-ccw" /></button></div>
+            {#if $curveh}
+                <div class="vcur">
+                    <Plate size="s" number={$curveh.number} />
+                    <div class="vcur__info">
+                        <b>{$curveh.model}</b>
+                        <span class="asec">{$curveh.holder ? `владелец ${$curveh.holder}` : ($curveh.access || 'служебный')}{$curveh.sqlId ? ` · #${$curveh.sqlId}` : ''}{$curveh.inVehicle ? '' : ' · рядом'}</span>
+                    </div>
+                </div>
+            {:else if $curveh === false}
+                <div class="ahint" style="margin-bottom: calc(0.5 * var(--srv-rem))">Транспорта рядом нет (15 м)</div>
+            {/if}
             <div class="g2b">
                 <Btn cmd="fixcar" icon="wrench" block on:click={() => action('fixcar')}>Починить</Btn>
                 <Btn cmd="flip" icon="rotate-ccw" block on:click={() => action('flip')}>Перевернуть</Btn>

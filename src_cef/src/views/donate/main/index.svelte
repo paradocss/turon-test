@@ -34,8 +34,8 @@
         { id: "cases", label: "Кейсы", icon: "gift", title: "Кейсы", sub: "Автомобили, одежда, оружие и редкие предметы", view: CasesRoot },
         { id: "services", label: "Персонаж", icon: "user", title: "Услуги персонажа", sub: "Имя, внешность и снятие предупреждений", view: Services },
         { id: "numbers", label: "Номера", icon: "car", title: "Номера", sub: "Уникальные номера для транспорта и телефона", view: Numbers },
-        { id: "exchange", label: "Обмен валюты", icon: "exchange", title: "Обмен валюты", sub: "Конвертация RB в игровые деньги", view: Exchange },
-        { id: "games", label: "Мини-игры", icon: "gamepad", title: "Мини-игры", sub: "Испытайте удачу на RB", view: Games },
+        { id: "exchange", label: "Обмен валюты", icon: "exchange", title: "Обмен валюты", sub: "Конвертация UZC в игровые деньги", view: Exchange },
+        { id: "games", label: "Мини-игры", icon: "gamepad", title: "Мини-игры", sub: "Испытайте удачу на UZC", view: Games },
     ];
 
     let section = "home";
@@ -89,7 +89,7 @@
         else close();
     };
 
-    // Тост «Покупка совершена» по факту списания RB
+    // Тост «Покупка совершена» по факту списания UZC
     let prevBalance = null;
     const unsubBalance = accountRedbucks.subscribe((value) => {
         onBalanceChange(prevBalance, value);
@@ -111,7 +111,7 @@
             <div class="ds-brand__mark"><Icon name="bag" /></div>
             <div>
                 <div class="ds-brand__name">Донат-магазин</div>
-                <div class="ds-brand__sub">Покупки за RB</div>
+                <div class="ds-brand__sub">Покупки за UZC</div>
             </div>
         </div>
         <nav class="ds-nav">
@@ -134,10 +134,10 @@
                 <p>{page.sub}</p>
             </div>
             <div class="ds-header__right">
-                <button class="ds-balance" on:click={openTopup} title="Баланс RB">
+                <button class="ds-balance" on:click={openTopup} title="Баланс UZC">
                     <Coin />
                     <span class="ds-balance__num">{format("money", $accountRedbucks) || 0}</span>
-                    <span class="ds-balance__cur">RB</span>
+                    <span class="ds-balance__cur">UZC</span>
                 </button>
                 <button class="ds-btn primary" on:click={openTopup}>
                     <Icon name="plus" />Пополнить

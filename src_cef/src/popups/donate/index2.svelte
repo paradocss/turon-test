@@ -99,9 +99,9 @@
     {#if false}
     <div class="donatepopup__main">
         <div class="popup__title">{translateText('popups', 'Пополнение счета')}</div>
-        <div class="popup__subtitle">{translateText('popups', 'Пополняйте RB-счёт прямо из игры!  За RedBucks можно сменить ник, снять варн, купить премиум-одежду, покрутить кейсов, купить подписку, вип-статус, обменять на игровую валюту и сделать еще много всего интересного. Спасибо тебе!')}</div>
+        <div class="popup__subtitle">{translateText('popups', 'Пополняйте UZC-счёт прямо из игры!  За UZC можно сменить ник, снять варн, купить премиум-одежду, покрутить кейсов, купить подписку, вип-статус, обменять на игровую валюту и сделать еще много всего интересного. Спасибо тебе!')}</div>
         <input type="text" class="popup__input" placeholder="Введите сумму" bind:value={donateText} on:input={(event) => onHandleInput (event.target.value)}>
-        <div class="popup__input">{translateText('popups', 'Вы получите')} {getDonate(donateText)} RB</div>
+        <div class="popup__input">{translateText('popups', 'Вы получите')} {getDonate(donateText)} UZC</div>
         <div class="box-between">
             <div class="popup__button big orange" on:click={onDonate}>{translateText('popups', 'Пополнить счет')}</div>
             <div class="popup__button" on:click={() => window.router.setPopUp ("")}>{translateText('popups', 'Назад')}</div>
@@ -113,7 +113,7 @@
                 <div class="box-column">
                     <div class="donatepopup__nickname">Sokolyansky</div>
                     <div class="donatepopup__small">{translateText('popups', 'Пополнение счета')}</div>
-                    <div class="donatepopup__count">200<span class="red"> RB</span></div>
+                    <div class="donatepopup__count">28<span class="red"> UZC</span></div>
                     <div class="donatepopup__button"><span class="gray">{translateText('popups', 'К оплате')}:</span>20000 {translateText('popups', 'руб')}.</div>
                 </div>
                 <div class="donatepopup__logo"></div>

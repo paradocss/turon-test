@@ -40,9 +40,10 @@ namespace NeptuneEvo.MoneySystem
 
         private static List<PackBuy> PacksBuy = new List<PackBuy>();
 
-        private static List<Pack> Packs = new List<Pack>
+        /// <summary>Цены в UZC читаются из Main.DonatePrices при каждом обращении (правятся в админке без перезапуска)</summary>
+        private static List<Pack> Packs => new List<Pack>
         {
-            new Pack(0, "Покупка BattlePass", BattlePass.Repository.PricePremium, 1999),
+            new Pack(0, "Покупка BattlePass", BattlePass.Repository.PricePremium, Main.DonatePrices.BattlePassPremiumPayment),
         };
 
         [RemoteEvent("server.donatepack.donate")]

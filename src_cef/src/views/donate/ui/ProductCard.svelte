@@ -3,6 +3,7 @@
     import Img from './Img.svelte';
     import Icon from './Icon.svelte';
     import Price from './Price.svelte';
+    import { DONATE } from '@/ui/ds/currency.js';
 
     export let img = "";
     export let icon = "image";
@@ -12,7 +13,7 @@
     export let maxPerks = 4;
     export let price = null;
     export let oldPrice = null;
-    export let currency = "RB";
+    export let currency = DONATE;
     export let priceLabel = "";
     export let badges = [];
     export let cta = "Купить";

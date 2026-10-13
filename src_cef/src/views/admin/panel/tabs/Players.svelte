@@ -84,7 +84,7 @@
         ['Уровень · опыт', `ур. ${c.lvl} · ${fmt(c.exp)} exp`],
         ['HP / броня', `${c.hp} / ${c.armor}`, c.dead ? 'var(--danger)' : ''],
         ['Варны', `${c.warns} / 3`, c.warns > 0 ? 'var(--warning)' : ''],
-        c.reds >= 0 ? ['RedBucks', `${fmt(c.reds)} RB`, 'var(--donate)'] : null,
+        c.reds >= 0 ? ['UZC', `${fmt(c.reds)} UZC`, 'var(--donate)'] : null,
         ['Наличные', `${fmt(c.money)} $`, 'var(--money)'],
         ['Банк. счёт', String(c.bank), 'var(--money)'],
         ['Пинг', `${c.ping} мс`, c.ping > 120 ? 'var(--warning)' : ''],

@@ -195,6 +195,14 @@ namespace NeptuneEvo.Persistence
             DirtyVehicleHolders[number] = 0;
         }
 
+        /// <summary>Машина сменила номер (VehicleManager.RenameNumber): ключ очереди владельца — строка номера, переносим</summary>
+        public static void RenameVehicleHolder(string oldNumber, string newNumber)
+        {
+            if (string.IsNullOrEmpty(oldNumber) || string.IsNullOrEmpty(newNumber)) return;
+            if (DirtyVehicleHolders.TryRemove(oldNumber, out _))
+                DirtyVehicleHolders[newNumber] = 0;
+        }
+
         public static void MarkCaseOwned(string login, int caseId, int count)
         {
             if (string.IsNullOrEmpty(login)) return;

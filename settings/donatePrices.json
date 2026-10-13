@@ -1,0 +1,183 @@
+﻿{
+  "Currency": "UZC",
+  "ChangeAppearance": 139,
+  "ChangeName": 109,
+  "Unwarn": 139,
+  "CharSlot": 139,
+  "RefCodeCreate": 29,
+  "VehicleNumbers": [
+    {
+      "Price": 500000,
+      "Currency": "$",
+      "Rarity": "Обычный"
+    },
+    {
+      "Price": 699,
+      "Currency": "UZC",
+      "Rarity": "Редкий"
+    },
+    {
+      "Price": 979,
+      "Currency": "UZC",
+      "Rarity": "Уникальный"
+    },
+    {
+      "Price": 1399,
+      "Currency": "UZC",
+      "Rarity": "Уникальный"
+    },
+    {
+      "Price": 2099,
+      "Currency": "UZC",
+      "Rarity": "Люкс"
+    },
+    {
+      "Price": 4899,
+      "Currency": "UZC",
+      "Rarity": "Люкс"
+    }
+  ],
+  "SimNumbers": [
+    {
+      "Price": 7699,
+      "Currency": "UZC",
+      "Rarity": "Люкс"
+    },
+    {
+      "Price": 6299,
+      "Currency": "UZC",
+      "Rarity": "Люкс"
+    },
+    {
+      "Price": 4899,
+      "Currency": "UZC",
+      "Rarity": "Люкс"
+    },
+    {
+      "Price": 3499,
+      "Currency": "UZC",
+      "Rarity": "Редкий"
+    },
+    {
+      "Price": 2799,
+      "Currency": "UZC",
+      "Rarity": "Редкий"
+    },
+    {
+      "Price": 2099,
+      "Currency": "UZC",
+      "Rarity": "Уникальный"
+    },
+    {
+      "Price": 1399,
+      "Currency": "UZC",
+      "Rarity": "Уникальный"
+    },
+    {
+      "Price": 1099,
+      "Currency": "UZC",
+      "Rarity": "Уникальный"
+    },
+    {
+      "Price": 699,
+      "Currency": "UZC",
+      "Rarity": "Обычный"
+    }
+  ],
+  "BattlePassPremium": 2799,
+  "BattlePassPremiumPayment": 279,
+  "BattlePassLevels": [
+    {
+      "Price": 229,
+      "Levels": 1
+    },
+    {
+      "Price": 939,
+      "Levels": 5
+    },
+    {
+      "Price": 4199,
+      "Levels": 25
+    }
+  ],
+  "BattlePassSkipTask": 19,
+  "BattlePassRefreshTasks": 69,
+  "SapperBetMin": 1,
+  "SapperBetMax": 699,
+  "SapperMaxPayout": 2099,
+  "DonateClothes": [
+    4199,
+    139,
+    279,
+    4899,
+    1399,
+    4199,
+    209,
+    589,
+    3499,
+    2799,
+    2799,
+    699,
+    4199,
+    3499,
+    419,
+    2099,
+    1399,
+    1399,
+    4199,
+    699,
+    139,
+    279,
+    4899,
+    1399,
+    4199,
+    209,
+    3499,
+    2799,
+    2799,
+    1399,
+    419,
+    2099,
+    1399,
+    1399,
+    279,
+    559
+  ],
+  "PlatinumPaydayAmount": 1,
+  "PlatinumPaydayEvery": 4,
+  "DiamondPaydayAmount": 1,
+  "DiamondPaydayEvery": 2,
+  "GiftMin": 4,
+  "GiftMax": 1402,
+  "AdminGiveMax": 15000,
+  "AdminGiveAllMax": 70,
+  "OnlineRewards": [
+    1,
+    1,
+    1
+  ],
+  "MonthlyOnlineReward": 70,
+  "RefCodeActivationReward": 14,
+  "LuckyWheelMin": 7,
+  "LuckyWheelMax": 14,
+  "FestiveCoinsPerUnit": 21,
+  "TopupBonusFrom": [
+    140,
+    421,
+    1402,
+    2804
+  ],
+  "TopupBonusPercent": [
+    10,
+    20,
+    30,
+    50
+  ],
+  "WeeklyTopupThresholds": [
+    2103,
+    4205,
+    8411,
+    14018,
+    19625
+  ]
+}

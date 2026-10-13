@@ -4,6 +4,7 @@
     import { validate } from 'api/validation';
     import ProductCard from '../../ui/ProductCard.svelte';
     import { toast } from '../../ui/toast.js';
+    import { serverDonatePrices } from 'store/server';
 
     import ImgP_1 from '../img/p_1.svg';
     import ImgP_2 from '../img/p_2.svg';
@@ -11,23 +12,25 @@
 
     const ds = getContext("donate");
 
-    const list = [
+    const baseList = [
         {
-            id: 0, isName: true, icon: "idcard", img: ImgP_1, price: 800, tone: "64, 156, 255",
+            id: 0, isName: true, icon: "idcard", img: ImgP_1, key: "ChangeName", price: 109, tone: "64, 156, 255",
             name: "Смена имени",
             text: "Позволяет один раз сменить имя одного вашего персонажа. Персонаж забудет о совершённых ранее рукопожатиях, инвентарь и статистика не изменятся — только никнейм.",
         },
         {
-            id: 1, icon: "face", img: ImgP_2, price: 1000, tone: "175, 110, 255",
+            id: 1, icon: "face", img: ImgP_2, key: "ChangeAppearance", price: 139, tone: "175, 110, 255",
             name: "Смена внешности",
             text: "Персонаж будет отправлен в редактор внешности (как при создании), где вы сможете заново настроить его облик. Инвентарь и татуировки сохранятся.",
         },
         {
-            id: 2, icon: "shield", img: ImgP_3, price: 1000, tone: "52, 199, 120",
+            id: 2, icon: "shield", img: ImgP_3, key: "Unwarn", price: 139, tone: "52, 199, 120",
             name: "Снятие предупреждения",
             text: "Снимает 1 warn от администрации. При двух предупреждениях услугу нужно оплатить дважды. При трёх warn персонаж автоматически блокируется на 30 дней.",
         },
     ];
+    // Цены в UZC — из settings/donatePrices.json (client.donatePrices); значения выше — запасные
+    $: list = baseList.map((item) => ({ ...item, price: Number($serverDonatePrices[item.key]) > 0 ? Number($serverDonatePrices[item.key]) : item.price }));
 
     let FirstName = "";
     let LastName = "";

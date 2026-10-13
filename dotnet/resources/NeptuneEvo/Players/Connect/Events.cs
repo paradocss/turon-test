@@ -41,6 +41,7 @@ namespace NeptuneEvo.Players.Connect
                  Main.DonateSettings.Multiplier,
                  Main.DonateSettings.Convert,
                  Main.ServerSettings.IsMerger);
+            Main.SendDonatePrices(player);
             
             if (Admin.IsServerStoping)
             {

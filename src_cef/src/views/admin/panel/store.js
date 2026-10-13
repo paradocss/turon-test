@@ -7,12 +7,14 @@ export const card = writable(null);
 export const state = writable({});
 export const local = writable({ noclip: false, esp: 0 });
 export const vehicles = writable(null);
+export const curveh = writable(null); // текущий / ближайший транспорт: { number, formatted, model, holder, sqlId, access, inVehicle }
 export const items = writable(null);
 export const fractions = writable(null);
 export const points = writable([]);
 export const logs = writable(null);
 export const mypos = writable(null);
 export const selectedId = writable(-1);
+export const prices = writable(null);
 
 const parse = (json) => {
     try {
@@ -46,6 +48,9 @@ window.events.addEvent('cef.adminpanel.data', (type, json) => {
         case 'vehicles':
             vehicles.set(Array.isArray(data) ? data : []);
             break;
+        case 'curveh':
+            curveh.set(data || false);
+            break;
         case 'items':
             items.set(data || { items: [], weapons: [] });
             break;
@@ -60,6 +65,9 @@ window.events.addEvent('cef.adminpanel.data', (type, json) => {
             break;
         case 'mypos':
             mypos.set(data);
+            break;
+        case 'prices':
+            prices.set(data);
             break;
     }
 });
@@ -99,8 +107,10 @@ export const resetAll = () => {
     card.set(null);
     selectedId.set(-1);
     vehicles.set(null);
+    curveh.set(null);
     items.set(null);
     fractions.set(null);
     logs.set(null);
     mypos.set(null);
+    prices.set(null);
 };

@@ -1,5 +1,5 @@
 <script>
-    // Шапка окна (макет MenuHeader.dc.html): бренд, вкладки, балансы $ / RB с «+», закрыть; ниже — подразделы-чипы.
+    // Шапка окна (макет MenuHeader.dc.html): бренд, вкладки, балансы $ / UZC с «+», закрыть; ниже — подразделы-чипы.
     import { createEventDispatcher } from 'svelte';
     import Icon from '@/ui/ds/Icon.svelte';
     import { fmt } from '@/ui/ds/fmt.js';
@@ -28,7 +28,7 @@
         </span>
         <span class="ui-balance ui-balance--donate mm-balance" title="Донат-валюта">
             <span class="ui-price ui-price--donate"><Icon name="gem" size="sm" />{fmt(rb)}</span>
-            <button class="ui-btn ui-btn--donate ui-btn--icon" type="button" aria-label="Пополнить RB" title="Пополнить RB" on:click={() => dispatch("topup")}><Icon name="circle-plus" size="sm" /></button>
+            <button class="ui-btn ui-btn--donate ui-btn--icon" type="button" aria-label="Пополнить UZC" title="Пополнить UZC" on:click={() => dispatch("topup")}><Icon name="circle-plus" size="sm" /></button>
         </span>
         <button class="ui-btn ui-btn--ghost ui-btn--icon" type="button" aria-label="Закрыть меню (Esc)" title="Закрыть (Esc)" on:click={() => dispatch("close")}><Icon name="x" /></button>
     </div>

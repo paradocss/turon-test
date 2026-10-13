@@ -1,4 +1,5 @@
 <script>
+    import { formatPlate } from '@/ui/ds/plate.js';
     import { ItemType, itemsInfo, ItemId } from 'json/itemsInfo.js'
     import { getPng } from './getPng.js'
 
@@ -34,7 +35,7 @@
         {#if defaultIcon === undefined && iconInfo.functionType === 1 && item.ItemId != -5 && item.ItemId != -9 && item.ItemId != -1 && item.Data.split("_").length >= 2}<div class="count">{Bool(item.Data.split("_")[2]) ? "М" : "Ж"}</div>{/if}
         {#if defaultIcon === undefined && item.ItemId == -9}<div class="count">x{item.Data}</div>{/if}
         {#if defaultIcon === undefined && item.ItemId == ItemId.SimCard}<div class="count">{item.Data}</div>{/if}
-        {#if defaultIcon === undefined && item.ItemId == ItemId.VehicleNumber}<div class="count">{item.Data}</div>{/if}
+        {#if defaultIcon === undefined && item.ItemId == ItemId.VehicleNumber}<div class="count plate">{formatPlate(item.Data)}</div>{/if}
     </div>
 {:else}
     <div class="box-item gray {defaultStyle}" class:active={item.active} class:anim={item.anim} class:noAnim={!item.anim} class:noUse={!item.use} class:hover={item.hover} on:mousedown on:mouseup on:mouseenter on:mouseleave>

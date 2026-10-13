@@ -31,3 +31,14 @@ window.serverStore.getDateTime = () => {
 
 export const isEvent = writable(false);
 window.serverStore.isEvent = (value) => isEvent.set (value);
+// Цены и суммы в UZC (settings/donatePrices.json) — приходят после client.init событием client.donatePrices.
+// Интерфейс берёт цены отсюда, а не из зашитых таблиц; пока не пришли — {} (экраны показывают «—»).
+export const serverDonatePrices = writable({});
+window.serverStore.serverDonatePrices = (json) => {
+    try {
+        const data = typeof json === 'string' ? JSON.parse(json) : json;
+        if (data && typeof data === 'object') serverDonatePrices.set(data);
+    } catch (e) {
+        // некорректный JSON — оставляем прежние цены
+    }
+};

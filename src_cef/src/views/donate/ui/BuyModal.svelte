@@ -1,5 +1,5 @@
 <script>
-    // Подтверждение покупки. Для дорогих позиций (>= 1000 RB) — второй шаг «Точно купить?» с задержкой 2 сек.
+    // Подтверждение покупки. Для дорогих позиций (>= 140 UZC) — второй шаг «Точно купить?» с задержкой 2 сек.
     import { onDestroy } from 'svelte';
     import { accountRedbucks } from 'store/account';
     import { charMoney } from 'store/chars';
@@ -8,24 +8,25 @@
     import Icon from './Icon.svelte';
     import Price from './Price.svelte';
     import { toast, trackPurchase } from './toast.js';
+    import { DONATE, isDonateCurrency } from '@/ui/ds/currency.js';
 
     export let data;
     export let close;
     export let openTopup = null;
 
-    const BIG = 1000;
+    const BIG = 140;
     let step = 1;
     let wait = 0;
     let timer = null;
 
-    $: currency = data.currency || "RB";
+    $: currency = data.currency || DONATE;
     $: balance = currency === "$" ? $charMoney : $accountRedbucks;
     $: insufficient = Number(balance) < Number(data.price);
-    $: isBig = currency === "RB" && data.price >= BIG;
+    $: isBig = isDonateCurrency(currency) && data.price >= BIG;
 
     const proceed = () => {
         if (insufficient)
-            return toast.error(currency === "$" ? "Недостаточно денег" : "Недостаточно RB на балансе");
+            return toast.error(currency === "$" ? "Недостаточно денег" : `Недостаточно ${DONATE} на балансе`);
         if (step === 1 && isBig) {
             step = 2;
             wait = 2;
@@ -36,7 +37,7 @@
         if (wait > 0) return;
         const res = data.onConfirm();
         if (res === false) return;
-        if (currency === "RB") trackPurchase(data.title);
+        if (isDonateCurrency(currency)) trackPurchase(data.title);
         toast.info("Запрос на покупку отправлен");
         close();
     };
@@ -71,7 +72,7 @@
             {/if}
             <div class="ds-buy__actions">
                 <button class="ds-btn ghost" on:click={close}>Отмена</button>
-                {#if insufficient && currency === "RB" && openTopup}
+                {#if insufficient && isDonateCurrency(currency) && openTopup}
                     <button class="ds-btn primary" on:click={openTopup}>Пополнить</button>
                 {:else}
                     <button class="ds-btn primary" class:confirm={step === 2} disabled={insufficient || wait > 0} on:click={proceed}>

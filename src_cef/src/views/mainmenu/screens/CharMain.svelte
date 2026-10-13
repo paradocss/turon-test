@@ -11,7 +11,7 @@
     export let p;
     const dispatch = createEventDispatcher();
 
-    // ── Состояние: наличные + банк (RB отдельно, не суммируется) ──
+    // ── Состояние: наличные + банк (UZC отдельно, не суммируется) ──
     $: total = p.money + p.bank;
     $: cashPct = total > 0 ? Math.max(p.money > 0 ? 1 : 0, Math.round(p.money / total * 1000) / 10) : 0;
 
@@ -69,7 +69,7 @@
             </div>
             <div>
                 <div class="mm-legend"><Icon name="gem" size="sm" class="mm-donate" />Донат-валюта</div>
-                <div class="mm-mid mm-donate">{fmt(p.rb)} RB</div>
+                <div class="mm-mid mm-donate">{fmt(p.rb)} UZC</div>
             </div>
         </div>
     </section>

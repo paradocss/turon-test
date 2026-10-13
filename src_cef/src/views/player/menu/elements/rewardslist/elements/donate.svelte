@@ -9,7 +9,7 @@
 <div class="reward__element">
     <div class="box-column">
         <div class="reward__element_title">{item.desc}</div>
-        <div class="reward__element_subtitle">{translateText('player1', 'Пополнение на')} {format("money", item.maxDonate)} RB</div>
+        <div class="reward__element_subtitle">{translateText('player1', 'Пополнение на')} {format("money", item.maxDonate)} UZC</div>
     </div>
     <div class="reward__element_box">
         <div class="reward__element_reward">
@@ -28,7 +28,7 @@
         </div>
     {:else if item.status === statusType.time}
         <div class="reward__element_button time">
-            {format("money", item.donate)} RB
+            {format("money", item.donate)} UZC
         </div>
     {/if}
 </div>

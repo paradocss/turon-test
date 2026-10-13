@@ -16,7 +16,7 @@ export const toast = {
     info: (text, ttl) => push("info", text, ttl),
 };
 
-// Отслеживание покупки: если после отправки запроса баланс RB уменьшился — показываем успех.
+// Отслеживание покупки: если после отправки запроса баланс UZC уменьшился — показываем успех.
 let pending = null;
 export const trackPurchase = (title) => {
     pending = { title, until: Date.now() + 10000 };

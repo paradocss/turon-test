@@ -1713,7 +1713,7 @@ namespace NeptuneEvo.Houses
                     {
                         if(accountData.RedBucks < garageType.Price)
                         {
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас недостаточно RedBucks.", 3000);
+                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У Вас недостаточно UZC.", 3000);
                             return;
                         }
                         UpdateData.RedBucks(player, -garageType.Price, msg: "Улучшение гаража");

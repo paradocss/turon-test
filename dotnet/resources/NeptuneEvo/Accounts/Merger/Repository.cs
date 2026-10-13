@@ -160,7 +160,7 @@ namespace NeptuneEvo.Accounts.Merger
 
                 Trigger.ClientEvent(player, "client.merger.progress", 1);
                 var itemsData = new Dictionary<string, string>();
-                int redBucks = 500;
+                int redBucks = 70; // UZC (было 500 RB)
                 if (account.Redbucks > 0) redBucks += account.Redbucks;
                 if (account.Viplvl > 0)
                 {
@@ -180,7 +180,7 @@ namespace NeptuneEvo.Accounts.Merger
                     if (MoneyToBiz > 0)
                     {
                         MoneyTo += MoneyToBiz;
-                        redBucks += 3000;
+                        redBucks += 421; // UZC (было 3 000 RB)
                     }
 
                     Trigger.ClientEvent(player, "client.merger.progress", num * 23);

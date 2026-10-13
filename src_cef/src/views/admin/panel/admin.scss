@@ -679,3 +679,18 @@
 @media (prefers-reduced-motion: reduce) {
     .srv-ui.adm-root .askel { animation: none; }
 }
+
+// Вкладка «Транспорт»: текущий / ближайший транспорт с номером-табличкой (views/plates/Plate.svelte)
+.srv-ui .vcur {
+    display: flex;
+    align-items: center;
+    margin-bottom: calc(0.625 * var(--srv-rem));
+    > * + * { margin-left: calc(0.625 * var(--srv-rem)); }
+}
+.srv-ui .vcur__info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    font-size: calc(0.8125 * var(--srv-rem));
+    b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}

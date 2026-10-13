@@ -74,9 +74,9 @@
         <div class="ui-modal" role="alertdialog" aria-label="Подтверждение продажи">
             <div class="ui-modal__icon ui-modal__icon--danger"><Icon name="triangle-alert" /></div>
             <div class="ui-modal__step t-overline">Шаг 2 из 2 · подтверждение</div>
-            <h2 class="ui-modal__title">Точно продать за {fmt(win.sell)} RB?</h2>
+            <h2 class="ui-modal__title">Точно продать за {fmt(win.sell)} UZC?</h2>
             <div class="ui-modal__body {r.cls}">
-                <p>Вы продаёте <b style="color: var(--r);">{itemTitle(win)}</b> за <b style="color: var(--donate);">{fmt(win.sell)} RB</b>.</p>
+                <p>Вы продаёте <b style="color: var(--r);">{itemTitle(win)}</b> за <b style="color: var(--donate);">{fmt(win.sell)} UZC</b>.</p>
             </div>
             <div class="ui-modal__foot">
                 <button class="ui-btn ui-btn--secondary" type="button" on:click={back}>Назад</button>

@@ -14,7 +14,7 @@ namespace NeptuneEvo.Chars.Models
         public const int Columns = 5;
 
         public readonly object Lock = new object();
-        /// <summary>Ставка (RB), уже списана</summary>
+        /// <summary>Ставка (UZC), уже списана</summary>
         public int Bet;
         /// <summary>Индекс мины (столбец) для каждого ряда</summary>
         public int[] Mines = new int[Rows];

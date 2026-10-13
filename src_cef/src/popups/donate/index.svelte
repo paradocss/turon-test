@@ -85,8 +85,8 @@
         <div class="box-between">
             <div class="box-column">
                 <div class="donatepopup__nickname">{popupData.title}</div>
-                <div class="donatepopup__small">{!selectType ? "Купить за RedBucks" : "Купить за рубли"}</div>
-                <div class="donatepopup__count">{popupData.data[selectType]}<span class="red"> {!selectType ? "RB" : "руб."}</span></div>
+                <div class="donatepopup__small">{!selectType ? "Купить за UZC" : "Купить за рубли"}</div>
+                <div class="donatepopup__count">{popupData.data[selectType]}<span class="red"> {!selectType ? "UZC" : "руб."}</span></div>
                 <div class="donatepopup__button"><span class="gray">{!selectType ? "В эквиваленте" : "К оплате"}: </span>{getPrice (popupData.data[selectType], selectType)} {translateText('popups', 'руб')}.</div>
             </div>
             <div class="donatepopup__logo"></div>
@@ -107,7 +107,7 @@
         </div>
         <div class="donatepopup__donate_info">
         {#if selectType === 1}
-            {translateText('popups', 'После нажатия кнопки "Подтвердить" у вас есть 5 минут, чтобы совершить платёж.')}<br/><br/>{translateText('popups', 'Если выйти из игры до завершения транзакции, то на аккаунт будут зачислены RedBucks по текущему курсу.')}
+            {translateText('popups', 'После нажатия кнопки "Подтвердить" у вас есть 5 минут, чтобы совершить платёж.')}<br/><br/>{translateText('popups', 'Если выйти из игры до завершения транзакции, то на аккаунт будут зачислены UZC по текущему курсу.')}
         {/if}
         </div>
     </div>

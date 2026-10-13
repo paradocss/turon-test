@@ -1,9 +1,9 @@
 {
   "IsCheck": false,
   "IsSaleEnable": true,
-  "Convert": 5,
+  "Convert": 35,
   "Multiplier": 1,
-  "HappyHoursRB": 50,
+  "HappyHoursRB": 7,
   "Name": "Donate",
   "Server": "127.0.0.1",
   "DataBase": "payments",
