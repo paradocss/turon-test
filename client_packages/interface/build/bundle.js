@@ -154296,18 +154296,18 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[27] = list[i];
+	child_ctx[29] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[30] = list[i];
-	child_ctx[32] = i;
+	child_ctx[32] = list[i];
+	child_ctx[34] = i;
 	return child_ctx;
 }
 
-// (101:0) {:else}
+// (104:0) {:else}
 function create_else_block(ctx) {
 	let div1;
 	let div0;
@@ -154503,7 +154503,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (94:17) 
+// (97:17) 
 function create_if_block_1(ctx) {
 	let div3;
 
@@ -154529,7 +154529,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (90:0) {#if failed}
+// (93:0) {#if failed}
 function create_if_block(ctx) {
 	let div2;
 	let div1;
@@ -154587,7 +154587,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (126:12) {:else}
+// (129:12) {:else}
 function create_else_block_6(ctx) {
 	let section;
 
@@ -154608,7 +154608,7 @@ function create_else_block_6(ctx) {
 	};
 }
 
-// (104:12) {#if slide}
+// (107:12) {#if slide}
 function create_if_block_6(ctx) {
 	let section;
 	let div2;
@@ -154818,7 +154818,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (117:20) {:else}
+// (120:20) {:else}
 function create_else_block_5(ctx) {
 	let div;
 	let i;
@@ -154859,7 +154859,7 @@ function create_else_block_5(ctx) {
 	};
 }
 
-// (115:20) {#if slide.art}
+// (118:20) {#if slide.art}
 function create_if_block_8(ctx) {
 	let div;
 	let caseart;
@@ -154900,7 +154900,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (120:20) {#if slides.length > 1}
+// (123:20) {#if slides.length > 1}
 function create_if_block_7(ctx) {
 	let div;
 	let each_value_1 = /*slides*/ ctx[3];
@@ -154964,7 +154964,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (122:28) {#each slides as x, i}
+// (125:28) {#each slides as x, i}
 function create_each_block_1(ctx) {
 	let button;
 	let button_aria_label_value;
@@ -154972,7 +154972,7 @@ function create_each_block_1(ctx) {
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[20](/*i*/ ctx[32]);
+		return /*click_handler*/ ctx[22](/*i*/ ctx[34]);
 	}
 
 	return {
@@ -154980,8 +154980,8 @@ function create_each_block_1(ctx) {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "sdot");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = "Баннер " + (/*i*/ ctx[32] + 1) + ": " + /*x*/ ctx[30].title);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[32] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = "Баннер " + (/*i*/ ctx[34] + 1) + ": " + /*x*/ ctx[32].title);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[34] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -154994,12 +154994,12 @@ function create_each_block_1(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*slides*/ 8 && button_aria_label_value !== (button_aria_label_value = "Баннер " + (/*i*/ ctx[32] + 1) + ": " + /*x*/ ctx[30].title)) {
+			if (dirty[0] & /*slides*/ 8 && button_aria_label_value !== (button_aria_label_value = "Баннер " + (/*i*/ ctx[34] + 1) + ": " + /*x*/ ctx[32].title)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value);
 			}
 
 			if (dirty[0] & /*s, slides*/ 9) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[32] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[34] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
 			}
 		},
 		d(detaching) {
@@ -155010,7 +155010,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (152:12) {:else}
+// (155:12) {:else}
 function create_else_block_4(ctx) {
 	let aside;
 	let div0;
@@ -155050,7 +155050,7 @@ function create_else_block_4(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, button);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[22]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[24]);
 				mounted = true;
 			}
 		},
@@ -155065,7 +155065,7 @@ function create_else_block_4(ctx) {
 	};
 }
 
-// (130:12) {#if offer}
+// (133:12) {#if offer}
 function create_if_block_2(ctx) {
 	let aside;
 	let div1;
@@ -155280,7 +155280,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (137:86) {:else}
+// (140:86) {:else}
 function create_else_block_3(ctx) {
 	let div;
 
@@ -155303,7 +155303,7 @@ function create_else_block_3(ctx) {
 	};
 }
 
-// (137:24) {#if offer.kind === "cases"}
+// (140:24) {#if offer.kind === "cases"}
 function create_if_block_5(ctx) {
 	let caseart;
 	let current;
@@ -155340,7 +155340,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (141:100) {:else}
+// (144:100) {:else}
 function create_else_block_2(ctx) {
 	let span;
 
@@ -155359,7 +155359,7 @@ function create_else_block_2(ctx) {
 	};
 }
 
-// (141:24) {#if offer.used}
+// (144:24) {#if offer.used}
 function create_if_block_4(ctx) {
 	let span;
 
@@ -155378,7 +155378,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (147:20) {:else}
+// (150:20) {:else}
 function create_else_block_1(ctx) {
 	let div;
 	let t2;
@@ -155405,7 +155405,7 @@ function create_else_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_1*/ ctx[21]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_1*/ ctx[23]);
 				mounted = true;
 			}
 		},
@@ -155420,7 +155420,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (143:20) {#if !offer.used}
+// (146:20) {#if !offer.used}
 function create_if_block_3(ctx) {
 	let div0;
 	let span1;
@@ -155553,7 +155553,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (162:12) {#each SECTIONS as t}
+// (165:12) {#each SECTIONS as t}
 function create_each_block(ctx) {
 	let button;
 	let span0;
@@ -155561,16 +155561,16 @@ function create_each_block(ctx) {
 	let i_class_value;
 	let span3;
 	let span1;
-	let t0_value = /*t*/ ctx[27].title + "";
+	let t0_value = /*t*/ ctx[29].title + "";
 	let t0;
 	let span2;
-	let t1_value = /*t*/ ctx[27].sub() + "";
+	let t1_value = /*t*/ ctx[29].sub() + "";
 	let t1;
 	let mounted;
 	let dispose;
 
 	function click_handler_3() {
-		return /*click_handler_3*/ ctx[23](/*t*/ ctx[27]);
+		return /*click_handler_3*/ ctx[25](/*t*/ ctx[29]);
 	}
 
 	return {
@@ -155583,7 +155583,7 @@ function create_each_block(ctx) {
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*t*/ ctx[27].icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*t*/ ctx[29].icon);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "sec__ic");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "display", "block");
@@ -155706,13 +155706,16 @@ function instance($$self, $$props, $$invalidate) {
 	let offerPrice;
 	let left;
 	let $accountUnique;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(19, $accountUnique = $$value));
+	let $casesState;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(20, $accountUnique = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _cases_store_js__WEBPACK_IMPORTED_MODULE_4__.state, $$value => $$invalidate(21, $casesState = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 	let packs = null;
 
 	// index = id кейса (как в ds.openCase и accountUnique «cases_<id>_<used>»)
-	let vip = null;
+	let cases = null;
 
+	let vip = null;
 	let failed = false;
 
 	const load = () => {
@@ -155725,7 +155728,7 @@ function instance($$self, $$props, $$invalidate) {
 		(0,_cases_store_js__WEBPACK_IMPORTED_MODULE_4__.requestState)(); // кейсы — новая система (views/cases/store.js), старый список рулетки пуст
 
 		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.vipLists").then(r => {
-			$$invalidate(14, vip = r && typeof r === "string" ? JSON.parse(r) : []);
+			$$invalidate(15, vip = r && typeof r === "string" ? JSON.parse(r) : []);
 		}).catch(() => {
 			
 		});
@@ -155758,7 +155761,7 @@ function instance($$self, $$props, $$invalidate) {
 	// Время до 00:00 по серверу — от локальных часов игрока
 	let now = Date.now();
 
-	const tick = setInterval(() => $$invalidate(15, now = Date.now()), 1000);
+	const tick = setInterval(() => $$invalidate(16, now = Date.now()), 1000);
 	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(() => clearInterval(tick));
 
 	const SECTIONS = [
@@ -155809,19 +155812,34 @@ function instance($$self, $$props, $$invalidate) {
 	const click_handler_3 = t => ds.go(t.id);
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty[0] & /*packs*/ 8192) {
+		if ($$self.$$.dirty[0] & /*$casesState*/ 2097152) {
+			$: $$invalidate(14, cases = $casesState && Array.isArray($casesState.cases)
+			? $casesState.cases.map(c => ({
+					index: c.id,
+					name: c.name,
+					price: c.price,
+					desc: c.desc || ""
+				}))
+			: null);
+		}
+
+		if ($$self.$$.dirty[0] & /*packs, cases*/ 24576) {
 			$: $$invalidate(2, ready = packs !== null && cases !== null);
 		}
 
-		if ($$self.$$.dirty[0] & /*vip*/ 16384) {
-			$: $$invalidate(17, sub = (vip || []).find(v => v.id === 0));
+		if ($$self.$$.dirty[0] & /*cases*/ 16384) {
+			$: $$invalidate(19, topCase = findCase("лютый кейс") || (cases || []).slice().sort((a, b) => b.price - a.price)[0]);
+		}
+
+		if ($$self.$$.dirty[0] & /*vip*/ 32768) {
+			$: $$invalidate(18, sub = (vip || []).find(v => v.id === 0));
 		}
 
 		if ($$self.$$.dirty[0] & /*packs*/ 8192) {
-			$: $$invalidate(16, minPack = (packs || []).reduce((m, p) => m === null || p.price < m ? p.price : m, null));
+			$: $$invalidate(17, minPack = (packs || []).reduce((m, p) => m === null || p.price < m ? p.price : m, null));
 		}
 
-		if ($$self.$$.dirty[0] & /*topCase, sub, minPack, packs*/ 466944) {
+		if ($$self.$$.dirty[0] & /*topCase, sub, minPack, packs*/ 925696) {
 			$: $$invalidate(3, slides = [
 				topCase && {
 					r: _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.caseTheme)(topCase.name)[1]],
@@ -155860,7 +155878,7 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(7, slide = slides[s % (slides.length || 1)]);
 		}
 
-		if ($$self.$$.dirty[0] & /*ready, $accountUnique, packs*/ 532484) {
+		if ($$self.$$.dirty[0] & /*ready, $accountUnique, cases, packs*/ 1073156) {
 			$: {
 				$$invalidate(1, offer = null);
 
@@ -155872,6 +155890,7 @@ function instance($$self, $$props, $$invalidate) {
 					: d[0] === "packages" ? packs : null;
 
 					const id = Number(d[1]);
+					const item = list && list.find(x => Number(d[0] === "cases" ? x.index : x.id) === id);
 					if (item) $$invalidate(1, offer = { kind: d[0], item, used: !!Number(d[2]) });
 				}
 			}
@@ -155881,7 +155900,7 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(6, offerPrice = offer ? Math.round(offer.item.price * 0.7) : 0);
 		}
 
-		if ($$self.$$.dirty[0] & /*now*/ 32768) {
+		if ($$self.$$.dirty[0] & /*now*/ 65536) {
 			$: $$invalidate(5, left = (() => {
 				const d = new Date(now), m = new Date(d);
 				m.setHours(24, 0, 0, 0);
@@ -155891,8 +155910,6 @@ function instance($$self, $$props, $$invalidate) {
 			})());
 		}
 	};
-
-	$: $$invalidate(18, topCase = findCase("лютый кейс") || (cases || []).slice().sort((a, b) => b.price - a.price)[0]);
 
 	return [
 		s,
@@ -155909,12 +155926,14 @@ function instance($$self, $$props, $$invalidate) {
 		SECTIONS,
 		openBattlePass,
 		packs,
+		cases,
 		vip,
 		now,
 		minPack,
 		sub,
 		topCase,
 		$accountUnique,
+		$casesState,
 		click_handler,
 		click_handler_1,
 		click_handler_2,

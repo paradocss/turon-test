@@ -14,6 +14,8 @@
 
     let packs = null;
     // index = id кейса (как в ds.openCase и accountUnique «cases_<id>_<used>»)
+    let cases = null;
+    $: cases = $casesState && Array.isArray($casesState.cases) ? $casesState.cases.map((c) => ({ index: c.id, name: c.name, price: c.price, desc: c.desc || "" })) : null;
     let vip = null;
     let failed = false;
     const load = () => {
@@ -53,6 +55,7 @@
             const d = String($accountUnique).split("_");
             const list = d[0] === "cases" ? cases : d[0] === "packages" ? packs : null;
             const id = Number(d[1]);
+            const item = list && list.find((x) => Number(d[0] === "cases" ? x.index : x.id) === id);
             if (item) offer = { kind: d[0], item, used: !!Number(d[2]) };
         }
     }
