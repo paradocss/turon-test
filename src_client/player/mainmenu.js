@@ -121,6 +121,16 @@ gm.events.add('client.mainmenu.waypoint', (x, y) => {
     try { mp.game.ui.setNewWaypoint(Number(x) || 0, Number(y) || 0); } catch (e) {}
 });
 
+// Персонаж → «Инвентарь · I»: закрыть меню и открыть инвентарь (старое меню по I), как клавиша
+gm.events.add('client.mainmenu.inventory', () => {
+    try {
+        closeMainMenu();
+        setTimeout(() => { if (global.binderFunctions.GameMenuOpen) global.binderFunctions.GameMenuOpen(); }, 100);
+    } catch (e) {
+        mp.events.callRemote("client_trycatch", "player/mainmenu", "client.mainmenu.inventory", e.toString());
+    }
+});
+
 // M — главное меню (бинд №63 в player/bind.js)
 global.binderFunctions.o_mainmenu = () => {
     if (!global.loggedin || global.chatActive) return;

@@ -123818,7 +123818,7 @@ function create_if_block_14(ctx) {
 	};
 }
 
-// (133:12) {:else}
+// (135:12) {:else}
 function create_else_block(ctx) {
 	let div;
 	let srvemptystate;
@@ -123864,7 +123864,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (131:66) 
+// (133:66) 
 function create_if_block_13(ctx) {
 	let shop_1;
 	let current;
@@ -123903,7 +123903,7 @@ function create_if_block_13(ctx) {
 	};
 }
 
-// (129:60) 
+// (131:60) 
 function create_if_block_12(ctx) {
 	let rewardsdonate;
 	let current;
@@ -123936,7 +123936,7 @@ function create_if_block_12(ctx) {
 	};
 }
 
-// (127:59) 
+// (129:59) 
 function create_if_block_11(ctx) {
 	let rewardsdaily;
 	let current;
@@ -123966,7 +123966,7 @@ function create_if_block_11(ctx) {
 	};
 }
 
-// (125:49) 
+// (127:49) 
 function create_if_block_10(ctx) {
 	let faction;
 	let current;
@@ -124001,7 +124001,7 @@ function create_if_block_10(ctx) {
 	};
 }
 
-// (123:50) 
+// (125:50) 
 function create_if_block_9(ctx) {
 	let previous_key = /*sub*/ ctx[1];
 	let key_block_anchor;
@@ -124047,7 +124047,7 @@ function create_if_block_9(ctx) {
 	};
 }
 
-// (121:49) 
+// (123:49) 
 function create_if_block_8(ctx) {
 	let support;
 	let current;
@@ -124082,7 +124082,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (119:56) 
+// (121:56) 
 function create_if_block_7(ctx) {
 	let rewardsbp;
 	let current;
@@ -124118,7 +124118,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (117:38) 
+// (119:38) 
 function create_if_block_6(ctx) {
 	let div;
 	let casesroot;
@@ -124153,7 +124153,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (115:55) 
+// (117:55) 
 function create_if_block_5(ctx) {
 	let charjobs;
 	let current;
@@ -124183,7 +124183,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (113:57) 
+// (115:57) 
 function create_if_block_4(ctx) {
 	let charskills;
 	let current;
@@ -124213,7 +124213,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (111:55) 
+// (113:55) 
 function create_if_block_3(ctx) {
 	let charproperty;
 	let current;
@@ -124249,7 +124249,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (109:54) 
+// (111:54) 
 function create_if_block_2(ctx) {
 	let charvehicles;
 	let current;
@@ -124285,7 +124285,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (107:56) 
+// (109:56) 
 function create_if_block_1(ctx) {
 	let charstats;
 	let current;
@@ -124319,7 +124319,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (105:12) {#if tab === "char" && sub === "main"}
+// (107:12) {#if tab === "char" && sub === "main"}
 function create_if_block(ctx) {
 	let charmain;
 	let current;
@@ -124355,7 +124355,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (124:16) {#key sub}
+// (126:16) {#key sub}
 function create_key_block(ctx) {
 	let settings;
 	let current;
@@ -124599,6 +124599,12 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const setSub = id => {
+		// «Инвентарь · I» — нового экрана пока нет: закрыть меню и открыть инвентарь, как клавиша I
+		if (tab === "char" && id === "inv") {
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_6__.executeClient)("client.mainmenu.inventory");
+			return;
+		}
+
 		if (tab === "cases") (0,_cases_nav_js__WEBPACK_IMPORTED_MODULE_26__.go)(id); else $$invalidate(1, sub = id);
 	};
 
