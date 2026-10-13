@@ -71,6 +71,51 @@ gm.events.add('client.mainmenu.cars', (json) => {
     }
 });
 
+// Персонаж → Имущество: server.mainmenu.prop (Players/Phone/Property/MenuProperty.cs) + адрес по координатам из игры
+gm.events.add('client.mainmenu.propLoad', () => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.mainmenu.prop');
+});
+
+const addressAt = (pos) => {
+    if (!pos) return "";
+    const [x, y, z] = pos;
+    let street = "", zone = "";
+    try {
+        const s = mp.game.pathfind.getStreetNameAtCoord(x, y, z, 0, 0);
+        street = s && s.streetName ? mp.game.ui.getStreetNameFromHashKey(s.streetName) : "";
+    } catch (e) {}
+    try {
+        const zn = mp.game.zone.getNameOfZone(x, y, z);
+        zone = zn ? mp.game.ui.getLabelText(zn) : "";
+        if (zone === "NULL") zone = "";
+    } catch (e) {}
+    return [zone, street].filter(Boolean).join(", ");
+};
+
+gm.events.add('client.mainmenu.prop', (json) => {
+    try {
+        const data = JSON.parse(json);
+        (data.list || []).forEach((p) => {
+            p.where = addressAt(p.pos);
+            (p.cars || []).forEach((c) => { c.name = modelInfo(c.m).name; });
+        });
+        mp.gui.emmit(`window.listernEvent('mm.prop', ${JSON.stringify(JSON.stringify(data))})`);
+    } catch (e) {
+        mp.events.callRemote("client_trycatch", "player/mainmenu", "client.mainmenu.prop", e.toString());
+    }
+});
+
+gm.events.add('client.mainmenu.propPay', (kind, id, amount, src) => {
+    if (new Date().getTime() - (global.lastCheck || 0) < 1000) return;
+    global.lastCheck = new Date().getTime();
+    mp.events.callRemote('server.mainmenu.prop.pay', String(kind), Number(id) || 0, Math.floor(Number(amount) || 0), String(src));
+});
+
+gm.events.add('client.mainmenu.propSell', (kind, id) => {
+    mp.events.callRemote('server.mainmenu.prop.sell', String(kind), Number(id) || 0);
+});
+
 // Метка на карте из экранов меню (работы, имущество, штрафстоянка)
 gm.events.add('client.mainmenu.waypoint', (x, y) => {
     try { mp.game.ui.setNewWaypoint(Number(x) || 0, Number(y) || 0); } catch (e) {}

@@ -65,7 +65,9 @@
                 </div>
             </div>
             <div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: calc(0.75 * var(--srv-rem));">
-                {#if !skills.length}
+                {#if !skills.length && $profile.hasStats}
+                    <div class="t-muted" style="grid-column: 1 / -1; padding: calc(1 * var(--srv-rem)) 0;">Вы ещё не работали ни на одной работе — опыт появится после первых заданий.</div>
+                {:else if !skills.length}
                     {#each Array(8) as _}<div class="sk"><span class="skel" style="width: calc(6 * var(--srv-rem)); height: calc(6 * var(--srv-rem)); border-radius: 50%;"></span><span class="skel" style="width: 70%;"></span><span class="skel" style="width: 50%;"></span></div>{/each}
                 {:else}
                     {#each skills as s}

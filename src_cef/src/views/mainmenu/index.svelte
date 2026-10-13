@@ -18,6 +18,7 @@
     import CharVehicles from './screens/char/CharVehicles.svelte';
     import CharSkills from './screens/char/CharSkills.svelte';
     import CharJobs from './screens/char/CharJobs.svelte';
+    import CharProperty from './screens/char/CharProperty.svelte';
     import Shop from './screens/Shop.svelte';
     import RewardsBP from './screens/rewards/RewardsBP.svelte';
     import RewardsDaily from './screens/rewards/RewardsDaily.svelte';
@@ -107,6 +108,8 @@
                 <CharStats p={$profile} />
             {:else if tab === "char" && sub === "veh"}
                 <CharVehicles bind:this={screen} />
+            {:else if tab === "char" && sub === "prop"}
+                <CharProperty bind:this={screen} />
             {:else if tab === "char" && sub === "skills"}
                 <CharSkills />
             {:else if tab === "char" && sub === "jobs"}
