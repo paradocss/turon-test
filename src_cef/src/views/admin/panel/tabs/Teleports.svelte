@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import copy from 'copy-to-clipboard';
     import Btn from '../Btn.svelte';
     import { init, points, mypos, action } from '../store';
@@ -28,7 +29,7 @@
 
 <div class="ap-split">
     <div class="ap-col ap-grow">
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>Точки</h3>
             <div class="ap-grid">
                 {#each ($init.presets || []) as p}
@@ -37,7 +38,7 @@
             </div>
         </div>
 
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>По координатам</h3>
             <div class="ap-row">
                 <input class="w100" placeholder="X" bind:value={x} on:paste={e => { const t = e.clipboardData.getData('text'); if (/[\s,]/.test(t.trim())) { e.preventDefault(); paste(t); } }} />
@@ -48,7 +49,7 @@
             <div class="ap-muted">Можно вставить строку «x, y, z» в поле X целиком.</div>
         </div>
 
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>Моя позиция (mypos)</h3>
             <div class="ap-row">
                 <Btn cmd="mypos" on:click={() => action('mypos')}>Получить</Btn>

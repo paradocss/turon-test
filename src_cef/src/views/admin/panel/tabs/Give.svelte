@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
@@ -20,7 +21,7 @@
     const give = (name, amount) => action(name, { id: Number(targetId), amount: Number(amount) });
 </script>
 
-<div class="ap-card">
+<div class="ap-card" use:autohide>
     <h3>Получатель</h3>
     <div class="ap-row">
         <input class="w80" placeholder="ID" bind:value={targetId} />
@@ -29,7 +30,7 @@
 </div>
 
 <div class="ap-grid" style="grid-template-columns: repeat(2, 1fr); gap: 12px;">
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Деньги (givemoney)</h3>
         <div class="ap-row">
             <input class="w140" type="number" min="1" max={lim.money} bind:value={money} />
@@ -37,7 +38,7 @@
         </div>
         <div class="ap-muted">От 1 до {Number(lim.money).toLocaleString('ru-RU')}$</div>
     </div>
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>RedBucks (givereds)</h3>
         <div class="ap-row">
             <input class="w140" type="number" min="1" max={lim.reds} bind:value={reds} />
@@ -45,7 +46,7 @@
         </div>
         <div class="ap-muted">От 1 до {Number(lim.reds).toLocaleString('ru-RU')}</div>
     </div>
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Опыт (giveexp)</h3>
         <div class="ap-row">
             <input class="w140" type="number" min="1" max={lim.exp} bind:value={exp} />
@@ -53,7 +54,7 @@
         </div>
         <div class="ap-muted">От 1 до {lim.exp}</div>
     </div>
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Уровни (givelvl)</h3>
         <div class="ap-row">
             <input class="w140" type="number" min="1" max={lim.lvl} bind:value={lvl} />
@@ -61,7 +62,7 @@
         </div>
         <div class="ap-muted">От 1 до {lim.lvl}</div>
     </div>
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Бесплатный кейс (givecase)</h3>
         <div class="ap-row">
             <Select bind:value={caseId} options={[{ value: 0, label: 'Free Case #0' }, { value: 1, label: 'Free Case #1' }, { value: 2, label: 'Free Case #2' }]} />

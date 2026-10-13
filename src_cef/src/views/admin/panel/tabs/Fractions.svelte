@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
@@ -50,7 +51,7 @@
     </div>
 
     <div class="ap-col ap-grow ap-scroll">
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>Игрок</h3>
             <div class="ap-row">
                 <input class="w80" placeholder="ID" bind:value={targetId} />
@@ -58,7 +59,7 @@
             </div>
         </div>
         {#if frac}
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>{frac.name} (ID {frac.id})</h3>
                 <div class="ap-row">
                     <Btn cmd="setleader" kind="primary" disabled={!idOk} on:click={() => { action('setleader', { id: Number(targetId), frac: frac.id }); refresh(); }}>Назначить лидером (setleader)</Btn>
@@ -72,7 +73,7 @@
         {:else}
             <div class="ap-empty">Выберите фракцию слева, чтобы назначить лидера или ранг</div>
         {/if}
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>Исключение</h3>
             <div class="ap-row">
                 <Btn cmd="delleader" kind="danger" disabled={!idOk} on:click={() => { action('delleader', { id: Number(targetId) }); refresh(); }}>Снять лидера (delleader)</Btn>
@@ -80,7 +81,7 @@
             </div>
         </div>
         {#if frac}
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Онлайн во фракции ({members.length})</h3>
                 {#each members as m (m.id)}
                     <div class="ap-list-item selectable" on:click={() => targetId = String(m.id)}>

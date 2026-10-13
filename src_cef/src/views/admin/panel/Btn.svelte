@@ -12,6 +12,7 @@
 </script>
 
 <button class="ap-btn {kind}" class:off disabled={off}
+        data-cmd={cmd || null} data-denied={cmd && !a.ok ? '1' : null}
         title={!a.ok ? (a.min < 0 ? 'Только для директора' : `Требуется ${a.min} уровень администратора`) : title}
         on:click>
     <slot />

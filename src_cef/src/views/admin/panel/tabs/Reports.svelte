@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import Btn from '../Btn.svelte';
     import { init, action } from '../store';
     import { reportsData } from '@/views/player/reports/index';
@@ -53,7 +54,7 @@
         {#if !selected}
             <div class="ap-empty">Выберите репорт — он будет взят на вас (как в старом меню репортов)</div>
         {:else}
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Репорт №{selected.id}</h3>
                 <div style="margin-bottom: 6px">{selected.author}</div>
                 <div class="ap-muted" style="font-size: 14px; white-space: pre-wrap">{selected.text}</div>
@@ -61,7 +62,7 @@
                     <div style="margin-top: 8px"><span class="ap-badge gold">Взят: {selected.blockedBy}</span></div>
                 {/if}
             </div>
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Действия с автором</h3>
                 <div class="ap-row">
                     <Btn cmd="tp" on:click={() => action('report.tp', { rid: selected.id })}>К нему (tp)</Btn>
@@ -69,7 +70,7 @@
                     <Btn cmd="sp" on:click={() => action('report.sp', { rid: selected.id })}>Следить (sp)</Btn>
                 </div>
             </div>
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Ответ</h3>
                 <textarea class="w-full" rows="4" maxlength="290" placeholder="Текст ответа игроку…" bind:value={answer}></textarea>
                 <div class="ap-row" style="margin-top: 8px">

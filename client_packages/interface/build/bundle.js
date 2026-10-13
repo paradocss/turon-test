@@ -48324,7 +48324,7 @@ function create_if_block(ctx) {
 	return {
 		c() {
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*hint*/ ctx[4]);
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*hint*/ ctx[5]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ap-lock");
 		},
 		m(target, anchor) {
@@ -48332,7 +48332,7 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
 		},
 		p(ctx, dirty) {
-			if (dirty & /*hint*/ 16) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, /*hint*/ ctx[4]);
+			if (dirty & /*hint*/ 32) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, /*hint*/ ctx[5]);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
@@ -48344,13 +48344,15 @@ function create_fragment(ctx) {
 	let button;
 	let t;
 	let button_class_value;
+	let button_data_cmd_value;
+	let button_data_denied_value;
 	let button_title_value;
 	let current;
 	let mounted;
 	let dispose;
 	const default_slot_template = /*#slots*/ ctx[9].default;
 	const default_slot = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_slot)(default_slot_template, ctx, /*$$scope*/ ctx[8], null);
-	let if_block = /*hint*/ ctx[4] && create_if_block(ctx);
+	let if_block = /*hint*/ ctx[5] && create_if_block(ctx);
 
 	return {
 		c() {
@@ -48358,16 +48360,18 @@ function create_fragment(ctx) {
 			if (default_slot) default_slot.c();
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block) if_block.c();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value = "ap-btn " + /*kind*/ ctx[0]);
-			button.disabled = /*off*/ ctx[3];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value = "ap-btn " + /*kind*/ ctx[1]);
+			button.disabled = /*off*/ ctx[4];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "data-cmd", button_data_cmd_value = /*cmd*/ ctx[0] || null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "data-denied", button_data_denied_value = /*cmd*/ ctx[0] && !/*a*/ ctx[3].ok ? '1' : null);
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = !/*a*/ ctx[2].ok
-			? /*a*/ ctx[2].min < 0
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = !/*a*/ ctx[3].ok
+			? /*a*/ ctx[3].min < 0
 				? 'Только для директора'
-				: `Требуется ${/*a*/ ctx[2].min} уровень администратора`
-			: /*title*/ ctx[1]);
+				: `Требуется ${/*a*/ ctx[3].min} уровень администратора`
+			: /*title*/ ctx[2]);
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "off", /*off*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "off", /*off*/ ctx[4]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -48401,7 +48405,7 @@ function create_fragment(ctx) {
 				}
 			}
 
-			if (/*hint*/ ctx[4]) {
+			if (/*hint*/ ctx[5]) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 				} else {
@@ -48414,24 +48418,32 @@ function create_fragment(ctx) {
 				if_block = null;
 			}
 
-			if (!current || dirty & /*kind*/ 1 && button_class_value !== (button_class_value = "ap-btn " + /*kind*/ ctx[0])) {
+			if (!current || dirty & /*kind*/ 2 && button_class_value !== (button_class_value = "ap-btn " + /*kind*/ ctx[1])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value);
 			}
 
-			if (!current || dirty & /*off*/ 8) {
-				button.disabled = /*off*/ ctx[3];
+			if (!current || dirty & /*off*/ 16) {
+				button.disabled = /*off*/ ctx[4];
 			}
 
-			if (!current || dirty & /*a, title*/ 6 && button_title_value !== (button_title_value = !/*a*/ ctx[2].ok
-			? /*a*/ ctx[2].min < 0
+			if (!current || dirty & /*cmd*/ 1 && button_data_cmd_value !== (button_data_cmd_value = /*cmd*/ ctx[0] || null)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "data-cmd", button_data_cmd_value);
+			}
+
+			if (!current || dirty & /*cmd, a*/ 9 && button_data_denied_value !== (button_data_denied_value = /*cmd*/ ctx[0] && !/*a*/ ctx[3].ok ? '1' : null)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "data-denied", button_data_denied_value);
+			}
+
+			if (!current || dirty & /*a, title*/ 12 && button_title_value !== (button_title_value = !/*a*/ ctx[3].ok
+			? /*a*/ ctx[3].min < 0
 				? 'Только для директора'
-				: `Требуется ${/*a*/ ctx[2].min} уровень администратора`
-			: /*title*/ ctx[1])) {
+				: `Требуется ${/*a*/ ctx[3].min} уровень администратора`
+			: /*title*/ ctx[2])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value);
 			}
 
-			if (!current || dirty & /*kind, off*/ 9) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "off", /*off*/ ctx[3]);
+			if (!current || dirty & /*kind, off*/ 18) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "off", /*off*/ ctx[4]);
 			}
 		},
 		i(local) {
@@ -48470,36 +48482,36 @@ function instance($$self, $$props, $$invalidate) {
 	}
 
 	$$self.$$set = $$props => {
-		if ('cmd' in $$props) $$invalidate(5, cmd = $$props.cmd);
-		if ('kind' in $$props) $$invalidate(0, kind = $$props.kind);
+		if ('cmd' in $$props) $$invalidate(0, cmd = $$props.cmd);
+		if ('kind' in $$props) $$invalidate(1, kind = $$props.kind);
 		if ('disabled' in $$props) $$invalidate(6, disabled = $$props.disabled);
-		if ('title' in $$props) $$invalidate(1, title = $$props.title);
+		if ('title' in $$props) $$invalidate(2, title = $$props.title);
 		if ('$$scope' in $$props) $$invalidate(8, $$scope = $$props.$$scope);
 	};
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty & /*cmd, $init*/ 160) {
-			$: $$invalidate(2, a = cmd
+		if ($$self.$$.dirty & /*cmd, $init*/ 129) {
+			$: $$invalidate(3, a = cmd
 			? $init && $init.access && $init.access[cmd] || { ok: false, min: 9 }
 			: { ok: true, min: 0 });
 		}
 
-		if ($$self.$$.dirty & /*a*/ 4) {
-			$: $$invalidate(4, hint = a.ok ? '' : a.min < 0 ? 'дир.' : `${a.min} ур.`);
+		if ($$self.$$.dirty & /*a*/ 8) {
+			$: $$invalidate(5, hint = a.ok ? '' : a.min < 0 ? 'дир.' : `${a.min} ур.`);
 		}
 
-		if ($$self.$$.dirty & /*disabled, a*/ 68) {
-			$: $$invalidate(3, off = disabled || !a.ok);
+		if ($$self.$$.dirty & /*disabled, a*/ 72) {
+			$: $$invalidate(4, off = disabled || !a.ok);
 		}
 	};
 
-	return [kind, title, a, off, hint, cmd, disabled, $init, $$scope, slots, click_handler];
+	return [cmd, kind, title, a, off, hint, disabled, $init, $$scope, slots, click_handler];
 }
 
 class Btn extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { cmd: 5, kind: 0, disabled: 6, title: 1 });
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { cmd: 0, kind: 1, disabled: 6, title: 2 });
 	}
 }
 
@@ -49018,16 +49030,17 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./store */ "./src/views/admin/panel/store.js");
-/* harmony import */ var _tabs_Players_svelte__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./tabs/Players.svelte */ "./src/views/admin/panel/tabs/Players.svelte");
-/* harmony import */ var _tabs_Toggles_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./tabs/Toggles.svelte */ "./src/views/admin/panel/tabs/Toggles.svelte");
-/* harmony import */ var _tabs_Vehicles_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./tabs/Vehicles.svelte */ "./src/views/admin/panel/tabs/Vehicles.svelte");
-/* harmony import */ var _tabs_Teleports_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./tabs/Teleports.svelte */ "./src/views/admin/panel/tabs/Teleports.svelte");
-/* harmony import */ var _tabs_Reports_svelte__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./tabs/Reports.svelte */ "./src/views/admin/panel/tabs/Reports.svelte");
-/* harmony import */ var _tabs_Fractions_svelte__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./tabs/Fractions.svelte */ "./src/views/admin/panel/tabs/Fractions.svelte");
-/* harmony import */ var _tabs_Give_svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./tabs/Give.svelte */ "./src/views/admin/panel/tabs/Give.svelte");
-/* harmony import */ var _tabs_Server_svelte__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./tabs/Server.svelte */ "./src/views/admin/panel/tabs/Server.svelte");
-/* harmony import */ var _tabs_Logs_svelte__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./tabs/Logs.svelte */ "./src/views/admin/panel/tabs/Logs.svelte");
-/* harmony import */ var _views_player_reports_index__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @/views/player/reports/index */ "./src/views/player/reports/index.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _tabs_Players_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./tabs/Players.svelte */ "./src/views/admin/panel/tabs/Players.svelte");
+/* harmony import */ var _tabs_Toggles_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./tabs/Toggles.svelte */ "./src/views/admin/panel/tabs/Toggles.svelte");
+/* harmony import */ var _tabs_Vehicles_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./tabs/Vehicles.svelte */ "./src/views/admin/panel/tabs/Vehicles.svelte");
+/* harmony import */ var _tabs_Teleports_svelte__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./tabs/Teleports.svelte */ "./src/views/admin/panel/tabs/Teleports.svelte");
+/* harmony import */ var _tabs_Reports_svelte__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./tabs/Reports.svelte */ "./src/views/admin/panel/tabs/Reports.svelte");
+/* harmony import */ var _tabs_Fractions_svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./tabs/Fractions.svelte */ "./src/views/admin/panel/tabs/Fractions.svelte");
+/* harmony import */ var _tabs_Give_svelte__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./tabs/Give.svelte */ "./src/views/admin/panel/tabs/Give.svelte");
+/* harmony import */ var _tabs_Server_svelte__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./tabs/Server.svelte */ "./src/views/admin/panel/tabs/Server.svelte");
+/* harmony import */ var _tabs_Logs_svelte__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./tabs/Logs.svelte */ "./src/views/admin/panel/tabs/Logs.svelte");
+/* harmony import */ var _views_player_reports_index__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @/views/player/reports/index */ "./src/views/player/reports/index.js");
 /* src/views/admin/panel/index.svelte generated by Svelte v3.59.2 */
 
 
@@ -49047,13 +49060,14 @@ const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.global
 
 
 
+
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[10] = list[i];
+	child_ctx[11] = list[i];
 	return child_ctx;
 }
 
-// (80:20) {:else}
+// (84:20) {:else}
 function create_else_block_1(ctx) {
 	let div;
 
@@ -49073,7 +49087,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (76:20) {#if $init}
+// (80:20) {#if $init}
 function create_if_block_2(ctx) {
 	let div;
 	let t0_value = /*$init*/ ctx[2].name + "";
@@ -49085,7 +49099,7 @@ function create_if_block_2(ctx) {
 	let t4_value = /*$init*/ ctx[2].level + "";
 	let t4;
 	let t5;
-	let if_block = /*$state*/ ctx[3].restartLeft > 0 && create_if_block_3(ctx);
+	let if_block = /*$state*/ ctx[4].restartLeft > 0 && create_if_block_3(ctx);
 
 	return {
 		c() {
@@ -49114,7 +49128,7 @@ function create_if_block_2(ctx) {
 			if (dirty & /*$init*/ 4 && t2_value !== (t2_value = /*$init*/ ctx[2].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
 			if (dirty & /*$init*/ 4 && t4_value !== (t4_value = /*$init*/ ctx[2].level + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
 
-			if (/*$state*/ ctx[3].restartLeft > 0) {
+			if (/*$state*/ ctx[4].restartLeft > 0) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 				} else {
@@ -49134,11 +49148,11 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (78:28) {#if $state.restartLeft > 0}
+// (82:28) {#if $state.restartLeft > 0}
 function create_if_block_3(ctx) {
 	let span;
 	let t0;
-	let t1_value = Math.ceil(/*$state*/ ctx[3].restartLeft / 60) + "";
+	let t1_value = Math.ceil(/*$state*/ ctx[4].restartLeft / 60) + "";
 	let t1;
 	let t2;
 
@@ -49157,7 +49171,7 @@ function create_if_block_3(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
 		},
 		p(ctx, dirty) {
-			if (dirty & /*$state*/ 8 && t1_value !== (t1_value = Math.ceil(/*$state*/ ctx[3].restartLeft / 60) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty & /*$state*/ 16 && t1_value !== (t1_value = Math.ceil(/*$state*/ ctx[4].restartLeft / 60) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
@@ -49165,10 +49179,10 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (92:24) {#if tab.id === 'reports' && $reportsData.length}
+// (96:24) {#if tab.id === 'reports' && $reportsData.length}
 function create_if_block_1(ctx) {
 	let span;
-	let t_value = /*$reportsData*/ ctx[4].length + "";
+	let t_value = /*$reportsData*/ ctx[5].length + "";
 	let t;
 
 	return {
@@ -49182,7 +49196,7 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
 		},
 		p(ctx, dirty) {
-			if (dirty & /*$reportsData*/ 16 && t_value !== (t_value = /*$reportsData*/ ctx[4].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			if (dirty & /*$reportsData*/ 32 && t_value !== (t_value = /*$reportsData*/ ctx[5].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
@@ -49190,20 +49204,20 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (89:16) {#each tabs as tab}
+// (93:16) {#each visibleTabs as tab}
 function create_each_block(ctx) {
 	let div;
 	let span;
-	let t0_value = /*tab*/ ctx[10].name + "";
+	let t0_value = /*tab*/ ctx[11].name + "";
 	let t0;
 	let t1;
 	let t2;
 	let mounted;
 	let dispose;
-	let if_block = /*tab*/ ctx[10].id === 'reports' && /*$reportsData*/ ctx[4].length && create_if_block_1(ctx);
+	let if_block = /*tab*/ ctx[11].id === 'reports' && /*$reportsData*/ ctx[5].length && create_if_block_1(ctx);
 
 	function click_handler() {
-		return /*click_handler*/ ctx[8](/*tab*/ ctx[10]);
+		return /*click_handler*/ ctx[8](/*tab*/ ctx[11]);
 	}
 
 	return {
@@ -49215,7 +49229,7 @@ function create_each_block(ctx) {
 			if (if_block) if_block.c();
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ap-tab");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*tab*/ ctx[10].id === /*current*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*tab*/ ctx[11].id === /*current*/ ctx[0]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
@@ -49232,8 +49246,9 @@ function create_each_block(ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
+			if (dirty & /*visibleTabs*/ 2 && t0_value !== (t0_value = /*tab*/ ctx[11].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
 
-			if (/*tab*/ ctx[10].id === 'reports' && /*$reportsData*/ ctx[4].length) {
+			if (/*tab*/ ctx[11].id === 'reports' && /*$reportsData*/ ctx[5].length) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 				} else {
@@ -49246,8 +49261,8 @@ function create_each_block(ctx) {
 				if_block = null;
 			}
 
-			if (dirty & /*tabs, current*/ 33) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*tab*/ ctx[10].id === /*current*/ ctx[0]);
+			if (dirty & /*visibleTabs, current*/ 3) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*tab*/ ctx[11].id === /*current*/ ctx[0]);
 			}
 		},
 		d(detaching) {
@@ -49259,7 +49274,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (101:16) {:else}
+// (105:16) {:else}
 function create_else_block(ctx) {
 	let div;
 
@@ -49281,12 +49296,12 @@ function create_else_block(ctx) {
 	};
 }
 
-// (99:16) {#if $init}
+// (103:16) {#if $init}
 function create_if_block(ctx) {
 	let switch_instance;
 	let switch_instance_anchor;
 	let current;
-	var switch_value = /*active*/ ctx[1].comp;
+	var switch_value = /*active*/ ctx[3].comp;
 
 	function switch_props(ctx) {
 		return {};
@@ -49307,7 +49322,7 @@ function create_if_block(ctx) {
 			current = true;
 		},
 		p(ctx, dirty) {
-			if (dirty & /*active*/ 2 && switch_value !== (switch_value = /*active*/ ctx[1].comp)) {
+			if (dirty & /*active*/ 8 && switch_value !== (switch_value = /*active*/ ctx[3].comp)) {
 				if (switch_instance) {
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 					const old_component = switch_instance;
@@ -49377,7 +49392,7 @@ function create_fragment(ctx) {
 
 	let current_block_type = select_block_type(ctx, -1);
 	let if_block0 = current_block_type(ctx);
-	let each_value = /*tabs*/ ctx[5];
+	let each_value = /*visibleTabs*/ ctx[1];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value.length; i += 1) {
@@ -49485,8 +49500,8 @@ function create_fragment(ctx) {
 				}
 			}
 
-			if (dirty & /*tabs, current, select, $reportsData*/ 113) {
-				each_value = /*tabs*/ ctx[5];
+			if (dirty & /*visibleTabs, current, select, $reportsData*/ 99) {
+				each_value = /*visibleTabs*/ ctx[1];
 				let i;
 
 				for (i = 0; i < each_value.length; i += 1) {
@@ -49558,52 +49573,97 @@ let lastTab = null;
 let LS_KEY = 'adminpanel.tab';
 
 function instance($$self, $$props, $$invalidate) {
+	let visibleTabs;
 	let active;
 	let $init;
 	let $state;
 	let $reportsData;
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.init, $$value => $$invalidate(2, $init = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.state, $$value => $$invalidate(3, $state = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_14__.reportsData, $$value => $$invalidate(4, $reportsData = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.state, $$value => $$invalidate(4, $state = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_15__.reportsData, $$value => $$invalidate(5, $reportsData = $$value));
 
 	const tabs = [
 		{
 			id: 'players',
 			name: 'Игроки',
-			comp: _tabs_Players_svelte__WEBPACK_IMPORTED_MODULE_5__.default
+			comp: _tabs_Players_svelte__WEBPACK_IMPORTED_MODULE_6__.default,
+			cmds: [
+				'tp',
+				'metp',
+				'sp',
+				'sethp',
+				'revive',
+				'givemoney',
+				'additem',
+				'givegun',
+				'jail',
+				'unjail',
+				'mute',
+				'unmute',
+				'warn',
+				'kick',
+				'ban',
+				'hardban',
+				'givevip',
+				'setadmin'
+			]
 		},
 		{
 			id: 'toggles',
 			name: 'Переключатели',
-			comp: _tabs_Toggles_svelte__WEBPACK_IMPORTED_MODULE_6__.default
+			comp: _tabs_Toggles_svelte__WEBPACK_IMPORTED_MODULE_7__.default,
+			cmds: ['noclip', 'agm', 'hideme', 'hidenick', 'esp']
 		},
 		{
 			id: 'vehicles',
 			name: 'Транспорт',
-			comp: _tabs_Vehicles_svelte__WEBPACK_IMPORTED_MODULE_7__.default
+			comp: _tabs_Vehicles_svelte__WEBPACK_IMPORTED_MODULE_8__.default,
+			cmds: ['veh', 'fixcar', 'flip', 'delveh', 'delmyveh', 'afuel']
 		},
 		{
 			id: 'teleports',
 			name: 'Телепорты',
-			comp: _tabs_Teleports_svelte__WEBPACK_IMPORTED_MODULE_8__.default
+			comp: _tabs_Teleports_svelte__WEBPACK_IMPORTED_MODULE_9__.default,
+			cmds: ['tpc', 'mypos']
 		},
 		{
 			id: 'reports',
 			name: 'Репорты',
-			comp: _tabs_Reports_svelte__WEBPACK_IMPORTED_MODULE_9__.default
+			comp: _tabs_Reports_svelte__WEBPACK_IMPORTED_MODULE_10__.default
 		},
 		{
 			id: 'fractions',
 			name: 'Фракции',
-			comp: _tabs_Fractions_svelte__WEBPACK_IMPORTED_MODULE_10__.default
+			comp: _tabs_Fractions_svelte__WEBPACK_IMPORTED_MODULE_11__.default,
+			cmds: ['setleader', 'setfracrank', 'delleader', 'delfrac']
 		},
-		{ id: 'give', name: 'Выдача', comp: _tabs_Give_svelte__WEBPACK_IMPORTED_MODULE_11__.default },
+		{
+			id: 'give',
+			name: 'Выдача',
+			comp: _tabs_Give_svelte__WEBPACK_IMPORTED_MODULE_12__.default,
+			cmds: ['givemoney', 'givereds', 'giveexp', 'givelvl', 'givecase']
+		},
 		{
 			id: 'server',
 			name: 'Сервер',
-			comp: _tabs_Server_svelte__WEBPACK_IMPORTED_MODULE_12__.default
+			comp: _tabs_Server_svelte__WEBPACK_IMPORTED_MODULE_13__.default,
+			cmds: [
+				'global',
+				'saveserver',
+				'payday',
+				'restart',
+				'MoneyMultiplier',
+				'expmultiplier',
+				'sw',
+				'st'
+			]
 		},
-		{ id: 'logs', name: 'Логи', comp: _tabs_Logs_svelte__WEBPACK_IMPORTED_MODULE_13__.default }
+		{
+			id: 'logs',
+			name: 'Логи',
+			comp: _tabs_Logs_svelte__WEBPACK_IMPORTED_MODULE_14__.default,
+			cmds: ['alog']
+		}
 	];
 
 	// Последняя вкладка: в памяти интерфейса (живёт всю игровую сессию) + localStorage, если он работает
@@ -49655,18 +49715,27 @@ function instance($$self, $$props, $$invalidate) {
 	const click_handler = tab => select(tab.id);
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty & /*current*/ 1) {
-			$: $$invalidate(1, active = tabs.find(t => t.id === current) || tabs[0]);
+		if ($$self.$$.dirty & /*$init*/ 4) {
+			// Вкладки по уровню: «Репорты» видны всем админам, остальные — если доступно хоть одно действие
+			$: $$invalidate(1, visibleTabs = $init ? tabs.filter(t => (0,_access__WEBPACK_IMPORTED_MODULE_5__.canAny)($init, t.cmds)) : tabs);
+		}
+
+		if ($$self.$$.dirty & /*$init, visibleTabs, current*/ 7) {
+			$: if ($init && visibleTabs.length && !visibleTabs.find(t => t.id === current)) $$invalidate(0, current = visibleTabs[0].id);
+		}
+
+		if ($$self.$$.dirty & /*visibleTabs, current*/ 3) {
+			$: $$invalidate(3, active = visibleTabs.find(t => t.id === current) || visibleTabs[0] || tabs[0]);
 		}
 	};
 
 	return [
 		current,
-		active,
+		visibleTabs,
 		$init,
+		active,
 		$state,
 		$reportsData,
-		tabs,
 		select,
 		onKey,
 		click_handler
@@ -49700,11 +49769,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
 /* src/views/admin/panel/tabs/Fractions.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -49724,7 +49795,7 @@ function get_each_context_1(ctx, list, i) {
 	return child_ctx;
 }
 
-// (38:20) {#each fracList as f (f.id)}
+// (39:20) {#each fracList as f (f.id)}
 function create_each_block_1(key_1, ctx) {
 	let tr;
 	let td0;
@@ -49822,7 +49893,7 @@ function create_each_block_1(key_1, ctx) {
 	};
 }
 
-// (72:8) {:else}
+// (73:8) {:else}
 function create_else_block_1(ctx) {
 	let div;
 
@@ -49844,7 +49915,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (60:8) {#if frac}
+// (61:8) {#if frac}
 function create_if_block_1(ctx) {
 	let div3;
 	let h3;
@@ -49865,9 +49936,12 @@ function create_if_block_1(ctx) {
 	let btn1;
 	let t7;
 	let div2;
+	let autohide_action;
 	let current;
+	let mounted;
+	let dispose;
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "setleader",
 				kind: "primary",
@@ -49891,10 +49965,10 @@ function create_if_block_1(ctx) {
 		select_props.value = /*rank*/ ctx[4];
 	}
 
-	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select_props });
+	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select, 'value', select_value_binding));
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "setfracrank",
 				disabled: !/*idOk*/ ctx[5],
@@ -49947,6 +50021,11 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
 			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div3));
+				mounted = true;
+			}
 		},
 		p(ctx, dirty) {
 			if ((!current || dirty & /*frac*/ 4) && t0_value !== (t0_value = /*frac*/ ctx[2].name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
@@ -49996,11 +50075,13 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(select);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn1);
+			mounted = false;
+			dispose();
 		}
 	};
 }
 
-// (64:20) <Btn cmd="setleader" kind="primary" disabled={!idOk} on:click={() => { action('setleader', { id: Number(targetId), frac: frac.id }); refresh(); }}>
+// (65:20) <Btn cmd="setleader" kind="primary" disabled={!idOk} on:click={() => { action('setleader', { id: Number(targetId), frac: frac.id }); refresh(); }}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -50017,7 +50098,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (68:20) <Btn cmd="setfracrank" disabled={!idOk} on:click={() => { action('setfracrank', { id: Number(targetId), rank: Number(rank) }); refresh(); }}>
+// (69:20) <Btn cmd="setfracrank" disabled={!idOk} on:click={() => { action('setfracrank', { id: Number(targetId), rank: Number(rank) }); refresh(); }}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -50034,7 +50115,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (78:16) <Btn cmd="delleader" kind="danger" disabled={!idOk} on:click={() => { action('delleader', { id: Number(targetId) }); refresh(); }}>
+// (79:16) <Btn cmd="delleader" kind="danger" disabled={!idOk} on:click={() => { action('delleader', { id: Number(targetId) }); refresh(); }}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -50051,7 +50132,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (79:16) <Btn cmd="delfrac" kind="danger" disabled={!idOk} on:click={() => { action('delfrac', { id: Number(targetId) }); refresh(); }}>
+// (80:16) <Btn cmd="delfrac" kind="danger" disabled={!idOk} on:click={() => { action('delfrac', { id: Number(targetId) }); refresh(); }}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -50068,7 +50149,7 @@ function create_default_slot(ctx) {
 	};
 }
 
-// (82:8) {#if frac}
+// (83:8) {#if frac}
 function create_if_block(ctx) {
 	let div;
 	let h3;
@@ -50079,6 +50160,9 @@ function create_if_block(ctx) {
 	let t3;
 	let each_blocks = [];
 	let each_1_lookup = new Map();
+	let autohide_action;
+	let mounted;
+	let dispose;
 	let each_value = /*members*/ ctx[7];
 	const get_key = ctx => /*m*/ ctx[21].id;
 
@@ -50130,6 +50214,11 @@ function create_if_block(ctx) {
 			if (each_1_else) {
 				each_1_else.m(div, null);
 			}
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div));
+				mounted = true;
+			}
 		},
 		p(ctx, dirty) {
 			if (dirty & /*members*/ 128 && t1_value !== (t1_value = /*members*/ ctx[7].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
@@ -50158,11 +50247,13 @@ function create_if_block(ctx) {
 			}
 
 			if (each_1_else) each_1_else.d();
+			mounted = false;
+			dispose();
 		}
 	};
 }
 
-// (89:16) {:else}
+// (90:16) {:else}
 function create_else_block(ctx) {
 	let div;
 
@@ -50182,7 +50273,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (85:16) {#each members as m (m.id)}
+// (86:16) {#each members as m (m.id)}
 function create_each_block(key_1, ctx) {
 	let div;
 	let span0;
@@ -50286,6 +50377,7 @@ function create_fragment(ctx) {
 	: 'введите ID игрока')) + "";
 
 	let t15;
+	let autohide_action;
 	let t16;
 	let current_block_type_index;
 	let if_block0;
@@ -50297,6 +50389,7 @@ function create_fragment(ctx) {
 	let btn0;
 	let t20;
 	let btn1;
+	let autohide_action_1;
 	let t21;
 	let current;
 	let mounted;
@@ -50321,7 +50414,7 @@ function create_fragment(ctx) {
 	current_block_type_index = select_block_type(ctx, -1);
 	if_block0 = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "delleader",
 				kind: "danger",
@@ -50333,7 +50426,7 @@ function create_fragment(ctx) {
 
 	btn0.$on("click", /*click_handler_4*/ ctx[18]);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "delfrac",
 				kind: "danger",
@@ -50462,7 +50555,9 @@ function create_fragment(ctx) {
 			if (!mounted) {
 				dispose = [
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[11]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[13])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[13]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div4)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div6))
 				];
 
 				mounted = true;
@@ -50583,12 +50678,12 @@ function instance($$self, $$props, $$invalidate) {
 	let idOk;
 	let $players;
 	let $fractions;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.players, $$value => $$invalidate(9, $players = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.fractions, $$value => $$invalidate(10, $fractions = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.players, $$value => $$invalidate(9, $players = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.fractions, $$value => $$invalidate(10, $fractions = $$value));
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onMount)(() => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('fractions');
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('players');
+	(0,svelte__WEBPACK_IMPORTED_MODULE_3__.onMount)(() => {
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('fractions');
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('players');
 	});
 
 	let selectedFrac = null;
@@ -50597,13 +50692,13 @@ function instance($$self, $$props, $$invalidate) {
 
 	const refresh = () => setTimeout(
 		() => {
-			(0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('fractions');
-			(0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('players');
+			(0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('fractions');
+			(0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('players');
 		},
 		600
 	);
 
-	const click_handler = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('fractions');
+	const click_handler = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('fractions');
 
 	const click_handler_1 = f => {
 		$$invalidate(0, selectedFrac = f.id);
@@ -50616,7 +50711,7 @@ function instance($$self, $$props, $$invalidate) {
 	}
 
 	const click_handler_2 = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('setleader', { id: Number(targetId), frac: frac.id });
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('setleader', { id: Number(targetId), frac: frac.id });
 		refresh();
 	};
 
@@ -50628,17 +50723,17 @@ function instance($$self, $$props, $$invalidate) {
 	}
 
 	const click_handler_3 = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('setfracrank', { id: Number(targetId), rank: Number(rank) });
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('setfracrank', { id: Number(targetId), rank: Number(rank) });
 		refresh();
 	};
 
 	const click_handler_4 = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('delleader', { id: Number(targetId) });
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('delleader', { id: Number(targetId) });
 		refresh();
 	};
 
 	const click_handler_5 = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('delfrac', { id: Number(targetId) });
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('delfrac', { id: Number(targetId) });
 		refresh();
 	};
 
@@ -50728,11 +50823,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
 /* src/views/admin/panel/tabs/Give.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -50756,7 +50853,7 @@ function create_default_slot_4(ctx) {
 	};
 }
 
-// (44:12) <Btn cmd="givereds" disabled={!idOk} on:click={() => give('givereds', reds)}>
+// (45:12) <Btn cmd="givereds" disabled={!idOk} on:click={() => give('givereds', reds)}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -50773,7 +50870,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (52:12) <Btn cmd="giveexp" disabled={!idOk} on:click={() => give('giveexp', exp)}>
+// (53:12) <Btn cmd="giveexp" disabled={!idOk} on:click={() => give('giveexp', exp)}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -50790,7 +50887,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (60:12) <Btn cmd="givelvl" disabled={!idOk} on:click={() => give('givelvl', lvl)}>
+// (61:12) <Btn cmd="givelvl" disabled={!idOk} on:click={() => give('givelvl', lvl)}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -50807,7 +50904,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (68:12) <Btn cmd="givecase" disabled={!idOk} on:click={() => action('givecase', { id: Number(targetId), caseid: Number(caseId) })}>
+// (69:12) <Btn cmd="givecase" disabled={!idOk} on:click={() => action('givecase', { id: Number(targetId), caseid: Number(caseId) })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -50840,6 +50937,7 @@ function create_fragment(ctx) {
 		: 'введите ID игрока') + "";
 
 	let t3;
+	let autohide_action;
 	let t4;
 	let div16;
 	let div4;
@@ -50856,6 +50954,7 @@ function create_fragment(ctx) {
 	let t10_value = Number(/*lim*/ ctx[6].money).toLocaleString('ru-RU') + "";
 	let t10;
 	let t11;
+	let autohide_action_1;
 	let t12;
 	let div7;
 	let h32;
@@ -50870,6 +50969,7 @@ function create_fragment(ctx) {
 	let t17;
 	let t18_value = Number(/*lim*/ ctx[6].reds).toLocaleString('ru-RU') + "";
 	let t18;
+	let autohide_action_2;
 	let t19;
 	let div10;
 	let h33;
@@ -50884,6 +50984,7 @@ function create_fragment(ctx) {
 	let t24;
 	let t25_value = /*lim*/ ctx[6].exp + "";
 	let t25;
+	let autohide_action_3;
 	let t26;
 	let div13;
 	let h34;
@@ -50898,6 +50999,7 @@ function create_fragment(ctx) {
 	let t31;
 	let t32_value = /*lim*/ ctx[6].lvl + "";
 	let t32;
+	let autohide_action_4;
 	let t33;
 	let div15;
 	let h35;
@@ -50907,11 +51009,12 @@ function create_fragment(ctx) {
 	let updating_value;
 	let t36;
 	let btn4;
+	let autohide_action_5;
 	let current;
 	let mounted;
 	let dispose;
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givemoney",
 				disabled: !/*idOk*/ ctx[7],
@@ -50922,7 +51025,7 @@ function create_fragment(ctx) {
 
 	btn0.$on("click", /*click_handler*/ ctx[14]);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givereds",
 				disabled: !/*idOk*/ ctx[7],
@@ -50933,7 +51036,7 @@ function create_fragment(ctx) {
 
 	btn1.$on("click", /*click_handler_1*/ ctx[16]);
 
-	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "giveexp",
 				disabled: !/*idOk*/ ctx[7],
@@ -50944,7 +51047,7 @@ function create_fragment(ctx) {
 
 	btn2.$on("click", /*click_handler_2*/ ctx[18]);
 
-	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givelvl",
 				disabled: !/*idOk*/ ctx[7],
@@ -50971,10 +51074,10 @@ function create_fragment(ctx) {
 		select_props.value = /*caseId*/ ctx[5];
 	}
 
-	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select_props });
+	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select, 'value', select_value_binding));
 
-	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givecase",
 				disabled: !/*idOk*/ ctx[7],
@@ -51175,10 +51278,16 @@ function create_fragment(ctx) {
 			if (!mounted) {
 				dispose = [
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[12]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div1)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[13]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div4)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input2, "input", /*input2_input_handler*/ ctx[15]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_2 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div7)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input3, "input", /*input3_input_handler*/ ctx[17]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input4, "input", /*input4_input_handler*/ ctx[19])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_3 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div10)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input4, "input", /*input4_input_handler*/ ctx[19]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_4 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div13)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_5 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div15))
 				];
 
 				mounted = true;
@@ -51326,10 +51435,10 @@ function instance($$self, $$props, $$invalidate) {
 	let $init;
 	let $players;
 	let $selectedId;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.init, $$value => $$invalidate(10, $init = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.players, $$value => $$invalidate(11, $players = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.selectedId, $$value => $$invalidate(23, $selectedId = $$value));
-	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onMount)(() => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('players'));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.init, $$value => $$invalidate(10, $init = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.players, $$value => $$invalidate(11, $players = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.selectedId, $$value => $$invalidate(23, $selectedId = $$value));
+	(0,svelte__WEBPACK_IMPORTED_MODULE_3__.onMount)(() => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('players'));
 	let targetId = $selectedId >= 0 ? String($selectedId) : '';
 	let money = 10000;
 	let reds = 100;
@@ -51337,7 +51446,7 @@ function instance($$self, $$props, $$invalidate) {
 	let lvl = 1;
 	let caseId = 0;
 
-	const give = (name, amount) => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)(name, {
+	const give = (name, amount) => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)(name, {
 		id: Number(targetId),
 		amount: Number(amount)
 	});
@@ -51380,7 +51489,7 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(5, caseId);
 	}
 
-	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('givecase', {
+	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('givecase', {
 		id: Number(targetId),
 		caseid: Number(caseId)
 	});
@@ -52048,11 +52157,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
 /* src/views/admin/panel/tabs/Players.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -52066,7 +52177,7 @@ function get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (81:40) {#if p.admin > 0}
+// (82:40) {#if p.admin > 0}
 function create_if_block_9(ctx) {
 	let span;
 	let t0;
@@ -52094,7 +52205,7 @@ function create_if_block_9(ctx) {
 	};
 }
 
-// (78:20) {#each filtered as p (p.id)}
+// (79:20) {#each filtered as p (p.id)}
 function create_each_block(key_1, ctx) {
 	let tr;
 	let td0;
@@ -52224,7 +52335,7 @@ function create_each_block(key_1, ctx) {
 	};
 }
 
-// (90:12) {#if !filtered.length}
+// (91:12) {#if !filtered.length}
 function create_if_block_8(ctx) {
 	let div;
 
@@ -52243,7 +52354,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (99:8) {:else}
+// (100:8) {:else}
 function create_else_block(ctx) {
 	let div15;
 	let div3;
@@ -52347,6 +52458,7 @@ function create_else_block(ctx) {
 	let t62;
 	let t63_value = (/*$card*/ ctx[26].inVehicle ? 'да' : 'нет') + "";
 	let t63;
+	let autohide_action;
 	let t64;
 	let div18;
 	let h30;
@@ -52367,6 +52479,7 @@ function create_else_block(ctx) {
 	let input0_max_value;
 	let t72;
 	let btn5;
+	let autohide_action_1;
 	let t73;
 	let div22;
 	let h31;
@@ -52394,6 +52507,7 @@ function create_else_block(ctx) {
 	let input4;
 	let t84;
 	let btn7;
+	let autohide_action_2;
 	let t85;
 	let div28;
 	let h32;
@@ -52438,6 +52552,7 @@ function create_else_block(ctx) {
 	let label_title_value;
 	let t104;
 	let btn14;
+	let autohide_action_3;
 	let t105;
 	let div31;
 	let h33;
@@ -52459,6 +52574,7 @@ function create_else_block(ctx) {
 	let updating_value_3;
 	let t115;
 	let btn16;
+	let autohide_action_4;
 	let current;
 	let mounted;
 	let dispose;
@@ -52469,7 +52585,7 @@ function create_else_block(ctx) {
 	let if_block4 = /*$card*/ ctx[26].mute > 0 && create_if_block_3(ctx);
 	let if_block5 = /*$card*/ ctx[26].reds >= 0 && create_if_block_2(ctx);
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "tp",
 				$$slots: { default: [create_default_slot_16] },
@@ -52479,7 +52595,7 @@ function create_else_block(ctx) {
 
 	btn0.$on("click", /*click_handler_3*/ ctx[39]);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "metp",
 				$$slots: { default: [create_default_slot_15] },
@@ -52489,7 +52605,7 @@ function create_else_block(ctx) {
 
 	btn1.$on("click", /*click_handler_4*/ ctx[40]);
 
-	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "sp",
 				$$slots: { default: [create_default_slot_14] },
@@ -52499,7 +52615,7 @@ function create_else_block(ctx) {
 
 	btn2.$on("click", /*click_handler_5*/ ctx[41]);
 
-	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "sethp",
 				kind: "green",
@@ -52510,7 +52626,7 @@ function create_else_block(ctx) {
 
 	btn3.$on("click", /*click_handler_6*/ ctx[42]);
 
-	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "revive",
 				kind: "green",
@@ -52521,7 +52637,7 @@ function create_else_block(ctx) {
 
 	btn4.$on("click", /*click_handler_7*/ ctx[43]);
 
-	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givemoney",
 				$$slots: { default: [create_default_slot_11] },
@@ -52546,10 +52662,10 @@ function create_else_block(ctx) {
 		select0_props.value = /*itemId*/ ctx[5];
 	}
 
-	select0 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select0_props });
+	select0 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select0_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select0, 'value', select0_value_binding));
 
-	btn6 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn6 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "additem",
 				disabled: !/*itemId*/ ctx[5],
@@ -52574,10 +52690,10 @@ function create_else_block(ctx) {
 		select1_props.value = /*weaponId*/ ctx[8];
 	}
 
-	select1 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select1_props });
+	select1 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select1_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select1, 'value', select1_value_binding));
 
-	btn7 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn7 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givegun",
 				disabled: !/*weaponId*/ ctx[8],
@@ -52588,7 +52704,7 @@ function create_else_block(ctx) {
 
 	btn7.$on("click", /*click_handler_10*/ ctx[53]);
 
-	btn8 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn8 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "jail",
 				kind: "danger",
@@ -52600,7 +52716,7 @@ function create_else_block(ctx) {
 
 	btn8.$on("click", /*click_handler_11*/ ctx[56]);
 
-	btn9 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn9 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "unjail",
 				$$slots: { default: [create_default_slot_7] },
@@ -52610,7 +52726,7 @@ function create_else_block(ctx) {
 
 	btn9.$on("click", /*click_handler_12*/ ctx[57]);
 
-	btn10 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn10 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "mute",
 				kind: "danger",
@@ -52622,7 +52738,7 @@ function create_else_block(ctx) {
 
 	btn10.$on("click", /*click_handler_13*/ ctx[60]);
 
-	btn11 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn11 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "unmute",
 				$$slots: { default: [create_default_slot_5] },
@@ -52632,7 +52748,7 @@ function create_else_block(ctx) {
 
 	btn11.$on("click", /*click_handler_14*/ ctx[61]);
 
-	btn12 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn12 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "warn",
 				kind: "danger",
@@ -52644,7 +52760,7 @@ function create_else_block(ctx) {
 
 	btn12.$on("click", /*click_handler_15*/ ctx[63]);
 
-	btn13 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn13 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "kick",
 				kind: "danger",
@@ -52656,7 +52772,7 @@ function create_else_block(ctx) {
 
 	btn13.$on("click", /*click_handler_16*/ ctx[65]);
 
-	btn14 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn14 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: /*banHard*/ ctx[18] ? 'hardban' : 'ban',
 				kind: "danger",
@@ -52680,10 +52796,10 @@ function create_else_block(ctx) {
 		select2_props.value = /*vipRank*/ ctx[20];
 	}
 
-	select2 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select2_props });
+	select2 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select2_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select2, 'value', select2_value_binding));
 
-	btn15 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn15 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "givevip",
 				$$slots: { default: [create_default_slot_1] },
@@ -52705,10 +52821,10 @@ function create_else_block(ctx) {
 		select3_props.value = /*adminLevel*/ ctx[19];
 	}
 
-	select3 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select3_props });
+	select3 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select3_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select3, 'value', select3_value_binding));
 
-	btn16 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn16 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "setadmin",
 				kind: "danger",
@@ -53232,11 +53348,14 @@ function create_else_block(ctx) {
 			if (!mounted) {
 				dispose = [
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[38]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div15)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[44]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div18)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[46]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input2, "input", /*input2_input_handler*/ ctx[48]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input3, "input", /*input3_input_handler*/ ctx[49]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input4, "input", /*input4_input_handler*/ ctx[52]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_2 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div22)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input5, "input", /*input5_input_handler*/ ctx[54]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input6, "input", /*input6_input_handler*/ ctx[55]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input7, "input", /*input7_input_handler*/ ctx[58]),
@@ -53246,7 +53365,9 @@ function create_else_block(ctx) {
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input11, "input", /*input11_input_handler*/ ctx[66]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input12, "input", /*input12_input_handler*/ ctx[67]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input13, "change", /*input13_change_handler*/ ctx[68]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input14, "input", /*input14_input_handler*/ ctx[71])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_3 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div28)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input14, "input", /*input14_input_handler*/ ctx[71]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_4 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div31))
 				];
 
 				mounted = true;
@@ -53700,7 +53821,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (97:25) 
+// (98:25) 
 function create_if_block_1(ctx) {
 	let div;
 
@@ -53722,7 +53843,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (95:8) {#if $selectedId < 0}
+// (96:8) {#if $selectedId < 0}
 function create_if_block(ctx) {
 	let div;
 
@@ -53744,7 +53865,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (106:28) {#if $card.admin > 0}
+// (107:28) {#if $card.admin > 0}
 function create_if_block_7(ctx) {
 	let span;
 	let t0;
@@ -53772,7 +53893,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (107:28) {#if $card.vip > 0}
+// (108:28) {#if $card.vip > 0}
 function create_if_block_6(ctx) {
 	let span;
 	let t0;
@@ -53812,7 +53933,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (108:28) {#if $card.dead}
+// (109:28) {#if $card.dead}
 function create_if_block_5(ctx) {
 	let span;
 
@@ -53831,7 +53952,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (109:28) {#if $card.demorgan > 0}
+// (110:28) {#if $card.demorgan > 0}
 function create_if_block_4(ctx) {
 	let span;
 	let t0;
@@ -53862,7 +53983,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (110:28) {#if $card.mute > 0}
+// (111:28) {#if $card.mute > 0}
 function create_if_block_3(ctx) {
 	let span;
 	let t0;
@@ -53893,7 +54014,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (125:20) {#if $card.reds >= 0}
+// (126:20) {#if $card.reds >= 0}
 function create_if_block_2(ctx) {
 	let div;
 	let span;
@@ -53924,7 +54045,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (133:20) <Btn cmd="tp" on:click={() => run('tp')}>
+// (134:20) <Btn cmd="tp" on:click={() => run('tp')}>
 function create_default_slot_16(ctx) {
 	let t;
 
@@ -53941,7 +54062,7 @@ function create_default_slot_16(ctx) {
 	};
 }
 
-// (134:20) <Btn cmd="metp" on:click={() => run('metp')}>
+// (135:20) <Btn cmd="metp" on:click={() => run('metp')}>
 function create_default_slot_15(ctx) {
 	let t;
 
@@ -53958,7 +54079,7 @@ function create_default_slot_15(ctx) {
 	};
 }
 
-// (135:20) <Btn cmd="sp" on:click={() => run('sp')}>
+// (136:20) <Btn cmd="sp" on:click={() => run('sp')}>
 function create_default_slot_14(ctx) {
 	let t;
 
@@ -53975,7 +54096,7 @@ function create_default_slot_14(ctx) {
 	};
 }
 
-// (136:20) <Btn cmd="sethp" kind="green" on:click={() => run('heal')}>
+// (137:20) <Btn cmd="sethp" kind="green" on:click={() => run('heal')}>
 function create_default_slot_13(ctx) {
 	let t;
 
@@ -53992,7 +54113,7 @@ function create_default_slot_13(ctx) {
 	};
 }
 
-// (137:20) <Btn cmd="revive" kind="green" on:click={() => run('revive')}>
+// (138:20) <Btn cmd="revive" kind="green" on:click={() => run('revive')}>
 function create_default_slot_12(ctx) {
 	let t;
 
@@ -54009,7 +54130,7 @@ function create_default_slot_12(ctx) {
 	};
 }
 
-// (141:20) <Btn cmd="givemoney" on:click={() => run('givemoney', { amount: Number(money) })}>
+// (142:20) <Btn cmd="givemoney" on:click={() => run('givemoney', { amount: Number(money) })}>
 function create_default_slot_11(ctx) {
 	let t;
 
@@ -54026,7 +54147,7 @@ function create_default_slot_11(ctx) {
 	};
 }
 
-// (156:20) <Btn cmd="additem" disabled={!itemId} on:click={() => run('additem', { item: itemId, count: Number(itemCount), data: itemData })}>
+// (157:20) <Btn cmd="additem" disabled={!itemId} on:click={() => run('additem', { item: itemId, count: Number(itemCount), data: itemData })}>
 function create_default_slot_10(ctx) {
 	let t;
 
@@ -54043,7 +54164,7 @@ function create_default_slot_10(ctx) {
 	};
 }
 
-// (162:20) <Btn cmd="givegun" disabled={!weaponId} on:click={() => run('givegun', { weapon: weaponId, serial })}>
+// (163:20) <Btn cmd="givegun" disabled={!weaponId} on:click={() => run('givegun', { weapon: weaponId, serial })}>
 function create_default_slot_9(ctx) {
 	let t;
 
@@ -54060,7 +54181,7 @@ function create_default_slot_9(ctx) {
 	};
 }
 
-// (171:20) <Btn cmd="jail" kind="danger" disabled={!need(jailReason)} on:click={() => run('jail', { minutes: Number(jailMin), reason: jailReason })}>
+// (172:20) <Btn cmd="jail" kind="danger" disabled={!need(jailReason)} on:click={() => run('jail', { minutes: Number(jailMin), reason: jailReason })}>
 function create_default_slot_8(ctx) {
 	let t;
 
@@ -54077,7 +54198,7 @@ function create_default_slot_8(ctx) {
 	};
 }
 
-// (172:20) <Btn cmd="unjail" on:click={() => run('unjail')}>
+// (173:20) <Btn cmd="unjail" on:click={() => run('unjail')}>
 function create_default_slot_7(ctx) {
 	let t;
 
@@ -54094,7 +54215,7 @@ function create_default_slot_7(ctx) {
 	};
 }
 
-// (177:20) <Btn cmd="mute" kind="danger" disabled={!need(muteReason)} on:click={() => run('mute', { minutes: Number(muteMin), reason: muteReason })}>
+// (178:20) <Btn cmd="mute" kind="danger" disabled={!need(muteReason)} on:click={() => run('mute', { minutes: Number(muteMin), reason: muteReason })}>
 function create_default_slot_6(ctx) {
 	let t;
 
@@ -54111,7 +54232,7 @@ function create_default_slot_6(ctx) {
 	};
 }
 
-// (178:20) <Btn cmd="unmute" on:click={() => run('unmute')}>
+// (179:20) <Btn cmd="unmute" on:click={() => run('unmute')}>
 function create_default_slot_5(ctx) {
 	let t;
 
@@ -54128,7 +54249,7 @@ function create_default_slot_5(ctx) {
 	};
 }
 
-// (182:20) <Btn cmd="warn" kind="danger" disabled={!need(warnReason)} on:click={() => run('warn', { reason: warnReason })}>
+// (183:20) <Btn cmd="warn" kind="danger" disabled={!need(warnReason)} on:click={() => run('warn', { reason: warnReason })}>
 function create_default_slot_4(ctx) {
 	let t;
 
@@ -54145,7 +54266,7 @@ function create_default_slot_4(ctx) {
 	};
 }
 
-// (186:20) <Btn cmd="kick" kind="danger" disabled={!need(kickReason)} on:click={() => run('kick', { reason: kickReason })}>
+// (187:20) <Btn cmd="kick" kind="danger" disabled={!need(kickReason)} on:click={() => run('kick', { reason: kickReason })}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -54162,7 +54283,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (194:20) <Btn cmd={banHard ? 'hardban' : 'ban'} kind="danger" disabled={!need(banReason)} on:click={doBan}>
+// (195:20) <Btn cmd={banHard ? 'hardban' : 'ban'} kind="danger" disabled={!need(banReason)} on:click={doBan}>
 function create_default_slot_2(ctx) {
 	let t_value = (/*confirmBan*/ ctx[22] ? 'Точно забанить?' : 'Бан') + "";
 	let t;
@@ -54183,7 +54304,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (204:20) <Btn cmd="givevip" on:click={() => run('givevip', { rank: Number(vipRank), days: Number(vipDays) })}>
+// (205:20) <Btn cmd="givevip" on:click={() => run('givevip', { rank: Number(vipRank), days: Number(vipDays) })}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -54200,7 +54321,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (209:20) <Btn cmd="setadmin" kind="danger" on:click={() => run('setadmin', { level: Number(adminLevel) })}>
+// (210:20) <Btn cmd="setadmin" kind="danger" on:click={() => run('setadmin', { level: Number(adminLevel) })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -54271,7 +54392,7 @@ function create_fragment(ctx) {
 		select_props.value = /*sortKey*/ ctx[1];
 	}
 
-	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select_props });
+	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select, 'value', select_value_binding));
 	let each_value = /*filtered*/ ctx[25];
 	const get_key = ctx => /*p*/ ctx[76].id;
@@ -54496,24 +54617,24 @@ function instance($$self, $$props, $$invalidate) {
 	let $selectedId;
 	let $players;
 	let $init;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.card, $$value => $$invalidate(26, $card = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.items, $$value => $$invalidate(33, $items = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.selectedId, $$value => $$invalidate(27, $selectedId = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.players, $$value => $$invalidate(3, $players = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.init, $$value => $$invalidate(28, $init = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.card, $$value => $$invalidate(26, $card = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.items, $$value => $$invalidate(33, $items = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.selectedId, $$value => $$invalidate(27, $selectedId = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.players, $$value => $$invalidate(3, $players = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.init, $$value => $$invalidate(28, $init = $$value));
 	let search = '';
 	let sortKey = 'id';
 
 	const pick = p => {
-		_store__WEBPACK_IMPORTED_MODULE_4__.selectedId.set(p.id);
-		_store__WEBPACK_IMPORTED_MODULE_4__.card.set(null);
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('player', { id: p.id });
+		_store__WEBPACK_IMPORTED_MODULE_5__.selectedId.set(p.id);
+		_store__WEBPACK_IMPORTED_MODULE_5__.card.set(null);
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('player', { id: p.id });
 	};
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onMount)(() => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('players');
-		if ($selectedId >= 0) (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('player', { id: $selectedId });
-		if (!$items) (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('items');
+	(0,svelte__WEBPACK_IMPORTED_MODULE_3__.onMount)(() => {
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('players');
+		if ($selectedId >= 0) (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('player', { id: $selectedId });
+		if (!$items) (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('items');
 	});
 
 	// поля ввода
@@ -54535,7 +54656,7 @@ function instance($$self, $$props, $$invalidate) {
 
 	const run = (name, args = {}) => {
 		if (!$card) return;
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)(name, { id: $card.id, ...args });
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)(name, { id: $card.id, ...args });
 	};
 
 	const need = reason => reason && reason.trim().length >= 2;
@@ -54569,9 +54690,9 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(1, sortKey);
 	}
 
-	const click_handler = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('players');
+	const click_handler = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('players');
 	const click_handler_1 = p => pick(p);
-	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('player', { id: $card.id });
+	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('player', { id: $card.id });
 	const click_handler_3 = () => run('tp');
 	const click_handler_4 = () => run('metp');
 	const click_handler_5 = () => run('sp');
@@ -54839,10 +54960,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
-/* harmony import */ var _views_player_reports_index__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/views/player/reports/index */ "./src/views/player/reports/index.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _views_player_reports_index__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/views/player/reports/index */ "./src/views/player/reports/index.js");
 /* src/views/admin/panel/tabs/Reports.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -54855,7 +54978,7 @@ function get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (47:12) {:else}
+// (48:12) {:else}
 function create_else_block_1(ctx) {
 	let div;
 
@@ -54875,7 +54998,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (45:20) {#if r.blocked}
+// (46:20) {#if r.blocked}
 function create_if_block_3(ctx) {
 	let span;
 	let t_value = /*r*/ ctx[17].blockedBy + "";
@@ -54900,7 +55023,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (39:12) {#each reports as r (r.id)}
+// (40:12) {#each reports as r (r.id)}
 function create_each_block(key_1, ctx) {
 	let div3;
 	let div2;
@@ -55004,7 +55127,7 @@ function create_each_block(key_1, ctx) {
 	};
 }
 
-// (55:8) {:else}
+// (56:8) {:else}
 function create_else_block(ctx) {
 	let div2;
 	let h30;
@@ -55020,6 +55143,7 @@ function create_else_block(ctx) {
 	let t5_value = /*selected*/ ctx[1].text + "";
 	let t5;
 	let t6;
+	let autohide_action;
 	let t7;
 	let div4;
 	let h31;
@@ -55030,6 +55154,7 @@ function create_else_block(ctx) {
 	let btn1;
 	let t11;
 	let btn2;
+	let autohide_action_1;
 	let t12;
 	let div6;
 	let h32;
@@ -55043,12 +55168,13 @@ function create_else_block(ctx) {
 	let t17;
 	let button1;
 	let t19;
+	let autohide_action_2;
 	let current;
 	let mounted;
 	let dispose;
 	let if_block0 = /*selected*/ ctx[1].blocked && !/*mine*/ ctx[4] && create_if_block_2(ctx);
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_1__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
 			props: {
 				cmd: "tp",
 				$$slots: { default: [create_default_slot_2] },
@@ -55058,7 +55184,7 @@ function create_else_block(ctx) {
 
 	btn0.$on("click", /*click_handler_1*/ ctx[13]);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_1__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
 			props: {
 				cmd: "metp",
 				$$slots: { default: [create_default_slot_1] },
@@ -55068,7 +55194,7 @@ function create_else_block(ctx) {
 
 	btn1.$on("click", /*click_handler_2*/ ctx[14]);
 
-	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_1__.default({
+	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
 			props: {
 				cmd: "sp",
 				$$slots: { default: [create_default_slot] },
@@ -55178,9 +55304,12 @@ function create_else_block(ctx) {
 
 			if (!mounted) {
 				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div2)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div4)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "input", /*textarea_input_handler*/ ctx[16]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*send*/ ctx[7]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*closeReport*/ ctx[8])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*closeReport*/ ctx[8]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_2 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div6))
 				];
 
 				mounted = true;
@@ -55277,7 +55406,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (53:8) {#if !selected}
+// (54:8) {#if !selected}
 function create_if_block(ctx) {
 	let div;
 
@@ -55299,7 +55428,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (60:16) {#if selected.blocked && !mine}
+// (61:16) {#if selected.blocked && !mine}
 function create_if_block_2(ctx) {
 	let div;
 	let span;
@@ -55331,7 +55460,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (67:20) <Btn cmd="tp" on:click={() => action('report.tp', { rid: selected.id })}>
+// (68:20) <Btn cmd="tp" on:click={() => action('report.tp', { rid: selected.id })}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -55348,7 +55477,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (68:20) <Btn cmd="metp" on:click={() => action('report.metp', { rid: selected.id })}>
+// (69:20) <Btn cmd="metp" on:click={() => action('report.metp', { rid: selected.id })}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -55365,7 +55494,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (69:20) <Btn cmd="sp" on:click={() => action('report.sp', { rid: selected.id })}>
+// (70:20) <Btn cmd="sp" on:click={() => action('report.sp', { rid: selected.id })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -55382,7 +55511,7 @@ function create_default_slot(ctx) {
 	};
 }
 
-// (78:20) {#if mine}
+// (79:20) {#if mine}
 function create_if_block_1(ctx) {
 	let button;
 	let mounted;
@@ -55581,38 +55710,38 @@ function instance($$self, $$props, $$invalidate) {
 	let mine;
 	let $init;
 	let $reportsData;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_2__.init, $$value => $$invalidate(10, $init = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_3__.reportsData, $$value => $$invalidate(11, $reportsData = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_3__.init, $$value => $$invalidate(10, $init = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_4__.reportsData, $$value => $$invalidate(11, $reportsData = $$value));
 	let selectedId = -1;
 	let answer = '';
 
 	const take = r => {
 		$$invalidate(0, selectedId = r.id);
-		if (!r.blocked) (0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.take', { rid: r.id });
+		if (!r.blocked) (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.take', { rid: r.id });
 	};
 
 	const release = () => {
 		if (!selected) return;
-		(0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.take', { rid: selected.id });
+		(0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.take', { rid: selected.id });
 	};
 
 	const send = () => {
 		if (!selected || !answer.trim()) return;
-		(0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.answer', { rid: selected.id, text: answer });
+		(0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.answer', { rid: selected.id, text: answer });
 		$$invalidate(3, answer = '');
 		$$invalidate(0, selectedId = -1);
 	};
 
 	const closeReport = () => {
 		if (!selected) return;
-		(0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.close', { rid: selected.id });
+		(0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.close', { rid: selected.id });
 		$$invalidate(0, selectedId = -1);
 	};
 
 	const click_handler = r => take(r);
-	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.tp', { rid: selected.id });
-	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.metp', { rid: selected.id });
-	const click_handler_3 = () => (0,_store__WEBPACK_IMPORTED_MODULE_2__.action)('report.sp', { rid: selected.id });
+	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.tp', { rid: selected.id });
+	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.metp', { rid: selected.id });
+	const click_handler_3 = () => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('report.sp', { rid: selected.id });
 
 	function textarea_input_handler() {
 		answer = this.value;
@@ -55685,11 +55814,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
 /* src/views/admin/panel/tabs/Server.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -55713,7 +55844,7 @@ function create_default_slot_9(ctx) {
 	};
 }
 
-// (55:12) <Btn cmd="saveserver" on:click={() => action('saveserver')}>
+// (56:12) <Btn cmd="saveserver" on:click={() => action('saveserver')}>
 function create_default_slot_8(ctx) {
 	let t;
 
@@ -55730,7 +55861,7 @@ function create_default_slot_8(ctx) {
 	};
 }
 
-// (56:12) <Btn cmd="payday" on:click={() => action('payday')}>
+// (57:12) <Btn cmd="payday" on:click={() => action('payday')}>
 function create_default_slot_7(ctx) {
 	let t;
 
@@ -55747,7 +55878,7 @@ function create_default_slot_7(ctx) {
 	};
 }
 
-// (68:8) {:else}
+// (69:8) {:else}
 function create_else_block(ctx) {
 	let div0;
 	let input0;
@@ -55761,7 +55892,7 @@ function create_else_block(ctx) {
 	let mounted;
 	let dispose;
 
-	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "restart",
 				kind: "danger",
@@ -55853,7 +55984,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (62:8) {#if $state.restartLeft > 0}
+// (63:8) {#if $state.restartLeft > 0}
 function create_if_block(ctx) {
 	let div;
 	let span;
@@ -55871,7 +56002,7 @@ function create_if_block(ctx) {
 	let mounted;
 	let dispose;
 
-	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "restart",
 				$$slots: { default: [create_default_slot_5] },
@@ -55945,7 +56076,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (72:16) <Btn cmd="restart" kind="danger" on:click={doRestart}>
+// (73:16) <Btn cmd="restart" kind="danger" on:click={doRestart}>
 function create_default_slot_6(ctx) {
 	let t_value = (/*confirmRestart*/ ctx[4] ? 'Подтвердить' : 'Запустить') + "";
 	let t;
@@ -55966,7 +56097,7 @@ function create_default_slot_6(ctx) {
 	};
 }
 
-// (65:16) <Btn cmd="restart" on:click={() => { action('restart.cancel'); setTimeout(() => request('state'), 500); }}>
+// (66:16) <Btn cmd="restart" on:click={() => { action('restart.cancel'); setTimeout(() => request('state'), 500); }}>
 function create_default_slot_5(ctx) {
 	let t;
 
@@ -55983,7 +56114,7 @@ function create_default_slot_5(ctx) {
 	};
 }
 
-// (83:12) <Btn cmd="MoneyMultiplier" on:click={() => action('moneymult', { value: Number(moneyMult) })}>
+// (84:12) <Btn cmd="MoneyMultiplier" on:click={() => action('moneymult', { value: Number(moneyMult) })}>
 function create_default_slot_4(ctx) {
 	let t;
 
@@ -56000,7 +56131,7 @@ function create_default_slot_4(ctx) {
 	};
 }
 
-// (89:12) <Btn cmd="expmultiplier" on:click={() => action('expmult', { value: Number(expMult) })}>
+// (90:12) <Btn cmd="expmultiplier" on:click={() => action('expmult', { value: Number(expMult) })}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -56017,7 +56148,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (98:12) <Btn cmd="sw" on:click={() => action('weather', { value: Number(weather) })}>
+// (99:12) <Btn cmd="sw" on:click={() => action('weather', { value: Number(weather) })}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -56034,7 +56165,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (103:12) <Btn cmd="st" on:click={() => action('time', { h: Number(hours), m: Number(minutes) })}>
+// (104:12) <Btn cmd="st" on:click={() => action('time', { h: Number(hours), m: Number(minutes) })}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -56051,7 +56182,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (104:12) <Btn cmd="st" on:click={() => action('time', { h: -1, m: -1 })}>
+// (105:12) <Btn cmd="st" on:click={() => action('time', { h: -1, m: -1 })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -56079,6 +56210,7 @@ function create_fragment(ctx) {
 	let btn0;
 	let t3;
 	let div1;
+	let autohide_action;
 	let t5;
 	let div4;
 	let h31;
@@ -56087,12 +56219,14 @@ function create_fragment(ctx) {
 	let btn1;
 	let t8;
 	let btn2;
+	let autohide_action_1;
 	let t9;
 	let div5;
 	let h32;
 	let t11;
 	let current_block_type_index;
 	let if_block;
+	let autohide_action_2;
 	let t12;
 	let div8;
 	let h33;
@@ -56122,6 +56256,7 @@ function create_fragment(ctx) {
 	let t26;
 	let t27_value = /*$state*/ ctx[0].expMultiplier + "";
 	let t27;
+	let autohide_action_3;
 	let t28;
 	let div11;
 	let h34;
@@ -56140,11 +56275,12 @@ function create_fragment(ctx) {
 	let btn6;
 	let t35;
 	let btn7;
+	let autohide_action_4;
 	let current;
 	let mounted;
 	let dispose;
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "global",
 				kind: "primary",
@@ -56156,7 +56292,7 @@ function create_fragment(ctx) {
 
 	btn0.$on("click", /*click_handler*/ ctx[14]);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "saveserver",
 				$$slots: { default: [create_default_slot_8] },
@@ -56166,7 +56302,7 @@ function create_fragment(ctx) {
 
 	btn1.$on("click", /*click_handler_1*/ ctx[15]);
 
-	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "payday",
 				$$slots: { default: [create_default_slot_7] },
@@ -56196,10 +56332,10 @@ function create_fragment(ctx) {
 		select0_props.value = /*moneyMult*/ ctx[8];
 	}
 
-	select0 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select0_props });
+	select0 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select0_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select0, 'value', select0_value_binding));
 
-	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "MoneyMultiplier",
 				$$slots: { default: [create_default_slot_4] },
@@ -56219,10 +56355,10 @@ function create_fragment(ctx) {
 		select1_props.value = /*expMult*/ ctx[9];
 	}
 
-	select1 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select1_props });
+	select1 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select1_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select1, 'value', select1_value_binding));
 
-	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "expmultiplier",
 				$$slots: { default: [create_default_slot_3] },
@@ -56245,10 +56381,10 @@ function create_fragment(ctx) {
 		select2_props.value = /*weather*/ ctx[5];
 	}
 
-	select2 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select2_props });
+	select2 = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select2_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select2, 'value', select2_value_binding));
 
-	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "sw",
 				$$slots: { default: [create_default_slot_2] },
@@ -56258,7 +56394,7 @@ function create_fragment(ctx) {
 
 	btn5.$on("click", /*click_handler_7*/ ctx[26]);
 
-	btn6 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn6 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "st",
 				$$slots: { default: [create_default_slot_1] },
@@ -56268,7 +56404,7 @@ function create_fragment(ctx) {
 
 	btn6.$on("click", /*click_handler_8*/ ctx[29]);
 
-	btn7 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn7 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "st",
 				$$slots: { default: [create_default_slot] },
@@ -56463,8 +56599,13 @@ function create_fragment(ctx) {
 			if (!mounted) {
 				dispose = [
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[13]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div2)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div4)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_2 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div5)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_3 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div8)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler_1*/ ctx[27]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input2, "input", /*input2_input_handler*/ ctx[28])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input2, "input", /*input2_input_handler*/ ctx[28]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_4 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div11))
 				];
 
 				mounted = true;
@@ -56654,8 +56795,8 @@ const func_2 = w => ({ value: w[0], label: w[1] });
 
 function instance($$self, $$props, $$invalidate) {
 	let $state;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.state, $$value => $$invalidate(0, $state = $$value));
-	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onMount)(() => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('state'));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.state, $$value => $$invalidate(0, $state = $$value));
+	(0,svelte__WEBPACK_IMPORTED_MODULE_3__.onMount)(() => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('state'));
 	let globalText = '';
 	let restartMin = 5;
 	let restartReason = '';
@@ -56693,12 +56834,12 @@ function instance($$self, $$props, $$invalidate) {
 
 		$$invalidate(4, confirmRestart = false);
 
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('restart', {
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('restart', {
 			minutes: Number(restartMin),
 			reason: restartReason
 		});
 
-		setTimeout(() => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('state'), 500);
+		setTimeout(() => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('state'), 500);
 	};
 
 	function input0_input_handler() {
@@ -56707,19 +56848,19 @@ function instance($$self, $$props, $$invalidate) {
 	}
 
 	const click_handler = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('global', { text: globalText });
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('global', { text: globalText });
 		$$invalidate(1, globalText = '');
 	};
 
-	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('saveserver');
-	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('payday');
+	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('saveserver');
+	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('payday');
 
 	const click_handler_3 = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('restart.cancel');
-		setTimeout(() => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('state'), 500);
+		(0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('restart.cancel');
+		setTimeout(() => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('state'), 500);
 	};
 
-	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('state');
+	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('state');
 
 	function input0_input_handler_1() {
 		restartMin = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.to_number)(this.value);
@@ -56736,21 +56877,21 @@ function instance($$self, $$props, $$invalidate) {
 		(($$invalidate(8, moneyMult), $$invalidate(12, multInit)), $$invalidate(0, $state));
 	}
 
-	const click_handler_5 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('moneymult', { value: Number(moneyMult) });
+	const click_handler_5 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('moneymult', { value: Number(moneyMult) });
 
 	function select1_value_binding(value) {
 		expMult = value;
 		(($$invalidate(9, expMult), $$invalidate(12, multInit)), $$invalidate(0, $state));
 	}
 
-	const click_handler_6 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('expmult', { value: Number(expMult) });
+	const click_handler_6 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('expmult', { value: Number(expMult) });
 
 	function select2_value_binding(value) {
 		weather = value;
 		$$invalidate(5, weather);
 	}
 
-	const click_handler_7 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('weather', { value: Number(weather) });
+	const click_handler_7 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('weather', { value: Number(weather) });
 
 	function input1_input_handler_1() {
 		hours = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.to_number)(this.value);
@@ -56762,8 +56903,8 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(7, minutes);
 	}
 
-	const click_handler_8 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('time', { h: Number(hours), m: Number(minutes) });
-	const click_handler_9 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('time', { h: -1, m: -1 });
+	const click_handler_8 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('time', { h: Number(hours), m: Number(minutes) });
+	const click_handler_9 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('time', { h: -1, m: -1 });
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty[0] & /*multInit, $state*/ 4097) {
@@ -56837,14 +56978,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var copy_to_clipboard__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! copy-to-clipboard */ "./node_modules/copy-to-clipboard/index.js");
-/* harmony import */ var copy_to_clipboard__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(copy_to_clipboard__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var copy_to_clipboard__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! copy-to-clipboard */ "./node_modules/copy-to-clipboard/index.js");
+/* harmony import */ var copy_to_clipboard__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(copy_to_clipboard__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
 /* src/views/admin/panel/tabs/Teleports.svelte generated by Svelte v3.59.2 */
 
 
 const { Boolean: Boolean_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.globals;
+
 
 
 
@@ -56862,7 +57005,7 @@ function get_each_context_1(ctx, list, i) {
 	return child_ctx;
 }
 
-// (35:20) <Btn cmd="tpc" on:click={() => action('tppreset', { index: p.index })}>
+// (36:20) <Btn cmd="tpc" on:click={() => action('tppreset', { index: p.index })}>
 function create_default_slot_4(ctx) {
 	let t_value = /*p*/ ctx[23].name + "";
 	let t;
@@ -56883,7 +57026,7 @@ function create_default_slot_4(ctx) {
 	};
 }
 
-// (34:16) {#each ($init.presets || []) as p}
+// (35:16) {#each ($init.presets || []) as p}
 function create_each_block_1(ctx) {
 	let btn;
 	let current;
@@ -56892,7 +57035,7 @@ function create_each_block_1(ctx) {
 		return /*click_handler*/ ctx[12](/*p*/ ctx[23]);
 	}
 
-	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
 				cmd: "tpc",
 				$$slots: { default: [create_default_slot_4] },
@@ -56935,7 +57078,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (46:16) <Btn cmd="tpc" kind="primary" disabled={!coordsOk} on:click={() => action('tpc', { x: String(x), y: String(y), z: String(z) })}>
+// (47:16) <Btn cmd="tpc" kind="primary" disabled={!coordsOk} on:click={() => action('tpc', { x: String(x), y: String(y), z: String(z) })}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -56952,7 +57095,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (54:16) <Btn cmd="mypos" on:click={() => action('mypos')}>
+// (55:16) <Btn cmd="mypos" on:click={() => action('mypos')}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -56969,7 +57112,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (55:16) {#if $mypos}
+// (56:16) {#if $mypos}
 function create_if_block(ctx) {
 	let span;
 	let t0;
@@ -57032,7 +57175,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (68:16) <Btn cmd="tpc" disabled={!pointName.trim()} on:click={() => { action('savepoint', { name: pointName }); pointName = ''; }}>
+// (69:16) <Btn cmd="tpc" disabled={!pointName.trim()} on:click={() => { action('savepoint', { name: pointName }); pointName = ''; }}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -57049,7 +57192,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (82:16) {:else}
+// (83:16) {:else}
 function create_else_block(ctx) {
 	let div;
 
@@ -57069,7 +57212,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (78:28) <Btn cmd="tpc" on:click={() => action('tppoint', { index: i })}>
+// (79:28) <Btn cmd="tpc" on:click={() => action('tppoint', { index: i })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -57086,7 +57229,7 @@ function create_default_slot(ctx) {
 	};
 }
 
-// (71:16) {#each ($points || []) as p, i}
+// (72:16) {#each ($points || []) as p, i}
 function create_each_block(ctx) {
 	let div4;
 	let div2;
@@ -57117,7 +57260,7 @@ function create_each_block(ctx) {
 		return /*click_handler_4*/ ctx[21](/*i*/ ctx[25]);
 	}
 
-	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+	btn = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
 				cmd: "tpc",
 				$$slots: { default: [create_default_slot] },
@@ -57221,6 +57364,7 @@ function create_fragment(ctx) {
 	let h30;
 	let t1;
 	let div0;
+	let autohide_action;
 	let t2;
 	let div4;
 	let h31;
@@ -57235,6 +57379,7 @@ function create_fragment(ctx) {
 	let btn0;
 	let t8;
 	let div3;
+	let autohide_action_1;
 	let t10;
 	let div6;
 	let h32;
@@ -57242,6 +57387,7 @@ function create_fragment(ctx) {
 	let div5;
 	let btn1;
 	let t13;
+	let autohide_action_2;
 	let t14;
 	let div11;
 	let div10;
@@ -57271,7 +57417,7 @@ function create_fragment(ctx) {
 		each_blocks_1[i] = null;
 	});
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
 				cmd: "tpc",
 				kind: "primary",
@@ -57283,7 +57429,7 @@ function create_fragment(ctx) {
 
 	btn0.$on("click", /*click_handler_1*/ ctx[17]);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
 				cmd: "mypos",
 				$$slots: { default: [create_default_slot_2] },
@@ -57294,7 +57440,7 @@ function create_fragment(ctx) {
 	btn1.$on("click", /*click_handler_2*/ ctx[18]);
 	let if_block = /*$mypos*/ ctx[3] && create_if_block(ctx);
 
-	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_2__.default({
+	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
 				cmd: "tpc",
 				disabled: !/*pointName*/ ctx[4].trim(),
@@ -57478,10 +57624,13 @@ function create_fragment(ctx) {
 
 			if (!mounted) {
 				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div1)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "input", /*input0_input_handler*/ ctx[13]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input0, "paste", /*paste_handler*/ ctx[14]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[15]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input2, "input", /*input2_input_handler*/ ctx[16]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div4)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_2 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div6)),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input3, "input", /*input3_input_handler*/ ctx[19])
 				];
 
@@ -57666,9 +57815,9 @@ function instance($$self, $$props, $$invalidate) {
 	let $mypos;
 	let $init;
 	let $points;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_3__.mypos, $$value => $$invalidate(3, $mypos = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_3__.init, $$value => $$invalidate(8, $init = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_3__.points, $$value => $$invalidate(9, $points = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.mypos, $$value => $$invalidate(3, $mypos = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.init, $$value => $$invalidate(8, $init = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.points, $$value => $$invalidate(9, $points = $$value));
 	let x = '', y = '', z = '';
 	let pointName = '';
 	let copied = false;
@@ -57685,12 +57834,12 @@ function instance($$self, $$props, $$invalidate) {
 
 	const copyPos = () => {
 		if (!posText) return;
-		copy_to_clipboard__WEBPACK_IMPORTED_MODULE_1___default()(posText);
+		copy_to_clipboard__WEBPACK_IMPORTED_MODULE_2___default()(posText);
 		$$invalidate(5, copied = true);
 		setTimeout(() => $$invalidate(5, copied = false), 1500);
 	};
 
-	const click_handler = p => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('tppreset', { index: p.index });
+	const click_handler = p => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('tppreset', { index: p.index });
 
 	function input0_input_handler() {
 		x = this.value;
@@ -57716,8 +57865,8 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(2, z);
 	}
 
-	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('tpc', { x: String(x), y: String(y), z: String(z) });
-	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('mypos');
+	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('tpc', { x: String(x), y: String(y), z: String(z) });
+	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('mypos');
 
 	function input3_input_handler() {
 		pointName = this.value;
@@ -57725,12 +57874,12 @@ function instance($$self, $$props, $$invalidate) {
 	}
 
 	const click_handler_3 = () => {
-		(0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('savepoint', { name: pointName });
+		(0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('savepoint', { name: pointName });
 		$$invalidate(4, pointName = '');
 	};
 
-	const click_handler_4 = i => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('tppoint', { index: i });
-	const click_handler_5 = i => (0,_store__WEBPACK_IMPORTED_MODULE_3__.action)('delpoint', { index: i });
+	const click_handler_4 = i => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('tppoint', { index: i });
+	const click_handler_5 = i => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('delpoint', { index: i });
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty & /*$mypos*/ 8) {
@@ -58314,12 +58463,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
-/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
-/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
-/* harmony import */ var _dlcVehicles_json__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../dlcVehicles.json */ "./src/views/admin/panel/dlcVehicles.json");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../access */ "./src/views/admin/panel/access.js");
+/* harmony import */ var _Select_svelte__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Select.svelte */ "./src/views/admin/panel/Select.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Btn.svelte */ "./src/views/admin/panel/Btn.svelte");
+/* harmony import */ var _store__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../store */ "./src/views/admin/panel/store.js");
+/* harmony import */ var _dlcVehicles_json__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../dlcVehicles.json */ "./src/views/admin/panel/dlcVehicles.json");
 /* src/views/admin/panel/tabs/Vehicles.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -58334,7 +58485,7 @@ function get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (38:24) {#if v.dlc}
+// (39:24) {#if v.dlc}
 function create_if_block_2(ctx) {
 	let span;
 
@@ -58353,7 +58504,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (39:24) {#if v.dlc && !v.verified}
+// (40:24) {#if v.dlc && !v.verified}
 function create_if_block_1(ctx) {
 	let span;
 
@@ -58373,7 +58524,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (34:12) {#each list as v (v.dlc + v.model)}
+// (35:12) {#each list as v (v.dlc + v.model)}
 function create_each_block(key_1, ctx) {
 	let div;
 	let span0;
@@ -58469,7 +58620,7 @@ function create_each_block(key_1, ctx) {
 	};
 }
 
-// (52:16) <Btn cmd="veh" kind="primary" disabled={!model} on:click={() => action('veh', { model, color1: Number(color1), color2: Number(color2) })}>
+// (53:16) <Btn cmd="veh" kind="primary" disabled={!model} on:click={() => action('veh', { model, color1: Number(color1), color2: Number(color2) })}>
 function create_default_slot_5(ctx) {
 	let t;
 
@@ -58486,7 +58637,7 @@ function create_default_slot_5(ctx) {
 	};
 }
 
-// (54:12) {#if !canDlc}
+// (55:12) {#if !canDlc}
 function create_if_block(ctx) {
 	let div;
 
@@ -58505,7 +58656,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (61:16) <Btn cmd="fixcar" kind="green" on:click={() => action('fixcar')}>
+// (62:16) <Btn cmd="fixcar" kind="green" on:click={() => action('fixcar')}>
 function create_default_slot_4(ctx) {
 	let t;
 
@@ -58522,7 +58673,7 @@ function create_default_slot_4(ctx) {
 	};
 }
 
-// (62:16) <Btn cmd="flip" on:click={() => action('flip')}>
+// (63:16) <Btn cmd="flip" on:click={() => action('flip')}>
 function create_default_slot_3(ctx) {
 	let t;
 
@@ -58539,7 +58690,7 @@ function create_default_slot_3(ctx) {
 	};
 }
 
-// (63:16) <Btn cmd="delveh" kind="danger" on:click={() => action('delveh')}>
+// (64:16) <Btn cmd="delveh" kind="danger" on:click={() => action('delveh')}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -58556,7 +58707,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (64:16) <Btn cmd="delmyveh" kind="danger" on:click={() => action('delmyveh')}>
+// (65:16) <Btn cmd="delmyveh" kind="danger" on:click={() => action('delmyveh')}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -58573,7 +58724,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (68:16) <Btn cmd="afuel" on:click={() => action('afuel', { fuel: Number(fuel) })}>
+// (69:16) <Btn cmd="afuel" on:click={() => action('afuel', { fuel: Number(fuel) })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -58624,6 +58775,7 @@ function create_fragment(ctx) {
 	let t12;
 	let btn0;
 	let t13;
+	let autohide_action;
 	let t14;
 	let div9;
 	let h31;
@@ -58643,6 +58795,7 @@ function create_fragment(ctx) {
 	let btn5;
 	let t22;
 	let div8;
+	let autohide_action_1;
 	let current;
 	let mounted;
 	let dispose;
@@ -58663,7 +58816,7 @@ function create_fragment(ctx) {
 		select_props.value = /*source*/ ctx[1];
 	}
 
-	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_1__.default({ props: select_props });
+	select = new _Select_svelte__WEBPACK_IMPORTED_MODULE_2__.default({ props: select_props });
 	svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks.push(() => (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.bind)(select, 'value', select_value_binding));
 	let each_value = /*list*/ ctx[8];
 	const get_key = ctx => /*v*/ ctx[26].dlc + /*v*/ ctx[26].model;
@@ -58674,7 +58827,7 @@ function create_fragment(ctx) {
 		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
 	}
 
-	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn0 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "veh",
 				kind: "primary",
@@ -58687,7 +58840,7 @@ function create_fragment(ctx) {
 	btn0.$on("click", /*click_handler_1*/ ctx[18]);
 	let if_block = !/*canDlc*/ ctx[7] && create_if_block(ctx);
 
-	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "fixcar",
 				kind: "green",
@@ -58698,7 +58851,7 @@ function create_fragment(ctx) {
 
 	btn1.$on("click", /*click_handler_2*/ ctx[19]);
 
-	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "flip",
 				$$slots: { default: [create_default_slot_3] },
@@ -58708,7 +58861,7 @@ function create_fragment(ctx) {
 
 	btn2.$on("click", /*click_handler_3*/ ctx[20]);
 
-	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn3 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "delveh",
 				kind: "danger",
@@ -58719,7 +58872,7 @@ function create_fragment(ctx) {
 
 	btn3.$on("click", /*click_handler_4*/ ctx[21]);
 
-	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn4 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "delmyveh",
 				kind: "danger",
@@ -58730,7 +58883,7 @@ function create_fragment(ctx) {
 
 	btn4.$on("click", /*click_handler_5*/ ctx[22]);
 
-	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
+	btn5 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_4__.default({
 			props: {
 				cmd: "afuel",
 				$$slots: { default: [create_default_slot] },
@@ -58902,7 +59055,9 @@ function create_fragment(ctx) {
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input1, "input", /*input1_input_handler*/ ctx[15]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input2, "input", /*input2_input_handler*/ ctx[16]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input3, "input", /*input3_input_handler*/ ctx[17]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input4, "input", /*input4_input_handler*/ ctx[23])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div5)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input4, "input", /*input4_input_handler*/ ctx[23]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action_1 = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div9))
 				];
 
 				mounted = true;
@@ -59054,11 +59209,11 @@ function instance($$self, $$props, $$invalidate) {
 	let canDlc;
 	let $init;
 	let $vehicles;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.init, $$value => $$invalidate(10, $init = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_4__.vehicles, $$value => $$invalidate(11, $vehicles = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.init, $$value => $$invalidate(10, $init = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_5__.vehicles, $$value => $$invalidate(11, $vehicles = $$value));
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.onMount)(() => {
-		if (!$vehicles) (0,_store__WEBPACK_IMPORTED_MODULE_4__.request)('vehicles');
+	(0,svelte__WEBPACK_IMPORTED_MODULE_3__.onMount)(() => {
+		if (!$vehicles) (0,_store__WEBPACK_IMPORTED_MODULE_5__.request)('vehicles');
 	});
 
 	let search = '';
@@ -59067,7 +59222,7 @@ function instance($$self, $$props, $$invalidate) {
 	let fuel = 100;
 	let source = 'all';
 
-	const dlc = (_dlcVehicles_json__WEBPACK_IMPORTED_MODULE_5__.vehicles || []).map(v => ({
+	const dlc = (_dlcVehicles_json__WEBPACK_IMPORTED_MODULE_6__.vehicles || []).map(v => ({
 		model: v.model,
 		dlc: true,
 		verified: v.verified
@@ -59100,23 +59255,23 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(5, color2);
 	}
 
-	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('veh', {
+	const click_handler_1 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('veh', {
 		model,
 		color1: Number(color1),
 		color2: Number(color2)
 	});
 
-	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('fixcar');
-	const click_handler_3 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('flip');
-	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('delveh');
-	const click_handler_5 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('delmyveh');
+	const click_handler_2 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('fixcar');
+	const click_handler_3 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('flip');
+	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('delveh');
+	const click_handler_5 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('delmyveh');
 
 	function input4_input_handler() {
 		fuel = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.to_number)(this.value);
 		$$invalidate(6, fuel);
 	}
 
-	const click_handler_6 = () => (0,_store__WEBPACK_IMPORTED_MODULE_4__.action)('afuel', { fuel: Number(fuel) });
+	const click_handler_6 = () => (0,_store__WEBPACK_IMPORTED_MODULE_5__.action)('afuel', { fuel: Number(fuel) });
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty & /*$vehicles*/ 2048) {
@@ -245825,6 +245980,48 @@ const storeSettings = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)({
 window.settingsStore.init = (json) => {
     storeSettings.set (JSON.parse (json));
 }
+
+/***/ }),
+
+/***/ "./src/views/admin/panel/access.js":
+/*!*****************************************!*\
+  !*** ./src/views/admin/panel/access.js ***!
+  \*****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "canCmd": () => (/* binding */ canCmd),
+/* harmony export */   "canAny": () => (/* binding */ canAny),
+/* harmony export */   "autohide": () => (/* binding */ autohide)
+/* harmony export */ });
+// Доступ по уровню администратора: права приходят с сервера в $init.access ({ cmd: { ok, min } }).
+// Сервер всё равно перепроверяет каждое действие — здесь только отображение.
+
+const canCmd = (initData, cmd) =>
+    !!(initData && initData.access && initData.access[cmd] && initData.access[cmd].ok);
+
+const canAny = (initData, cmds) => !cmds || cmds.some((c) => canCmd(initData, c));
+
+// use:autohide на .ap-card: блок скрывается, если в нём есть кнопки с правами (data-cmd)
+// и ни одна из них не доступна (data-denied="1"). Блоки без таких кнопок не трогаются.
+function autohide(node) {
+    const check = () => {
+        const btns = node.querySelectorAll('[data-cmd]');
+        if (!btns.length) {
+            node.style.display = '';
+            return;
+        }
+        const allDenied = Array.prototype.every.call(btns, (b) => b.getAttribute('data-denied') === '1');
+        node.style.display = allDenied ? 'none' : '';
+    };
+    const mo = new MutationObserver(check);
+    mo.observe(node, { subtree: true, childList: true, attributes: true, attributeFilter: ['data-denied'] });
+    check();
+    return { destroy: () => mo.disconnect() };
+}
+
 
 /***/ }),
 

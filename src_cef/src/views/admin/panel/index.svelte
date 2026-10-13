@@ -7,6 +7,7 @@
     import { onMount, onDestroy } from 'svelte';
     import { executeClient } from 'api/rage';
     import { init, state, close, request, resetAll } from './store';
+    import { canAny } from './access';
 
     import Players from './tabs/Players.svelte';
     import Toggles from './tabs/Toggles.svelte';
@@ -20,15 +21,15 @@
     import { reportsData } from '@/views/player/reports/index';
 
     const tabs = [
-        { id: 'players', name: 'Игроки', comp: Players },
-        { id: 'toggles', name: 'Переключатели', comp: Toggles },
-        { id: 'vehicles', name: 'Транспорт', comp: Vehicles },
-        { id: 'teleports', name: 'Телепорты', comp: Teleports },
+        { id: 'players', name: 'Игроки', comp: Players, cmds: ['tp', 'metp', 'sp', 'sethp', 'revive', 'givemoney', 'additem', 'givegun', 'jail', 'unjail', 'mute', 'unmute', 'warn', 'kick', 'ban', 'hardban', 'givevip', 'setadmin'] },
+        { id: 'toggles', name: 'Переключатели', comp: Toggles, cmds: ['noclip', 'agm', 'hideme', 'hidenick', 'esp'] },
+        { id: 'vehicles', name: 'Транспорт', comp: Vehicles, cmds: ['veh', 'fixcar', 'flip', 'delveh', 'delmyveh', 'afuel'] },
+        { id: 'teleports', name: 'Телепорты', comp: Teleports, cmds: ['tpc', 'mypos'] },
         { id: 'reports', name: 'Репорты', comp: Reports },
-        { id: 'fractions', name: 'Фракции', comp: Fractions },
-        { id: 'give', name: 'Выдача', comp: Give },
-        { id: 'server', name: 'Сервер', comp: Server },
-        { id: 'logs', name: 'Логи', comp: Logs },
+        { id: 'fractions', name: 'Фракции', comp: Fractions, cmds: ['setleader', 'setfracrank', 'delleader', 'delfrac'] },
+        { id: 'give', name: 'Выдача', comp: Give, cmds: ['givemoney', 'givereds', 'giveexp', 'givelvl', 'givecase'] },
+        { id: 'server', name: 'Сервер', comp: Server, cmds: ['global', 'saveserver', 'payday', 'restart', 'MoneyMultiplier', 'expmultiplier', 'sw', 'st'] },
+        { id: 'logs', name: 'Логи', comp: Logs, cmds: ['alog'] },
     ];
 
     let LS_KEY = 'adminpanel.tab';
@@ -45,7 +46,10 @@
         try { window.localStorage.setItem(LS_KEY, id); } catch (e) {}
     };
 
-    $: active = tabs.find(t => t.id === current) || tabs[0];
+    // Вкладки по уровню: «Репорты» видны всем админам, остальные — если доступно хоть одно действие
+    $: visibleTabs = $init ? tabs.filter(t => canAny($init, t.cmds)) : tabs;
+    $: if ($init && visibleTabs.length && !visibleTabs.find(t => t.id === current)) current = visibleTabs[0].id;
+    $: active = visibleTabs.find(t => t.id === current) || visibleTabs[0] || tabs[0];
 
     let refreshTimer;
     onMount(() => {
@@ -86,7 +90,7 @@
         </div>
         <div class="ap-body">
             <div class="ap-tabs">
-                {#each tabs as tab}
+                {#each visibleTabs as tab}
                     <div class="ap-tab" class:active={tab.id === current} on:click={() => select(tab.id)}>
                         <span>{tab.name}</span>
                         {#if tab.id === 'reports' && $reportsData.length}

@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
@@ -43,7 +44,7 @@
         </div>
     </div>
     <div class="ap-col ap-grow">
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>Создать транспорт (veh)</h3>
             <div class="ap-row">
                 <input class="ap-grow" placeholder="Модель" bind:value={model} />
@@ -55,7 +56,7 @@
                 <div class="ap-muted">Кастомные (DLC) модели создаются только с 6 уровня — так работает /veh для незнакомых серверу имён.</div>
             {/if}
         </div>
-        <div class="ap-card">
+        <div class="ap-card" use:autohide>
             <h3>Текущий / ближайший транспорт</h3>
             <div class="ap-row">
                 <Btn cmd="fixcar" kind="green" on:click={() => action('fixcar')}>Починить (fixcar)</Btn>

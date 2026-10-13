@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
@@ -40,7 +41,7 @@
 </script>
 
 <div class="ap-grid" style="grid-template-columns: repeat(2, 1fr); gap: 12px;">
-    <div class="ap-card" style="grid-column: span 2">
+    <div class="ap-card" use:autohide style="grid-column: span 2">
         <h3>Объявление (global)</h3>
         <div class="ap-row">
             <input class="ap-grow" maxlength="150" placeholder="Текст глобального сообщения" bind:value={globalText} />
@@ -49,7 +50,7 @@
         <div class="ap-muted">До 6 уровня сообщение уходит на подтверждение другому администратору (/accept), как и в чат-команде.</div>
     </div>
 
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Сервер</h3>
         <div class="ap-row">
             <Btn cmd="saveserver" on:click={() => action('saveserver')}>Сохранить (saveserver)</Btn>
@@ -57,7 +58,7 @@
         </div>
     </div>
 
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Перезагрузка (restart)</h3>
         {#if $state.restartLeft > 0}
             <div class="ap-row">
@@ -75,7 +76,7 @@
         {/if}
     </div>
 
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Множители</h3>
         <div class="ap-row">
             <span class="ap-muted" style="width: 70px">Деньги</span>
@@ -91,7 +92,7 @@
         </div>
     </div>
 
-    <div class="ap-card">
+    <div class="ap-card" use:autohide>
         <h3>Погода и время</h3>
         <div class="ap-row">
             <Select class="ap-grow" bind:value={weather} options={weathers.map(w => ({ value: w[0], label: w[1] }))} />

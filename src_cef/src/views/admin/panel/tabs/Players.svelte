@@ -1,4 +1,5 @@
 <script>
+    import { autohide } from '../access';
     import Select from '../Select.svelte';
     import { onMount } from 'svelte';
     import Btn from '../Btn.svelte';
@@ -97,7 +98,7 @@
         {:else if !$card}
             <div class="ap-empty">Загрузка карточки… (игрок мог выйти)</div>
         {:else}
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <div class="ap-row" style="justify-content: space-between">
                     <div>
                         <div style="font-family: 'TTNorms-Bold'; font-size: 18px">{$card.name} <span class="ap-muted">[{$card.id}] · UUID {$card.uuid}</span></div>
@@ -127,7 +128,7 @@
                 </div>
             </div>
 
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Основное</h3>
                 <div class="ap-row">
                     <Btn cmd="tp" on:click={() => run('tp')}>К нему (tp)</Btn>
@@ -142,7 +143,7 @@
                 </div>
             </div>
 
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Предметы и оружие</h3>
                 <div class="ap-row">
                     <input class="w100" placeholder="Фильтр" bind:value={itemSearch} />
@@ -163,7 +164,7 @@
                 </div>
             </div>
 
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Наказания <span class="ap-muted" style="text-transform: none">(причина обязательна)</span></h3>
                 <div class="ap-row">
                     <input class="w60" type="number" min="5" max="10080" bind:value={jailMin} title="Минуты" />
@@ -195,7 +196,7 @@
                 </div>
             </div>
 
-            <div class="ap-card">
+            <div class="ap-card" use:autohide>
                 <h3>Статус</h3>
                 <div class="ap-row">
                     <span class="ap-muted">VIP</span>
