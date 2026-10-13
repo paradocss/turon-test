@@ -4,7 +4,8 @@
     import Btn from '../Btn.svelte';
     import Icon from '@/ui/ds/Icon.svelte';
     import SrvPlayerMini from '@/ui/ds/SrvPlayerMini.svelte';
-    import { init, players, card, selectedId, action, request } from '../store';
+    import { init, players, card, selectedId, action, request, reportThread } from '../store';
+    import { afterUpdate } from 'svelte';
     import { reportsData } from '@/views/player/reports/index';
 
     const dispatch = createEventDispatcher();
@@ -19,6 +20,14 @@
     $: other = selected && selected.blocked && !mine;
 
     // Как в старом меню репортов: выбор свободного репорта сразу берёт его на вас
+    // Лента диалога выбранного репорта (сервер ReportDialogs, живые сообщения — reportMsg)
+    $: if (selectedRid >= 0 && (!$reportThread || $reportThread.rid !== selectedRid)) { reportThread.set(null); request('reportThread', { rid: selectedRid }); }
+    $: msgs = $reportThread && $reportThread.rid === selectedRid ? $reportThread.msgs : null;
+    const pad = (n) => String(n).padStart(2, '0');
+    const hm = (s) => { const d = new Date(s); return isNaN(d) ? '' : pad(d.getHours()) + ':' + pad(d.getMinutes()); };
+    let feedEl, lastLen = -1;
+    afterUpdate(() => { const n = msgs ? msgs.length : 0; if (feedEl && n !== lastLen) { feedEl.scrollTop = feedEl.scrollHeight; lastLen = n; } });
+
     const take = (r) => {
         selectedRid = r.id;
         if (!r.blocked) action('report.take', { rid: r.id });
@@ -33,8 +42,7 @@
     const send = () => {
         if (!selected || !answer.trim()) return;
         action('report.answer', { rid: selected.id, text: answer });
-        answer = '';
-        selectedRid = -1;
+        answer = ''; // диалог остаётся открытым
     };
     let confirmClose = false;
     const closeReport = () => {
@@ -75,7 +83,7 @@
                 <div class="aempty"><Icon name="circle-check" /><div class="aempty__t">Очередь пуста</div><div class="aempty__x">Новые репорты появятся здесь</div></div>
             {/each}
         </div>
-        <div class="ahint">После ответа или закрытия репорт исчезает из очереди.</div>
+        <div class="ahint">Ответ не закрывает диалог. Из очереди он уходит, когда его закроете вы или игрок.</div>
     </section>
 
     {#if !selected}
@@ -98,7 +106,15 @@
             </div>
             <div class="box box--fill">
                 <div class="alabel" style="margin-bottom: calc(0.625 * var(--srv-rem))">От {selected.author}</div>
-                <div class="ascroll"><div class="msg">{selected.text}</div></div>
+                <div class="ascroll" bind:this={feedEl}>
+                    {#if !msgs}<div class="msg">{selected.text}</div>
+                    {:else}
+                        {#each msgs as m, i (i)}
+                            {#if m.k === 2}<div class="ahint" style="text-align: center; margin: calc(0.375 * var(--srv-rem)) 0">{m.t} · {hm(m.at)}</div>
+                            {:else}<div class="msg" style="margin-bottom: calc(0.375 * var(--srv-rem)); {m.k === 1 ? 'margin-left: 18%; background: var(--accent-soft)' : 'margin-right: 18%'}"><div class="ahint" style="margin-bottom: calc(0.125 * var(--srv-rem))">{m.k === 1 ? (m.a || 'Администратор') : selected.author} · {hm(m.at)}</div>{m.t}</div>{/if}
+                        {/each}
+                    {/if}
+                </div>
                 {#if other}<div style="margin-top: calc(0.625 * var(--srv-rem))"><span class="pill-warn"><Icon name="lock" /><span>Репорт уже взял {selected.blockedBy}</span></span></div>{/if}
             </div>
             <div class="awrap">
@@ -106,13 +122,13 @@
                 {#each quick as q}<button class="achip" type="button" on:click={() => answer = q}>{q}</button>{/each}
             </div>
             <div class="box">
-                <textarea class="ain" rows="3" maxlength="290" placeholder="Ответ игроку — Enter отправит и закроет репорт, Shift+Enter — новая строка" aria-label="Ответ игроку"
+                <textarea class="ain" rows="3" maxlength="290" placeholder="Ответ игроку — Enter отправит (диалог останется открытым), Shift+Enter — новая строка" aria-label="Ответ игроку"
                           bind:value={answer} on:keydown={onAnswerKey}></textarea>
                 <div class="arow" style="margin-top: calc(0.5 * var(--srv-rem))">
                     <span class="ahint anum" style="white-space: nowrap">{answer.length} / 290</span>
                     <span class="agrow"></span>
-                    <button class="abtn {confirmClose ? 'abtn--confirm' : ''}" type="button" on:click={closeReport}>{confirmClose ? 'Точно без ответа?' : 'Закрыть без ответа'}</button>
-                    <button class="abtn abtn--primary" type="button" disabled={!answer.trim()} on:click={send}><Icon name="message-square" /><span>Ответить и закрыть</span></button>
+                    <button class="abtn {confirmClose ? 'abtn--confirm' : ''}" type="button" on:click={closeReport}>{confirmClose ? 'Точно закрыть?' : 'Закрыть диалог'}</button>
+                    <button class="abtn abtn--primary" type="button" disabled={!answer.trim()} on:click={send}><Icon name="message-square" /><span>Ответить</span></button>
                 </div>
             </div>
         </section>

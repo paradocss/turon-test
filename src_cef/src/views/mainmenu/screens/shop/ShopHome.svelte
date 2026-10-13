@@ -4,6 +4,7 @@
     import { getContext, onDestroy } from 'svelte';
     import { executeClient, executeClientAsync } from 'api/rage';
     import { accountUnique } from 'store/account';
+    import { state as casesState, requestState } from '../../../cases/store.js';
     import { fmt } from '@/ui/ds/fmt.js';
     import { DONATE } from '@/ui/ds/currency.js';
     import CaseArt from '@/ui/ds/CaseArt.svelte';
@@ -12,13 +13,13 @@
     const ds = getContext("donate");
 
     let packs = null;
-    let cases = null;
+    // index = id кейса (как в ds.openCase и accountUnique «cases_<id>_<used>»)
     let vip = null;
     let failed = false;
     const load = () => {
         failed = false;
         executeClientAsync("donate.getPack").then((r) => { packs = r && typeof r === "string" ? JSON.parse(r) : []; }).catch(() => failed = true);
-        executeClientAsync("donate.roulette.getList").then((r) => { cases = r && typeof r === "string" ? (JSON.parse(r).caseData || []) : []; }).catch(() => failed = true);
+        requestState(); // кейсы — новая система (views/cases/store.js), старый список рулетки пуст
         executeClientAsync("donate.vipLists").then((r) => { vip = r && typeof r === "string" ? JSON.parse(r) : []; }).catch(() => {});
     };
     load();
@@ -51,7 +52,7 @@
         if (ready && $accountUnique) {
             const d = String($accountUnique).split("_");
             const list = d[0] === "cases" ? cases : d[0] === "packages" ? packs : null;
-            const item = list && list[d[1]];
+            const id = Number(d[1]);
             if (item) offer = { kind: d[0], item, used: !!Number(d[2]) };
         }
     }

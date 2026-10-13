@@ -171810,109 +171810,109 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 @media (max-width: 799px) {
   #box-menu .box-nav .header {
-    height: 11.7px;
+    height: 18px;
   }
 }
 @media (min-width: 800px) and (max-width: 999px) {
   #box-menu .box-nav .header {
-    height: 13px;
+    height: 20px;
   }
 }
 @media (min-width: 1000px) and (max-width: 1151px) {
   #box-menu .box-nav .header {
-    height: 16.77px;
+    height: 25.8px;
   }
 }
 @media (min-width: 1152px) and (max-width: 1259px) {
   #box-menu .box-nav .header {
-    height: 17.81px;
+    height: 27.4px;
   }
 }
 @media (min-width: 1260px) and (max-width: 1349px) {
   #box-menu .box-nav .header {
-    height: 19.5px;
+    height: 30px;
   }
 }
 @media (min-width: 1350px) and (max-width: 1429px) {
   #box-menu .box-nav .header {
-    height: 18.2px;
+    height: 28px;
   }
 }
 @media (min-width: 1430px) and (max-width: 1589px) {
   #box-menu .box-nav .header {
-    height: 22.1px;
+    height: 34px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (max-height: 909px) {
   #box-menu .box-nav .header {
-    height: 20.8px;
+    height: 32px;
   }
 }
 @media (min-width: 1590px) and (max-width: 1899px) and (min-height: 910px) {
   #box-menu .box-nav .header {
-    height: 24.7px;
+    height: 38px;
   }
 }
 @media (min-width: 1900px) and (max-width: 2199px) {
   #box-menu .box-nav .header {
-    height: 26px;
+    height: 40px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (max-height: 1100px) {
   #box-menu .box-nav .header {
-    height: 26px;
+    height: 40px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1101px) and (max-height: 1399px) {
   #box-menu .box-nav .header {
-    height: 32.5px;
+    height: 50px;
   }
 }
 @media (min-width: 2200px) and (max-width: 2599px) and (min-height: 1400px) {
   #box-menu .box-nav .header {
-    height: 35.1px;
+    height: 54px;
   }
 }
 @media (min-width: 2600px) and (max-width: 3499px) {
   #box-menu .box-nav .header {
-    height: 33.8px;
+    height: 52px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1209px) {
   #box-menu .box-nav .header {
-    height: 32.5px;
+    height: 50px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (max-height: 1609px) {
   #box-menu .box-nav .header {
-    height: 42.9px;
+    height: 66px;
   }
 }
 @media (min-width: 3500px) and (max-width: 4999px) and (min-height: 1610px) {
   #box-menu .box-nav .header {
-    height: 52px;
+    height: 80px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (max-height: 1609px) {
   #box-menu .box-nav .header {
-    height: 42.9px;
+    height: 66px;
   }
 }
 @media (min-width: 5000px) and (max-width: 5999px) and (min-height: 1610px) {
   #box-menu .box-nav .header {
-    height: 58.5px;
+    height: 90px;
   }
 }
 @media (min-width: 6000px) {
   #box-menu .box-nav .header {
-    height: 81.9px;
+    height: 126px;
   }
 }
 #box-menu .box-nav .header {
-  background-image: url(/src/views/player/menu/img/logo.png);
-  background-position: center;
+  background-image: url(/src/ui/ds/brand/logo.svg);
+  background-position: left center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
 }
 @media (max-width: 799px) {
   #box-menu .box-nav .box-date {
@@ -544930,7 +544930,7 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   left: calc(0.875 * var(--srv-rem));
   right: calc(0.875 * var(--srv-rem));
 }
-.srv-ui .mm-balance .ui-icon {
+.srv-ui .mm-balance .ui-price .ui-icon {
   margin-right: calc(0.375 * var(--srv-rem));
 }
 .srv-ui .mm-chips {
@@ -553915,8 +553915,13 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   font: inherit;
 }
 .srv-ui .cs-case__art {
+  position: relative;
+  z-index: 0;
   height: calc(10.5 * var(--srv-rem));
-  margin: calc(-0.25 * var(--srv-rem)) 0 0;
+  margin: calc(1.25 * var(--srv-rem)) 0 0;
+}
+.srv-ui .cs-case .ui-card__badges, .srv-ui .cs-case .ui-case__owned {
+  z-index: 2;
 }
 .srv-ui .cs-case__rar {
   font-size: calc(0.75 * var(--srv-rem));
@@ -896400,11 +896405,21 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   opacity: 0.9;
 }
 @charset "UTF-8";
-/* Единый скроллбар всего интерфейса (CEF игры, Chromium 97): тонкий, без стрелок, в цветах дизайн-системы.
-   Окна со своим ::-webkit-scrollbar (донат, биндер, репорты, КПК полиции) переопределяют его более точным селектором. */
+/* Скроллбар дизайн-системы (компонент Scrollbar, Claude Design): токены 1:1 для 1080p.
+   CEF игры = Chromium 97 — только ::-webkit-scrollbar; кастомные свойства в псевдоэлементы скроллбара
+   не наследуются надёжно, поэтому значения прямо в правилах. Стрелок нет.
+   Обычный: толщина 10px, зазор 3px (бегунок 4px), наведение/перетаскивание — зазор 2px (бегунок 6px).
+   Компактный (.ui-scroll--compact: карточки VIP, «Что внутри», чат): 6px, зазор 2px → 1px (бегунок 2px → 4px).
+   На карточках редкости (.ui-case, .r-*) бегунок белый полупрозрачный. Видимая дорожка — .ui-scroll--track. */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 ::-webkit-scrollbar-track,
@@ -896412,19 +896427,99 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   background: transparent;
 }
 
+::-webkit-scrollbar-track {
+  margin: 6px 0;
+}
+
+::-webkit-scrollbar-track:horizontal {
+  margin: 0 6px;
+}
+
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.16);
-  border-radius: 3px;
+  min-height: 32px;
+  min-width: 32px;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  background-clip: padding-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.3);
+  border-width: 2px;
+  background-color: rgba(255, 255, 255, 0.38);
 }
 
-::-webkit-scrollbar-button {
-  display: none;
-  width: 0;
-  height: 0;
+::-webkit-scrollbar-thumb:active {
+  border-width: 2px;
+  background-color: #35d0f0;
+}
+
+/* Видимая дорожка (чат, длинные таблицы) */
+.ui-scroll--track::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+}
+
+/* Компактный */
+.ui-scroll--compact::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.ui-scroll--compact::-webkit-scrollbar-track {
+  margin: 4px 0;
+}
+
+.ui-scroll--compact::-webkit-scrollbar-thumb {
+  min-height: 24px;
+  min-width: 24px;
+  border-width: 2px;
+}
+
+.ui-scroll--compact::-webkit-scrollbar-thumb:hover,
+.ui-scroll--compact::-webkit-scrollbar-thumb:active {
+  border-width: 1px;
+}
+
+/* На цветных карточках редкости */
+.ui-case ::-webkit-scrollbar-thumb,
+[class*=" r-"] ::-webkit-scrollbar-thumb,
+[class^=r-] ::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.32);
+}
+
+.ui-case ::-webkit-scrollbar-thumb:hover,
+[class*=" r-"] ::-webkit-scrollbar-thumb:hover,
+[class^=r-] ::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.55);
+}
+
+.ui-case ::-webkit-scrollbar-thumb:active,
+[class*=" r-"] ::-webkit-scrollbar-thumb:active,
+[class^=r-] ::-webkit-scrollbar-thumb:active {
+  background-color: #ffffff;
+}
+
+.ui-case .ui-scroll--track::-webkit-scrollbar-track,
+[class*=" r-"] .ui-scroll--track::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.22);
+}
+
+/* Затухание контента у краёв (маска 20px); у края списка снимается классами is-top / is-bottom (ставит скрипт экрана). Маска гасит и саму полосу — применять только там, где это допустимо */
+.ui-scroll-fade {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px, #000 calc(100% - 20px), transparent 100%);
+}
+
+.ui-scroll-fade.is-top {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 20px), transparent 100%);
+}
+
+.ui-scroll-fade.is-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px, #000 100%);
+}
+
+.ui-scroll-fade.is-top.is-bottom {
+  -webkit-mask-image: none;
 }
 
 /*# sourceMappingURL=bundle.css.map*/

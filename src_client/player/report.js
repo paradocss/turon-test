@@ -77,3 +77,29 @@ gm.events.add('client.reports.send', (text) => {
     mp.events.callRemote('sendReportFromClient', String(text));
     setTimeout(() => mp.events.callRemote('server.reports.my'), 1500);
 });
+
+// Репорт-диалог (Core/ReportDialogs.cs): лента, сообщения игрока, закрытие игроком, живые сообщения
+gm.events.add('client.reports.threadLoad', (id) => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.reports.thread', Number(id) || 0);
+});
+gm.events.add('client.reports.thread', (json) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.thread', ${JSON.stringify(String(json))})`);
+});
+gm.events.add('client.reports.msg', (json) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.msg', ${JSON.stringify(String(json))})`);
+});
+gm.events.add('client.reports.closed', (id) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.closed', ${Number(id) || 0})`);
+});
+let mmSayAt = 0;
+gm.events.add('client.reports.say', (text) => {
+    if (!global.loggedin || Date.now() - mmSayAt < 1000) return;
+    mmSayAt = Date.now();
+    mp.events.callRemote('server.reports.say', String(text));
+});
+gm.events.add('client.reports.close', () => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.reports.close');
+    setTimeout(() => mp.events.callRemote('server.reports.my'), 800);
+});

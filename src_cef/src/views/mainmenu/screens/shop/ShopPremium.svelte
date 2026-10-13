@@ -182,7 +182,7 @@
                     {#if c.note}<div class="vip__note"><i class="ic ic-{c.noteIcon}" aria-hidden="true"></i><span>{c.note}</span></div>{/if}
                     <button class="tbtn" type="button" disabled={c.blocked} on:click={() => askVip(c)}>{c.cta}</button>
                 </div>
-                <div style="flex: 1; min-height: 0; overflow-y: auto; margin-right: calc(-0.375 * var(--srv-rem)); padding-right: calc(0.375 * var(--srv-rem));">
+                <div class="ui-scroll--compact" style="flex: 1; min-height: 0; overflow-y: auto; margin-right: calc(-0.375 * var(--srv-rem)); padding-right: calc(0.375 * var(--srv-rem));">
                     {#each (c.v.list || []) as p}<div class="perk"><span>{p}</span></div>{/each}
                 </div>
             </article>

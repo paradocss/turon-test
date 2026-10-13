@@ -59217,20 +59217,30 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+
+
+
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[27] = list[i];
+	child_ctx[34] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[30] = list[i];
+	child_ctx[37] = list[i];
+	child_ctx[39] = i;
 	return child_ctx;
 }
 
-// (74:12) {:else}
-function create_else_block_1(ctx) {
+function get_each_context_2(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[40] = list[i];
+	return child_ctx;
+}
+
+// (82:12) {:else}
+function create_else_block_3(ctx) {
 	let div2;
 	let icon;
 	let div0;
@@ -59274,36 +59284,36 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (69:12) {#each reports as r (r.id)}
-function create_each_block_1(key_1, ctx) {
+// (77:12) {#each reports as r (r.id)}
+function create_each_block_2(key_1, ctx) {
 	let button;
 	let span2;
 	let span0;
 	let t0;
-	let t1_value = /*r*/ ctx[30].id + "";
+	let t1_value = /*r*/ ctx[40].id + "";
 	let t1;
 	let t2;
-	let t3_value = /*r*/ ctx[30].author + "";
+	let t3_value = /*r*/ ctx[40].author + "";
 	let t3;
 	let span1;
 
-	let t4_value = (/*r*/ ctx[30].blocked
-	? /*r*/ ctx[30].blockedBy === /*myName*/ ctx[3]
+	let t4_value = (/*r*/ ctx[40].blocked
+	? /*r*/ ctx[40].blockedBy === /*myName*/ ctx[3]
 		? 'взят · вы'
-		: `взят · ${/*r*/ ctx[30].blockedBy}`
+		: `взят · ${/*r*/ ctx[40].blockedBy}`
 	: 'новый') + "";
 
 	let t4;
 	let t5;
 	let span3;
-	let t6_value = /*r*/ ctx[30].text + "";
+	let t6_value = /*r*/ ctx[40].text + "";
 	let t6;
 	let t7;
 	let mounted;
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[20](/*r*/ ctx[30]);
+		return /*click_handler*/ ctx[24](/*r*/ ctx[40]);
 	}
 
 	return {
@@ -59330,8 +59340,8 @@ function create_each_block_1(key_1, ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "display", "block");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "rq");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*r*/ ctx[30].id === /*selectedRid*/ ctx[0]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-taken", /*r*/ ctx[30].blocked);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*r*/ ctx[40].id === /*selectedRid*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-taken", /*r*/ ctx[40].blocked);
 			this.first = button;
 		},
 		m(target, anchor) {
@@ -59356,23 +59366,23 @@ function create_each_block_1(key_1, ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty[0] & /*reports*/ 16 && t1_value !== (t1_value = /*r*/ ctx[30].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if (dirty[0] & /*reports*/ 16 && t3_value !== (t3_value = /*r*/ ctx[30].author + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+			if (dirty[0] & /*reports*/ 16 && t1_value !== (t1_value = /*r*/ ctx[40].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*reports*/ 16 && t3_value !== (t3_value = /*r*/ ctx[40].author + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
 
-			if (dirty[0] & /*reports, myName*/ 24 && t4_value !== (t4_value = (/*r*/ ctx[30].blocked
-			? /*r*/ ctx[30].blockedBy === /*myName*/ ctx[3]
+			if (dirty[0] & /*reports, myName*/ 24 && t4_value !== (t4_value = (/*r*/ ctx[40].blocked
+			? /*r*/ ctx[40].blockedBy === /*myName*/ ctx[3]
 				? 'взят · вы'
-				: `взят · ${/*r*/ ctx[30].blockedBy}`
+				: `взят · ${/*r*/ ctx[40].blockedBy}`
 			: 'новый') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
 
-			if (dirty[0] & /*reports*/ 16 && t6_value !== (t6_value = /*r*/ ctx[30].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+			if (dirty[0] & /*reports*/ 16 && t6_value !== (t6_value = /*r*/ ctx[40].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 
 			if (dirty[0] & /*reports, selectedRid*/ 17) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*r*/ ctx[30].id === /*selectedRid*/ ctx[0]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*r*/ ctx[40].id === /*selectedRid*/ ctx[0]);
 			}
 
 			if (dirty[0] & /*reports*/ 16) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-taken", /*r*/ ctx[30].blocked);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-taken", /*r*/ ctx[40].blocked);
 			}
 		},
 		d(detaching) {
@@ -59383,7 +59393,7 @@ function create_each_block_1(key_1, ctx) {
 	};
 }
 
-// (89:4) {:else}
+// (97:4) {:else}
 function create_else_block(ctx) {
 	let section0;
 	let div3;
@@ -59397,7 +59407,7 @@ function create_else_block(ctx) {
 
 	let t3_value = (/*mine*/ ctx[2]
 	? 'Взят вами'
-	: /*other*/ ctx[8]
+	: /*other*/ ctx[10]
 		? `Взят: ${/*selected*/ ctx[1].blockedBy}`
 		: 'Свободен · возьмите, чтобы ответить') + "";
 
@@ -59405,83 +59415,88 @@ function create_else_block(ctx) {
 	let t4;
 	let t5;
 	let t6;
-	let div7;
+	let div6;
 	let div4;
 	let t7;
 	let t8_value = /*selected*/ ctx[1].author + "";
 	let t8;
 	let t9;
-	let div6;
 	let div5;
-	let t10_value = /*selected*/ ctx[1].text + "";
 	let t10;
 	let t11;
-	let t12;
-	let div8;
+	let div7;
 	let span0;
+	let t13;
 	let t14;
-	let t15;
-	let div10;
-	let textarea;
-	let t16;
 	let div9;
+	let textarea;
+	let t15;
+	let div8;
 	let span1;
-	let t17_value = /*answer*/ ctx[5].length + "";
+	let t16_value = /*answer*/ ctx[5].length + "";
+	let t16;
 	let t17;
 	let t18;
-	let t19;
 	let span2;
-	let t20;
+	let t19;
 	let button0;
 
-	let t21_value = (/*confirmClose*/ ctx[6]
-	? 'Точно без ответа?'
-	: 'Закрыть без ответа') + "";
+	let t20_value = (/*confirmClose*/ ctx[7]
+	? 'Точно закрыть?'
+	: 'Закрыть диалог') + "";
 
-	let t21;
+	let t20;
 	let button0_class_value;
-	let t22;
+	let t21;
 	let button1;
 	let icon0;
 	let span3;
 	let button1_disabled_value;
-	let t24;
+	let t23;
 	let section1;
-	let div13;
-	let div11;
-	let t26;
-	let srvplayermini;
-	let t27;
 	let div12;
+	let div10;
+	let t25;
+	let srvplayermini;
+	let t26;
+	let div11;
 	let btn0;
-	let t28;
+	let t27;
 	let btn1;
-	let t29;
+	let t28;
 	let btn2;
 	let autohide_action;
-	let t30;
-	let div16;
+	let t29;
+	let div15;
+	let div13;
+	let t31;
 	let div14;
 	let t32;
-	let div15;
-	let t33;
 
-	let t34_value = (/*author*/ ctx[7]
+	let t33_value = (/*author*/ ctx[8]
 	? ' Автор онлайн — карточка откроется сразу.'
 	: '') + "";
 
+	let t33;
 	let t34;
-	let t35;
 	let button2;
 	let icon1;
 	let span6;
 	let current;
 	let mounted;
 	let dispose;
-	let if_block0 = !/*selected*/ ctx[1].blocked && create_if_block_3(ctx);
-	let if_block1 = /*mine*/ ctx[2] && create_if_block_2(ctx);
-	let if_block2 = /*other*/ ctx[8] && create_if_block_1(ctx);
-	let each_value = /*quick*/ ctx[15];
+	let if_block0 = !/*selected*/ ctx[1].blocked && create_if_block_5(ctx);
+	let if_block1 = /*mine*/ ctx[2] && create_if_block_4(ctx);
+
+	function select_block_type_1(ctx, dirty) {
+		if (!/*msgs*/ ctx[9]) return create_if_block_2;
+		return create_else_block_1;
+	}
+
+	let current_block_type = select_block_type_1(ctx, [-1, -1]);
+	let if_block2 = current_block_type(ctx);
+	let if_block3 = /*other*/ ctx[10] && create_if_block_1(ctx);
+	let each_value = /*quick*/ ctx[18];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value.length; i += 1) {
@@ -59493,13 +59508,13 @@ function create_else_block(ctx) {
 	srvplayermini = new _ui_ds_SrvPlayerMini_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
 			props: {
 				nick: /*selected*/ ctx[1].author,
-				pid: /*author*/ ctx[7] ? /*author*/ ctx[7].id : '',
-				lvl: /*author*/ ctx[7] ? /*author*/ ctx[7].lvl : '',
-				faction: /*author*/ ctx[7] && /*author*/ ctx[7].fracName !== '-'
-				? /*author*/ ctx[7].fracName
+				pid: /*author*/ ctx[8] ? /*author*/ ctx[8].id : '',
+				lvl: /*author*/ ctx[8] ? /*author*/ ctx[8].lvl : '',
+				faction: /*author*/ ctx[8] && /*author*/ ctx[8].fracName !== '-'
+				? /*author*/ ctx[8].fracName
 				: '',
-				status: /*author*/ ctx[7] ? 'on' : '',
-				admin: /*author*/ ctx[7] ? /*author*/ ctx[7].admin : 0
+				status: /*author*/ ctx[8] ? 'on' : '',
+				admin: /*author*/ ctx[8] ? /*author*/ ctx[8].admin : 0
 			}
 		});
 
@@ -59513,7 +59528,7 @@ function create_else_block(ctx) {
 			}
 		});
 
-	btn0.$on("click", /*click_handler_2*/ ctx[23]);
+	btn0.$on("click", /*click_handler_2*/ ctx[28]);
 
 	btn1 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -59525,7 +59540,7 @@ function create_else_block(ctx) {
 			}
 		});
 
-	btn1.$on("click", /*click_handler_3*/ ctx[24]);
+	btn1.$on("click", /*click_handler_3*/ ctx[29]);
 
 	btn2 = new _Btn_svelte__WEBPACK_IMPORTED_MODULE_3__.default({
 			props: {
@@ -59537,7 +59552,7 @@ function create_else_block(ctx) {
 			}
 		});
 
-	btn2.$on("click", /*click_handler_4*/ ctx[25]);
+	btn2.$on("click", /*click_handler_4*/ ctx[30]);
 	icon1 = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: { name: "gavel" } });
 
 	return {
@@ -59556,67 +59571,66 @@ function create_else_block(ctx) {
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block1) if_block1.c();
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("От ");
 			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
 			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
+			if_block2.c();
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block3) if_block3.c();
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block2) if_block2.c();
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			span0.textContent = "Быстрый ответ — подставит текст:";
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			textarea = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("textarea");
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			textarea = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("textarea");
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t17_value);
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" / 290");
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" / 290");
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t21_value);
-			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t20_value);
+			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
 			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3.textContent = "Ответить и закрыть";
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3.textContent = "Ответить";
+			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			section1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11.innerHTML = `<span>Автор</span>`;
-			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(srvplayermini.$$.fragment);
-			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div10.innerHTML = `<span>Автор</span>`;
+			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(srvplayermini.$$.fragment);
+			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn0.$$.fragment);
-			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn1.$$.fragment);
-			t29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(btn2.$$.fragment);
-			t30 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div14.innerHTML = `<span>Наказать по репорту</span>`;
-			t32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t33 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Цель наказания указывается в разделе «Игроки».");
-			t34 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t34_value);
-			t35 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div13.innerHTML = `<span>Наказать по репорту</span>`;
+			t31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Цель наказания указывается в разделе «Игроки».");
+			t33 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t33_value);
+			t34 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
 			span6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
@@ -59628,38 +59642,37 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box p-card-head");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "alabel");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "margin-bottom", "calc(0.625 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "msg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ascroll");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "box box--fill");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ascroll");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box box--fill");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "alabel");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "awrap");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "awrap");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "class", "ain");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "rows", "3");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "maxlength", "290");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "placeholder", "Ответ игроку — Enter отправит и закроет репорт, Shift+Enter — новая строка");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "placeholder", "Ответ игроку — Enter отправит (диалог останется открытым), Shift+Enter — новая строка");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "aria-label", "Ответ игроку");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "ahint anum");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "white-space", "nowrap");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "agrow");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", button0_class_value = "abtn " + (/*confirmClose*/ ctx[6] ? 'abtn--confirm' : ''));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", button0_class_value = "abtn " + (/*confirmClose*/ ctx[7] ? 'abtn--confirm' : ''));
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "abtn abtn--primary");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
 			button1.disabled = button1_disabled_value = !/*answer*/ ctx[5].trim();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "arow");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div9, "margin-top", "calc(0.5 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "box");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "arow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div8, "margin-top", "calc(0.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "box");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section0, "class", "acol is-grow");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "box__h");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "acol");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div12, "margin-top", "calc(0.625 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "box__h");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "ahint");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div15, "margin-bottom", "calc(0.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "box__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "acol");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div11, "margin-top", "calc(0.625 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "box");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "box__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "ahint");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div14, "margin-bottom", "calc(0.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "class", "abtn abtn--block");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div16, "class", "box");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "box");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section1, "class", "acol");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "width", "22%");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "max-width", "calc(18 * var(--srv-rem))");
@@ -59680,79 +59693,79 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
 			if (if_block1) if_block1.m(div3, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t9);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
-			if (if_block2) if_block2.m(div7, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
+			if_block2.m(div5, null);
+			/*div5_binding*/ ctx[25](div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t10);
+			if (if_block3) if_block3.m(div6, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t13);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(div8, null);
+					each_blocks[i].m(div7, null);
 				}
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, textarea);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, textarea);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*answer*/ ctx[5]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t16);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, button0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, t21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t22);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t19);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, t20);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t21);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, button1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, button1, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t24, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t23, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, section1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t26);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(srvplayermini, div13, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t27);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn0, div12, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn1, div12, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t29);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn2, div12, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, t30);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, div16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t32);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, div15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t33);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, div12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t25);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(srvplayermini, div12, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t26);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn0, div11, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t27);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn1, div11, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t28);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(btn2, div11, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, t29);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section1, div15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t31);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t32);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t33);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t34);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, t35);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div16, button2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, button2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, button2, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button2, span6);
 			current = true;
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "input", /*textarea_input_handler*/ ctx[22]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "keydown", /*onAnswerKey*/ ctx[14]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*closeReport*/ ctx[13]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*send*/ ctx[12]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div13)),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button2, "click", /*openPlayers*/ ctx[16])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "input", /*textarea_input_handler*/ ctx[27]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "keydown", /*onAnswerKey*/ ctx[17]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*closeReport*/ ctx[16]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*send*/ ctx[15]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.action_destroyer)(autohide_action = _access__WEBPACK_IMPORTED_MODULE_1__.autohide.call(null, div12)),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button2, "click", /*openPlayers*/ ctx[19])
 				];
 
 				mounted = true;
@@ -59761,9 +59774,9 @@ function create_else_block(ctx) {
 		p(ctx, dirty) {
 			if ((!current || dirty[0] & /*selected*/ 2) && t1_value !== (t1_value = /*selected*/ ctx[1].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if ((!current || dirty[0] & /*mine, other, selected*/ 262) && t3_value !== (t3_value = (/*mine*/ ctx[2]
+			if ((!current || dirty[0] & /*mine, other, selected*/ 1030) && t3_value !== (t3_value = (/*mine*/ ctx[2]
 			? 'Взят вами'
-			: /*other*/ ctx[8]
+			: /*other*/ ctx[10]
 				? `Взят: ${/*selected*/ ctx[1].blockedBy}`
 				: 'Свободен · возьмите, чтобы ответить') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
 
@@ -59775,7 +59788,7 @@ function create_else_block(ctx) {
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
 					}
 				} else {
-					if_block0 = create_if_block_3(ctx);
+					if_block0 = create_if_block_5(ctx);
 					if_block0.c();
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0, 1);
 					if_block0.m(div3, t5);
@@ -59798,7 +59811,7 @@ function create_else_block(ctx) {
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
 					}
 				} else {
-					if_block1 = create_if_block_2(ctx);
+					if_block1 = create_if_block_4(ctx);
 					if_block1.c();
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
 					if_block1.m(div3, null);
@@ -59814,33 +59827,44 @@ function create_else_block(ctx) {
 			}
 
 			if ((!current || dirty[0] & /*selected*/ 2) && t8_value !== (t8_value = /*selected*/ ctx[1].author + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
-			if ((!current || dirty[0] & /*selected*/ 2) && t10_value !== (t10_value = /*selected*/ ctx[1].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
 
-			if (/*other*/ ctx[8]) {
+			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block2) {
+				if_block2.p(ctx, dirty);
+			} else {
+				if_block2.d(1);
+				if_block2 = current_block_type(ctx);
+
 				if (if_block2) {
-					if_block2.p(ctx, dirty);
+					if_block2.c();
+					if_block2.m(div5, null);
+				}
+			}
 
-					if (dirty[0] & /*other*/ 256) {
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+			if (/*other*/ ctx[10]) {
+				if (if_block3) {
+					if_block3.p(ctx, dirty);
+
+					if (dirty[0] & /*other*/ 1024) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
 					}
 				} else {
-					if_block2 = create_if_block_1(ctx);
-					if_block2.c();
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
-					if_block2.m(div7, null);
+					if_block3 = create_if_block_1(ctx);
+					if_block3.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
+					if_block3.m(div6, null);
 				}
-			} else if (if_block2) {
+			} else if (if_block3) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2, 1, 1, () => {
-					if_block2 = null;
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block3, 1, 1, () => {
+					if_block3 = null;
 				});
 
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (dirty[0] & /*answer, quick*/ 32800) {
-				each_value = /*quick*/ ctx[15];
+			if (dirty[0] & /*answer, quick*/ 262176) {
+				each_value = /*quick*/ ctx[18];
 				let i;
 
 				for (i = 0; i < each_value.length; i += 1) {
@@ -59851,7 +59875,7 @@ function create_else_block(ctx) {
 					} else {
 						each_blocks[i] = create_each_block(child_ctx);
 						each_blocks[i].c();
-						each_blocks[i].m(div8, null);
+						each_blocks[i].m(div7, null);
 					}
 				}
 
@@ -59866,13 +59890,13 @@ function create_else_block(ctx) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*answer*/ ctx[5]);
 			}
 
-			if ((!current || dirty[0] & /*answer*/ 32) && t17_value !== (t17_value = /*answer*/ ctx[5].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t17, t17_value);
+			if ((!current || dirty[0] & /*answer*/ 32) && t16_value !== (t16_value = /*answer*/ ctx[5].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
 
-			if ((!current || dirty[0] & /*confirmClose*/ 64) && t21_value !== (t21_value = (/*confirmClose*/ ctx[6]
-			? 'Точно без ответа?'
-			: 'Закрыть без ответа') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t21, t21_value);
+			if ((!current || dirty[0] & /*confirmClose*/ 128) && t20_value !== (t20_value = (/*confirmClose*/ ctx[7]
+			? 'Точно закрыть?'
+			: 'Закрыть диалог') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t20, t20_value);
 
-			if (!current || dirty[0] & /*confirmClose*/ 64 && button0_class_value !== (button0_class_value = "abtn " + (/*confirmClose*/ ctx[6] ? 'abtn--confirm' : ''))) {
+			if (!current || dirty[0] & /*confirmClose*/ 128 && button0_class_value !== (button0_class_value = "abtn " + (/*confirmClose*/ ctx[7] ? 'abtn--confirm' : ''))) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", button0_class_value);
 			}
 
@@ -59882,47 +59906,47 @@ function create_else_block(ctx) {
 
 			const srvplayermini_changes = {};
 			if (dirty[0] & /*selected*/ 2) srvplayermini_changes.nick = /*selected*/ ctx[1].author;
-			if (dirty[0] & /*author*/ 128) srvplayermini_changes.pid = /*author*/ ctx[7] ? /*author*/ ctx[7].id : '';
-			if (dirty[0] & /*author*/ 128) srvplayermini_changes.lvl = /*author*/ ctx[7] ? /*author*/ ctx[7].lvl : '';
+			if (dirty[0] & /*author*/ 256) srvplayermini_changes.pid = /*author*/ ctx[8] ? /*author*/ ctx[8].id : '';
+			if (dirty[0] & /*author*/ 256) srvplayermini_changes.lvl = /*author*/ ctx[8] ? /*author*/ ctx[8].lvl : '';
 
-			if (dirty[0] & /*author*/ 128) srvplayermini_changes.faction = /*author*/ ctx[7] && /*author*/ ctx[7].fracName !== '-'
-			? /*author*/ ctx[7].fracName
+			if (dirty[0] & /*author*/ 256) srvplayermini_changes.faction = /*author*/ ctx[8] && /*author*/ ctx[8].fracName !== '-'
+			? /*author*/ ctx[8].fracName
 			: '';
 
-			if (dirty[0] & /*author*/ 128) srvplayermini_changes.status = /*author*/ ctx[7] ? 'on' : '';
-			if (dirty[0] & /*author*/ 128) srvplayermini_changes.admin = /*author*/ ctx[7] ? /*author*/ ctx[7].admin : 0;
+			if (dirty[0] & /*author*/ 256) srvplayermini_changes.status = /*author*/ ctx[8] ? 'on' : '';
+			if (dirty[0] & /*author*/ 256) srvplayermini_changes.admin = /*author*/ ctx[8] ? /*author*/ ctx[8].admin : 0;
 			srvplayermini.$set(srvplayermini_changes);
 			const btn0_changes = {};
 
-			if (dirty[1] & /*$$scope*/ 4) {
+			if (dirty[1] & /*$$scope*/ 4096) {
 				btn0_changes.$$scope = { dirty, ctx };
 			}
 
 			btn0.$set(btn0_changes);
 			const btn1_changes = {};
 
-			if (dirty[1] & /*$$scope*/ 4) {
+			if (dirty[1] & /*$$scope*/ 4096) {
 				btn1_changes.$$scope = { dirty, ctx };
 			}
 
 			btn1.$set(btn1_changes);
 			const btn2_changes = {};
 
-			if (dirty[1] & /*$$scope*/ 4) {
+			if (dirty[1] & /*$$scope*/ 4096) {
 				btn2_changes.$$scope = { dirty, ctx };
 			}
 
 			btn2.$set(btn2_changes);
 
-			if ((!current || dirty[0] & /*author*/ 128) && t34_value !== (t34_value = (/*author*/ ctx[7]
+			if ((!current || dirty[0] & /*author*/ 256) && t33_value !== (t33_value = (/*author*/ ctx[8]
 			? ' Автор онлайн — карточка откроется сразу.'
-			: '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t34, t34_value);
+			: '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t33, t33_value);
 		},
 		i(local) {
 			if (current) return;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(srvplayermini.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(btn0.$$.fragment, local);
@@ -59934,7 +59958,7 @@ function create_else_block(ctx) {
 		o(local) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(srvplayermini.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(btn0.$$.fragment, local);
@@ -59947,10 +59971,12 @@ function create_else_block(ctx) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(section0);
 			if (if_block0) if_block0.d();
 			if (if_block1) if_block1.d();
-			if (if_block2) if_block2.d();
+			if_block2.d();
+			/*div5_binding*/ ctx[25](null);
+			if (if_block3) if_block3.d();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t24);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t23);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(section1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(srvplayermini);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(btn0);
@@ -59963,7 +59989,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (81:4) {#if !selected}
+// (89:4) {#if !selected}
 function create_if_block(ctx) {
 	let section;
 	let div3;
@@ -60033,8 +60059,8 @@ function create_if_block(ctx) {
 	};
 }
 
-// (96:16) {#if !selected.blocked}
-function create_if_block_3(ctx) {
+// (104:16) {#if !selected.blocked}
+function create_if_block_5(ctx) {
 	let button;
 	let icon;
 	let span;
@@ -60059,7 +60085,7 @@ function create_if_block_3(ctx) {
 			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*takeSelected*/ ctx[10]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*takeSelected*/ ctx[13]);
 				mounted = true;
 			}
 		},
@@ -60082,8 +60108,8 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (97:16) {#if mine}
-function create_if_block_2(ctx) {
+// (105:16) {#if mine}
+function create_if_block_4(ctx) {
 	let button;
 	let icon;
 	let span;
@@ -60108,7 +60134,7 @@ function create_if_block_2(ctx) {
 			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*release*/ ctx[11]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*release*/ ctx[14]);
 				mounted = true;
 			}
 		},
@@ -60131,7 +60157,225 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (102:16) {#if other}
+// (111:20) {:else}
+function create_else_block_1(ctx) {
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let each_1_anchor;
+	let each_value_1 = /*msgs*/ ctx[9];
+	const get_key = ctx => /*i*/ ctx[39];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		let child_ctx = get_each_context_1(ctx, each_value_1, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block_1(key, child_ctx));
+	}
+
+	return {
+		c() {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			each_1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(target, anchor);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, each_1_anchor, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*hm, msgs, selected*/ 2562) {
+				each_value_1 = /*msgs*/ ctx[9];
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_1, each_1_lookup, each_1_anchor.parentNode, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_1, each_1_anchor, get_each_context_1);
+			}
+		},
+		d(detaching) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d(detaching);
+			}
+
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(each_1_anchor);
+		}
+	};
+}
+
+// (110:20) {#if !msgs}
+function create_if_block_2(ctx) {
+	let div;
+	let t_value = /*selected*/ ctx[1].text + "";
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "msg");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*selected*/ 2 && t_value !== (t_value = /*selected*/ ctx[1].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (114:28) {:else}
+function create_else_block_2(ctx) {
+	let div1;
+	let div0;
+
+	let t0_value = (/*m*/ ctx[37].k === 1
+	? /*m*/ ctx[37].a || 'Администратор'
+	: /*selected*/ ctx[1].author) + "";
+
+	let t0;
+	let t1;
+	let t2_value = /*hm*/ ctx[11](/*m*/ ctx[37].at) + "";
+	let t2;
+	let t3_value = /*m*/ ctx[37].t + "";
+	let t3;
+	let div1_style_value;
+
+	return {
+		c() {
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ahint");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "margin-bottom", "calc(0.125 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "msg");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "style", div1_style_value = "margin-bottom: calc(0.375 * var(--srv-rem)); " + (/*m*/ ctx[37].k === 1
+			? 'margin-left: 18%; background: var(--accent-soft)'
+			: 'margin-right: 18%'));
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*msgs, selected*/ 514 && t0_value !== (t0_value = (/*m*/ ctx[37].k === 1
+			? /*m*/ ctx[37].a || 'Администратор'
+			: /*selected*/ ctx[1].author) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+
+			if (dirty[0] & /*msgs*/ 512 && t2_value !== (t2_value = /*hm*/ ctx[11](/*m*/ ctx[37].at) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*msgs*/ 512 && t3_value !== (t3_value = /*m*/ ctx[37].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (dirty[0] & /*msgs*/ 512 && div1_style_value !== (div1_style_value = "margin-bottom: calc(0.375 * var(--srv-rem)); " + (/*m*/ ctx[37].k === 1
+			? 'margin-left: 18%; background: var(--accent-soft)'
+			: 'margin-right: 18%'))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "style", div1_style_value);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (113:28) {#if m.k === 2}
+function create_if_block_3(ctx) {
+	let div;
+	let t0_value = /*m*/ ctx[37].t + "";
+	let t0;
+	let t1;
+	let t2_value = /*hm*/ ctx[11](/*m*/ ctx[37].at) + "";
+	let t2;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ahint");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "text-align", "center");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "margin", "calc(0.375 * var(--srv-rem)) 0");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*msgs*/ 512 && t0_value !== (t0_value = /*m*/ ctx[37].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*msgs*/ 512 && t2_value !== (t2_value = /*hm*/ ctx[11](/*m*/ ctx[37].at) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (112:24) {#each msgs as m, i (i)}
+function create_each_block_1(key_1, ctx) {
+	let first;
+	let if_block_anchor;
+
+	function select_block_type_2(ctx, dirty) {
+		if (/*m*/ ctx[37].k === 2) return create_if_block_3;
+		return create_else_block_2;
+	}
+
+	let current_block_type = select_block_type_2(ctx, [-1, -1]);
+	let if_block = current_block_type(ctx);
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			first = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			this.first = first;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, first, anchor);
+			if_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (current_block_type === (current_block_type = select_block_type_2(ctx, dirty)) && if_block) {
+				if_block.p(ctx, dirty);
+			} else {
+				if_block.d(1);
+				if_block = current_block_type(ctx);
+
+				if (if_block) {
+					if_block.c();
+					if_block.m(if_block_anchor.parentNode, if_block_anchor);
+				}
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(first);
+			if_block.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+// (118:16) {#if other}
 function create_if_block_1(ctx) {
 	let div;
 	let span1;
@@ -60182,16 +60426,16 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (106:16) {#each quick as q}
+// (122:16) {#each quick as q}
 function create_each_block(ctx) {
 	let button;
-	let t_value = /*q*/ ctx[27] + "";
+	let t_value = /*q*/ ctx[34] + "";
 	let t;
 	let mounted;
 	let dispose;
 
 	function click_handler_1() {
-		return /*click_handler_1*/ ctx[21](/*q*/ ctx[27]);
+		return /*click_handler_1*/ ctx[26](/*q*/ ctx[34]);
 	}
 
 	return {
@@ -60221,7 +60465,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (125:20) <Btn cmd="sp" icon="scan-eye" block on:click={() => action('report.sp', { rid: selected.id })}>
+// (141:20) <Btn cmd="sp" icon="scan-eye" block on:click={() => action('report.sp', { rid: selected.id })}>
 function create_default_slot_2(ctx) {
 	let t;
 
@@ -60238,7 +60482,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (126:20) <Btn cmd="tp" icon="arrow-up-right" block on:click={() => action('report.tp', { rid: selected.id })}>
+// (142:20) <Btn cmd="tp" icon="arrow-up-right" block on:click={() => action('report.tp', { rid: selected.id })}>
 function create_default_slot_1(ctx) {
 	let t;
 
@@ -60255,7 +60499,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (127:20) <Btn cmd="metp" icon="move" block on:click={() => action('report.metp', { rid: selected.id })}>
+// (143:20) <Btn cmd="metp" icon="move" block on:click={() => action('report.metp', { rid: selected.id })}>
 function create_default_slot(ctx) {
 	let t;
 
@@ -60292,19 +60536,19 @@ function create_fragment(ctx) {
 	let if_block;
 	let current;
 	icon = new _ui_ds_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: { name: "message-square" } });
-	let each_value_1 = /*reports*/ ctx[4];
-	const get_key = ctx => /*r*/ ctx[30].id;
+	let each_value_2 = /*reports*/ ctx[4];
+	const get_key = ctx => /*r*/ ctx[40].id;
 
-	for (let i = 0; i < each_value_1.length; i += 1) {
-		let child_ctx = get_each_context_1(ctx, each_value_1, i);
+	for (let i = 0; i < each_value_2.length; i += 1) {
+		let child_ctx = get_each_context_2(ctx, each_value_2, i);
 		let key = get_key(child_ctx);
-		each_1_lookup.set(key, each_blocks[i] = create_each_block_1(key, child_ctx));
+		each_1_lookup.set(key, each_blocks[i] = create_each_block_2(key, child_ctx));
 	}
 
 	let each_1_else = null;
 
-	if (!each_value_1.length) {
-		each_1_else = create_else_block_1(ctx);
+	if (!each_value_2.length) {
+		each_1_else = create_else_block_3(ctx);
 	}
 
 	const if_block_creators = [create_if_block, create_else_block];
@@ -60340,7 +60584,7 @@ function create_fragment(ctx) {
 
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.textContent = "После ответа или закрытия репорт исчезает из очереди.";
+			div2.textContent = "Ответ не закрывает диалог. Из очереди он уходит, когда его закроете вы или игрок.";
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if_block.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "box__h");
@@ -60383,14 +60627,14 @@ function create_fragment(ctx) {
 		p(ctx, dirty) {
 			if ((!current || dirty[0] & /*reports*/ 16) && t1_value !== (t1_value = /*reports*/ ctx[4].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (dirty[0] & /*reports, selectedRid, take, myName*/ 537) {
-				each_value_1 = /*reports*/ ctx[4];
-				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_1, each_1_lookup, div1, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_1, null, get_each_context_1);
+			if (dirty[0] & /*reports, selectedRid, take, myName*/ 4121) {
+				each_value_2 = /*reports*/ ctx[4];
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_2, each_1_lookup, div1, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_2, null, get_each_context_2);
 
-				if (!each_value_1.length && each_1_else) {
+				if (!each_value_2.length && each_1_else) {
 					each_1_else.p(ctx, dirty);
-				} else if (!each_value_1.length) {
-					each_1_else = create_else_block_1(ctx);
+				} else if (!each_value_2.length) {
+					each_1_else = create_else_block_3(ctx);
 					each_1_else.c();
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_1_else, 1);
 					each_1_else.m(div1, null);
@@ -60462,18 +60706,40 @@ function instance($$self, $$props, $$invalidate) {
 	let myName;
 	let mine;
 	let other;
+	let msgs;
 	let author;
 	let $players;
+	let $reportThread;
 	let $init;
 	let $reportsData;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.players, $$value => $$invalidate(17, $players = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.init, $$value => $$invalidate(18, $init = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_7__.reportsData, $$value => $$invalidate(19, $reportsData = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.players, $$value => $$invalidate(20, $players = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.reportThread, $$value => $$invalidate(21, $reportThread = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _store__WEBPACK_IMPORTED_MODULE_6__.init, $$value => $$invalidate(22, $init = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _views_player_reports_index__WEBPACK_IMPORTED_MODULE_7__.reportsData, $$value => $$invalidate(23, $reportsData = $$value));
 	const dispatch = (0,svelte__WEBPACK_IMPORTED_MODULE_2__.createEventDispatcher)();
 	let selectedRid = -1;
 	let answer = '';
+	const pad = n => String(n).padStart(2, '0');
 
-	// Как в старом меню репортов: выбор свободного репорта сразу берёт его на вас
+	const hm = s => {
+		const d = new Date(s);
+
+		return isNaN(d)
+		? ''
+		: pad(d.getHours()) + ':' + pad(d.getMinutes());
+	};
+
+	let feedEl, lastLen = -1;
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_2__.afterUpdate)(() => {
+		const n = msgs ? msgs.length : 0;
+
+		if (feedEl && n !== lastLen) {
+			$$invalidate(6, feedEl.scrollTop = feedEl.scrollHeight, feedEl);
+			lastLen = n;
+		}
+	});
+
 	const take = r => {
 		$$invalidate(0, selectedRid = r.id);
 		if (!r.blocked) (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('report.take', { rid: r.id });
@@ -60491,8 +60757,7 @@ function instance($$self, $$props, $$invalidate) {
 	const send = () => {
 		if (!selected || !answer.trim()) return;
 		(0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('report.answer', { rid: selected.id, text: answer });
-		$$invalidate(5, answer = '');
-		$$invalidate(0, selectedRid = -1);
+		$$invalidate(5, answer = ''); // диалог остаётся открытым
 	};
 
 	let confirmClose = false;
@@ -60501,12 +60766,12 @@ function instance($$self, $$props, $$invalidate) {
 		if (!selected) return;
 
 		if (!confirmClose) {
-			$$invalidate(6, confirmClose = true);
-			setTimeout(() => $$invalidate(6, confirmClose = false), 3000);
+			$$invalidate(7, confirmClose = true);
+			setTimeout(() => $$invalidate(7, confirmClose = false), 3000);
 			return;
 		}
 
-		$$invalidate(6, confirmClose = false);
+		$$invalidate(7, confirmClose = false);
 		(0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('report.close', { rid: selected.id });
 		$$invalidate(0, selectedRid = -1);
 	};
@@ -60537,6 +60802,14 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const click_handler = r => take(r);
+
+	function div5_binding($$value) {
+		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks[$$value ? 'unshift' : 'push'](() => {
+			feedEl = $$value;
+			$$invalidate(6, feedEl);
+		});
+	}
+
 	const click_handler_1 = q => $$invalidate(5, answer = q);
 
 	function textarea_input_handler() {
@@ -60549,7 +60822,7 @@ function instance($$self, $$props, $$invalidate) {
 	const click_handler_4 = () => (0,_store__WEBPACK_IMPORTED_MODULE_6__.action)('report.metp', { rid: selected.id });
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty[0] & /*$reportsData*/ 524288) {
+		if ($$self.$$.dirty[0] & /*$reportsData*/ 8388608) {
 			$: $$invalidate(4, reports = $reportsData || []);
 		}
 
@@ -60557,7 +60830,7 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(1, selected = reports.find(r => r.id === selectedRid) || null);
 		}
 
-		if ($$self.$$.dirty[0] & /*$init*/ 262144) {
+		if ($$self.$$.dirty[0] & /*$init*/ 4194304) {
 			$: $$invalidate(3, myName = $init ? $init.name : '');
 		}
 
@@ -60566,12 +60839,27 @@ function instance($$self, $$props, $$invalidate) {
 		}
 
 		if ($$self.$$.dirty[0] & /*selected, mine*/ 6) {
-			$: $$invalidate(8, other = selected && selected.blocked && !mine);
+			$: $$invalidate(10, other = selected && selected.blocked && !mine);
 		}
 
-		if ($$self.$$.dirty[0] & /*selected, $players*/ 131074) {
+		if ($$self.$$.dirty[0] & /*selectedRid, $reportThread*/ 2097153) {
+			// Как в старом меню репортов: выбор свободного репорта сразу берёт его на вас
+			// Лента диалога выбранного репорта (сервер ReportDialogs, живые сообщения — reportMsg)
+			$: if (selectedRid >= 0 && (!$reportThread || $reportThread.rid !== selectedRid)) {
+				_store__WEBPACK_IMPORTED_MODULE_6__.reportThread.set(null);
+				(0,_store__WEBPACK_IMPORTED_MODULE_6__.request)('reportThread', { rid: selectedRid });
+			}
+		}
+
+		if ($$self.$$.dirty[0] & /*$reportThread, selectedRid*/ 2097153) {
+			$: $$invalidate(9, msgs = $reportThread && $reportThread.rid === selectedRid
+			? $reportThread.msgs
+			: null);
+		}
+
+		if ($$self.$$.dirty[0] & /*selected, $players*/ 1048578) {
 			// Автор онлайн → можно открыть его карточку в «Игроках»
-			$: $$invalidate(7, author = selected
+			$: $$invalidate(8, author = selected
 			? ($players || []).find(p => p.name === selected.author)
 			: null);
 		}
@@ -60584,9 +60872,12 @@ function instance($$self, $$props, $$invalidate) {
 		myName,
 		reports,
 		answer,
+		feedEl,
 		confirmClose,
 		author,
+		msgs,
 		other,
+		hm,
 		take,
 		takeSelected,
 		release,
@@ -60596,9 +60887,11 @@ function instance($$self, $$props, $$invalidate) {
 		quick,
 		openPlayers,
 		$players,
+		$reportThread,
 		$init,
 		$reportsData,
 		click_handler,
+		div5_binding,
 		click_handler_1,
 		textarea_input_handler,
 		click_handler_2,
@@ -153984,11 +154277,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var _ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/ui/ds/fmt.js */ "./src/ui/ds/fmt.js");
-/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
-/* harmony import */ var _ui_ds_CaseArt_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @/ui/ds/CaseArt.svelte */ "./src/ui/ds/CaseArt.svelte");
-/* harmony import */ var _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @/ui/ds/caseArt.js */ "./src/ui/ds/caseArt.js");
+/* harmony import */ var _cases_store_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../cases/store.js */ "./src/views/cases/store.js");
+/* harmony import */ var _ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @/ui/ds/fmt.js */ "./src/ui/ds/fmt.js");
+/* harmony import */ var _ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @/ui/ds/currency.js */ "./src/ui/ds/currency.js");
+/* harmony import */ var _ui_ds_CaseArt_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @/ui/ds/CaseArt.svelte */ "./src/ui/ds/CaseArt.svelte");
+/* harmony import */ var _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @/ui/ds/caseArt.js */ "./src/ui/ds/caseArt.js");
 /* src\views\mainmenu\screens\shop\ShopHome.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -154001,18 +154296,18 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[28] = list[i];
+	child_ctx[27] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[31] = list[i];
-	child_ctx[33] = i;
+	child_ctx[30] = list[i];
+	child_ctx[32] = i;
 	return child_ctx;
 }
 
-// (100:0) {:else}
+// (101:0) {:else}
 function create_else_block(ctx) {
 	let div1;
 	let div0;
@@ -154208,7 +154503,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (93:17) 
+// (94:17) 
 function create_if_block_1(ctx) {
 	let div3;
 
@@ -154234,7 +154529,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (89:0) {#if failed}
+// (90:0) {#if failed}
 function create_if_block(ctx) {
 	let div2;
 	let div1;
@@ -154292,7 +154587,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (125:12) {:else}
+// (126:12) {:else}
 function create_else_block_6(ctx) {
 	let section;
 
@@ -154313,7 +154608,7 @@ function create_else_block_6(ctx) {
 	};
 }
 
-// (103:12) {#if slide}
+// (104:12) {#if slide}
 function create_if_block_6(ctx) {
 	let section;
 	let div2;
@@ -154523,7 +154818,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (116:20) {:else}
+// (117:20) {:else}
 function create_else_block_5(ctx) {
 	let div;
 	let i;
@@ -154564,12 +154859,12 @@ function create_else_block_5(ctx) {
 	};
 }
 
-// (114:20) {#if slide.art}
+// (115:20) {#if slide.art}
 function create_if_block_8(ctx) {
 	let div;
 	let caseart;
 	let current;
-	caseart = new _ui_ds_CaseArt_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: /*slide*/ ctx[7].art } });
+	caseart = new _ui_ds_CaseArt_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { name: /*slide*/ ctx[7].art } });
 
 	return {
 		c() {
@@ -154605,7 +154900,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (119:20) {#if slides.length > 1}
+// (120:20) {#if slides.length > 1}
 function create_if_block_7(ctx) {
 	let div;
 	let each_value_1 = /*slides*/ ctx[3];
@@ -154669,7 +154964,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (121:28) {#each slides as x, i}
+// (122:28) {#each slides as x, i}
 function create_each_block_1(ctx) {
 	let button;
 	let button_aria_label_value;
@@ -154677,7 +154972,7 @@ function create_each_block_1(ctx) {
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[21](/*i*/ ctx[33]);
+		return /*click_handler*/ ctx[20](/*i*/ ctx[32]);
 	}
 
 	return {
@@ -154685,8 +154980,8 @@ function create_each_block_1(ctx) {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "sdot");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = "Баннер " + (/*i*/ ctx[33] + 1) + ": " + /*x*/ ctx[31].title);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[33] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = "Баннер " + (/*i*/ ctx[32] + 1) + ": " + /*x*/ ctx[30].title);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[32] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -154699,12 +154994,12 @@ function create_each_block_1(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*slides*/ 8 && button_aria_label_value !== (button_aria_label_value = "Баннер " + (/*i*/ ctx[33] + 1) + ": " + /*x*/ ctx[31].title)) {
+			if (dirty[0] & /*slides*/ 8 && button_aria_label_value !== (button_aria_label_value = "Баннер " + (/*i*/ ctx[32] + 1) + ": " + /*x*/ ctx[30].title)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value);
 			}
 
 			if (dirty[0] & /*s, slides*/ 9) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[33] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[32] === /*s*/ ctx[0] % /*slides*/ ctx[3].length);
 			}
 		},
 		d(detaching) {
@@ -154715,7 +155010,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (151:12) {:else}
+// (152:12) {:else}
 function create_else_block_4(ctx) {
 	let aside;
 	let div0;
@@ -154755,7 +155050,7 @@ function create_else_block_4(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(aside, button);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[23]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[22]);
 				mounted = true;
 			}
 		},
@@ -154770,7 +155065,7 @@ function create_else_block_4(ctx) {
 	};
 }
 
-// (129:12) {#if offer}
+// (130:12) {#if offer}
 function create_if_block_2(ctx) {
 	let aside;
 	let div1;
@@ -154876,7 +155171,7 @@ function create_if_block_2(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "gap", "calc(0.75 * var(--srv-rem))");
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(aside, "class", aside_class_value = "tile offer " + (/*offer*/ ctx[1].used ? 'is-used' : '') + " " + (/*offer*/ ctx[1].kind === 'cases'
-			? _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__.caseTheme)(/*offer*/ ctx[1].item.name)[1]]
+			? _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.caseTheme)(/*offer*/ ctx[1].item.name)[1]]
 			: 'r-yellow'));
 		},
 		m(target, anchor) {
@@ -154962,7 +155257,7 @@ function create_if_block_2(ctx) {
 			}
 
 			if (!current || dirty[0] & /*offer*/ 2 && aside_class_value !== (aside_class_value = "tile offer " + (/*offer*/ ctx[1].used ? 'is-used' : '') + " " + (/*offer*/ ctx[1].kind === 'cases'
-			? _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__.caseTheme)(/*offer*/ ctx[1].item.name)[1]]
+			? _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.caseTheme)(/*offer*/ ctx[1].item.name)[1]]
 			: 'r-yellow'))) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(aside, "class", aside_class_value);
 			}
@@ -154985,7 +155280,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (136:86) {:else}
+// (137:86) {:else}
 function create_else_block_3(ctx) {
 	let div;
 
@@ -155008,12 +155303,12 @@ function create_else_block_3(ctx) {
 	};
 }
 
-// (136:24) {#if offer.kind === "cases"}
+// (137:24) {#if offer.kind === "cases"}
 function create_if_block_5(ctx) {
 	let caseart;
 	let current;
 
-	caseart = new _ui_ds_CaseArt_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+	caseart = new _ui_ds_CaseArt_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: { name: /*offer*/ ctx[1].item.name }
 		});
 
@@ -155045,7 +155340,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (140:100) {:else}
+// (141:100) {:else}
 function create_else_block_2(ctx) {
 	let span;
 
@@ -155064,7 +155359,7 @@ function create_else_block_2(ctx) {
 	};
 }
 
-// (140:24) {#if offer.used}
+// (141:24) {#if offer.used}
 function create_if_block_4(ctx) {
 	let span;
 
@@ -155083,7 +155378,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (146:20) {:else}
+// (147:20) {:else}
 function create_else_block_1(ctx) {
 	let div;
 	let t2;
@@ -155110,7 +155405,7 @@ function create_else_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_1*/ ctx[22]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_1*/ ctx[21]);
 				mounted = true;
 			}
 		},
@@ -155125,16 +155420,16 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (142:20) {#if !offer.used}
+// (143:20) {#if !offer.used}
 function create_if_block_3(ctx) {
 	let div0;
 	let span1;
 	let i0;
 	let span0;
-	let t0_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*offerPrice*/ ctx[6]) + "";
+	let t0_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*offerPrice*/ ctx[6]) + "";
 	let t0;
 	let s_1;
-	let t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*offer*/ ctx[1].item.price) + "";
+	let t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*offer*/ ctx[1].item.price) + "";
 	let t1;
 	let t2;
 	let t3;
@@ -155154,7 +155449,7 @@ function create_if_block_3(ctx) {
 	let t9_value = (/*offer*/ ctx[1].kind === "cases" ? "К кейсу" : "Купить") + "";
 	let t9;
 	let t10;
-	let t11_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*offerPrice*/ ctx[6]) + "";
+	let t11_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*offerPrice*/ ctx[6]) + "";
 	let t11;
 	let t12;
 	let t13;
@@ -155172,7 +155467,7 @@ function create_if_block_3(ctx) {
 			s_1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("s");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__.DONATE);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE);
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Одна покупка со скидкой, действует до 00:00");
@@ -155185,7 +155480,7 @@ function create_if_block_3(ctx) {
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" за ");
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t11_value);
 			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__.DONATE);
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE);
 			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-gem");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
@@ -155236,15 +155531,15 @@ function create_if_block_3(ctx) {
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*offerPrice*/ 64 && t0_value !== (t0_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*offerPrice*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*offer*/ 2 && t1_value !== (t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*offer*/ ctx[1].item.price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*offerPrice*/ 64 && t0_value !== (t0_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*offerPrice*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*offer*/ 2 && t1_value !== (t1_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*offer*/ ctx[1].item.price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
 			if (dirty[0] & /*offer*/ 2 && t6_value !== (t6_value = (/*offer*/ ctx[1].kind === "cases"
 			? " — и на странице кейса тоже"
 			: "") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 
 			if (dirty[0] & /*offer*/ 2 && t9_value !== (t9_value = (/*offer*/ ctx[1].kind === "cases" ? "К кейсу" : "Купить") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
-			if (dirty[0] & /*offerPrice*/ 64 && t11_value !== (t11_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(/*offerPrice*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
+			if (dirty[0] & /*offerPrice*/ 64 && t11_value !== (t11_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(/*offerPrice*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
@@ -155258,7 +155553,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (161:12) {#each SECTIONS as t}
+// (162:12) {#each SECTIONS as t}
 function create_each_block(ctx) {
 	let button;
 	let span0;
@@ -155266,16 +155561,16 @@ function create_each_block(ctx) {
 	let i_class_value;
 	let span3;
 	let span1;
-	let t0_value = /*t*/ ctx[28].title + "";
+	let t0_value = /*t*/ ctx[27].title + "";
 	let t0;
 	let span2;
-	let t1_value = /*t*/ ctx[28].sub() + "";
+	let t1_value = /*t*/ ctx[27].sub() + "";
 	let t1;
 	let mounted;
 	let dispose;
 
 	function click_handler_3() {
-		return /*click_handler_3*/ ctx[24](/*t*/ ctx[28]);
+		return /*click_handler_3*/ ctx[23](/*t*/ ctx[27]);
 	}
 
 	return {
@@ -155288,7 +155583,7 @@ function create_each_block(ctx) {
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*t*/ ctx[28].icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*t*/ ctx[27].icon);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "sec__ic");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "display", "block");
@@ -155411,11 +155706,13 @@ function instance($$self, $$props, $$invalidate) {
 	let offerPrice;
 	let left;
 	let $accountUnique;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(20, $accountUnique = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(19, $accountUnique = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 	let packs = null;
-	let cases = null;
+
+	// index = id кейса (как в ds.openCase и accountUnique «cases_<id>_<used>»)
 	let vip = null;
+
 	let failed = false;
 
 	const load = () => {
@@ -155425,14 +155722,10 @@ function instance($$self, $$props, $$invalidate) {
 			$$invalidate(13, packs = r && typeof r === "string" ? JSON.parse(r) : []);
 		}).catch(() => $$invalidate(4, failed = true));
 
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.roulette.getList").then(r => {
-			$$invalidate(14, cases = r && typeof r === "string"
-			? JSON.parse(r).caseData || []
-			: []);
-		}).catch(() => $$invalidate(4, failed = true));
+		(0,_cases_store_js__WEBPACK_IMPORTED_MODULE_4__.requestState)(); // кейсы — новая система (views/cases/store.js), старый список рулетки пуст
 
 		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.vipLists").then(r => {
-			$$invalidate(15, vip = r && typeof r === "string" ? JSON.parse(r) : []);
+			$$invalidate(14, vip = r && typeof r === "string" ? JSON.parse(r) : []);
 		}).catch(() => {
 			
 		});
@@ -155465,7 +155758,7 @@ function instance($$self, $$props, $$invalidate) {
 	// Время до 00:00 по серверу — от локальных часов игрока
 	let now = Date.now();
 
-	const tick = setInterval(() => $$invalidate(16, now = Date.now()), 1000);
+	const tick = setInterval(() => $$invalidate(15, now = Date.now()), 1000);
 	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onDestroy)(() => clearInterval(tick));
 
 	const SECTIONS = [
@@ -155474,7 +155767,7 @@ function instance($$self, $$props, $$invalidate) {
 			icon: "gift",
 			title: "Наборы",
 			sub: () => packs
-			? `${packs.length} наборов · от ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(minPack || 0)} ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__.DONATE}`
+			? `${packs.length} наборов · от ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(minPack || 0)} ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE}`
 			: "деньги, VIP, кейсы"
 		},
 		{
@@ -155499,7 +155792,7 @@ function instance($$self, $$props, $$invalidate) {
 			id: "exchange",
 			icon: "banknote",
 			title: "Обмен",
-			sub: () => `${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__.DONATE} → $ наличными`
+			sub: () => `${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE} → $ наличными`
 		},
 		{
 			id: "services",
@@ -155516,31 +155809,27 @@ function instance($$self, $$props, $$invalidate) {
 	const click_handler_3 = t => ds.go(t.id);
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty[0] & /*packs, cases*/ 24576) {
+		if ($$self.$$.dirty[0] & /*packs*/ 8192) {
 			$: $$invalidate(2, ready = packs !== null && cases !== null);
 		}
 
-		if ($$self.$$.dirty[0] & /*cases*/ 16384) {
-			$: $$invalidate(19, topCase = findCase("лютый кейс") || (cases || []).slice().sort((a, b) => b.price - a.price)[0]);
-		}
-
-		if ($$self.$$.dirty[0] & /*vip*/ 32768) {
-			$: $$invalidate(18, sub = (vip || []).find(v => v.id === 0));
+		if ($$self.$$.dirty[0] & /*vip*/ 16384) {
+			$: $$invalidate(17, sub = (vip || []).find(v => v.id === 0));
 		}
 
 		if ($$self.$$.dirty[0] & /*packs*/ 8192) {
-			$: $$invalidate(17, minPack = (packs || []).reduce((m, p) => m === null || p.price < m ? p.price : m, null));
+			$: $$invalidate(16, minPack = (packs || []).reduce((m, p) => m === null || p.price < m ? p.price : m, null));
 		}
 
-		if ($$self.$$.dirty[0] & /*topCase, sub, minPack, packs*/ 925696) {
+		if ($$self.$$.dirty[0] & /*topCase, sub, minPack, packs*/ 466944) {
 			$: $$invalidate(3, slides = [
 				topCase && {
-					r: _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_7__.caseTheme)(topCase.name)[1]],
+					r: _ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.RARITY_CLASS[(0,_ui_ds_caseArt_js__WEBPACK_IMPORTED_MODULE_8__.caseTheme)(topCase.name)[1]],
 					art: topCase.name,
 					tag: "Кейс",
 					title: topCase.name,
 					text: topCase.desc || "Автомобили, одежда и редкие предметы. У каждого кейса свой гарант.",
-					price: (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(topCase.price),
+					price: (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(topCase.price),
 					note: "×10 — со скидкой",
 					go: () => ds.openCase(topCase.index)
 				},
@@ -155550,7 +155839,7 @@ function instance($$self, $$props, $$invalidate) {
 					tag: "Подписка",
 					title: "Подписка на 30 дней",
 					text: (sub.list || []).slice(0, 3).join(" "),
-					price: (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(sub.price),
+					price: (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(sub.price),
 					note: "за 30 дней",
 					go: () => ds.go("premium")
 				},
@@ -155558,9 +155847,9 @@ function instance($$self, $$props, $$invalidate) {
 					r: "r-yellow",
 					icon: "gift",
 					tag: "Наборы",
-					title: `Наборы от ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(minPack)} ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_5__.DONATE}`,
+					title: `Наборы от ${(0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(minPack)} ${_ui_ds_currency_js__WEBPACK_IMPORTED_MODULE_6__.DONATE}`,
 					text: `Деньги, VIP, кейс, лицензии и вещи одной покупкой. ${packs.length} наборов на выбор.`,
-					price: "от " + (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_4__.fmt)(minPack),
+					price: "от " + (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_5__.fmt)(minPack),
 					note: `${packs.length} наборов`,
 					go: () => ds.go("packs")
 				}
@@ -155571,7 +155860,7 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(7, slide = slides[s % (slides.length || 1)]);
 		}
 
-		if ($$self.$$.dirty[0] & /*ready, $accountUnique, cases, packs*/ 1073156) {
+		if ($$self.$$.dirty[0] & /*ready, $accountUnique, packs*/ 532484) {
 			$: {
 				$$invalidate(1, offer = null);
 
@@ -155582,7 +155871,7 @@ function instance($$self, $$props, $$invalidate) {
 					? cases
 					: d[0] === "packages" ? packs : null;
 
-					const item = list && list[d[1]];
+					const id = Number(d[1]);
 					if (item) $$invalidate(1, offer = { kind: d[0], item, used: !!Number(d[2]) });
 				}
 			}
@@ -155592,7 +155881,7 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(6, offerPrice = offer ? Math.round(offer.item.price * 0.7) : 0);
 		}
 
-		if ($$self.$$.dirty[0] & /*now*/ 65536) {
+		if ($$self.$$.dirty[0] & /*now*/ 32768) {
 			$: $$invalidate(5, left = (() => {
 				const d = new Date(now), m = new Date(d);
 				m.setHours(24, 0, 0, 0);
@@ -155602,6 +155891,8 @@ function instance($$self, $$props, $$invalidate) {
 			})());
 		}
 	};
+
+	$: $$invalidate(18, topCase = findCase("лютый кейс") || (cases || []).slice().sort((a, b) => b.price - a.price)[0]);
 
 	return [
 		s,
@@ -155618,7 +155909,6 @@ function instance($$self, $$props, $$invalidate) {
 		SECTIONS,
 		openBattlePass,
 		packs,
-		cases,
 		vip,
 		now,
 		minPack,
@@ -160245,6 +160535,7 @@ function create_each_block_2(key_1, ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "display", "flex");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "flex-direction", "column");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "gap", "calc(0.5 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ui-scroll--compact");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "flex", "1");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "min-height", "0");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "overflow-y", "auto");
@@ -162323,40 +162614,54 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+function add_css(target) {
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append_styles)(target, "svelte-xhred5", ".dlg__head.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.75 * var(--srv-rem));padding:calc(1 * var(--srv-rem)) calc(1.5 * var(--srv-rem));border-bottom:1px solid var(--border)}.dlg__feed.svelte-xhred5.svelte-xhred5{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:calc(0.5 * var(--srv-rem));padding:calc(1 * var(--srv-rem)) calc(1.5 * var(--srv-rem))}.dlg__day.svelte-xhred5.svelte-xhred5,.dlg__sys.svelte-xhred5.svelte-xhred5{display:flex;justify-content:center;margin:calc(0.375 * var(--srv-rem)) 0}.dlg__day.svelte-xhred5 span.svelte-xhred5,.dlg__sys.svelte-xhred5 span.svelte-xhred5{padding:calc(0.25 * var(--srv-rem)) calc(0.75 * var(--srv-rem));border-radius:var(--radius-pill);background:var(--surface-2);color:var(--text-muted);font-size:calc(0.75 * var(--srv-rem));font-weight:600}.dlg__sys.svelte-xhred5 span.svelte-xhred5{background:transparent;border:1px dashed var(--border)}.dlg__row.svelte-xhred5.svelte-xhred5{display:flex;align-items:flex-end;gap:calc(0.5 * var(--srv-rem));max-width:78%}.dlg__row.is-me.svelte-xhred5.svelte-xhred5{align-self:flex-end;flex-direction:row-reverse}.dlg__ava.svelte-xhred5.svelte-xhred5{flex:none;width:calc(2 * var(--srv-rem));height:calc(2 * var(--srv-rem));font-size:calc(0.6875 * var(--srv-rem));background:var(--accent-soft);color:var(--accent)}.dlg__msg.svelte-xhred5.svelte-xhred5{position:relative;padding:calc(0.5 * var(--srv-rem)) calc(0.875 * var(--srv-rem)) calc(0.375 * var(--srv-rem));border-radius:calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.25 * var(--srv-rem));background:var(--surface-2);min-width:0}.is-me.svelte-xhred5 .dlg__msg.svelte-xhred5{border-radius:calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.25 * var(--srv-rem)) calc(1 * var(--srv-rem));background:var(--accent-soft)}.dlg__msg.is-adm.svelte-xhred5.svelte-xhred5{background:var(--surface-3)}.dlg__who.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.5 * var(--srv-rem));margin-bottom:calc(0.125 * var(--srv-rem));font-size:calc(0.8125 * var(--srv-rem));color:var(--accent)}.dlg__txt.svelte-xhred5.svelte-xhred5{white-space:pre-wrap;word-break:break-word;font-size:calc(0.9375 * var(--srv-rem));line-height:1.4}.dlg__at.svelte-xhred5.svelte-xhred5{margin-top:calc(0.125 * var(--srv-rem));text-align:right;color:var(--text-muted);font-size:calc(0.6875 * var(--srv-rem))}.dlg__input.svelte-xhred5.svelte-xhred5{padding:calc(0.75 * var(--srv-rem)) calc(1.5 * var(--srv-rem)) calc(1 * var(--srv-rem));border-top:1px solid var(--border)}.dlg__ta.svelte-xhred5.svelte-xhred5{min-height:calc(3.5 * var(--srv-rem));height:calc(3.5 * var(--srv-rem));resize:none}.dlg__bar.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.5 * var(--srv-rem));margin-top:calc(0.5 * var(--srv-rem))}.dlg__closed.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.75 * var(--srv-rem));padding:calc(0.875 * var(--srv-rem)) calc(1.5 * var(--srv-rem));border-top:1px solid var(--border)}.is-confirm.svelte-xhred5.svelte-xhred5{color:var(--danger)}");
+}
+
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[34] = list[i];
+	child_ctx[50] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[37] = list[i];
-	child_ctx[39] = i;
+	child_ctx[53] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_3(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[56] = list[i];
+	child_ctx[58] = i;
 	return child_ctx;
 }
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[31] = list[i];
+	child_ctx[47] = list[i];
 	return child_ctx;
 }
 
-// (92:0) {:else}
+// (142:0) {:else}
 function create_else_block(ctx) {
-	let div8;
 	let div7;
+	let div6;
 	let section0;
 	let div0;
 	let h2;
 	let button0;
 	let button1;
+	let i1;
+	let span0;
+	let button1_disabled_value;
+	let button1_title_value;
 	let t2;
 	let div1;
 	let t3;
 	let div2;
 	let t4;
-	let div6;
+	let div5;
 	let div3;
 	let span1;
 	let b0;
@@ -162365,58 +162670,55 @@ function create_else_block(ctx) {
 	let div4;
 	let span2;
 	let b1;
-	let t8_value = (/*list*/ ctx[1] || []).filter(func_2).length + "";
 	let t8;
-	let div5;
-	let span3;
-	let b2;
-	let t10;
-	let t11;
+	let t9;
 	let section1;
 	let mounted;
 	let dispose;
 
-	let each_value_2 = [
+	let each_value_3 = [
 		`Все · ${(/*list*/ ctx[1] || []).length}`,
-		`Открытые · ${(/*list*/ ctx[1] || []).filter(func).length}`,
-		`Закрытые · ${(/*list*/ ctx[1] || []).filter(func_1).length}`
+		`Открыт · ${(/*list*/ ctx[1] || []).filter(func).length}`,
+		`История · ${(/*list*/ ctx[1] || []).filter(func_1).length}`
 	];
 
 	let each_blocks = [];
 
 	for (let i = 0; i < 3; i += 1) {
-		each_blocks[i] = create_each_block_2(get_each_context_2(ctx, each_value_2, i));
+		each_blocks[i] = create_each_block_3(get_each_context_3(ctx, each_value_3, i));
 	}
 
 	function select_block_type_1(ctx, dirty) {
-		if (!/*list*/ ctx[1]) return create_if_block_6;
-		if (!/*list*/ ctx[1].length) return create_if_block_7;
-		return create_else_block_3;
+		if (!/*list*/ ctx[1]) return create_if_block_11;
+		if (!/*list*/ ctx[1].length) return create_if_block_12;
+		return create_else_block_6;
 	}
 
 	let current_block_type = select_block_type_1(ctx, [-1, -1]);
 	let if_block0 = current_block_type(ctx);
 
-	function select_block_type_2(ctx, dirty) {
-		if (!/*cur*/ ctx[10]) return create_if_block_3;
+	function select_block_type_3(ctx, dirty) {
+		if (!/*cur*/ ctx[6]) return create_if_block_3;
 		return create_else_block_1;
 	}
 
-	let current_block_type_1 = select_block_type_2(ctx, [-1, -1]);
+	let current_block_type_1 = select_block_type_3(ctx, [-1, -1]);
 	let if_block1 = current_block_type_1(ctx);
 
 	return {
 		c() {
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			section0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			h2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("h2");
-			h2.textContent = "Мои репорты";
+			h2.textContent = "Диалоги";
 			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			button0.innerHTML = `<i class="ic ic-sm ic-refresh-cw" aria-hidden="true"></i>`;
 			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			button1.innerHTML = `<i class="ic ic-sm ic-circle-plus" aria-hidden="true"></i><span>Создать новый</span>`;
+			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Новый";
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
@@ -162428,23 +162730,18 @@ function create_else_block(ctx) {
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			if_block0.c();
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "Всего";
+			span1.textContent = "Диалогов";
 			b0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
 			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2.textContent = "Отвечено";
+			span2.textContent = "В очереди сервера";
 			b1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3.textContent = "В очереди сервера";
-			b2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*queue*/ ctx[5]);
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*queue*/ ctx[7]);
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			section1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("section");
 			if_block1.c();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(h2, "class", "mm-h2");
@@ -162452,14 +162749,23 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ui-btn ui-btn--ghost ui-btn--s ui-btn--icon");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "aria-label", "Обновить");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "ic ic-sm ic-circle-plus");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ui-btn ui-btn--primary ui-btn--s");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			button1.disabled = button1_disabled_value = !!/*open*/ ctx[17];
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "title", button1_title_value = /*open*/ ctx[17]
+			? "Сначала закройте открытый диалог"
+			: "");
+
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "display", "flex");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "align-items", "center");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "gap", "calc(0.625 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ui-seg");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "role", "tablist");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "align-self", "flex-start");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ui-scroll--compact");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "flex", "1");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "min-height", "0");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "overflow", "auto");
@@ -162468,31 +162774,32 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "gap", "calc(0.5 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "kc");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "kc");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "kc");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "kvg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "grid-template-columns", "repeat(3, minmax(0, 1fr))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "kvg");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div5, "grid-template-columns", "repeat(2, minmax(0, 1fr))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section0, "class", "tile");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "width", "calc(34 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "width", "calc(30 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "flex", "none");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "display", "flex");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "flex-direction", "column");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "gap", "calc(0.75 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section0, "padding", "calc(1 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(section1, "class", "win-col tile");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "padding", "calc(1.5 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "gap", "calc(1.125 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "padding", "0");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "gap", "0");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(section1, "overflow", "hidden");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "win-body");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "mm-scr mm-scr--SupportReports");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "win-body");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "mm-scr mm-scr--SupportReports");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div8, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, section0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div7, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, section0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, h2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, button0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, i1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, span0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div1);
 
@@ -162506,49 +162813,55 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div2);
 			if_block0.m(div2, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section0, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, b0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b0, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, b1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b1, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, b2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b2, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, section1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, section1);
 			if_block1.m(section1, null);
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*load*/ ctx[14]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*click_handler_4*/ ctx[26])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*load*/ ctx[20]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*click_handler_4*/ ctx[35])
 				];
 
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*f, list*/ 6) {
-				each_value_2 = [
+			if (dirty[0] & /*open*/ 131072 && button1_disabled_value !== (button1_disabled_value = !!/*open*/ ctx[17])) {
+				button1.disabled = button1_disabled_value;
+			}
+
+			if (dirty[0] & /*open*/ 131072 && button1_title_value !== (button1_title_value = /*open*/ ctx[17]
+			? "Сначала закройте открытый диалог"
+			: "")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "title", button1_title_value);
+			}
+
+			if (dirty[0] & /*f, list*/ 18) {
+				each_value_3 = [
 					`Все · ${(/*list*/ ctx[1] || []).length}`,
-					`Открытые · ${(/*list*/ ctx[1] || []).filter(func).length}`,
-					`Закрытые · ${(/*list*/ ctx[1] || []).filter(func_1).length}`
+					`Открыт · ${(/*list*/ ctx[1] || []).filter(func).length}`,
+					`История · ${(/*list*/ ctx[1] || []).filter(func_1).length}`
 				];
 
 				let i;
 
 				for (i = 0; i < 3; i += 1) {
-					const child_ctx = get_each_context_2(ctx, each_value_2, i);
+					const child_ctx = get_each_context_3(ctx, each_value_3, i);
 
 					if (each_blocks[i]) {
 						each_blocks[i].p(child_ctx, dirty);
 					} else {
-						each_blocks[i] = create_each_block_2(child_ctx);
+						each_blocks[i] = create_each_block_3(child_ctx);
 						each_blocks[i].c();
 						each_blocks[i].m(div1, null);
 					}
@@ -162572,10 +162885,9 @@ function create_else_block(ctx) {
 			}
 
 			if (dirty[0] & /*list*/ 2 && t6_value !== (t6_value = (/*list*/ ctx[1] || []).length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
-			if (dirty[0] & /*list*/ 2 && t8_value !== (t8_value = (/*list*/ ctx[1] || []).filter(func_2).length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
-			if (dirty[0] & /*queue*/ 32) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, /*queue*/ ctx[5]);
+			if (dirty[0] & /*queue*/ 128) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, /*queue*/ ctx[7]);
 
-			if (current_block_type_1 === (current_block_type_1 = select_block_type_2(ctx, dirty)) && if_block1) {
+			if (current_block_type_1 === (current_block_type_1 = select_block_type_3(ctx, dirty)) && if_block1) {
 				if_block1.p(ctx, dirty);
 			} else {
 				if_block1.d(1);
@@ -162588,7 +162900,7 @@ function create_else_block(ctx) {
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div8);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 			if_block0.d();
 			if_block1.d();
@@ -162598,7 +162910,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (49:0) {#if sub === "new"}
+// (99:0) {#if sub === "new"}
 function create_if_block(ctx) {
 	let div18;
 	let div17;
@@ -162617,12 +162929,12 @@ function create_if_block(ctx) {
 	let t7;
 	let div4;
 	let span1;
-	let t8_value = (/*err*/ ctx[7] || "Один репорт — один вопрос. Без капса и оскорблений: такие репорты закрываются без ответа.") + "";
+	let t8_value = (/*err*/ ctx[12] || "Опишите суть в первом сообщении — дальше можно переписываться с администратором в диалоге.") + "";
 	let t8;
 	let t9;
 	let t10;
 	let span2;
-	let t11_value = /*text*/ ctx[4].length + "";
+	let t11_value = /*text*/ ctx[5].length + "";
 	let t11;
 	let t12;
 	let t13;
@@ -162636,7 +162948,7 @@ function create_if_block(ctx) {
 	let t17;
 	let t18;
 	let t19;
-	let t20_value = (/*queue*/ ctx[5] === 1 ? "репорт" : "репортов") + "";
+	let t20_value = (/*queue*/ ctx[7] === 1 ? "репорт" : "репортов") + "";
 	let t20;
 	let t21;
 	let t22;
@@ -162650,15 +162962,15 @@ function create_if_block(ctx) {
 	let aside;
 	let mounted;
 	let dispose;
-	let if_block0 = /*open*/ ctx[9] && create_if_block_2(ctx);
-	let each_value = /*TOPICS*/ ctx[18];
+	let if_block0 = /*open*/ ctx[17] && create_if_block_2(ctx);
+	let each_value = /*TOPICS*/ ctx[27];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value.length; i += 1) {
 		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
 	}
 
-	let if_block1 = /*text*/ ctx[4] && create_if_block_1(ctx);
+	let if_block1 = /*text*/ ctx[5] && create_if_block_1(ctx);
 
 	return {
 		c() {
@@ -162702,13 +163014,13 @@ function create_if_block(ctx) {
 			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Сейчас в очереди ");
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*queue*/ ctx[5]);
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*queue*/ ctx[7]);
 			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t20_value);
 			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · новый репорт — не чаще раза в минуту");
 			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			button0.textContent = "Мои репорты";
+			button0.textContent = "Мои диалоги";
 			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
@@ -162735,15 +163047,15 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "maxlength", MAX);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "placeholder", "Например: ID 57 убил меня без причины у мэрии и уехал");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "aria-label", "Текст репорта");
-			textarea.disabled = textarea_disabled_value = !!/*open*/ ctx[9];
+			textarea.disabled = textarea_disabled_value = !!/*open*/ ctx[17];
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "t-muted");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "flex", "1");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "font-size", "calc(0.75 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "cnt");
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "color", "var(" + (/*text*/ ctx[4].length >= MAX
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "color", "var(" + (/*text*/ ctx[5].length >= MAX
 			? '--danger'
-			: /*text*/ ctx[4].length > MAX - 30
+			: /*text*/ ctx[5].length > MAX - 30
 				? '--warning'
 				: '--text-muted') + ")");
 
@@ -162764,7 +163076,7 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ui-btn ui-btn--primary ui-btn--l");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
-			button1.disabled = button1_disabled_value = !!/*open*/ ctx[9] || !/*trimmed*/ ctx[8];
+			button1.disabled = button1_disabled_value = !!/*open*/ ctx[17] || !/*trimmed*/ ctx[13];
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "display", "flex");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "align-items", "center");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div6, "gap", "calc(0.875 * var(--srv-rem))");
@@ -162803,7 +163115,7 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, t6);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(section, div5);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, textarea);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*text*/ ctx[4]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*text*/ ctx[5]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span1);
@@ -162838,16 +163150,16 @@ function create_if_block(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "input", /*textarea_input_handler*/ ctx[23]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_3*/ ctx[25]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*send*/ ctx[20])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "input", /*textarea_input_handler*/ ctx[32]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_3*/ ctx[34]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*send*/ ctx[29])
 				];
 
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (/*open*/ ctx[9]) {
+			if (/*open*/ ctx[17]) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
@@ -162860,8 +163172,8 @@ function create_if_block(ctx) {
 				if_block0 = null;
 			}
 
-			if (dirty[0] & /*open, topic, TOPICS, pickTopic*/ 787008) {
-				each_value = /*TOPICS*/ ctx[18];
+			if (dirty[0] & /*open, topic, TOPICS, pickTopic*/ 402786304) {
+				each_value = /*TOPICS*/ ctx[27];
 				let i;
 
 				for (i = 0; i < each_value.length; i += 1) {
@@ -162883,17 +163195,17 @@ function create_if_block(ctx) {
 				each_blocks.length = each_value.length;
 			}
 
-			if (dirty[0] & /*open*/ 512 && textarea_disabled_value !== (textarea_disabled_value = !!/*open*/ ctx[9])) {
+			if (dirty[0] & /*open*/ 131072 && textarea_disabled_value !== (textarea_disabled_value = !!/*open*/ ctx[17])) {
 				textarea.disabled = textarea_disabled_value;
 			}
 
-			if (dirty[0] & /*text*/ 16) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*text*/ ctx[4]);
+			if (dirty[0] & /*text*/ 32) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*text*/ ctx[5]);
 			}
 
-			if (dirty[0] & /*err*/ 128 && t8_value !== (t8_value = (/*err*/ ctx[7] || "Один репорт — один вопрос. Без капса и оскорблений: такие репорты закрываются без ответа.") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+			if (dirty[0] & /*err*/ 4096 && t8_value !== (t8_value = (/*err*/ ctx[12] || "Опишите суть в первом сообщении — дальше можно переписываться с администратором в диалоге.") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
 
-			if (/*text*/ ctx[4]) {
+			if (/*text*/ ctx[5]) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
@@ -162906,20 +163218,20 @@ function create_if_block(ctx) {
 				if_block1 = null;
 			}
 
-			if (dirty[0] & /*text*/ 16 && t11_value !== (t11_value = /*text*/ ctx[4].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
+			if (dirty[0] & /*text*/ 32 && t11_value !== (t11_value = /*text*/ ctx[5].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t11, t11_value);
 
-			if (dirty[0] & /*text*/ 16) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "color", "var(" + (/*text*/ ctx[4].length >= MAX
+			if (dirty[0] & /*text*/ 32) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "color", "var(" + (/*text*/ ctx[5].length >= MAX
 				? '--danger'
-				: /*text*/ ctx[4].length > MAX - 30
+				: /*text*/ ctx[5].length > MAX - 30
 					? '--warning'
 					: '--text-muted') + ")");
 			}
 
-			if (dirty[0] & /*queue*/ 32) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, /*queue*/ ctx[5]);
-			if (dirty[0] & /*queue*/ 32 && t20_value !== (t20_value = (/*queue*/ ctx[5] === 1 ? "репорт" : "репортов") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t20, t20_value);
+			if (dirty[0] & /*queue*/ 128) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, /*queue*/ ctx[7]);
+			if (dirty[0] & /*queue*/ 128 && t20_value !== (t20_value = (/*queue*/ ctx[7] === 1 ? "репорт" : "репортов") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t20, t20_value);
 
-			if (dirty[0] & /*open, trimmed*/ 768 && button1_disabled_value !== (button1_disabled_value = !!/*open*/ ctx[9] || !/*trimmed*/ ctx[8])) {
+			if (dirty[0] & /*open, trimmed*/ 139264 && button1_disabled_value !== (button1_disabled_value = !!/*open*/ ctx[17] || !/*trimmed*/ ctx[13])) {
 				button1.disabled = button1_disabled_value;
 			}
 		},
@@ -162934,16 +163246,16 @@ function create_if_block(ctx) {
 	};
 }
 
-// (98:12) {#each [`Все · ${(list || []).length}`, `Открытые · ${(list || []).filter((r) => r.status === 0).length}`, `Закрытые · ${(list || []).filter((r) => r.status !== 0).length}`] as l, i}
-function create_each_block_2(ctx) {
+// (148:12) {#each [`Все · ${(list || []).length}`, `Открыт · ${(list || []).filter((r) => r.status === 0).length}`, `История · ${(list || []).filter((r) => r.status !== 0).length}`] as l, i}
+function create_each_block_3(ctx) {
 	let button;
-	let t_value = /*l*/ ctx[37] + "";
+	let t_value = /*l*/ ctx[56] + "";
 	let t;
 	let mounted;
 	let dispose;
 
 	function click_handler_5() {
-		return /*click_handler_5*/ ctx[27](/*i*/ ctx[39]);
+		return /*click_handler_5*/ ctx[36](/*i*/ ctx[58]);
 	}
 
 	return {
@@ -162953,7 +163265,7 @@ function create_each_block_2(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-seg__item");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "role", "tab");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[39] === /*f*/ ctx[2]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[58] === /*f*/ ctx[4]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -162966,10 +163278,10 @@ function create_each_block_2(ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty[0] & /*list*/ 2 && t_value !== (t_value = /*l*/ ctx[37] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			if (dirty[0] & /*list*/ 2 && t_value !== (t_value = /*l*/ ctx[56] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 
-			if (dirty[0] & /*f*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[39] === /*f*/ ctx[2]);
+			if (dirty[0] & /*f*/ 16) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*i*/ ctx[58] === /*f*/ ctx[4]);
 			}
 		},
 		d(detaching) {
@@ -162980,24 +163292,24 @@ function create_each_block_2(ctx) {
 	};
 }
 
-// (103:12) {:else}
-function create_else_block_3(ctx) {
+// (153:12) {:else}
+function create_else_block_6(ctx) {
 	let each_blocks = [];
 	let each_1_lookup = new Map();
 	let each_1_anchor;
-	let each_value_1 = /*shown*/ ctx[11];
-	const get_key = ctx => /*r*/ ctx[34].id;
+	let each_value_2 = /*shown*/ ctx[18];
+	const get_key = ctx => /*r*/ ctx[53].id;
 
-	for (let i = 0; i < each_value_1.length; i += 1) {
-		let child_ctx = get_each_context_1(ctx, each_value_1, i);
+	for (let i = 0; i < each_value_2.length; i += 1) {
+		let child_ctx = get_each_context_2(ctx, each_value_2, i);
 		let key = get_key(child_ctx);
-		each_1_lookup.set(key, each_blocks[i] = create_each_block_1(key, child_ctx));
+		each_1_lookup.set(key, each_blocks[i] = create_each_block_2(key, child_ctx));
 	}
 
 	let each_1_else = null;
 
-	if (!each_value_1.length) {
-		each_1_else = create_else_block_4(ctx);
+	if (!each_value_2.length) {
+		each_1_else = create_else_block_8(ctx);
 	}
 
 	return {
@@ -163026,14 +163338,14 @@ function create_else_block_3(ctx) {
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*S, shown, sel, when*/ 100360) {
-				each_value_1 = /*shown*/ ctx[11];
-				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_1, each_1_lookup, each_1_anchor.parentNode, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_1, each_1_anchor, get_each_context_1);
+			if (dirty[0] & /*shown, sel, when*/ 4456452) {
+				each_value_2 = /*shown*/ ctx[18];
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_2, each_1_lookup, each_1_anchor.parentNode, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_2, each_1_anchor, get_each_context_2);
 
-				if (!each_value_1.length && each_1_else) {
+				if (!each_value_2.length && each_1_else) {
 					each_1_else.p(ctx, dirty);
-				} else if (!each_value_1.length) {
-					each_1_else = create_else_block_4(ctx);
+				} else if (!each_value_2.length) {
+					each_1_else = create_else_block_8(ctx);
 					each_1_else.c();
 					each_1_else.m(each_1_anchor.parentNode, each_1_anchor);
 				} else if (each_1_else) {
@@ -163053,8 +163365,8 @@ function create_else_block_3(ctx) {
 	};
 }
 
-// (102:35) 
-function create_if_block_7(ctx) {
+// (152:35) 
+function create_if_block_12(ctx) {
 	let div1;
 	let div0;
 	let p0;
@@ -163069,7 +163381,7 @@ function create_if_block_7(ctx) {
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0.innerHTML = `<i class="ic ic-xl ic-message-square" aria-hidden="true"></i>`;
 			p0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
-			p0.textContent = "Репортов пока нет";
+			p0.textContent = "Диалогов пока нет";
 			p1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
 			p1.textContent = "Если нашли нарушителя, застряли или есть вопрос по игре — напишите администрации.";
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
@@ -163091,7 +163403,7 @@ function create_if_block_7(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_6*/ ctx[28]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_6*/ ctx[37]);
 				mounted = true;
 			}
 		},
@@ -163104,14 +163416,14 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (101:12) {#if !list}
-function create_if_block_6(ctx) {
+// (151:12) {#if !list}
+function create_if_block_11(ctx) {
 	let div;
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = "Загружаем репорты…";
+			div.textContent = "Загружаем диалоги…";
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "t-muted");
 		},
 		m(target, anchor) {
@@ -163124,14 +163436,14 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (109:16) {:else}
-function create_else_block_4(ctx) {
+// (159:16) {:else}
+function create_else_block_8(ctx) {
 	let div;
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = "В этом фильтре репортов нет";
+			div.textContent = "Здесь диалогов нет";
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "t-muted");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "padding", "calc(2.5 * var(--srv-rem)) 0");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "text-align", "center");
@@ -163147,34 +163459,99 @@ function create_else_block_4(ctx) {
 	};
 }
 
-// (104:16) {#each shown as r (r.id)}
-function create_each_block_1(key_1, ctx) {
+// (156:318) {:else}
+function create_else_block_7(ctx) {
+	let span1;
+
+	return {
+		c() {
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.innerHTML = `<i class="ic ic-lock" aria-hidden="true"></i><span>Закрыт</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "st");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "background", "var(--glass-highlight)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", "var(--text-muted)");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
+		}
+	};
+}
+
+// (156:63) {#if r.status === 0}
+function create_if_block_13(ctx) {
+	let span1;
+	let i;
+	let span0;
+
+	let t_value = (/*r*/ ctx[53].taken && /*r*/ ctx[53].taken.length > 1
+	? "Отвечает " + /*r*/ ctx[53].taken
+	: "Ждёт администратора") + "";
+
+	let t;
+
+	return {
+		c() {
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", "ic ic-message-circle");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "st");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "background", "var(--success-soft)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", "var(--success)");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*shown*/ 262144 && t_value !== (t_value = (/*r*/ ctx[53].taken && /*r*/ ctx[53].taken.length > 1
+			? "Отвечает " + /*r*/ ctx[53].taken
+			: "Ждёт администратора") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
+		}
+	};
+}
+
+// (154:16) {#each shown as r (r.id)}
+function create_each_block_2(key_1, ctx) {
 	let button;
 	let div0;
 	let span0;
 	let t0;
-	let t1_value = /*r*/ ctx[34].id + "";
+	let t1_value = /*r*/ ctx[53].id + "";
 	let t1;
-	let span2;
-	let i;
-	let i_class_value;
 	let span1;
-	let t2_value = /*S*/ ctx[15][/*r*/ ctx[34].status][0] + "";
+	let span2;
+	let t2_value = /*when*/ ctx[22](/*r*/ ctx[53].opened) + "";
 	let t2;
-	let span3;
-	let span4;
-	let t3_value = /*when*/ ctx[16](/*r*/ ctx[34].opened) + "";
 	let t3;
-	let t4;
 	let div1;
-	let t5_value = /*r*/ ctx[34].q + "";
+	let t4_value = /*r*/ ctx[53].q + "";
+	let t4;
 	let t5;
-	let t6;
 	let mounted;
 	let dispose;
 
+	function select_block_type_2(ctx, dirty) {
+		if (/*r*/ ctx[53].status === 0) return create_if_block_13;
+		return create_else_block_7;
+	}
+
+	let current_block_type = select_block_type_2(ctx, [-1, -1]);
+	let if_block = current_block_type(ctx);
+
 	function click_handler_7() {
-		return /*click_handler_7*/ ctx[29](/*r*/ ctx[34]);
+		return /*click_handler_7*/ ctx[38](/*r*/ ctx[53]);
 	}
 
 	return {
@@ -163186,32 +163563,28 @@ function create_each_block_1(key_1, ctx) {
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("#");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			if_block.c();
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*S*/ ctx[15][/*r*/ ctx[34].status][3]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "st");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "background", /*S*/ ctx[15][/*r*/ ctx[34].status][2]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "color", /*S*/ ctx[15][/*r*/ ctx[34].status][1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "font-weight", "600");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "font-size", "calc(0.75 * var(--srv-rem))");
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "t-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "font-weight", "600");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "font-size", "calc(0.75 * var(--srv-rem))");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "rp__t");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "rp__x");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "rp");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--rp", /*S*/ ctx[15][/*r*/ ctx[34].status][1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-sel", /*r*/ ctx[34].id === /*sel*/ ctx[3]);
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--rp", /*r*/ ctx[53].status === 0
+			? 'var(--success)'
+			: 'var(--text-muted)');
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-sel", /*r*/ ctx[53].id === /*sel*/ ctx[2]);
 			this.first = button;
 		},
 		m(target, anchor) {
@@ -163220,17 +163593,14 @@ function create_each_block_1(key_1, ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t1);
+			if_block.m(div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, i);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t5);
 
 			if (!mounted) {
 				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_7);
@@ -163239,205 +163609,9 @@ function create_each_block_1(key_1, ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty[0] & /*shown*/ 2048 && t1_value !== (t1_value = /*r*/ ctx[34].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*shown*/ 262144 && t1_value !== (t1_value = /*r*/ ctx[53].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (dirty[0] & /*shown*/ 2048 && i_class_value !== (i_class_value = "ic ic-" + /*S*/ ctx[15][/*r*/ ctx[34].status][3])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value);
-			}
-
-			if (dirty[0] & /*shown*/ 2048 && t2_value !== (t2_value = /*S*/ ctx[15][/*r*/ ctx[34].status][0] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-
-			if (dirty[0] & /*shown*/ 2048) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "background", /*S*/ ctx[15][/*r*/ ctx[34].status][2]);
-			}
-
-			if (dirty[0] & /*shown*/ 2048) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "color", /*S*/ ctx[15][/*r*/ ctx[34].status][1]);
-			}
-
-			if (dirty[0] & /*shown*/ 2048 && t3_value !== (t3_value = /*when*/ ctx[16](/*r*/ ctx[34].opened) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-			if (dirty[0] & /*shown*/ 2048 && t5_value !== (t5_value = /*r*/ ctx[34].q + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
-
-			if (dirty[0] & /*shown*/ 2048) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--rp", /*S*/ ctx[15][/*r*/ ctx[34].status][1]);
-			}
-
-			if (dirty[0] & /*shown, sel*/ 2056) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-sel", /*r*/ ctx[34].id === /*sel*/ ctx[3]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (118:8) {:else}
-function create_else_block_1(ctx) {
-	let div0;
-	let h2;
-	let t0;
-	let t1_value = /*cur*/ ctx[10].id + "";
-	let t1;
-	let span1;
-	let i0;
-	let i0_class_value;
-	let span0;
-	let t2_value = /*S*/ ctx[15][/*cur*/ ctx[10].status][0] + "";
-	let t2;
-	let span2;
-	let span3;
-	let t3;
-	let t4_value = /*when*/ ctx[16](/*cur*/ ctx[10].opened) + "";
-	let t4;
-	let t5;
-	let div3;
-	let div1;
-	let span4;
-	let t6_value = /*ini*/ ctx[17](/*$profile*/ ctx[12].name) + "";
-	let t6;
-	let b;
-	let t7_value = (/*$profile*/ ctx[12].name || "Вы") + "";
-	let t7;
-	let span5;
-	let t8;
-	let t9_value = /*when*/ ctx[16](/*cur*/ ctx[10].opened) + "";
-	let t9;
-	let div2;
-	let t10_value = /*cur*/ ctx[10].q + "";
-	let t10;
-	let t11;
-	let t12;
-	let span6;
-	let t13;
-	let div4;
-
-	function select_block_type_3(ctx, dirty) {
-		if (/*cur*/ ctx[10].status === 1) return create_if_block_4;
-		if (/*cur*/ ctx[10].status === 0) return create_if_block_5;
-		return create_else_block_2;
-	}
-
-	let current_block_type = select_block_type_3(ctx, [-1, -1]);
-	let if_block = current_block_type(ctx);
-
-	return {
-		c() {
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			h2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("h2");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Репорт #");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Создан ");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
-			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("· ");
-			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t9_value);
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if_block.c();
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.innerHTML = `<i class="ic ic-sm ic-info" aria-hidden="true" style="color: var(--text-muted);"></i><span class="t-muted" style="flex: 1; font-size: calc(0.8125 * var(--srv-rem));">Репорт — одно сообщение и один ответ администратора. Ответ закрывает репорт, переписки нет.</span>`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(h2, "class", "mm-h2");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-" + /*S*/ ctx[15][/*cur*/ ctx[10].status][3]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "st");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "background", /*S*/ ctx[15][/*cur*/ ctx[10].status][2]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", /*S*/ ctx[15][/*cur*/ ctx[10].status][1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span2, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span3, "font-size", "calc(0.8125 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "align-items", "center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "gap", "calc(0.75 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "ui-avatar");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "width", "calc(2 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "height", "calc(2 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span4, "font-size", "calc(0.6875 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span5, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "msg__h");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "msg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span6, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "align-items", "center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "gap", "calc(0.75 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "padding-top", "calc(0.875 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div4, "border-top", "1px solid var(--border)");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, h2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(h2, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(h2, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t5, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t11, anchor);
-			if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t12, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span6, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t13, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*cur*/ 1024 && t1_value !== (t1_value = /*cur*/ ctx[10].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-
-			if (dirty[0] & /*cur*/ 1024 && i0_class_value !== (i0_class_value = "ic ic-" + /*S*/ ctx[15][/*cur*/ ctx[10].status][3])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value);
-			}
-
-			if (dirty[0] & /*cur*/ 1024 && t2_value !== (t2_value = /*S*/ ctx[15][/*cur*/ ctx[10].status][0] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-
-			if (dirty[0] & /*cur*/ 1024) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "background", /*S*/ ctx[15][/*cur*/ ctx[10].status][2]);
-			}
-
-			if (dirty[0] & /*cur*/ 1024) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", /*S*/ ctx[15][/*cur*/ ctx[10].status][1]);
-			}
-
-			if (dirty[0] & /*cur*/ 1024 && t4_value !== (t4_value = /*when*/ ctx[16](/*cur*/ ctx[10].opened) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
-			if (dirty[0] & /*$profile*/ 4096 && t6_value !== (t6_value = /*ini*/ ctx[17](/*$profile*/ ctx[12].name) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
-			if (dirty[0] & /*$profile*/ 4096 && t7_value !== (t7_value = (/*$profile*/ ctx[12].name || "Вы") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
-			if (dirty[0] & /*cur*/ 1024 && t9_value !== (t9_value = /*when*/ ctx[16](/*cur*/ ctx[10].opened) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t9, t9_value);
-			if (dirty[0] & /*cur*/ 1024 && t10_value !== (t10_value = /*cur*/ ctx[10].q + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
-
-			if (current_block_type === (current_block_type = select_block_type_3(ctx, dirty)) && if_block) {
+			if (current_block_type === (current_block_type = select_block_type_2(ctx, dirty)) && if_block) {
 				if_block.p(ctx, dirty);
 			} else {
 				if_block.d(1);
@@ -163445,32 +163619,187 @@ function create_else_block_1(ctx) {
 
 				if (if_block) {
 					if_block.c();
-					if_block.m(t12.parentNode, t12);
+					if_block.m(div0, span1);
+				}
+			}
+
+			if (dirty[0] & /*shown*/ 262144 && t2_value !== (t2_value = /*when*/ ctx[22](/*r*/ ctx[53].opened) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*shown*/ 262144 && t4_value !== (t4_value = /*r*/ ctx[53].q + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+
+			if (dirty[0] & /*shown*/ 262144) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--rp", /*r*/ ctx[53].status === 0
+				? 'var(--success)'
+				: 'var(--text-muted)');
+			}
+
+			if (dirty[0] & /*shown, sel*/ 262148) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-sel", /*r*/ ctx[53].id === /*sel*/ ctx[2]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			if_block.d();
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (168:8) {:else}
+function create_else_block_1(ctx) {
+	let div0;
+	let h2;
+	let t0;
+	let t1_value = /*cur*/ ctx[6].id + "";
+	let t1;
+	let t2;
+	let t3;
+	let span0;
+	let t4;
+	let span1;
+	let t5;
+	let t6_value = /*when*/ ctx[22](/*cur*/ ctx[6].opened) + "";
+	let t6;
+	let t7;
+	let div1;
+	let t8;
+	let if_block2_anchor;
+
+	function select_block_type_4(ctx, dirty) {
+		if (/*isOpen*/ ctx[14]) return create_if_block_10;
+		return create_else_block_5;
+	}
+
+	let current_block_type = select_block_type_4(ctx, [-1, -1]);
+	let if_block0 = current_block_type(ctx);
+
+	function select_block_type_5(ctx, dirty) {
+		if (!/*th*/ ctx[3]) return create_if_block_5;
+		return create_else_block_3;
+	}
+
+	let current_block_type_1 = select_block_type_5(ctx, [-1, -1]);
+	let if_block1 = current_block_type_1(ctx);
+
+	function select_block_type_7(ctx, dirty) {
+		if (/*isOpen*/ ctx[14]) return create_if_block_4;
+		return create_else_block_2;
+	}
+
+	let current_block_type_2 = select_block_type_7(ctx, [-1, -1]);
+	let if_block2 = current_block_type_2(ctx);
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			h2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("h2");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Диалог #");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block0.c();
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Создан ");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if_block1.c();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block2.c();
+			if_block2_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(h2, "class", "mm-h2");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "t-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "font-size", "calc(0.8125 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__head svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__feed ui-scroll--compact svelte-xhred5");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, h2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(h2, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(h2, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			if_block0.m(div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t7, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			if_block1.m(div1, null);
+			/*div1_binding*/ ctx[39](div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t8, anchor);
+			if_block2.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block2_anchor, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*cur*/ 64 && t1_value !== (t1_value = /*cur*/ ctx[6].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (current_block_type === (current_block_type = select_block_type_4(ctx, dirty)) && if_block0) {
+				if_block0.p(ctx, dirty);
+			} else {
+				if_block0.d(1);
+				if_block0 = current_block_type(ctx);
+
+				if (if_block0) {
+					if_block0.c();
+					if_block0.m(div0, t3);
+				}
+			}
+
+			if (dirty[0] & /*cur*/ 64 && t6_value !== (t6_value = /*when*/ ctx[22](/*cur*/ ctx[6].opened) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+
+			if (current_block_type_1 === (current_block_type_1 = select_block_type_5(ctx, dirty)) && if_block1) {
+				if_block1.p(ctx, dirty);
+			} else {
+				if_block1.d(1);
+				if_block1 = current_block_type_1(ctx);
+
+				if (if_block1) {
+					if_block1.c();
+					if_block1.m(div1, null);
+				}
+			}
+
+			if (current_block_type_2 === (current_block_type_2 = select_block_type_7(ctx, dirty)) && if_block2) {
+				if_block2.p(ctx, dirty);
+			} else {
+				if_block2.d(1);
+				if_block2 = current_block_type_2(ctx);
+
+				if (if_block2) {
+					if_block2.c();
+					if_block2.m(if_block2_anchor.parentNode, if_block2_anchor);
 				}
 			}
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t5);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t11);
-			if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t12);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span6);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t13);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
+			if_block0.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t7);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if_block1.d();
+			/*div1_binding*/ ctx[39](null);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t8);
+			if_block2.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block2_anchor);
 		}
 	};
 }
 
-// (116:8) {#if !cur}
+// (166:8) {#if !cur}
 function create_if_block_3(ctx) {
 	let div1;
 
 	return {
 		c() {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.innerHTML = `<div class="ui-empty__art"><i class="ic ic-xl ic-info" aria-hidden="true"></i></div><p class="ui-empty__title">Как работает репорт</p><p class="ui-empty__text">Одно сообщение — один ответ администратора. Ответ закрывает репорт. Чтобы уточнить что-то, создайте новый.</p>`;
+			div1.innerHTML = `<div class="ui-empty__art"><i class="ic ic-xl ic-info" aria-hidden="true"></i></div><p class="ui-empty__title">Как работает поддержка</p><p class="ui-empty__text">Репорт — это диалог с администрацией: пишите и получайте ответы, пока вопрос не решён. Закрыть диалог можете вы или администратор, история сохранится здесь.</p>`;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ui-empty");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "margin", "auto");
 		},
@@ -163484,212 +163813,622 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (129:12) {:else}
-function create_else_block_2(ctx) {
-	let div3;
-	let i0;
-	let t0;
-	let div2;
-	let t3;
-	let button;
-	let mounted;
-	let dispose;
+// (172:16) {:else}
+function create_else_block_5(ctx) {
+	let span1;
 
 	return {
 		c() {
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.innerHTML = `<div style="font-weight: 700;">Репорт закрыт без ответа</div><div class="t-muted" style="font-size: calc(0.8125 * var(--srv-rem));">Например, вы вышли из игры до ответа администратора. Если вопрос ещё актуален — создайте новый репорт.</div>`;
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			button.innerHTML = `<i class="ic ic-sm ic-rotate-ccw" aria-hidden="true"></i><span>Написать снова</span>`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-lg ic-x");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i0, "color", "var(--text-muted)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--secondary ui-btn--s");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "msg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "align-items", "center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "gap", "calc(1 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "border", "1px dashed var(--border-control)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "background", "transparent");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.innerHTML = `<i class="ic ic-lock" aria-hidden="true"></i><span>Закрыт</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "st");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "background", "var(--glass-highlight)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", "var(--text-muted)");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, i0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, button);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_8*/ ctx[30]);
-				mounted = true;
-			}
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
 		},
 		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
-			mounted = false;
-			dispose();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
 		}
 	};
 }
 
-// (123:39) 
+// (171:16) {#if isOpen}
+function create_if_block_10(ctx) {
+	let span1;
+	let i;
+	let span0;
+
+	let t_value = (/*taken*/ ctx[15] && /*taken*/ ctx[15].length > 1
+	? "Отвечает " + /*taken*/ ctx[15]
+	: "Ждёт администратора · в очереди " + /*queue*/ ctx[7]) + "";
+
+	let t;
+
+	return {
+		c() {
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", "ic ic-message-circle");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "st");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "background", "var(--success-soft)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "color", "var(--success)");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*taken, queue*/ 32896 && t_value !== (t_value = (/*taken*/ ctx[15] && /*taken*/ ctx[15].length > 1
+			? "Отвечает " + /*taken*/ ctx[15]
+			: "Ждёт администратора · в очереди " + /*queue*/ ctx[7]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span1);
+		}
+	};
+}
+
+// (178:16) {:else}
+function create_else_block_3(ctx) {
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let each_1_anchor;
+	let each_value_1 = /*feed*/ ctx[16];
+	const get_key = ctx => /*it*/ ctx[50].key;
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		let child_ctx = get_each_context_1(ctx, each_value_1, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block_1(key, child_ctx));
+	}
+
+	return {
+		c() {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			each_1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(target, anchor);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, each_1_anchor, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*feed, time, ini*/ 10551296) {
+				each_value_1 = /*feed*/ ctx[16];
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_1, each_1_lookup, each_1_anchor.parentNode, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_1, each_1_anchor, get_each_context_1);
+			}
+		},
+		d(detaching) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d(detaching);
+			}
+
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(each_1_anchor);
+		}
+	};
+}
+
+// (177:16) {#if !th}
 function create_if_block_5(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.textContent = "Загружаем переписку…";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "t-muted");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "margin", "auto");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (182:24) {:else}
+function create_else_block_4(ctx) {
 	let div3;
-	let i0;
 	let t0;
 	let div2;
-	let div0;
 	let t1;
+	let div0;
+	let t2_value = /*it*/ ctx[50].m.t + "";
 	let t2;
+	let t3;
 	let div1;
+	let t4_value = /*time*/ ctx[21](/*it*/ ctx[50].m.at) + "";
 	let t4;
+	let t5;
+	let if_block0 = /*it*/ ctx[50].m.k === 1 && create_if_block_9(ctx);
+	let if_block1 = /*it*/ ctx[50].m.k === 1 && create_if_block_8(ctx);
+
+	return {
+		c() {
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block0) if_block0.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block1) if_block1.c();
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__txt svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__at svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "dlg__msg svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "is-adm", /*it*/ ctx[50].m.k === 1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "dlg__row svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "is-me", /*it*/ ctx[50].m.k === 0);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
+			if (if_block0) if_block0.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			if (if_block1) if_block1.m(div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t5);
+		},
+		p(ctx, dirty) {
+			if (/*it*/ ctx[50].m.k === 1) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_9(ctx);
+					if_block0.c();
+					if_block0.m(div3, t0);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (/*it*/ ctx[50].m.k === 1) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block_8(ctx);
+					if_block1.c();
+					if_block1.m(div2, t1);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (dirty[0] & /*feed*/ 65536 && t2_value !== (t2_value = /*it*/ ctx[50].m.t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*feed*/ 65536 && t4_value !== (t4_value = /*time*/ ctx[21](/*it*/ ctx[50].m.at) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+
+			if (dirty[0] & /*feed*/ 65536) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "is-adm", /*it*/ ctx[50].m.k === 1);
+			}
+
+			if (dirty[0] & /*feed*/ 65536) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "is-me", /*it*/ ctx[50].m.k === 0);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
+			if (if_block0) if_block0.d();
+			if (if_block1) if_block1.d();
+		}
+	};
+}
+
+// (181:47) 
+function create_if_block_7(ctx) {
+	let div;
+	let span;
+	let t0_value = /*it*/ ctx[50].m.t + "";
+	let t0;
+	let t1;
+	let t2_value = /*time*/ ctx[21](/*it*/ ctx[50].m.at) + "";
+	let t2;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__sys svelte-xhred5");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*feed*/ 65536 && t0_value !== (t0_value = /*it*/ ctx[50].m.t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*feed*/ 65536 && t2_value !== (t2_value = /*time*/ ctx[21](/*it*/ ctx[50].m.at) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (180:24) {#if it.sep}
+function create_if_block_6(ctx) {
+	let div;
+	let span;
+	let t_value = /*it*/ ctx[50].sep + "";
+	let t;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__day svelte-xhred5");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*feed*/ 65536 && t_value !== (t_value = /*it*/ ctx[50].sep + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (184:32) {#if it.m.k === 1}
+function create_if_block_9(ctx) {
+	let span;
+	let t_value = /*ini*/ ctx[23](/*it*/ ctx[50].m.a) + "";
+	let t;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ui-avatar dlg__ava svelte-xhred5");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*feed*/ 65536 && t_value !== (t_value = /*ini*/ ctx[23](/*it*/ ctx[50].m.a) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (186:36) {#if it.m.k === 1}
+function create_if_block_8(ctx) {
+	let div;
+	let b;
+	let t0_value = (/*it*/ ctx[50].m.a || "Администратор") + "";
+	let t0;
+	let span;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "Администратор";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "abadge");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__who svelte-xhred5");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*feed*/ 65536 && t0_value !== (t0_value = (/*it*/ ctx[50].m.a || "Администратор") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (179:20) {#each feed as it (it.key)}
+function create_each_block_1(key_1, ctx) {
+	let first;
+	let if_block_anchor;
+
+	function select_block_type_6(ctx, dirty) {
+		if (/*it*/ ctx[50].sep) return create_if_block_6;
+		if (/*it*/ ctx[50].m.k === 2) return create_if_block_7;
+		return create_else_block_4;
+	}
+
+	let current_block_type = select_block_type_6(ctx, [-1, -1]);
+	let if_block = current_block_type(ctx);
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			first = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+			this.first = first;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, first, anchor);
+			if_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (current_block_type === (current_block_type = select_block_type_6(ctx, dirty)) && if_block) {
+				if_block.p(ctx, dirty);
+			} else {
+				if_block.d(1);
+				if_block = current_block_type(ctx);
+
+				if (if_block) {
+					if_block.c();
+					if_block.m(if_block_anchor.parentNode, if_block_anchor);
+				}
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(first);
+			if_block.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+// (205:12) {:else}
+function create_else_block_2(ctx) {
+	let div;
+	let i0;
+	let t0;
+	let span0;
+	let t2;
 	let button;
+	let i1;
+	let span1;
+	let button_disabled_value;
 	let mounted;
 	let dispose;
 
 	return {
 		c() {
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Ожидает ответа · репортов в очереди: ");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*queue*/ ctx[5]);
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = "Ответ придёт уведомлением в игре. Пока репорт открыт, новый создать нельзя.";
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Диалог закрыт — история сохранена. Если вопрос остался, создайте новый репорт.";
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			button.innerHTML = `<i class="ic ic-sm ic-refresh-cw" aria-hidden="true"></i><span>Обновить</span>`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-lg ic-clock-3");
+			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Новый репорт";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-sm ic-lock");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i0, "color", "var(--warning)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "font-weight", "700");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "font-size", "calc(0.8125 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--ghost ui-btn--s");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i0, "color", "var(--text-muted)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "t-secondary");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "font-size", "calc(0.8125 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "ic ic-sm ic-circle-plus");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--secondary ui-btn--s");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "msg");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "display", "flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "align-items", "center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "gap", "calc(1 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "border", "1px dashed var(--border-control)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div3, "background", "transparent");
+			button.disabled = button_disabled_value = !!/*open*/ ctx[17];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__closed svelte-xhred5");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, i0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, i0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, i1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span1);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*load*/ ctx[14]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_8*/ ctx[41]);
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*queue*/ 32) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, /*queue*/ ctx[5]);
+			if (dirty[0] & /*open*/ 131072 && button_disabled_value !== (button_disabled_value = !!/*open*/ ctx[17])) {
+				button.disabled = button_disabled_value;
+			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-// (121:12) {#if cur.status === 1}
+// (195:12) {#if isOpen}
 function create_if_block_4(ctx) {
-	let div2;
+	let div1;
+	let textarea;
+	let t0;
 	let div0;
 	let span0;
-	let t0_value = /*ini*/ ctx[17](/*cur*/ ctx[10].admin) + "";
-	let t0;
-	let b;
-	let t1_value = (/*cur*/ ctx[10].admin || "Администратор") + "";
+	let t1_value = /*say*/ ctx[9].length + "";
 	let t1;
+	let t2;
+	let t3;
+	let t4;
 	let span1;
+	let t5;
+	let button0;
+	let i0;
 	let span2;
 
-	let t3_value = (/*cur*/ ctx[10].closed
-	? `· ${/*when*/ ctx[16](/*cur*/ ctx[10].closed)} · репорт закрыт`
-	: "· репорт закрыт") + "";
+	let t6_value = (/*confirmClose*/ ctx[10]
+	? "Точно закрыть?"
+	: "Закрыть диалог") + "";
 
-	let t3;
-	let div1;
-	let t4_value = /*cur*/ ctx[10].answer + "";
-	let t4;
+	let t6;
+	let t7;
+	let button1;
+	let i1;
+	let span3;
+	let button1_disabled_value;
+	let mounted;
+	let dispose;
 
 	return {
 		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			textarea = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("textarea");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" / ");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(SAY_MAX);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "Администратор";
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "ui-avatar");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "width", "calc(2 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "height", "calc(2 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "font-size", "calc(0.6875 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "background", "var(--accent-soft)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "color", "var(--accent)");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "abadge");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "t-muted");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "msg__h");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "msg msg--adm");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span3.textContent = "Отправить";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "class", "ta dlg__ta svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "rows", "2");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "maxlength", SAY_MAX);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "placeholder", "Сообщение администратору — Enter отправит, Shift+Enter — новая строка");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "aria-label", "Сообщение");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "cnt");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "color", "var(" + (/*say*/ ctx[9].length >= SAY_MAX
+			? '--danger'
+			: '--text-muted') + ")");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-sm ic-lock");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ui-btn ui-btn--ghost ui-btn--s svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button0, "is-confirm", /*confirmClose*/ ctx[10]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "ic ic-sm ic-send");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ui-btn ui-btn--primary ui-btn--s");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			button1.disabled = button1_disabled_value = !/*say*/ ctx[9].trim();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__bar svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__input svelte-xhred5");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, textarea);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*say*/ ctx[9]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, i0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button0, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, i1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, span3);
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "input", /*textarea_input_handler_1*/ ctx[40]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(textarea, "keydown", /*onSayKey*/ ctx[25]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*closeDialog*/ ctx[26]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*sendSay*/ ctx[24])
+				];
+
+				mounted = true;
+			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*cur*/ 1024 && t0_value !== (t0_value = /*ini*/ ctx[17](/*cur*/ ctx[10].admin) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*cur*/ 1024 && t1_value !== (t1_value = (/*cur*/ ctx[10].admin || "Администратор") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*say*/ 512) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(textarea, /*say*/ ctx[9]);
+			}
 
-			if (dirty[0] & /*cur*/ 1024 && t3_value !== (t3_value = (/*cur*/ ctx[10].closed
-			? `· ${/*when*/ ctx[16](/*cur*/ ctx[10].closed)} · репорт закрыт`
-			: "· репорт закрыт") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+			if (dirty[0] & /*say*/ 512 && t1_value !== (t1_value = /*say*/ ctx[9].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (dirty[0] & /*cur*/ 1024 && t4_value !== (t4_value = /*cur*/ ctx[10].answer + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+			if (dirty[0] & /*say*/ 512) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "color", "var(" + (/*say*/ ctx[9].length >= SAY_MAX
+				? '--danger'
+				: '--text-muted') + ")");
+			}
+
+			if (dirty[0] & /*confirmClose*/ 1024 && t6_value !== (t6_value = (/*confirmClose*/ ctx[10]
+			? "Точно закрыть?"
+			: "Закрыть диалог") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+
+			if (dirty[0] & /*confirmClose*/ 1024) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button0, "is-confirm", /*confirmClose*/ ctx[10]);
+			}
+
+			if (dirty[0] & /*say*/ 512 && button1_disabled_value !== (button1_disabled_value = !/*say*/ ctx[9].trim())) {
+				button1.disabled = button1_disabled_value;
+			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
-// (54:8) {#if open}
+// (104:8) {#if open}
 function create_if_block_2(ctx) {
 	let div3;
 	let i;
@@ -163697,14 +164436,14 @@ function create_if_block_2(ctx) {
 	let div2;
 	let div0;
 	let t1;
-	let t2_value = /*open*/ ctx[9].id + "";
+	let t2_value = /*open*/ ctx[17].id + "";
 	let t2;
 	let div1;
 	let t4;
 	let button;
 	let span;
 	let t5;
-	let t6_value = /*open*/ ctx[9].id + "";
+	let t6_value = /*open*/ ctx[17].id + "";
 	let t6;
 	let mounted;
 	let dispose;
@@ -163716,10 +164455,10 @@ function create_if_block_2(ctx) {
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("У вас уже есть открытый репорт #");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("У вас открыт диалог #");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1.textContent = "Одновременно можно держать только один активный репорт. Дождитесь ответа администратора — после него можно написать снова.";
+			div1.textContent = "Пишите в него — администратор видит всю переписку. Новый репорт можно создать, когда закроете текущий.";
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
@@ -163752,13 +164491,13 @@ function create_if_block_2(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t6);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[21]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[30]);
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*open*/ 512 && t2_value !== (t2_value = /*open*/ ctx[9].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-			if (dirty[0] & /*open*/ 512 && t6_value !== (t6_value = /*open*/ ctx[9].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+			if (dirty[0] & /*open*/ 131072 && t2_value !== (t2_value = /*open*/ ctx[17].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if (dirty[0] & /*open*/ 131072 && t6_value !== (t6_value = /*open*/ ctx[17].id + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
@@ -163768,20 +164507,20 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (63:90) {#each TOPICS as t}
+// (113:90) {#each TOPICS as t}
 function create_each_block(ctx) {
 	let button;
 	let i;
 	let i_class_value;
 	let span;
-	let t_value = /*t*/ ctx[31][1] + "";
+	let t_value = /*t*/ ctx[47][1] + "";
 	let t;
 	let button_disabled_value;
 	let mounted;
 	let dispose;
 
 	function click_handler_1() {
-		return /*click_handler_1*/ ctx[22](/*t*/ ctx[31]);
+		return /*click_handler_1*/ ctx[31](/*t*/ ctx[47]);
 	}
 
 	return {
@@ -163790,12 +164529,12 @@ function create_each_block(ctx) {
 			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*t*/ ctx[31][2]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*t*/ ctx[47][2] + " svelte-xhred5");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "chip");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			button.disabled = button_disabled_value = !!/*open*/ ctx[9];
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*topic*/ ctx[6] === /*t*/ ctx[31][0]);
+			button.disabled = button_disabled_value = !!/*open*/ ctx[17];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*topic*/ ctx[11] === /*t*/ ctx[47][0]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -163811,12 +164550,12 @@ function create_each_block(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*open*/ 512 && button_disabled_value !== (button_disabled_value = !!/*open*/ ctx[9])) {
+			if (dirty[0] & /*open*/ 131072 && button_disabled_value !== (button_disabled_value = !!/*open*/ ctx[17])) {
 				button.disabled = button_disabled_value;
 			}
 
-			if (dirty[0] & /*topic, TOPICS*/ 262208) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*topic*/ ctx[6] === /*t*/ ctx[31][0]);
+			if (dirty[0] & /*topic, TOPICS*/ 134219776) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*topic*/ ctx[11] === /*t*/ ctx[47][0]);
 			}
 		},
 		d(detaching) {
@@ -163827,7 +164566,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (69:16) {#if text}
+// (119:16) {#if text}
 function create_if_block_1(ctx) {
 	let button;
 	let mounted;
@@ -163844,7 +164583,7 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[24]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[33]);
 				mounted = true;
 			}
 		},
@@ -163899,21 +164638,25 @@ function create_fragment(ctx) {
 	};
 }
 
+const SAY_MAX = 300;
+
+// ---- Новый репорт ----
 const MAX = 150;
+
 const func = r => r.status === 0;
 const func_1 = r => r.status !== 0;
-const func_2 = r => r.status === 1;
 
 function instance($$self, $$props, $$invalidate) {
 	let shown;
 	let cur;
 	let open;
+	let isOpen;
+	let feed;
+	let taken;
 	let trimmed;
-	let $profile;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _data_js__WEBPACK_IMPORTED_MODULE_6__.profile, $$value => $$invalidate(12, $profile = $$value));
 	let { sub = "my" } = $$props;
 	const dispatch = (0,svelte__WEBPACK_IMPORTED_MODULE_3__.createEventDispatcher)();
-	let list = null, queue = 0;
+	let list = null, queue = 0, sel = null, th = null;
 
 	(0,api_functions__WEBPACK_IMPORTED_MODULE_5__.addListernEvent)("mm.reports.my", (j, q) => {
 		try {
@@ -163922,34 +164665,117 @@ function instance($$self, $$props, $$invalidate) {
 			$$invalidate(1, list = []);
 		}
 
-		$$invalidate(5, queue = Number(q) || 0);
-		if (sel === null && list.length) $$invalidate(3, sel = list[0].id);
+		$$invalidate(7, queue = Number(q) || 0);
+		if ((sel === null || !list.some(r => r.id === sel)) && list.length) $$invalidate(2, sel = list[0].id);
+	});
+
+	(0,api_functions__WEBPACK_IMPORTED_MODULE_5__.addListernEvent)("mm.reports.thread", j => {
+		try {
+			const d = JSON.parse(j);
+			if (d && d.id === sel) $$invalidate(3, th = d);
+		} catch(e) {
+			
+		}
+	});
+
+	(0,api_functions__WEBPACK_IMPORTED_MODULE_5__.addListernEvent)("mm.reports.msg", j => {
+		let d = null;
+
+		try {
+			d = JSON.parse(j);
+		} catch(e) {
+			return;
+		}
+
+		if (!d) return;
+		if (th && th.id === d.rid) $$invalidate(3, th = { ...th, msgs: th.msgs.concat([d.msg]) });
+		if (!list || !list.some(r => r.id === d.rid)) load();
+	});
+
+	(0,api_functions__WEBPACK_IMPORTED_MODULE_5__.addListernEvent)("mm.reports.closed", id => {
+		if (th && th.id === Number(id)) $$invalidate(3, th = { ...th, status: 1 });
+		load();
 	});
 
 	const load = () => (0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.reports.myLoad");
 	load();
+	let f = 0;
+	const pad = n => String(n).padStart(2, "0");
 
-	const S = [
-		["Ждёт администратора", "var(--warning)", "var(--warning-soft)", "clock-3"],
-		["Отвечен", "var(--success)", "var(--success-soft)", "circle-check"],
-		["Закрыт без ответа", "var(--text-muted)", "var(--glass-highlight)", "x"]
-	];
+	const time = s => {
+		const d = new Date(s);
 
-	let f = 0, sel = null;
+		return isNaN(d)
+		? ""
+		: `${pad(d.getHours())}:${pad(d.getMinutes())}`;
+	};
+
+	const day = s => {
+		const d = new Date(s);
+		if (isNaN(d)) return "";
+		const now = new Date();
+		if (now.toDateString() === d.toDateString()) return "Сегодня";
+		const y = new Date(now);
+		y.setDate(now.getDate() - 1);
+		if (y.toDateString() === d.toDateString()) return "Вчера";
+		return d.toLocaleDateString("ru-RU", { day: "numeric", month: "long" });
+	};
 
 	const when = s => {
 		const d = new Date(s);
 		if (isNaN(d)) return "";
-		const t = d.toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" });
 
 		return (new Date().toDateString() === d.toDateString()
-		? "сегодня"
-		: d.toLocaleDateString("ru-RU", { day: "2-digit", month: "2-digit" })) + " · " + t;
+		? ""
+		: d.toLocaleDateString("ru-RU", { day: "2-digit", month: "2-digit" }) + " · ") + time(s);
 	};
 
 	const ini = n => {
 		const p = String(n || "?").split("_");
 		return ((p[0] || "?").charAt(0) + (p[1] || "").charAt(0)).toUpperCase();
+	};
+
+	// Прокрутка вниз при новых сообщениях
+	let feedEl, lastLen = -1, lastId = null;
+
+	(0,svelte__WEBPACK_IMPORTED_MODULE_3__.afterUpdate)(() => {
+		const n = th ? th.msgs.length : 0, id = th ? th.id : null;
+
+		if (feedEl && (n !== lastLen || id !== lastId)) {
+			$$invalidate(8, feedEl.scrollTop = feedEl.scrollHeight, feedEl);
+			lastLen = n;
+			lastId = id;
+		}
+	});
+
+	let say = "";
+
+	const sendSay = () => {
+		const v = say.trim();
+		if (!v || !isOpen) return;
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.reports.say", v);
+		$$invalidate(9, say = "");
+	};
+
+	const onSayKey = e => {
+		if (e.keyCode === 13 && !e.shiftKey) {
+			e.preventDefault();
+			sendSay();
+		}
+	};
+
+	let confirmClose = false, ccTimer = null;
+
+	const closeDialog = () => {
+		if (!confirmClose) {
+			$$invalidate(10, confirmClose = true);
+			clearTimeout(ccTimer);
+			ccTimer = setTimeout(() => $$invalidate(10, confirmClose = false), 3000);
+			return;
+		}
+
+		$$invalidate(10, confirmClose = false);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.reports.close");
 	};
 
 	const TOPICS = [
@@ -163967,31 +164793,33 @@ function instance($$self, $$props, $$invalidate) {
 			if (rest.indexOf(o[3]) === 0) rest = rest.slice(o[3].length);
 		});
 
-		$$invalidate(6, topic = t[0]);
-		$$invalidate(4, text = (t[3] + rest).slice(0, MAX));
+		$$invalidate(11, topic = t[0]);
+		$$invalidate(5, text = (t[3] + rest).slice(0, MAX));
 	};
 
 	const send = () => {
-		$$invalidate(7, err = "");
+		$$invalidate(12, err = "");
 
 		if (trimmed.length < 10 || TOPICS.some(t => trimmed === t[3].trim())) {
-			$$invalidate(7, err = "Слишком коротко: опишите, что случилось — ID игрока и суть проблемы.");
+			$$invalidate(12, err = "Слишком коротко: опишите, что случилось — ID игрока и суть проблемы.");
 			return;
 		}
 
 		if (trimmed === trimmed.toUpperCase() && (/[А-ЯA-Z]{6,}/).test(trimmed)) {
-			$$invalidate(7, err = "Уберите капс: репорты целиком заглавными буквами закрываются без ответа.");
+			$$invalidate(12, err = "Уберите капс: репорты целиком заглавными буквами закрываются без ответа.");
 			return;
 		}
 
 		(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.reports.send", trimmed);
-		$$invalidate(4, text = "");
-		$$invalidate(6, topic = "");
+		$$invalidate(5, text = "");
+		$$invalidate(11, topic = "");
+		$$invalidate(2, sel = null);
+		$$invalidate(3, th = null);
 		dispatch("sub", "my");
 	};
 
 	const click_handler = () => {
-		$$invalidate(3, sel = open.id);
+		$$invalidate(2, sel = open.id);
 		dispatch("sub", "my");
 	};
 
@@ -163999,19 +164827,32 @@ function instance($$self, $$props, $$invalidate) {
 
 	function textarea_input_handler() {
 		text = this.value;
-		$$invalidate(4, text);
+		$$invalidate(5, text);
 	}
 
 	const click_handler_2 = () => {
-		$$invalidate(4, text = "");
-		$$invalidate(6, topic = "");
+		$$invalidate(5, text = "");
+		$$invalidate(11, topic = "");
 	};
 
 	const click_handler_3 = () => dispatch("sub", "my");
 	const click_handler_4 = () => dispatch("sub", "new");
-	const click_handler_5 = i => $$invalidate(2, f = i);
+	const click_handler_5 = i => $$invalidate(4, f = i);
 	const click_handler_6 = () => dispatch("sub", "new");
-	const click_handler_7 = r => $$invalidate(3, sel = r.id);
+	const click_handler_7 = r => $$invalidate(2, sel = r.id);
+
+	function div1_binding($$value) {
+		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks[$$value ? 'unshift' : 'push'](() => {
+			feedEl = $$value;
+			$$invalidate(8, feedEl);
+		});
+	}
+
+	function textarea_input_handler_1() {
+		say = this.value;
+		$$invalidate(9, say);
+	}
+
 	const click_handler_8 = () => dispatch("sub", "new");
 
 	$$self.$$set = $$props => {
@@ -164019,42 +164860,87 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty[0] & /*list, f*/ 6) {
-			$: $$invalidate(11, shown = (list || []).filter(r => f === 0 || f === 1 && r.status === 0 || f === 2 && r.status !== 0));
+		if ($$self.$$.dirty[0] & /*sel, th*/ 12) {
+			$: if (sel !== null && (!th || th.id !== sel)) {
+				$$invalidate(3, th = null);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_4__.executeClient)("client.reports.threadLoad", sel);
+			}
 		}
 
-		if ($$self.$$.dirty[0] & /*list, sel*/ 10) {
-			$: $$invalidate(10, cur = (list || []).find(r => r.id === sel) || null);
+		if ($$self.$$.dirty[0] & /*list, f*/ 18) {
+			$: $$invalidate(18, shown = (list || []).filter(r => f === 0 || f === 1 && r.status === 0 || f === 2 && r.status !== 0));
+		}
+
+		if ($$self.$$.dirty[0] & /*list, sel*/ 6) {
+			$: $$invalidate(6, cur = (list || []).find(r => r.id === sel) || null);
 		}
 
 		if ($$self.$$.dirty[0] & /*list*/ 2) {
-			$: $$invalidate(9, open = (list || []).find(r => r.status === 0) || null);
+			$: $$invalidate(17, open = (list || []).find(r => r.status === 0) || null);
 		}
 
-		if ($$self.$$.dirty[0] & /*text*/ 16) {
-			$: $$invalidate(8, trimmed = text.trim());
+		if ($$self.$$.dirty[0] & /*th, cur*/ 72) {
+			$: $$invalidate(14, isOpen = th ? th.status === 0 : cur ? cur.status === 0 : false);
+		}
+
+		if ($$self.$$.dirty[0] & /*th*/ 8) {
+			// Лента с разделителями по дням
+			$: $$invalidate(16, feed = (() => {
+				const out = [];
+				let last = "";
+
+				(th && th.msgs || []).forEach((m, i) => {
+					const d = day(m.at);
+
+					if (d !== last) {
+						out.push({ sep: d, key: "d" + i });
+						last = d;
+					}
+
+					out.push({ m, key: "m" + i });
+				});
+
+				return out;
+			})());
+		}
+
+		if ($$self.$$.dirty[0] & /*th, cur*/ 72) {
+			$: $$invalidate(15, taken = th ? th.taken : cur ? cur.taken : "");
+		}
+
+		if ($$self.$$.dirty[0] & /*text*/ 32) {
+			$: $$invalidate(13, trimmed = text.trim());
 		}
 	};
 
 	return [
 		sub,
 		list,
-		f,
 		sel,
+		th,
+		f,
 		text,
+		cur,
 		queue,
+		feedEl,
+		say,
+		confirmClose,
 		topic,
 		err,
 		trimmed,
+		isOpen,
+		taken,
+		feed,
 		open,
-		cur,
 		shown,
-		$profile,
 		dispatch,
 		load,
-		S,
+		time,
 		when,
 		ini,
+		sendSay,
+		onSayKey,
+		closeDialog,
 		TOPICS,
 		pickTopic,
 		send,
@@ -164067,6 +164953,8 @@ function instance($$self, $$props, $$invalidate) {
 		click_handler_5,
 		click_handler_6,
 		click_handler_7,
+		div1_binding,
+		textarea_input_handler_1,
 		click_handler_8
 	];
 }
@@ -164074,7 +164962,7 @@ function instance($$self, $$props, $$invalidate) {
 class Support extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { sub: 0 }, null, [-1, -1]);
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { sub: 0 }, add_css, [-1, -1]);
 	}
 }
 
@@ -276196,7 +277084,7 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*click_handler_6*/ ctx[13]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*click_handler_3*/ ctx[10]);
 				mounted = true;
 			}
 		},
@@ -276213,7 +277101,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (181:16) {#if PagesSorted.includes("Organization")}
+// (172:16) {#if PagesSorted.includes("Organization")}
 function create_if_block(ctx) {
 	let div;
 	let t0_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Организация') + "";
@@ -276240,7 +277128,7 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*click_handler_7*/ ctx[14]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*click_handler_4*/ ctx[11]);
 				mounted = true;
 			}
 		},
@@ -276258,14 +277146,14 @@ function create_if_block(ctx) {
 }
 
 function create_fragment(ctx) {
-	let div15;
-	let div14;
+	let div12;
+	let div11;
 	let div0;
 	let t0;
-	let div10;
+	let div7;
 	let div1;
 	let t2;
-	let div8;
+	let div5;
 	let div2;
 	let t3_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Инвентарь') + "";
 	let t3;
@@ -276273,52 +277161,34 @@ function create_fragment(ctx) {
 	let span0;
 	let t5;
 	let div3;
-	let t6_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Статистика') + "";
+	let t6_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Квесты') + "";
 	let t6;
 	let t7;
 	let span1;
 	let t8;
 	let div4;
-	let t9_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Настройки') + "";
+	let t9_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Мероприятие') + "";
 	let t9;
 	let t10;
 	let span2;
 	let t11;
-	let div5;
-	let t12_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Квесты') + "";
+	let show_if_1 = /*PagesSorted*/ ctx[2].includes("Fractions");
 	let t12;
+	let show_if = /*PagesSorted*/ ctx[2].includes("Organization");
 	let t13;
-	let span3;
-	let t14;
 	let div6;
-	let t15_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Ежедневные награды') + "";
 	let t15;
+	let div10;
+	let div9;
+	let div8;
+	let t16_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "H:mm") + "";
 	let t16;
-	let span4;
 	let t17;
-	let div7;
-	let t18_value = (0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('player1', 'Мероприятие') + "";
+	let t18_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "DD.MM.YYYY") + "";
 	let t18;
 	let t19;
-	let span5;
-	let t20;
-	let show_if_1 = /*PagesSorted*/ ctx[2].includes("Fractions");
-	let t21;
-	let show_if = /*PagesSorted*/ ctx[2].includes("Organization");
-	let t22;
-	let div9;
-	let t24;
-	let div13;
-	let div12;
-	let div11;
-	let t25_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "H:mm") + "";
-	let t25;
-	let t26;
-	let t27_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "DD.MM.YYYY") + "";
-	let t27;
-	let t28;
 	let inventory;
-	let t29;
+	let t20;
 	let switch_instance;
 	let current;
 	let mounted;
@@ -276349,15 +277219,15 @@ function create_fragment(ctx) {
 
 	return {
 		c() {
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1.textContent = "Q";
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
@@ -276373,123 +277243,84 @@ function create_fragment(ctx) {
 			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t12_value);
+			if (if_block0) if_block0.c();
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
 			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t15_value);
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			div6.textContent = "E";
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
 			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
 			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block0) if_block0.c();
-			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block1) if_block1.c();
-			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9.textContent = "E";
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t25_value);
-			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t27_value);
-			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(inventory.$$.fragment);
-			t29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(switch_instance.$$.fragment);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "header");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "box-key");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "gamemenu-inventory gamemenu__item_absolute");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "item");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "active", /*selectView*/ ctx[1] === "Inventory");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "gamemenu-stats gamemenu__item_absolute");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "gamemenu-quest gamemenu__item_absolute");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "item");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*selectView*/ ctx[1] === "Stats");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "gamemenu-settings gamemenu__item_absolute");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*selectView*/ ctx[1] === "Quests");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "gamemenu-event gamemenu__item_absolute");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "item");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*selectView*/ ctx[1] === "Settings");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "gamemenu-quest gamemenu__item_absolute");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "item");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*selectView*/ ctx[1] === "Quests");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span4, "class", "gamemenu-gift gamemenu__item_absolute");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "item");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*selectView*/ ctx[1] === "RewardsList");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span5, "class", "gamemenu-event gamemenu__item_absolute");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "item");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div7, "active", /*selectView*/ ctx[1] === "Events");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "nav-lists");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "box-key");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "nav");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "time");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "box-time");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "box-date");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "box-nav");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "id", "box-menu");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div15, "display", /*visible*/ ctx[0] ? 'flex' : 'none');
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*selectView*/ ctx[1] === "Events");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "nav-lists");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box-key");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "nav");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "time");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "box-time");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "box-date");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "box-nav");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "id", "box-menu");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div12, "display", /*visible*/ ctx[0] ? 'flex' : 'none');
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div15, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div12, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t6);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t9);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t10);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t11);
+			if (if_block0) if_block0.m(div5, null);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, span5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t20);
-			if (if_block0) if_block0.m(div8, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t21);
-			if (if_block1) if_block1.m(div8, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t22);
+			if (if_block1) if_block1.m(div5, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t24);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t25);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t26);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t27);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(inventory, div15, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div15, t29);
-			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div15, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t19);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(inventory, div12, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, t20);
+			if (switch_instance) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div12, null);
 			current = true;
 
 			if (!mounted) {
@@ -276497,10 +277328,7 @@ function create_fragment(ctx) {
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*onKeyUp*/ ctx[5]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*click_handler*/ ctx[7]),
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div3, "click", /*click_handler_1*/ ctx[8]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", /*click_handler_2*/ ctx[9]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "click", /*click_handler_3*/ ctx[10]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div6, "click", /*click_handler_4*/ ctx[11]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div7, "click", /*click_handler_5*/ ctx[12])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", /*click_handler_2*/ ctx[9])
 				];
 
 				mounted = true;
@@ -276512,23 +277340,11 @@ function create_fragment(ctx) {
 			}
 
 			if (!current || dirty & /*selectView*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*selectView*/ ctx[1] === "Stats");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "active", /*selectView*/ ctx[1] === "Quests");
 			}
 
 			if (!current || dirty & /*selectView*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*selectView*/ ctx[1] === "Settings");
-			}
-
-			if (!current || dirty & /*selectView*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div5, "active", /*selectView*/ ctx[1] === "Quests");
-			}
-
-			if (!current || dirty & /*selectView*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div6, "active", /*selectView*/ ctx[1] === "RewardsList");
-			}
-
-			if (!current || dirty & /*selectView*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div7, "active", /*selectView*/ ctx[1] === "Events");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*selectView*/ ctx[1] === "Events");
 			}
 
 			if (dirty & /*PagesSorted*/ 4) show_if_1 = /*PagesSorted*/ ctx[2].includes("Fractions");
@@ -276539,7 +277355,7 @@ function create_fragment(ctx) {
 				} else {
 					if_block0 = create_if_block_1(ctx);
 					if_block0.c();
-					if_block0.m(div8, t21);
+					if_block0.m(div5, t12);
 				}
 			} else if (if_block0) {
 				if_block0.d(1);
@@ -276554,15 +277370,15 @@ function create_fragment(ctx) {
 				} else {
 					if_block1 = create_if_block(ctx);
 					if_block1.c();
-					if_block1.m(div8, null);
+					if_block1.m(div5, null);
 				}
 			} else if (if_block1) {
 				if_block1.d(1);
 				if_block1 = null;
 			}
 
-			if ((!current || dirty & /*$serverDateTime*/ 8) && t25_value !== (t25_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "H:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t25, t25_value);
-			if ((!current || dirty & /*$serverDateTime*/ 8) && t27_value !== (t27_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "DD.MM.YYYY") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t27, t27_value);
+			if ((!current || dirty & /*$serverDateTime*/ 8) && t16_value !== (t16_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "H:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
+			if ((!current || dirty & /*$serverDateTime*/ 8) && t18_value !== (t18_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_7__.TimeFormat)(/*$serverDateTime*/ ctx[3], "DD.MM.YYYY") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, t18_value);
 			const inventory_changes = {};
 			if (dirty & /*selectView*/ 2) inventory_changes.visible = /*selectView*/ ctx[1] === "Inventory";
 			inventory.$set(inventory_changes);
@@ -276586,7 +277402,7 @@ function create_fragment(ctx) {
 					switch_instance = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.construct_svelte_component)(switch_value, switch_props(ctx));
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(switch_instance.$$.fragment);
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(switch_instance.$$.fragment, 1);
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div15, null);
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(switch_instance, div12, null);
 				} else {
 					switch_instance = null;
 				}
@@ -276595,7 +277411,7 @@ function create_fragment(ctx) {
 			}
 
 			if (!current || dirty & /*visible*/ 1) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div15, "display", /*visible*/ ctx[0] ? 'flex' : 'none');
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div12, "display", /*visible*/ ctx[0] ? 'flex' : 'none');
 			}
 		},
 		i(local) {
@@ -276610,7 +277426,7 @@ function create_fragment(ctx) {
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div15);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div12);
 			if (if_block0) if_block0.d();
 			if (if_block1) if_block1.d();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(inventory);
@@ -276655,8 +277471,12 @@ function instance($$self, $$props, $$invalidate) {
 		"Events"
 	];
 
-	let _pagesSorted = ["Inventory", "Stats", "Settings", "Quests", "RewardsList"];
-	let PagesSorted = ["Inventory", "Stats", "Settings", "Quests", "RewardsList"];
+	// Статистика, настройки, награды и фракция переехали в главное меню (M) — здесь только инвентарь, квесты и мероприятие.
+	// Экраны остаются доступны программно: фракция/организация — планшет F7 и круговое меню, ежедневная награда — при входе.
+	const NAV = ["Inventory", "Quests", "Events"];
+
+	let _pagesSorted = ["Inventory", "Quests"];
+	let PagesSorted = ["Inventory", "Quests"];
 
 	const updatePage = (name, value) => {
 		const index = _pagesSorted.indexOf(name);
@@ -276664,7 +277484,7 @@ function instance($$self, $$props, $$invalidate) {
 		let sorted = [];
 
 		defaultSorted.forEach(value => {
-			if (_pagesSorted.includes(value)) sorted.push(value);
+			if (_pagesSorted.includes(value) && NAV.includes(value)) sorted.push(value);
 		});
 
 		$$invalidate(2, PagesSorted = sorted);
@@ -276729,13 +277549,10 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const click_handler = () => window.gameMenuView("Inventory");
-	const click_handler_1 = () => window.gameMenuView("Stats");
-	const click_handler_2 = () => window.gameMenuView("Settings");
-	const click_handler_3 = () => window.gameMenuView("Quests");
-	const click_handler_4 = () => window.gameMenuView("RewardsList");
-	const click_handler_5 = () => window.gameMenuView("Events");
-	const click_handler_6 = () => window.gameMenuView("Fractions");
-	const click_handler_7 = () => window.gameMenuView("Organization");
+	const click_handler_1 = () => window.gameMenuView("Quests");
+	const click_handler_2 = () => window.gameMenuView("Events");
+	const click_handler_3 = () => window.gameMenuView("Fractions");
+	const click_handler_4 = () => window.gameMenuView("Organization");
 
 	$$self.$$set = $$props => {
 		if ('visible' in $$props) $$invalidate(0, visible = $$props.visible);
@@ -276770,10 +277587,7 @@ function instance($$self, $$props, $$invalidate) {
 		click_handler_1,
 		click_handler_2,
 		click_handler_3,
-		click_handler_4,
-		click_handler_5,
-		click_handler_6,
-		click_handler_7
+		click_handler_4
 	];
 }
 
@@ -305902,6 +306716,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "mypos": () => (/* binding */ mypos),
 /* harmony export */   "selectedId": () => (/* binding */ selectedId),
 /* harmony export */   "prices": () => (/* binding */ prices),
+/* harmony export */   "reportThread": () => (/* binding */ reportThread),
 /* harmony export */   "request": () => (/* binding */ request),
 /* harmony export */   "action": () => (/* binding */ action),
 /* harmony export */   "localToggle": () => (/* binding */ localToggle),
@@ -305929,6 +306744,7 @@ const logs = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const mypos = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
 const selectedId = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(-1);
 const prices = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null);
+const reportThread = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(null); // { rid, author, msgs[{k 0 игрок / 1 админ / 2 система, a, t, at}] } — лента выбранного репорта
 
 const parse = (json) => {
     try {
@@ -305982,6 +306798,12 @@ window.events.addEvent('cef.adminpanel.data', (type, json) => {
             break;
         case 'prices':
             prices.set(data);
+            break;
+        case 'reportThread':
+            reportThread.set(data);
+            break;
+        case 'reportMsg': // живое сообщение в диалоге репорта
+            if (data) reportThread.update((t) => t && t.rid === data.rid ? { ...t, msgs: t.msgs.concat([data.msg]) } : t);
             break;
     }
 });
