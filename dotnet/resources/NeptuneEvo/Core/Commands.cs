@@ -1,4 +1,4 @@
-﻿using GTANetworkAPI;
+using GTANetworkAPI;
 using NeptuneEvo.Handles;
 using MySqlConnector;
 using NeptuneEvo.Accounts;
@@ -6401,6 +6401,12 @@ namespace NeptuneEvo.Core
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.MsgLonger5Shorter150), 3000);
                     return;
                 }
+                if (ReportSys.Reports.Values.FirstOrDefault(p => p.Author == player.Name && !p.Status) != null)
+                {
+                    // Открытый диалог уже есть — сообщение уходит в него (свои мут и антифлуд 3 с; минутная задержка — только на новый репорт)
+                    ReportDialogs.PlayerSay(player, message);
+                    return;
+                }
                 DateTime nextReport = sessionData.TimingsData.NextReport;
                 if (DateTime.Now < nextReport)
                 {
@@ -6415,11 +6421,6 @@ namespace NeptuneEvo.Core
                 if (characterData.Unmute >= 1)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoReportMute), 3000);
-                    return;
-                }
-                if (ReportSys.Reports.Values.FirstOrDefault(p => p.Author == player.Name && !p.Status) != null)
-                {
-                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouInQueueReport), 5000);
                     return;
                 }
                 ReportSys.AddReport(player, message, player.Name);

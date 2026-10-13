@@ -105,6 +105,12 @@
         {/if}
         {#if $isHelp}
             <div class="playerinfo__box">
+                <CustomKey bottom={true} keyCode={$keys[63]} nonactive={isMute || $isInputToggled}>
+                    <span class="hud__icon-user placetime__icon"></span>
+                    <div class="playerinfo__box_key">{keysName[$keys[63]]}</div>
+                </CustomKey>
+            </div>
+            <div class="playerinfo__box">
                 <CustomKey bottom={true} keyCode={$keys[30]} nonactive={isMute || $isInputToggled}>
                     <span class="hud__icon-phone placetime__icon" class:active={$isPhone} />
                     <div class="playerinfo__box_key">{keysName[$keys[30]]}</div>

@@ -89,7 +89,7 @@
         <header class="atop">
             <Icon name="shield-check" />
             <span class="atop__title">Админ-панель</span>
-            <span class="atop__sub">SERVER NAME · онлайн {($players || []).length}</span>
+            <span class="atop__sub">TURON UZ RP · онлайн {($players || []).length}</span>
             <span class="atop__sp"></span>
             {#if restart}
                 <span class="pill-warn"><Icon name="rotate-ccw" /><span>Рестарт через {restart}</span></span>

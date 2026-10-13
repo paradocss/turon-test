@@ -10,7 +10,7 @@
 .srv-ui .pl-plate,
 .pl-plate {
     --pl-h: #{r(2.25)};
-    --pl-fs: #{r(1.25)};
+    --pl-fs: #{r(1.6)};
     display: inline-flex;
     align-items: stretch;
     height: var(--pl-h);
@@ -19,65 +19,69 @@
     color: #111;
     border: 2px solid #111;
     border-radius: r(0.3);
-    font-family: "Arial Narrow", "Roboto Condensed", var(--font-display), Arial, sans-serif;
-    font-weight: 700;
+    // Как настоящий номер РУз: узкий «DIN»-подобный шрифт, белое поле, регион отделён чертой,
+    // справа на белом — флаг (голубая / белая с красными кантами / зелёная полосы) и синие буквы UZ.
+    font-family: "Arial Narrow", "Roboto Condensed", "DIN Condensed", var(--font-display), Arial, sans-serif;
+    font-weight: 600;
     font-size: var(--pl-fs);
     line-height: 1;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.03em;
     white-space: nowrap;
     vertical-align: middle;
     user-select: none;
     overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9);
 
     &__region,
     &__main,
     &__flag {
         display: inline-flex;
         align-items: center;
-        padding: 0 0.45em;
+        padding: 0 0.4em;
     }
     &__region {
         border-right: 2px solid #111;
-        font-size: 0.9em;
+        padding: 0 0.32em;
     }
     &__main {
         flex: 1;
         justify-content: center;
-        padding: 0 0.55em;
+        padding: 0 0.3em 0 0.5em;
+        word-spacing: -0.08em;
     }
     &__flag {
         flex-direction: column;
-        justify-content: center;
-        padding: 0 0.35em;
-        border-left: 2px solid #111;
-        background: #1e58c8;
-        color: #fff;
-        > * + * { margin-top: 0.15em; }
+        justify-content: space-between;
+        align-self: stretch;
+        padding: 0.16em 0.3em 0.1em 0.05em;
+        justify-content: space-between;
     }
     &__stripes {
         display: block;
-        width: 1.2em;
-        height: 0.75em;
-        border-radius: 1px;
+        width: 0.8em;
+        height: 0.36em;
         overflow: hidden;
-        border: 1px solid rgba(255, 255, 255, 0.35);
         i {
             display: block;
             height: 33.4%;
-            &:nth-child(1) { background: #1eb5ec; }
+            &:nth-child(1) { background: #0099d8; }
             &:nth-child(2) { background: #fff; border-top: 1px solid #ce1126; border-bottom: 1px solid #ce1126; box-sizing: border-box; }
             &:nth-child(3) { background: #1eb53a; }
         }
     }
     &__uz {
-        font-size: 0.5em;
-        font-weight: 800;
-        letter-spacing: 0.08em;
+        align-self: center;
+        color: #1a8fd6;
+        font-family: Arial, sans-serif;
+        font-size: 0.44em;
+        font-weight: 700;
+        letter-spacing: 0.02em;
     }
 
-    &--s { --pl-h: #{r(1.5)}; --pl-fs: #{r(0.8125)}; border-width: 1px; .pl-plate__region, .pl-plate__flag { border-width: 1px; } }
-    &--m { --pl-h: #{r(2.25)}; --pl-fs: #{r(1.25)}; }
-    &--l { --pl-h: #{r(5.5)}; --pl-fs: #{r(3.25)}; border-width: 3px; border-radius: r(0.5); box-shadow: var(--elevation-2); .pl-plate__region, .pl-plate__flag { border-width: 3px; } }
+    // S — в списках: флаг на такой высоте не читается, показываем только «регион | номер»
+    &--s { --pl-h: #{r(1.375)}; --pl-fs: #{r(0.9375)}; border-width: 1.5px; border-radius: r(0.25); letter-spacing: 0.02em; .pl-plate__region { border-width: 1.5px; padding: 0 0.3em; } .pl-plate__main { padding: 0 0.4em; } .pl-plate__flag { display: none; } }
+    &--m { --pl-h: #{r(2.25)}; --pl-fs: #{r(1.6)}; }
+    &--l { --pl-h: #{r(5.5)}; --pl-fs: #{r(4.1)}; border-width: 3px; border-radius: r(0.5); box-shadow: var(--elevation-2); .pl-plate__region, .pl-plate__flag { border-width: 3px; } }
 
     &.is-spinning .pl-plate__main {
         color: #555;

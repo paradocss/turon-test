@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Data;
 using GTANetworkAPI;
 using NeptuneEvo.Handles;
@@ -90,7 +90,11 @@ namespace NeptuneEvo.Core
 
                 string cmd = "SELECT * FROM questions;";
                 using DataTable result = MySQL.QueryRead(cmd);
-                if (result is null || result.Rows.Count == 0) return;
+                if (result is null || result.Rows.Count == 0)
+                {
+                    ReportDialogs.Init(Reports.Keys); // создаст таблицу сообщений
+                    return;
+                }
                 foreach(DataRow row in result.Rows)
                 {
                     if (Convert.ToBoolean((sbyte)row[7]) != false) continue;
@@ -107,7 +111,7 @@ namespace NeptuneEvo.Core
                         Status = false
                     });
                 }
-
+                ReportDialogs.Init(Reports.Keys);
             }
             catch (Exception e)
             {
@@ -313,6 +317,126 @@ namespace NeptuneEvo.Core
         }
         #endregion
         
+        public static void RemovePublic(int id) => Remove(id);
+
+        /// <summary>
+        /// «Поддержка» в главном меню: диалоги игрока (последние 30) → client.reports.my(json [{id, q, status 0 открыт / 1 закрыт,
+        /// admin, taken, opened, closed}], queue). Лента — server.reports.thread(id) → client.reports.thread(json {id, status, taken, msgs}).
+        /// </summary>
+        [RemoteEvent("server.reports.my")]
+        public static void MyReports(ExtPlayer player)
+        {
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                var name = player.Name;
+                Trigger.SetTask(async () =>
+                {
+                    try
+                    {
+                        await using var db = new ServerBD("MainDB");//В отдельном потоке
+                        var rows = await db.Questions.Where(q => q.Author == name).OrderByDescending(q => q.ID).Take(30).ToListAsync();
+                        Trigger.SetMainTask(() =>
+                        {
+                            try
+                            {
+                                var list = rows.Select(q =>
+                                {
+                                    var live = Reports != null && Reports.TryGetValue((int) q.ID, out var r) && !r.Status ? r : null;
+                                    return new
+                                    {
+                                        id = q.ID,
+                                        q = q.Question,
+                                        status = live != null ? 0 : 1,
+                                        admin = q.Respondent ?? "",
+                                        taken = live != null ? live.BlockedBy : "",
+                                        opened = q.Opened.ToString("s"),
+                                        closed = live == null && q.Closed.HasValue && q.Closed.Value.Year > 2000 ? q.Closed.Value.ToString("s") : "",
+                                    };
+                                }).ToList();
+                                var queue = Reports == null ? 0 : Reports.Count;
+                                Trigger.ClientEvent(player, "client.reports.my", Newtonsoft.Json.JsonConvert.SerializeObject(list), queue);
+                            }
+                            catch (Exception e)
+                            {
+                                Log.Write($"MyReports Main Exception: {e.ToString()}");
+                            }
+                        });
+                    }
+                    catch (Exception e)
+                    {
+                        Log.Write($"MyReports Task Exception: {e.ToString()}");
+                    }
+                });
+            }
+            catch (Exception e)
+            {
+                Log.Write($"MyReports Exception: {e.ToString()}");
+            }
+        }
+
+        [RemoteEvent("server.reports.thread")]
+        public static void MyThread(ExtPlayer player, int id)
+        {
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                var name = player.Name;
+                ReportDialogs.LoadThread(id, (msgs, head) =>
+                {
+                    if (head == null || head.Author != name || !player.IsCharacterData()) return; // только свои диалоги
+                    var open = Reports.TryGetValue(id, out var r) && !r.Status;
+                    Trigger.ClientEvent(player, "client.reports.thread", Newtonsoft.Json.JsonConvert.SerializeObject(new
+                    {
+                        id, status = open ? 0 : 1, taken = open ? r.BlockedBy : "", msgs = msgs.Select(ReportDialogs.Dto)
+                    }));
+                });
+            }
+            catch (Exception e)
+            {
+                Log.Write($"MyThread Exception: {e.ToString()}");
+            }
+        }
+
+        [RemoteEvent("server.reports.say")]
+        public static void Say(ExtPlayer player, string text)
+        {
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                ReportDialogs.PlayerSay(player, text);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"Say Exception: {e.ToString()}");
+            }
+        }
+
+        [RemoteEvent("server.reports.close")]
+        public static void PlayerClose(ExtPlayer player)
+        {
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                var report = Reports.Values.FirstOrDefault(p => p.Author == player.Name && !p.Status);
+                if (report == null) return;
+                ReportDialogs.Close(report.ID, player, false);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"PlayerClose Exception: {e.ToString()}");
+            }
+        }
+
+        /// <summary>Админ закрывает диалог (админ-панель report.close)</summary>
+        public static void AdminClose(ExtPlayer player, int id)
+        {
+            var characterData = player.GetCharacterData();
+            if (characterData == null || characterData.AdminLVL < Main.ServerSettings.MinAdminLvlReport) return;
+            if (!Reports.ContainsKey(id)) { Remove(id, player); return; }
+            ReportDialogs.Close(id, player, true);
+        }
+
         public static void AddReport(ExtPlayer player, string question, string name)
         {
             try
@@ -373,6 +497,7 @@ namespace NeptuneEvo.Core
                                 };
                                 report.Send();
                                 Reports.Add(id, report);
+                                ReportDialogs.Add(id, 0, name, question); // первое сообщение диалога
 
                                 if (Reports.Count >= 1)
                                 {
@@ -436,20 +561,22 @@ namespace NeptuneEvo.Core
                     return;
                 }
                 DateTime now = DateTime.Now;
-                ExtPlayer target = (ExtPlayer) NAPI.Player.GetPlayerFromName(Reports[repID].Author);
-                if (!target.IsCharacterData()) Notify.Send(player, NotifyType.Warning, NotifyPosition.BottomCenter, "Игрок не найден!", 3000);
+                var report = Reports[repID];
+                ExtPlayer target = (ExtPlayer) NAPI.Player.GetPlayerFromName(report.Author);
+                if (!target.IsCharacterData()) Notify.Send(player, NotifyType.Warning, NotifyPosition.BottomCenter, "Игрок не в сети — сообщение сохранится в диалоге", 3000);
                 else
                 {
-                    Trigger.SendChatMessage(target, $"~o~Ваш вопрос: {Reports[repID].Question}");
                     Trigger.SendChatMessage(target, $"{ChatColors.Report}Администратор {player.Name} ({player.Value}): {response}");
-                    TimeSpan responsetime = Reports[repID].OpenedDate - now;
-                    //Notify.Send(target, NotifyType.Info, NotifyPosition.BottomCenter, $"Ответ от {player.Name}: {response}", 7000);
                     EventSys.SendCoolMsg(target,"Ответ на репорт", player.Name, $"{response}", "", 10000);
                     Trigger.ClientEvent(target, "StartDangerButtonSound_client", "sounds/icq.mp3");
-                    
+                    TimeSpan responsetime = now - report.OpenedDate;
                     Trigger.SendToAdmins(Main.ServerSettings.MinAdminLvlReport, $"{ChatColors.Report}[A][{responsetime.ToString("mm\\:ss")}] {player.Name}({player.Value}) для {target.Name}({target.Value}): {response}");
                 }
 
+                // Диалог: ответ не закрывает репорт; админ закрепляется за ним (если репорт ещё свободен)
+                ReportDialogs.Add(repID, 1, player.Name, response);
+                if (report.BlockedBy.Length <= 1) ReportTake(player, repID);
+                var adminName = sessionData.Name;
                 Trigger.SetTask(async () =>
                 {
                     try
@@ -458,10 +585,8 @@ namespace NeptuneEvo.Core
 
                         await db.Questions
                             .Where(v => v.ID == repID)
-                            .Set(v => v.Respondent, sessionData.Name)
+                            .Set(v => v.Respondent, adminName)
                             .Set(v => v.Response, response)
-                            .Set(v => v.Status, (sbyte) 1)
-                            .Set(v => v.Closed, now)
                             .UpdateAsync();
                     }
                     catch (Exception e)
@@ -469,8 +594,6 @@ namespace NeptuneEvo.Core
                         Debugs.Repository.Exception(e);
                     }
                 });
-                
-                Remove(repID);
             }
             catch (Exception e)
             {

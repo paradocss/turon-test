@@ -9,7 +9,25 @@
 	<script>document.cloud = "package://interface/cloud/";
 		// clothing icons (~3 GB) are served by the server PC over HTTP instead of client_packages.
 		// For players outside this PC replace 127.0.0.1 with the server's public IP/domain (port 22012).
-		document.cloudClothes = "http://127.0.0.1:22012/cloud/";</script>
+		document.cloudClothes = "http://127.0.0.1:22012/cloud/";
+		// CEF errors -> client (utils/cef.js) -> server log ra3_mainlogs.client_tc (path "cef")
+		(function () {
+			var sent = 0;
+			function report(where, msg) {
+				try {
+					if (++sent > 20 || !window.mp || !window.mp.trigger) return;
+					window.mp.trigger("cef.error", String(where).slice(0, 200), String(msg).slice(0, 1500));
+				} catch (e) {}
+			}
+			window.addEventListener("error", function (e) {
+				if (e.error || e.message) report((e.filename || "") + ":" + (e.lineno || 0) + ":" + (e.colno || 0), (e.error && e.error.stack) || e.message);
+				else if (e.target && (e.target.src || e.target.href)) report("load", e.target.src || e.target.href);
+			}, true);
+			window.addEventListener("unhandledrejection", function (e) {
+				var r = e.reason;
+				report("promise", (r && r.stack) || r);
+			});
+		})();</script>
 	<script type="application/javascript" src="build/bundle.js"></script>
 </body>
 </html>

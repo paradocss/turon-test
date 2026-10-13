@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Globalization;
@@ -496,6 +496,16 @@ namespace NeptuneEvo.AdminPanel
                     case "logs":
                         SendLogs(player, args);
                         break;
+                    case "reportThread": // лента диалога репорта
+                    {
+                        if (!TryInt(args, "rid", 0, int.MaxValue, out var rid)) return;
+                        ReportDialogs.LoadThread(rid, (msgs, head) =>
+                        {
+                            if (!player.IsCharacterData()) return;
+                            Send(player, "reportThread", new { rid, author = head?.Author ?? "", msgs = msgs.Select(ReportDialogs.Dto) });
+                        });
+                        break;
+                    }
                     case "prices":
                         if (!AdminPanelPrices.HasAccess(player)) return;
                         Send(player, "prices", AdminPanelPrices.Build());
@@ -893,13 +903,17 @@ namespace NeptuneEvo.AdminPanel
                     ReportSys.ReportTake(player, rid);
                     return;
                 }
-                case "report.answer":
                 case "report.close":
                 {
                     if (!TryInt(args, "rid", 0, int.MaxValue, out var rid)) return;
-                    string answer = action == "report.close"
-                        ? "Ваше обращение рассмотрено администрацией."
-                        : Main.BlockSymbols(Commands.RainbowExploit(GetString(args, "text", MaxAnswerLength))).Trim();
+                    PanelLog(player, $"{action} #{rid}");
+                    ReportSys.AdminClose(player, rid); // диалог закрыт администратором
+                    return;
+                }
+                case "report.answer":
+                {
+                    if (!TryInt(args, "rid", 0, int.MaxValue, out var rid)) return;
+                    string answer = Main.BlockSymbols(Commands.RainbowExploit(GetString(args, "text", MaxAnswerLength))).Trim();
                     if (answer.Length < 1)
                     {
                         Error(player, "Введите ответ");

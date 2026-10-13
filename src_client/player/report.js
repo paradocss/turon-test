@@ -61,3 +61,45 @@ gm.events.add('f10report', (report) => {
     mp.events.callRemote('f10helpreport', report);
     global.closeHelpMenu();
 });
+// Главное меню → Поддержка: свои репорты (сервер Core/Report.cs MyReports) и отправка нового (CMD_report: 6–150 символов,
+// раз в минуту, один открытый репорт)
+gm.events.add('client.reports.myLoad', () => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.reports.my');
+});
+gm.events.add('client.reports.my', (json, queue) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.my', ${JSON.stringify(String(json))}, ${Number(queue) || 0})`);
+});
+let mmReportAt = 0;
+gm.events.add('client.reports.send', (text) => {
+    if (!global.loggedin || Date.now() - mmReportAt < 3000) return;
+    mmReportAt = Date.now();
+    mp.events.callRemote('sendReportFromClient', String(text));
+    setTimeout(() => mp.events.callRemote('server.reports.my'), 1500);
+});
+
+// Репорт-диалог (Core/ReportDialogs.cs): лента, сообщения игрока, закрытие игроком, живые сообщения
+gm.events.add('client.reports.threadLoad', (id) => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.reports.thread', Number(id) || 0);
+});
+gm.events.add('client.reports.thread', (json) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.thread', ${JSON.stringify(String(json))})`);
+});
+gm.events.add('client.reports.msg', (json) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.msg', ${JSON.stringify(String(json))})`);
+});
+gm.events.add('client.reports.closed', (id) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.closed', ${Number(id) || 0})`);
+});
+let mmSayAt = 0;
+gm.events.add('client.reports.say', (text) => {
+    if (!global.loggedin || Date.now() - mmSayAt < 1000) return;
+    mmSayAt = Date.now();
+    mp.events.callRemote('server.reports.say', String(text));
+});
+gm.events.add('client.reports.close', () => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.reports.close');
+    setTimeout(() => mp.events.callRemote('server.reports.my'), 800);
+});

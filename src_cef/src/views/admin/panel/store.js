@@ -15,6 +15,7 @@ export const logs = writable(null);
 export const mypos = writable(null);
 export const selectedId = writable(-1);
 export const prices = writable(null);
+export const reportThread = writable(null); // { rid, author, msgs[{k 0 игрок / 1 админ / 2 система, a, t, at}] } — лента выбранного репорта
 
 const parse = (json) => {
     try {
@@ -68,6 +69,12 @@ window.events.addEvent('cef.adminpanel.data', (type, json) => {
             break;
         case 'prices':
             prices.set(data);
+            break;
+        case 'reportThread':
+            reportThread.set(data);
+            break;
+        case 'reportMsg': // живое сообщение в диалоге репорта
+            if (data) reportThread.update((t) => t && t.rid === data.rid ? { ...t, msgs: t.msgs.concat([data.msg]) } : t);
             break;
     }
 });

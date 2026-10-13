@@ -58,8 +58,9 @@
         {:else}
             <div class="cs-grid cs-grid--4">
                 {#each shown as c (c.id)}
-                    <button type="button" class="ui-card ui-card--interactive ui-case cs-case {rarity(caseRarity(c, $items[c.id])).cls}"
-                            on:click={() => go("case", c.id)} title={c.name}>
+                    <!-- div, а не button: внутри <button> CEF игры (Chromium 97) теряет картинку с mix-blend-mode и ломает раскладку низа -->
+                    <div role="button" tabindex="0" class="ui-card ui-card--interactive ui-case cs-case {rarity(caseRarity(c, $items[c.id])).cls}"
+                            on:click={() => go("case", c.id)} on:keydown={(e) => (e.key === "Enter" || e.key === " ") && go("case", c.id)} title={c.name}>
                         {#if c.owned > 0}<span class="ui-case__owned">У вас: {fmt(c.owned)}</span>{/if}
                         {#if c.price > 0 && hasUnique($accountUnique, c.id)}
                             <span class="ui-card__badges"><span class="ui-badge ui-badge--sale">−30%</span></span>
@@ -77,7 +78,7 @@
                             {/if}
                             <span class="ui-btn ui-btn--s {c.owned > 0 ? 'ui-btn--primary' : 'ui-btn--secondary'}">{c.owned > 0 ? "Открыть" : c.price > 0 ? "Купить" : "Подробнее"}</span>
                         </div>
-                    </button>
+                    </div>
                 {/each}
             </div>
         {/if}

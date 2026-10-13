@@ -38,8 +38,11 @@
         timerView = wiew;
     }
     const defaultSorted = ["Inventory", "Stats", "Settings", "Quests", "RewardsList", "Fractions", "Organization", "Events"];
-    let _pagesSorted = ["Inventory", "Stats", "Settings", "Quests", "RewardsList"];
-    let PagesSorted = ["Inventory", "Stats", "Settings", "Quests", "RewardsList"];
+    // Статистика, настройки, награды и фракция переехали в главное меню (M) — здесь только инвентарь, квесты и мероприятие.
+    // Экраны остаются доступны программно: фракция/организация — планшет F7 и круговое меню, ежедневная награда — при входе.
+    const NAV = ["Inventory", "Quests", "Events"];
+    let _pagesSorted = ["Inventory", "Quests"];
+    let PagesSorted = ["Inventory", "Quests"];
 
     const updatePage = (name, value) => {
 
@@ -53,7 +56,7 @@
         let sorted = [];
 
         defaultSorted.forEach((value) => {
-            if (_pagesSorted.includes (value))
+            if (_pagesSorted.includes (value) && NAV.includes (value))
                 sorted.push(value)
         })
 
@@ -152,21 +155,9 @@
                     {translateText('player1', 'Инвентарь')}
                     <span class="gamemenu-inventory gamemenu__item_absolute"></span>
                 </div>
-                <div class="item" class:active={selectView === "Stats"} on:click={() => window.gameMenuView ("Stats")}>
-                    {translateText('player1', 'Статистика')}
-                    <span class="gamemenu-stats gamemenu__item_absolute"></span>
-                </div>
-                <div class="item" class:active={selectView === "Settings"} on:click={() => window.gameMenuView ("Settings")}>
-                    {translateText('player1', 'Настройки')}
-                    <span class="gamemenu-settings gamemenu__item_absolute"></span>
-                </div>
                 <div class="item" class:active={selectView === "Quests"} on:click={() => window.gameMenuView ("Quests")}>
                     {translateText('player1', 'Квесты')}
                     <span class="gamemenu-quest gamemenu__item_absolute"></span>
-                </div>
-                <div class="item" class:active={selectView === "RewardsList"} on:click={() => window.gameMenuView ("RewardsList")}>
-                    {translateText('player1', 'Ежедневные награды')}
-                    <span class="gamemenu-gift gamemenu__item_absolute"></span>
                 </div>
                <div class="item" class:active={selectView === "Events"} on:click={() => window.gameMenuView ("Events")}>
                     {translateText('player1', 'Мероприятие')}

@@ -926,7 +926,7 @@ namespace NeptuneEvo.Chars
                             accountData.VipLvl = 3;
 
                             
-                            var number = Players.Phone.Sim.Repository.GenerateSimCard(10000, 99999);
+                            var number = Players.Phone.Sim.Repository.GenerateDonateSimCard();
                             
                             Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.SimCard, 1, number.ToString());
                             
@@ -992,7 +992,7 @@ namespace NeptuneEvo.Chars
 
                             VehicleManager.Create(player, "Neon", new Color(225, 225, 225), new Color(225, 225, 225));
 
-                            var number = Players.Phone.Sim.Repository.GenerateSimCard(10000, 99999);
+                            var number = Players.Phone.Sim.Repository.GenerateDonateSimCard();
 
                             Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.SimCard, 1, number.ToString());
 
@@ -1059,7 +1059,7 @@ namespace NeptuneEvo.Chars
 
                             accountData.VipLvl = 3;
                             
-                            var number = Players.Phone.Sim.Repository.GenerateSimCard(1000, 9999);
+                            var number = Players.Phone.Sim.Repository.GenerateDonateSimCard();
 
                             Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.SimCard, 1, number.ToString());
 
@@ -1772,12 +1772,12 @@ namespace NeptuneEvo.Chars
         }
         #endregion
         
-        /// <summary>Цены SIM-номеров по длине (UZC) — Main.DonatePrices.SimNumbers[len - 1]</summary>
-        private static DonatePriceTier SimTier(int length)
+        /// <summary>Цены SIM-номеров по «красоте» (UZC) — Main.DonatePrices.SimNumbers[Sim.Repository.BeautyTier(sim)]</summary>
+        private static DonatePriceTier SimTier(int sim)
         {
             var tiers = Main.DonatePrices.SimNumbers;
             if (tiers == null || tiers.Length == 0) return null;
-            var index = Math.Min(Math.Max(length - 1, 0), tiers.Length - 1);
+            var index = Math.Min(Players.Phone.Sim.Repository.BeautyTier(sim), tiers.Length - 1);
             return tiers[index];
         }
         
@@ -1796,9 +1796,9 @@ namespace NeptuneEvo.Chars
                 return;
             }
 
-            if (sim < 1 || sim > 999_999_999)
+            if (!Players.Phone.Sim.Repository.IsPlayerNumber(sim) || !Players.Phone.Sim.Repository.IsDonateCode(sim / Players.Phone.Sim.Repository.SubscriberSize))
             {
-                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Неверный формат номера", 3000);
+                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Неверный формат номера: код " + string.Join(", ", Players.Phone.Sim.Repository.DonateCodes) + " и 7 цифр", 3000);
                 return;
             }
             
@@ -1808,7 +1808,7 @@ namespace NeptuneEvo.Chars
                 return;
             }
 
-            var numberData = SimTier(sim.ToString().Length);
+            var numberData = SimTier(sim);
             if (numberData == null) return;
 
             var money = numberData.Price;
@@ -1823,8 +1823,10 @@ namespace NeptuneEvo.Chars
             
             Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.SimCard, 1, sim.ToString());
             
-            Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.DonSimBuy, sim, money), DateTime.Now);
-            UpdateData.RedBucks(player, -money, LangFunc.GetText(LangType.Ru, DataName.DonSimBuy, sim, money));
+            Players.Phone.Sim.Repository.Add(sim);
+            var simText = Players.Phone.Sim.Repository.Format(sim);
+            Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.DonSimBuy, simText, money), DateTime.Now);
+            UpdateData.RedBucks(player, -money, LangFunc.GetText(LangType.Ru, DataName.DonSimBuy, simText, money));
             //client.donate.close
             Trigger.ClientEvent(player, "client.donate.close");
         }

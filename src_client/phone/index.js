@@ -55,7 +55,9 @@ gm.events.add(clientName + "finger", (direction) => {
 })
 
 
-global.binderFunctions.openPlayerMenu = () => {// M key
+global.binderFunctions.openPlayerMenu = () => {// стрелка вверх (раньше M — теперь там главное меню)
+    // Стрелки заняты редактором объектов (мебель) и редактором позы сидения
+    if ((global.objectEditor && global.objectEditor.toggled) || global.isEditor) return;
     mp.events.call(clientName + "open")
 };
 
@@ -246,9 +248,17 @@ gm.events.add(clientName + "initBalckList", (json) => {
 
 //********************* Functions
 
+// +998 90 123-45-67 для 9-значных номеров; служебные (112, 911, 4386…) — как есть. Как formatPhone в src_cef/src/api/phone.js
+global.formatPhone = (number) => {
+    const n = Number(number);
+    if (!Number.isFinite(n) || n < 100000000 || n > 999999999) return String(number);
+    const s = String(n);
+    return `+998 ${s.slice(0, 2)} ${s.slice(2, 5)}-${s.slice(5, 7)}-${s.slice(7, 9)}`;
+};
+
 global.getContact = (number) => {
     let rContactData = {
-        Name: number.toString(),
+        Name: global.formatPhone(number),
         Number: number,
         IsBlackList: phoneData.blackList.includes (number),
         Avatar: null,

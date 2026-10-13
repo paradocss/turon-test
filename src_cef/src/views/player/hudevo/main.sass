@@ -404,7 +404,11 @@ $circleTransitionDelay: 185ms
             @include fluid("font-size", 14)
             @include fluid("line-height", 14)
         .hudevo__playerinfo_logo
-            background: #DA2640
+            background-image: url(../../../ui/ds/brand/logo-mark.svg)
+            background-size: contain
+            background-position: center
+            background-repeat: no-repeat
+            border-radius: 22%
             @include fluid("margin-left", 6)
             @include fluid("width", 41)
             @include fluid("height", 41)
@@ -421,6 +425,7 @@ $circleTransitionDelay: 185ms
                 .hudevo__playerinfo_icon
                     opacity: 0
             .hudevo__playerinfo_icon
+                display: none
                 @include fluid("width", 19)
                 @include fluid("height", 17)
                 background-image: url(./images/r.svg)

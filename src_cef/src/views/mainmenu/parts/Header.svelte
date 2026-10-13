@@ -4,6 +4,7 @@
     import Icon from '@/ui/ds/Icon.svelte';
     import { fmt } from '@/ui/ds/fmt.js';
     import { TABS } from '../nav.js';
+    import logoUrl from '@/ui/ds/brand/logo.svg';
 
     export let tab = "char";
     export let sub = "main";
@@ -17,7 +18,7 @@
 
 <header class="mm-head">
     <div class="mm-head__row">
-        <span class="mm-brand">SERVER NAME</span>
+        <img class="mm-brand" src={logoUrl} alt="TURON UZ RP" />
         <nav class="mm-tabs" aria-label="Разделы">
             {#each TABS as t}
                 <button class="ui-tab" class:is-selected={t.id === tab} type="button" on:click={() => dispatch("tab", t.id)}>{t.label}</button>

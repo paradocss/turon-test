@@ -46,7 +46,7 @@ const getMessageData = (number, date, text, type, isMe, status) => {
     const data = {
         Number: number,
         Avatar: null,
-        Name: number,
+        Name: global.formatPhone(number),
         Date: date,
         Text: text,
         Type: type,

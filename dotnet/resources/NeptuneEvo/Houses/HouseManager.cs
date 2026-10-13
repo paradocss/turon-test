@@ -2162,6 +2162,15 @@ namespace NeptuneEvo.Houses
             Trigger.ClientEvent(player, "client.custom.open", 100, modelPrice, JsonConvert.SerializeObject(vehicleData.Components), 2);
         }
         
+        /// <summary>Сколько государство платит за личную машину: 40% цены салона, Gold — 50%, Platinum/Media — 60%</summary>
+        public static int GetCarGovSellPrice(int vipLvl, string model)
+        {
+            if (model == null || !BusinessManager.BusProductsData.ContainsKey(model))
+                return 0;
+            var k = vipLvl == 3 ? 0.5 : (vipLvl == 4 || vipLvl == 5) ? 0.6 : 0.4;
+            return Convert.ToInt32(BusinessManager.BusProductsData[model].Price * k);
+        }
+
         [RemoteEvent("server.vehicle.action")]
         public void VehicleAction(ExtPlayer player, string number, string action)
         {
@@ -2294,29 +2303,8 @@ namespace NeptuneEvo.Houses
                             return;
                         
                         sessionData.CarSellGov = number;
-                        
-                        int price = 0;
-                        if (BusinessManager.BusProductsData.ContainsKey(vehicleData.Model))
-                        {
-                            switch (accountData.VipLvl)
-                            {
-                                case 0: // None
-                                case 1: // Bronze
-                                case 2: // Silver
-                                    price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.4);
-                                    break;
-                                case 3: // Gold
-                                    price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.5);
-                                    break;
-                                case 4: // Platinum
-                                case 5: // Media Platinum
-                                    price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.6);
-                                    break;
-                                default:
-                                    price = Convert.ToInt32(BusinessManager.BusProductsData[vehicleData.Model].Price * 0.4);
-                                    break;
-                            }
-                        }
+
+                        int price = GetCarGovSellPrice(accountData.VipLvl, vehicleData.Model);
                         Trigger.ClientEvent(player, "openDialog", "CAR_SELL_TOGOV", $"Вы действительно хотите продать государству {vehicleData.Model} ({number}) за ${MoneySystem.Wallet.Format(price)}?");
                         return;
                     case "repair":

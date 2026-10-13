@@ -6,7 +6,10 @@ direct connect — риск остаётся, владелец в курсе.
 
 ## Где что
 - Репозиторий: этот (`github.com/paradocss/turon-test`, приватный). Рабочая копия для разработки на ПК — см. ниже.
-- Живой сервер: `D:\redage\server` (порты 22010/udp игра, 22011/tcp раздача клиенту, 22012/tcp сервер иконок одежды).
+- Живой сервер: **`E:\redage\server`** (SSD; перенесён с HDD 13.10.2026, старая копия `D:\redage\server.old-20261013-210318`).
+  Порты 22010/udp игра, 22011/tcp раздача клиенту, 22012/tcp сервер иконок одежды из `D:\redage\cdn`. Скрипты
+  `D:\redage\start-redage.ps1` / `deploy-redage.ps1` и `scripts/deploy-full.ps1` уже указывают на E:. Ниже, где написано
+  `D:\redage\server`, читать `E:\redage\server`.
 - C#: `dotnet/resources/NeptuneEvo` (+ `NeptuneEvoSDK`, `Localization`), сборка `dotnet build NeptuneEvo.sln -c Debug`
   (.NET SDK 8, target netcoreapp3.1). Нужен кастомный `Bootstrapper.dll` RedAge (уже лежит в репо).
 - Клиентский JS: `src_client` → webpack → `client_packages/main.js`.
@@ -56,6 +59,15 @@ UZC/RB, предметы, имущество, склады фракций/орг
 - Узбекские номера: формат физлиц `01D899RB`, юрлиц/служебных `01899UZB` (`Core/Plates.cs`), пункт «Регистрация
   автономеров» у Mission Row PD за $ (`Core/PlateShop.cs`, `views/plates`), номера юрлиц в донат-магазине за UZC,
   номер — предмет `ItemId.VehicleNumber`, безопасная смена `VehicleManager.RenameNumber`. Проверить позицию NPC в игре.
+
+Сделано 13.10 вечером (в git, выкладка — `scripts/deploy-full.ps1 -Migrate`, его запускает владелец: авто-режим не даёт
+Claude останавливать живой сервер):
+- Логотип TURON UZ RP (артефакт https://claude.ai/artifact/ERB4GrdPdkw15v4dCwbQrJ) → `src_cef/src/ui/ds/brand/` (загрузка,
+  авторизация, HUD, главное меню, админка).
+- JS-ошибки CEF пишутся в `ra3_mainlogs.client_tc` с path `cef` (перехват в `interface/local.html` → `utils/cef.js`).
+  Жалоба «окна не открываются по клавишам» — причина не найдена, смотреть `client_tc` после захода.
+- Номера телефонов РУз: `Players/Phone/Sim/Repository.cs` + `src_cef/src/api/phone.js` (формат, «красота» номера для цены
+  доната — правила в двух местах синхронно), 24/7 — выбор оператора, вайп `database/migrations/2026-10-phones.sql`.
 
 Открытые вопросы:
 - Иконки одежды с `http://127.0.0.1:22012` блокируются браузером игры (Private Network Access) — нужно перенести их в

@@ -299,8 +299,8 @@ global.userBinder = [ //Тут нужно переписать все досту
     },
     {//30
         title: translateText("Телефон"),
-        keyCode: global.Keys.VK_M,
-        keyCodeDefault: global.Keys.VK_M,
+        keyCode: global.Keys.VK_UP,
+        keyCodeDefault: global.Keys.VK_UP,
         function: "openPlayerMenu",
         type: binderType.all,
         group: binderGroup.user,
@@ -600,7 +600,15 @@ global.userBinder = [ //Тут нужно переписать все досту
         group: binderGroup.admin,
         menu: menuType.admin
     },
-     
+    {//63 Новое главное меню (views/mainmenu). Телефон перенесён на стрелку вверх
+        title: translateText("Главное меню"),
+        keyCode: global.Keys.VK_M,
+        keyCodeDefault: global.Keys.VK_M,
+        function: "o_mainmenu",
+        type: binderType.all,
+        group: binderGroup.user,
+        menu: menuType.all
+    },
 
 ];
 

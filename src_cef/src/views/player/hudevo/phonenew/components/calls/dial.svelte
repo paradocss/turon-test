@@ -1,4 +1,5 @@
 <script>
+    import { parsePhone } from 'api/phone';
     import { translateText } from 'lang'
     import { executeClientToGroup } from 'api/rage'
     import { validate } from 'api/validation';
@@ -22,7 +23,7 @@
     let isPopup = false;
 
     const onCall = (number) => {
-        number = Number (number);
+        number = parsePhone (number);
 
         let check;
 

@@ -1,4 +1,5 @@
 <script>
+    import { formatPhone } from 'api/phone';
     import { translateText } from 'lang'
     import { addListernEvent } from 'api/functions'
 
@@ -141,7 +142,7 @@
     </div>
     <div class="newphone__contacts_number">
         <div class="newphone__project_padding16">{translateText('player2', 'Номер телефона')}</div>
-        <div class="newphone__project_padding16 blue">{contactData.Number}</div>
+        <div class="newphone__project_padding16 blue">{formatPhone(contactData.Number)}</div>
     </div>
     {#if !contactData.IsSystem}
         {#if !contactData.IsAdded}
@@ -172,7 +173,7 @@
     </div>
     <div class="newphone__addcontact_element edit">
         <div class="gray">{translateText('player2', 'Номер')}</div>
-        <input type="text" class="newphone__addcontact_input" placeholder={translateText('player2', 'Введите.. ')} value={$selectNumber} disabled>
+        <input type="text" class="newphone__addcontact_input" placeholder={translateText('player2', 'Введите.. ')} value={formatPhone($selectNumber)} disabled>
     </div>
     <div class="newphone__addcontact_button" on:click={onUpdateContact}>
         {translateText('player2', 'Изменить контакт')}

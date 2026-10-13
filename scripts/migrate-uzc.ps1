@@ -151,7 +151,7 @@ try {
     # --------------------------------------------------------------------------------------------
     # Preconditions
     # --------------------------------------------------------------------------------------------
-    $running = @(Get-CimInstance Win32_Process -Filter "Name='ragemp-server.exe'" | Where-Object { $_.ExecutablePath -like 'D:\redage\*' })
+    $running = @(Get-CimInstance Win32_Process -Filter "Name='ragemp-server.exe'" | Where-Object { $_.ExecutablePath -like '?:\redage\*' })
     if ($running.Count -gt 0) {
         if ($IsApply) { throw "ragemp-server.exe is running (pid $($running[0].ProcessId)). Stop the server first (see docs/MIGRATION-RUNBOOK.md)." }
         Write-Host "WARNING: server is running (pid $($running[0].ProcessId)); dry-run numbers may change before -Apply." -ForegroundColor Yellow

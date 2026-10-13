@@ -1,0 +1,51 @@
+/* Скроллбар дизайн-системы (компонент Scrollbar, Claude Design): токены 1:1 для 1080p.
+   CEF игры = Chromium 97 — только ::-webkit-scrollbar; кастомные свойства в псевдоэлементы скроллбара
+   не наследуются надёжно, поэтому значения прямо в правилах. Стрелок нет.
+   Обычный: толщина 10px, зазор 3px (бегунок 4px), наведение/перетаскивание — зазор 2px (бегунок 6px).
+   Компактный (.ui-scroll--compact: карточки VIP, «Что внутри», чат): 6px, зазор 2px → 1px (бегунок 2px → 4px).
+   На карточках редкости (.ui-case, .r-*) бегунок белый полупрозрачный. Видимая дорожка — .ui-scroll--track. */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-track { margin: 6px 0; }
+::-webkit-scrollbar-track:horizontal { margin: 0 6px; }
+::-webkit-scrollbar-thumb {
+    min-height: 32px;
+    min-width: 32px;
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.22);
+    background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover { border-width: 2px; background-color: rgba(255, 255, 255, 0.38); }
+::-webkit-scrollbar-thumb:active { border-width: 2px; background-color: #35d0f0; }
+
+/* Видимая дорожка (чат, длинные таблицы) */
+.ui-scroll--track::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.06); border-radius: 999px; }
+
+/* Компактный */
+.ui-scroll--compact::-webkit-scrollbar { width: 6px; height: 6px; }
+.ui-scroll--compact::-webkit-scrollbar-track { margin: 4px 0; }
+.ui-scroll--compact::-webkit-scrollbar-thumb { min-height: 24px; min-width: 24px; border-width: 2px; }
+.ui-scroll--compact::-webkit-scrollbar-thumb:hover,
+.ui-scroll--compact::-webkit-scrollbar-thumb:active { border-width: 1px; }
+
+/* На цветных карточках редкости */
+.ui-case ::-webkit-scrollbar-thumb,
+[class*=" r-"] ::-webkit-scrollbar-thumb,
+[class^="r-"] ::-webkit-scrollbar-thumb { background-color: rgba(255, 255, 255, 0.32); }
+.ui-case ::-webkit-scrollbar-thumb:hover,
+[class*=" r-"] ::-webkit-scrollbar-thumb:hover,
+[class^="r-"] ::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, 0.55); }
+.ui-case ::-webkit-scrollbar-thumb:active,
+[class*=" r-"] ::-webkit-scrollbar-thumb:active,
+[class^="r-"] ::-webkit-scrollbar-thumb:active { background-color: #ffffff; }
+.ui-case .ui-scroll--track::-webkit-scrollbar-track,
+[class*=" r-"] .ui-scroll--track::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.22); }
+
+/* Затухание контента у краёв (маска 20px); у края списка снимается классами is-top / is-bottom (ставит скрипт экрана). Маска гасит и саму полосу — применять только там, где это допустимо */
+.ui-scroll-fade { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px, #000 calc(100% - 20px), transparent 100%); }
+.ui-scroll-fade.is-top { -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 20px), transparent 100%); }
+.ui-scroll-fade.is-bottom { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px, #000 100%); }
+.ui-scroll-fade.is-top.is-bottom { -webkit-mask-image: none; }

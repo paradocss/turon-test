@@ -2,6 +2,7 @@
     import { translateText } from 'lang'
     import { fade } from 'svelte/transition'
     import { charSim } from 'store/chars';
+    import { formatPhone } from 'api/phone';
     import { executeClientAsyncToGroup, executeClientToGroup } from "api/rage";
     export let onSelectedView;
 
@@ -48,7 +49,7 @@
         <div class="newphone__contacts_avatar"></div>
         <div class="box-column">
             <div class="gray">{translateText('player2', 'Текущий номер')}</div>
-            <div>{$charSim == -1 ? "Нет сим-карты" : $charSim}</div>
+            <div>{$charSim == -1 ? "Нет сим-карты" : formatPhone($charSim)}</div>
         </div>
     </div>
     <div class="newphone__contacts_list n-p big">

@@ -3,6 +3,7 @@
     import { otherStatsData } from 'store/account'
     import { charData } from 'store/chars';
     import { format } from 'api/formatter'
+    import { formatPhone } from 'api/phone'
     import moment from 'moment'
     import fraction from 'json/fraction.js'
     import jobs from 'json/jobs.js'
@@ -173,7 +174,7 @@
                 <div class="info-box margin-top-18">
                     <span class="right">{translateText('player2', 'Телефон')}</span>
                     <div class="info-line" />
-                    <span class="white">{selectCharData.Sim == -1 ? "Нет сим-карты" : selectCharData.Sim}</span>
+                    <span class="white">{selectCharData.Sim == -1 ? "Нет сим-карты" : formatPhone(selectCharData.Sim)}</span>
                 </div>
                 <div class="info-box margin-top-18">
                     <span class="right">{translateText('player2', 'Работа')}</span>

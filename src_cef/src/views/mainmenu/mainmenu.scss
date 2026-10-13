@@ -55,11 +55,10 @@
         > * + * { margin-left: r(0.75); }
     }
     .mm-brand {
-        font-family: var(--font-display);
-        font-size: r(1);
-        font-weight: 800;
-        letter-spacing: 0.06em;
-        white-space: nowrap;
+        display: block;
+        height: r(2.75);
+        width: auto;
+        flex-shrink: 0;
         margin-right: r(0.75);
     }
     .mm-tabs {
@@ -70,7 +69,7 @@
         .ui-tab { height: r(4); padding: 0 r(0.875); font-size: r(0.8125); }
         .ui-tab::after { left: r(0.875); right: r(0.875); }
     }
-    .mm-balance .ui-icon { margin-right: r(0.375); }
+    .mm-balance .ui-price .ui-icon { margin-right: r(0.375); }
     .mm-chips {
         display: flex;
         align-items: center;
@@ -123,6 +122,9 @@
         overflow: hidden;
         > * + * { margin-left: r(1.25); }
     }
+    // Экраны по макетам (screens/shop) рисуют свой .win-body с тем же отступом
+    .mm-body--bare { padding: 0; }
+    .mm-body--bare > .mm-scr { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
     .mm-col {
         flex: 1;
         min-width: 0;

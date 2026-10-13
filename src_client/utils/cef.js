@@ -111,6 +111,15 @@ gm.events.add("client:OnBrowserInit", () => {
     
 });
 
+// JS-ошибки интерфейса (перехват в interface/local.html) -> лог client_tc с path "cef"
+mp.events.add("cef.error", (where, msg) => {
+	try
+	{
+		mp.events.callRemote("client_trycatch", "cef", String(where).slice(0, 200), String(msg).slice(0, 1500));
+	}
+	catch (e) {}
+});
+
 global.IsJsonString = (str) => {
     try 
 	{

@@ -70,9 +70,12 @@
     .cs-spacer { flex: 1; }
     .cs-toolbar {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
         justify-content: space-between;
         margin-bottom: r(1);
+        > .ui-seg { flex: none; margin: 0 r(1) r(0.5) 0; }
+        > .cs-small { margin-bottom: r(0.5); white-space: nowrap; }
     }
 
     .cs-tile {
@@ -159,8 +162,16 @@
 
     // ───────── Список кейсов ─────────
     .ui-case.cs-case { width: auto; color: var(--text-primary); text-align: left; font: inherit; }
-    .cs-case__art { height: r(10.5); margin: r(-0.25) 0 0; }
+    // картинка ниже бейджей («Бесплатный», «У вас: N»), бейджи поверх
+    // без z-index/position: свой слой у картинки ломает mix-blend-mode: screen (проступает чёрный фон картинки)
+    .cs-case__art { height: r(10.5); margin: r(1.25) 0 0; }
+    .cs-case .ui-card__badges, .cs-case .ui-case__owned { z-index: 2; }
     .cs-case__rar { font-size: r(0.75); }
+    // Низ карточки: цена/подпись слева сжимается с «…», кнопка справа не наезжает
+    .cs-case .ui-card__foot > * + * { margin-left: r(0.5); }
+    .cs-case .ui-card__foot > :first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .cs-case .ui-card__foot > .ui-btn { flex: none; }
+    .cs-case .ui-card__title { display: block; max-width: 100%; }
     .cs-case .ui-card__title { font-size: r(1.0625); }
     .cs-case .ui-price .ui-icon,
     .cs-price .ui-icon { margin-right: r(0.25); }

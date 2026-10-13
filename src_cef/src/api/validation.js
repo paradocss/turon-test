@@ -103,11 +103,12 @@ export let validate = (validator, value) => {
                 text = "Неверный формат.";
             break;
         case "phonenumber":
+            // 9 цифр (+998 90 123-45-67) или короткий служебный номер (112, 911, 4386, 99999999…)
             value = Number(value);
             if(!value || value < 2)
-                text = "Имя не может быть меньше 2 символов.";
+                text = "Введите номер телефона.";
             else if(value > 999999999)
-                text = "Имя не может быть больше 9 символов.";
+                text = "Номер: +998, код оператора и 7 цифр.";
             break;
         case "textAd":
             if(value.length < 15)

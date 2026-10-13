@@ -69,6 +69,23 @@ bpawards*, everydayaward) → SQL одной транзакцией → запи
 (без `settings\*.json`!), `deploy-redage.ps1`, `start-redage.ps1`. Проверить в игре баланс (630 423 UZC), цены,
 обмен 1 UZC = 350 $, номера машин вида `01 D 899 RB`, ключи и гараж.
 
+## 2a. Всё одной командой (на ПК сервера)
+
+`scripts/deploy-full.ps1 -Migrate` делает шаги 2 подряд и останавливается на первой ошибке: остановка через `stop.flag`
+(не остановился за 150 с — выход без изменений) → `migrate-uzc.ps1 -Apply` → вайп номеров телефонов
+(`database/migrations/2026-10-phones.sql`, дамп `characters, items_data, case_wins, phonemessage, phoneinfo, advertised`
+в `D:\redage\backups\phones-<ts>\`, повтор пропускается по строке `phones-2026-10` в `uzc_migration`) → синхронизация
+`dotnet\resources` и `client_packages` (без `settings\*.json`) → сборка → `start-redage.ps1`. Файлы миграции UZC должны
+лежать в `D:\redage\uzc-migration\` (скрипт, SQL, `donatePrices.json`). Обычная выкладка без миграций — без `-Migrate`.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File D:\redage\dev\scripts\deploy-full.ps1 -Migrate
+```
+
+Вайп номеров: у персонажей `sim = -1`, удаляются SIM-предметы (item 271), невыданные выигрыши «Сим-карта», все SMS,
+очищаются контакты/недавние/чёрный список. Новые номера: `+998 КК ХХХ-ХХ-ХХ` (int из 9 цифр), обычные коды 90/93/95/97
+(24/7 за $), донатные 99/88/77/66/55 (донат, паки, кейсы). Откат вайпа — импорт дампа из папки `phones-<ts>`.
+
 ## 3. Откат (только до запуска сервера с новыми данными — дампы перезапишут таблицы целиком)
 
 1. Остановить сервер (п. 2), вернуть старый код (коммит до fd310de) и пересобрать.
