@@ -255,6 +255,7 @@ const InitAccountDataToName = [
 	{ name: "Vip" },
 	{ name: "VipDate", isString: true },
 	{ name: "Subscribe", isString: true },
+	{ name: "SubscribeEnd", isString: true },
 	{ name: "Email", isString: true },
 ];
 

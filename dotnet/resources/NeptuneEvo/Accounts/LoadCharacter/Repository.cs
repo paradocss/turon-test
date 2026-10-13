@@ -50,6 +50,7 @@ namespace NeptuneEvo.Accounts.LoadCharacter
 
                 if (accountData.isSubscribe) returnData.Add("Subscribe", accountData.SubscribeTime);
                 else returnData.Add("Subscribe", false);
+                returnData.Add("SubscribeEnd", accountData.isSubscribe ? accountData.SubscribeEndTime.ToString("s") : "");
 
                 var charsData = new Dictionary<int, object>();
 

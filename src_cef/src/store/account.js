@@ -53,6 +53,10 @@ window.accountStore.accountVipDate = (value) => accountVipDate.set (value);
 export const accountSubscribe = writable("false");
 window.accountStore.accountSubscribe = (value) => accountSubscribe.set (value);
 
+// Дата окончания подписки ("" - подписки нет)
+export const accountSubscribeEnd = writable("");
+window.accountStore.accountSubscribeEnd = (value) => accountSubscribeEnd.set (value);
+
 //
 export const accountLogin = writable(-99);
 window.accountStore.accountLogin = (value) => accountLogin.set (value);

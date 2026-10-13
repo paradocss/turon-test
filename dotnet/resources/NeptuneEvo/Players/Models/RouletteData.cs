@@ -20,6 +20,8 @@ namespace NeptuneEvo.Players.Models
         public DateTime CreateTime { get; set; } = DateTime.Now;
         public int CaseID { get; set; }
         public byte FreeCaseBonus { get; set; }
+        /// <summary>Id выигрыша новой системы кейсов (Cases.CaseService); null - старая рулетка</summary>
+        public string WinId { get; set; }
         public RouletteData(RouletteItemData Item, int ItemIndex, int Index, int Amount, int Price, string Text, bool BtnTake, bool TypeCurrency, DateTime CreateTime, int CaseID, byte BonusCase)
         {
             this.Item = Item;

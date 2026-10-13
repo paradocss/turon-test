@@ -76,6 +76,49 @@ const getSpawn = (hashModel) => {
 	return isAir;
 }
 
+// Превью машины в салоне. Смена entity.model у готовой машины в RAGE иногда не срабатывает
+// (особенно для тяжёлых DLC-моделей), поэтому каждый раз создаём новую машину с уже загруженной моделью.
+// previewToken отсекает устаревшие загрузки при быстрых кликах по списку.
+let previewToken = 0;
+const spawnPreview = async (modelName) => {
+	const token = ++previewToken;
+	const loaded = await global.loadModel(modelName);
+	if (token !== previewToken || !loaded) return;
+
+	const pos = spawnCar [selectSpawn];
+	const posZ = mp.game.gameplay.getGroundZFor3dCoord(pos[0], pos[1], pos[2], 0.0, false);
+	const old = auto.entity;
+	const entity = mp.vehicles.new(mp.game.joaat(modelName), new mp.Vector3(pos[0], pos[1], (posZ || pos[2]) + 0.45), {
+		heading: pos[3],
+		numberPlate: 'AUTOROOM',
+		alpha: 255,
+		color: [[0, 0, 0], [0, 0, 0]],
+		locked: false,
+		engine: false,
+		dimension: localplayer.dimension
+	});
+	await global.IsLoadEntity (entity);
+	if (token !== previewToken || !mp.vehicles.exists(entity)) {
+		if (mp.vehicles.exists(entity)) entity.destroy();
+		return;
+	}
+	auto.entity = entity;
+	entity.setInvincible(true);
+	entity.setRotation(0, 0, pos[3], 2, true);
+	entity.setOnGroundProperly();
+	entity.freezePosition(true);
+	entity.setDirtLevel(0.0);
+	if (auto.color && colors[auto.color]) {
+		const c = colors[auto.color];
+		entity.setCustomPrimaryColour(c[0], c[1], c[2]);
+		entity.setCustomSecondaryColour(c[0], c[1], c[2]);
+	}
+	if (entity.handle !== 0)
+		global.localplayer.setIntoVehicle(entity.handle, -1);
+	if (old && old !== entity && mp.vehicles.exists(old))
+		old.destroy();
+};
+
 gm.events.add('auto', async (act, index) => {
 	try
 	{
@@ -83,23 +126,7 @@ gm.events.add('auto', async (act, index) => {
 		switch (act) {
 			case "model":
 				auto.model = autoModels[index].modelName;
-				await global.loadModel(auto.model).then(
-					response => {
-						if (response) {
-							auto.entity.model = mp.game.joaat(auto.model);
-							//const isUpdate = getSpawn (mp.game.joaat(auto.model));
-							const posZ = mp.game.gameplay.getGroundZFor3dCoord(spawnCar [selectSpawn] [0], spawnCar [selectSpawn] [1], spawnCar [selectSpawn] [2], 0.0, false);
-							auto.entity.setCoordsNoOffset(spawnCar [selectSpawn] [0], spawnCar [selectSpawn] [1], posZ + 0.45, false, false, false);
-							auto.entity.setRotation(0, 0, spawnCar [selectSpawn] [3], 2, true);
-							auto.entity.setOnGroundProperly();
-							auto.entity.setForwardSpeed(0);
-							//if (isUpdate) {
-							//	global.cameraManager.stopCamera ();
-							//	global.createCamera ("autoshop", auto.entity);
-							//}
-						}
-					}
-				);
+				await spawnPreview(auto.model);
 				break;
 			case "color":
 				auto.color = autoColors[index];
@@ -195,6 +222,7 @@ const destroyAutoShop = () => {
 		mp.gui.emmit(`window.router.setHud();`);
 		global.cameraManager.stopCamera ();
 		spectateInfo = false;
+		previewToken++; // отменить догружающееся превью
 		if (auto.entity == null) return;
 		auto.entity.destroy();
 		auto.entity = null;
@@ -237,6 +265,8 @@ gm.events.add('openAuto', async (models, prices, gosPrices, bagageSlots, _buyMet
 		global.localplayer.position = new mp.Vector3(spawnCar [selectSpawn] [0], spawnCar [selectSpawn] [1], spawnCar [selectSpawn] [2]);
 		await global.wait(50);
 		mp.gui.emmit(`window.authShop.data('${JSON.stringify(autoModels)}', ${isDonate});`);
+		previewToken++;
+		await global.loadModel(autoModels[0].modelName);
 		auto.entity = mp.vehicles.new(mp.game.joaat(autoModels[0].modelName), new mp.Vector3(spawnCar [selectSpawn] [0], spawnCar [selectSpawn] [1], spawnCar [selectSpawn] [2]), {
 			heading: spawnCar [selectSpawn] [3],
 			numberPlate: 'AUTOROOM',

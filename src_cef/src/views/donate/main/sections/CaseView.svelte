@@ -23,12 +23,20 @@
         } else failed = true;
     });
 
-    const COUNTS = [1, 2, 3, 4, 5, 10, 25, 50, 100];
+    // Сервер продаёт кейсы по 1 или по 10 (×10 со скидкой 10%), сразу после покупки открывается рулетка
+    const COUNTS = [1, 10];
+    const X10_DISCOUNT = 0.1;
+    const basePrice = (price, count) => count === 10 ? Math.round(price * count * (1 - X10_DISCOUNT)) : price * count;
+
+    const openRoulette = (count) => {
+        // даём серверу обработать покупку, затем открываем окно рулетки с автопрокрутом
+        setTimeout(() => window.router.setPopUp("PopupRoulette", { caseId: caseData.index, open: count }), 400);
+    };
 
     let antiFlud = 0;
     let currentCount = 1;
 
-    $: total = uniquePrice(caseData.price * currentCount, "cases", caseData.index, $accountUnique);
+    $: total = uniquePrice(basePrice(caseData.price, currentCount), "cases", caseData.index, $accountUnique);
     $: discount = hasUniqueDiscount($accountUnique, "cases", caseData.index);
 
     const onOpen = () => {
@@ -41,12 +49,13 @@
             icon: "gift",
             desc: caseData.desc,
             price: total,
-            oldPrice: discount ? caseData.price * count : null,
-            confirmText: "Открыть",
+            oldPrice: (discount || count === 10) ? caseData.price * count : null,
+            confirmText: "Купить и открыть",
             onConfirm: () => {
                 if (antiFlud > new Date().getTime()) return false;
                 antiFlud = new Date().getTime() + 2500;
                 executeClient("client.roullete.buy", caseData.index, count);
+                openRoulette(count);
             },
         });
     };
@@ -79,15 +88,19 @@
                 <div class="ds-buy__label">Количество</div>
                 <div class="ds-counts">
                     {#each COUNTS as c}
-                        <button class="ds-count" class:active={currentCount === c} on:click={() => onCurrentCount(c)}>{c}</button>
+                        <button class="ds-count" class:active={currentCount === c} on:click={() => onCurrentCount(c)}>{c === 10 ? "×10 · −10%" : "×1"}</button>
                     {/each}
                 </div>
                 <div class="ds-case__foot">
-                    <Price price={total} oldPrice={discount ? caseData.price * currentCount : null} size="lg" />
-                    <button class="ds-btn primary lg" on:click={onOpen}>Купить</button>
+                    <Price price={total} oldPrice={(discount || currentCount === 10) ? caseData.price * currentCount : null} size="lg" />
+                    <button class="ds-btn primary lg" on:click={onOpen}>Купить и открыть</button>
                 </div>
             {:else}
-                <div class="ds-note"><Icon name="clock" />Этот кейс выдаётся бесплатно за время, проведённое в игре.</div>
+                <div class="ds-note"><Icon name="clock" />Этот кейс выдаётся бесплатно за каждые 4 часа игры без АФК.</div>
+                <div class="ds-case__foot">
+                    <span></span>
+                    <button class="ds-btn primary lg" on:click={() => openRoulette(1)}>Открыть</button>
+                </div>
             {/if}
         </div>
 

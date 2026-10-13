@@ -518,3 +518,7 @@ rpc.register("rpc.donate.getPack", () => {
 rpc.register("rpc.donate.vipLists", () => {
     return JSON.stringify(vipLists);
 });
+// Блок «Ваш статус» (VIP / подписка) в донат-магазине
+gm.events.add('client.donate.status', () => {
+    mp.events.callRemote("server.donate.status");
+});

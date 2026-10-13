@@ -1207,3 +1207,61 @@ $ease: cubic-bezier(.2, .7, .2, 1);
     .ds-hero-row { grid-template-columns: 1fr; }
     .ds-case { grid-template-columns: u(380) minmax(0, 1fr); }
 }
+
+// Блок «Ваш статус» (VIP и подписка)
+.ds-status {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: u(16);
+    margin-bottom: u(8);
+}
+.ds-status__card {
+    display: flex;
+    align-items: center;
+    gap: u(16);
+    padding: u(18) u(22);
+    background: $tile;
+    border: 1px solid $line-2;
+    border-radius: u(14);
+
+    &.active {
+        border-color: rgba(var(--tone, #{$accent-rgb}), .45);
+        background: linear-gradient(120deg, rgba(var(--tone, #{$accent-rgb}), .14), $tile 60%);
+    }
+}
+.ds-status__icon {
+    width: u(52);
+    height: u(52);
+    border-radius: u(12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, .05);
+    color: $dim;
+
+    .active & {
+        background: rgba(var(--tone, #{$accent-rgb}), .18);
+        color: rgb(var(--tone, #{$accent-rgb}));
+    }
+    .ds-icon { width: u(26); height: u(26); }
+}
+.ds-status__body { min-width: 0; }
+.ds-status__label {
+    font-size: u(12);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: $dim;
+    font-weight: 600;
+}
+.ds-status__title {
+    font-size: u(20);
+    font-weight: 700;
+    margin: u(2) 0;
+}
+.ds-status__sub {
+    font-size: u(13);
+    color: $muted;
+    b { color: $text; font-weight: 600; }
+    .ok { color: #5fe09a; }
+}

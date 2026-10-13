@@ -13,11 +13,19 @@
                 selectCaseToItems = caseData.items;
                 casesData = GetRouletteData ()
                 isLoad = true;
+                if (autoOpen > 0) {
+                    currentCount = Math.min(autoOpen, maxCount);
+                    autoOpen = 0;
+                    setTimeout(() => onOpen(), 500);
+                }
             }
         });
     }
     
-    executeClient ("client.donate.roulette.loadCase", popupData);
+    // popupData: id кейса (из инвентаря) или { caseId, open } - из донат-магазина: сразу прокрутить open штук
+    const popupCaseId = (popupData && typeof popupData === "object") ? popupData.caseId : popupData;
+    let autoOpen = (popupData && typeof popupData === "object") ? Number(popupData.open) || 0 : 0;
+    executeClient ("client.donate.roulette.loadCase", popupCaseId);
 
     let isLoad = false;
 
@@ -28,7 +36,7 @@
     let dataPopup;
     let isPopup;
 
-    const maxCount = 8;
+    const maxCount = 10;
 
     const SetPopup = (toggled = false, data = null) => {
         dataPopup = data;

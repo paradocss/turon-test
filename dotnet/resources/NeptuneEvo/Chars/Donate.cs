@@ -403,6 +403,29 @@ namespace NeptuneEvo.Chars
             }
         }
 
+        /// <summary>Текущий VIP и подписка - для блока «Ваш статус» в донат-магазине</summary>
+        [RemoteEvent("server.donate.status")]
+        public void SendStatus(ExtPlayer player)
+        {
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                var accountData = player.GetAccountData();
+                if (accountData == null) return;
+
+                Trigger.ClientEvent(player, "client.accountStore.Vip", accountData.VipLvl);
+                Trigger.ClientEvent(player, "client.accountStore.VipDate", JsonConvert.SerializeObject(accountData.VipDate));
+                Trigger.ClientEvent(player, "client.accountStore.Subscribe",
+                    accountData.isSubscribe ? JsonConvert.SerializeObject(accountData.SubscribeTime) : "false");
+                Trigger.ClientEvent(player, "client.accountStore.SubscribeEnd",
+                    JsonConvert.SerializeObject(accountData.isSubscribe ? accountData.SubscribeEndTime.ToString("s") : ""));
+            }
+            catch (Exception e)
+            {
+                Log.Write($"SendStatus Exception: {e.ToString()}");
+            }
+        }
+
         [RemoteEvent("server.donate.load")]
         public void LoadPack(ExtPlayer player)
         {

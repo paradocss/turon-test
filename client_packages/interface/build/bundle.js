@@ -45739,26 +45739,26 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[29] = list[i];
-	child_ctx[31] = i;
+	child_ctx[31] = list[i];
+	child_ctx[33] = i;
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
 	child_ctx[5] = list[i];
-	child_ctx[33] = i;
+	child_ctx[35] = i;
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[34] = list[i];
-	child_ctx[31] = i;
+	child_ctx[36] = list[i];
+	child_ctx[33] = i;
 	return child_ctx;
 }
 
-// (212:0) {#if isLoad}
+// (220:0) {#if isLoad}
 function create_if_block(ctx) {
 	let div18;
 	let t0;
@@ -46071,7 +46071,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (214:4) {#if isPopup}
+// (222:4) {#if isPopup}
 function create_if_block_2(ctx) {
 	let div;
 	let poputwin;
@@ -46117,7 +46117,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (231:8) {#if currentCount > indexCase}
+// (239:8) {#if currentCount > indexCase}
 function create_if_block_1(ctx) {
 	let div2;
 	let div0;
@@ -46211,7 +46211,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (235:16) {#each (!caseData.fixСarousel ? caseData.randomBlocks : caseData.startRandomBlocks) as item, index}
+// (243:16) {#each (!caseData.fixСarousel ? caseData.randomBlocks : caseData.startRandomBlocks) as item, index}
 function create_each_block_2(ctx) {
 	let div1;
 	let div0;
@@ -46223,9 +46223,9 @@ function create_each_block_2(ctx) {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "roulette-element__img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[34].image}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "newdonate__roulette-element margin-22 " + /*item*/ ctx[34].color);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value = /*item*/ ctx[34].title);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[36].image}.png`) + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "newdonate__roulette-element margin-22 " + /*item*/ ctx[36].color);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value = /*item*/ ctx[36].title);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
@@ -46233,14 +46233,14 @@ function create_each_block_2(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*casesData*/ 16) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[34].image}.png`) + ")");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*item*/ ctx[36].image}.png`) + ")");
 			}
 
-			if (dirty[0] & /*casesData*/ 16 && div1_class_value !== (div1_class_value = "newdonate__roulette-element margin-22 " + /*item*/ ctx[34].color)) {
+			if (dirty[0] & /*casesData*/ 16 && div1_class_value !== (div1_class_value = "newdonate__roulette-element margin-22 " + /*item*/ ctx[36].color)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value);
 			}
 
-			if (dirty[0] & /*casesData*/ 16 && div1_tooltip_value !== (div1_tooltip_value = /*item*/ ctx[34].title)) {
+			if (dirty[0] & /*casesData*/ 16 && div1_tooltip_value !== (div1_tooltip_value = /*item*/ ctx[36].title)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value);
 			}
 		},
@@ -46250,10 +46250,10 @@ function create_each_block_2(ctx) {
 	};
 }
 
-// (230:8) {#each casesData as caseData, indexCase}
+// (238:8) {#each casesData as caseData, indexCase}
 function create_each_block_1(ctx) {
 	let if_block_anchor;
-	let if_block = /*currentCount*/ ctx[3] > /*indexCase*/ ctx[33] && create_if_block_1(ctx);
+	let if_block = /*currentCount*/ ctx[3] > /*indexCase*/ ctx[35] && create_if_block_1(ctx);
 
 	return {
 		c() {
@@ -46265,7 +46265,7 @@ function create_each_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
 		},
 		p(ctx, dirty) {
-			if (/*currentCount*/ ctx[3] > /*indexCase*/ ctx[33]) {
+			if (/*currentCount*/ ctx[3] > /*indexCase*/ ctx[35]) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 				} else {
@@ -46285,7 +46285,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (259:12) {#each caseData.items as value, index}
+// (267:12) {#each caseData.items as value, index}
 function create_each_block(ctx) {
 	let div1;
 	let div0;
@@ -46299,9 +46299,9 @@ function create_each_block(ctx) {
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "roulette-element__img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*value*/ ctx[29].image}.png`) + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "newdonate__roulette-element " + /*value*/ ctx[29].color);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value = /*value*/ ctx[29].title);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*value*/ ctx[31].image}.png`) + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value = "newdonate__roulette-element " + /*value*/ ctx[31].color);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value = /*value*/ ctx[31].title);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
@@ -46310,14 +46310,14 @@ function create_each_block(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*caseData*/ 32) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*value*/ ctx[29].image}.png`) + ")");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div0, "background-image", "url(" + (document.cloud + `img/roulette/${/*value*/ ctx[31].image}.png`) + ")");
 			}
 
-			if (dirty[0] & /*caseData*/ 32 && div1_class_value !== (div1_class_value = "newdonate__roulette-element " + /*value*/ ctx[29].color)) {
+			if (dirty[0] & /*caseData*/ 32 && div1_class_value !== (div1_class_value = "newdonate__roulette-element " + /*value*/ ctx[31].color)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", div1_class_value);
 			}
 
-			if (dirty[0] & /*caseData*/ 32 && div1_tooltip_value !== (div1_tooltip_value = /*value*/ ctx[29].title)) {
+			if (dirty[0] & /*caseData*/ 32 && div1_tooltip_value !== (div1_tooltip_value = /*value*/ ctx[31].title)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "tooltip", div1_tooltip_value);
 			}
 		},
@@ -46382,7 +46382,7 @@ function create_fragment(ctx) {
 	};
 }
 
-const maxCount = 8;
+const maxCount = 10;
 
 function instance($$self, $$props, $$invalidate) {
 	let { popupData } = $$props;
@@ -46395,11 +46395,26 @@ function instance($$self, $$props, $$invalidate) {
 				selectCaseToItems = caseData.items;
 				$$invalidate(4, casesData = GetRouletteData());
 				$$invalidate(1, isLoad = true);
+
+				if (autoOpen > 0) {
+					$$invalidate(3, currentCount = Math.min(autoOpen, maxCount));
+					autoOpen = 0;
+					setTimeout(() => onOpen(), 500);
+				}
 			}
 		});
 	};
 
-	(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.donate.roulette.loadCase", popupData);
+	// popupData: id кейса (из инвентаря) или { caseId, open } - из донат-магазина: сразу прокрутить open штук
+	const popupCaseId = popupData && typeof popupData === "object"
+	? popupData.caseId
+	: popupData;
+
+	let autoOpen = popupData && typeof popupData === "object"
+	? Number(popupData.open) || 0
+	: 0;
+
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.donate.roulette.loadCase", popupCaseId);
 	let isLoad = false;
 	(0,api_functions__WEBPACK_IMPORTED_MODULE_5__.addListernEvent)("donate.roulette.initCase", getData);
 	let dataPopup;
@@ -48548,7 +48563,7 @@ function get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (74:20) {:else}
+// (80:20) {:else}
 function create_else_block_1(ctx) {
 	let div;
 
@@ -48568,7 +48583,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (70:20) {#if $init}
+// (76:20) {#if $init}
 function create_if_block_2(ctx) {
 	let div;
 	let t0_value = /*$init*/ ctx[2].name + "";
@@ -48629,7 +48644,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (72:28) {#if $state.restartLeft > 0}
+// (78:28) {#if $state.restartLeft > 0}
 function create_if_block_3(ctx) {
 	let span;
 	let t0;
@@ -48660,7 +48675,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (86:24) {#if tab.id === 'reports' && $reportsData.length}
+// (92:24) {#if tab.id === 'reports' && $reportsData.length}
 function create_if_block_1(ctx) {
 	let span;
 	let t_value = /*$reportsData*/ ctx[4].length + "";
@@ -48685,7 +48700,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (83:16) {#each tabs as tab}
+// (89:16) {#each tabs as tab}
 function create_each_block(ctx) {
 	let div;
 	let span;
@@ -48754,7 +48769,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (95:16) {:else}
+// (101:16) {:else}
 function create_else_block(ctx) {
 	let div;
 
@@ -48776,7 +48791,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (93:16) {#if $init}
+// (99:16) {#if $init}
 function create_if_block(ctx) {
 	let switch_instance;
 	let switch_instance_anchor;
@@ -49049,6 +49064,7 @@ function create_fragment(ctx) {
 	};
 }
 
+let lastTab = null;
 let LS_KEY = 'adminpanel.tab';
 
 function instance($$self, $$props, $$invalidate) {
@@ -49100,17 +49116,22 @@ function instance($$self, $$props, $$invalidate) {
 		{ id: 'logs', name: 'Логи', comp: _tabs_Logs_svelte__WEBPACK_IMPORTED_MODULE_13__.default }
 	];
 
-	let current = 'players';
+	// Последняя вкладка: в памяти интерфейса (живёт всю игровую сессию) + localStorage, если он работает
+	let current = lastTab;
 
-	try {
-		const saved = window.localStorage.getItem(LS_KEY);
-		if (saved && tabs.find(t => t.id === saved)) current = saved;
-	} catch(e) {
-		
+	if (!current) {
+		try {
+			current = window.localStorage.getItem(LS_KEY);
+		} catch(e) {
+			
+		}
 	}
+
+	if (!current || !tabs.find(t => t.id === current)) current = 'players';
 
 	const select = id => {
 		$$invalidate(0, current = id);
+		lastTab = id;
 
 		try {
 			window.localStorage.setItem(LS_KEY, id);
@@ -69672,17 +69693,17 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[16] = list[i];
+	child_ctx[19] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[19] = list[i];
+	child_ctx[22] = list[i];
 	return child_ctx;
 }
 
-// (66:0) {:else}
+// (75:0) {:else}
 function create_else_block(ctx) {
 	let div6;
 	let div3;
@@ -69924,7 +69945,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (64:18) 
+// (73:18) 
 function create_if_block_1(ctx) {
 	let div1;
 
@@ -69946,7 +69967,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (62:0) {#if failed}
+// (71:0) {#if failed}
 function create_if_block(ctx) {
 	let empty_1;
 	let current;
@@ -69983,7 +70004,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (73:35) 
+// (82:35) 
 function create_if_block_6(ctx) {
 	let div;
 
@@ -70002,7 +70023,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (72:16) {#if caseData.price <= 0}
+// (81:16) {#if caseData.price <= 0}
 function create_if_block_5(ctx) {
 	let div;
 
@@ -70021,7 +70042,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (76:12) {#if caseData.desc}
+// (85:12) {#if caseData.desc}
 function create_if_block_4(ctx) {
 	let div;
 	let t_value = /*caseData*/ ctx[0].desc + "";
@@ -70046,26 +70067,51 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (89:12) {:else}
+// (98:12) {:else}
 function create_else_block_2(ctx) {
-	let div;
+	let div0;
 	let icon;
-	let t;
+	let t0;
+	let t1;
+	let div1;
+	let span;
+	let t2;
+	let button;
 	let current;
+	let mounted;
+	let dispose;
 	icon = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_6__.default({ props: { name: "clock" } });
 
 	return {
 		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon.$$.fragment);
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Этот кейс выдаётся бесплатно за время, проведённое в игре.");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "ds-note");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("Этот кейс выдаётся бесплатно за каждые 4 часа игры без АФК.");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button.textContent = "Открыть";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-note");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary lg");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-case__foot");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon, div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button);
 			current = true;
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler_2*/ ctx[14]);
+				mounted = true;
+			}
 		},
 		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		i(local) {
@@ -70078,13 +70124,17 @@ function create_else_block_2(ctx) {
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			mounted = false;
+			dispose();
 		}
 	};
 }
 
-// (78:12) {#if caseData.price > 0}
+// (87:12) {#if caseData.price > 0}
 function create_if_block_3(ctx) {
 	let div0;
 	let t1;
@@ -70107,7 +70157,7 @@ function create_if_block_3(ctx) {
 	price = new _ui_Price_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
 				price: /*total*/ ctx[5],
-				oldPrice: /*discount*/ ctx[4]
+				oldPrice: /*discount*/ ctx[4] || /*currentCount*/ ctx[1] === 10
 				? /*caseData*/ ctx[0].price * /*currentCount*/ ctx[1]
 				: null,
 				size: "lg"
@@ -70130,7 +70180,7 @@ function create_if_block_3(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(price.$$.fragment);
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			button.textContent = "Купить";
+			button.textContent = "Купить и открыть";
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-buy__label");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-counts");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-btn primary lg");
@@ -70155,12 +70205,12 @@ function create_if_block_3(ctx) {
 			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onOpen*/ ctx[8]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onOpen*/ ctx[9]);
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty & /*currentCount, COUNTS, onCurrentCount*/ 642) {
+			if (dirty & /*currentCount, COUNTS, onCurrentCount*/ 1154) {
 				each_value_1 = /*COUNTS*/ ctx[7];
 				let i;
 
@@ -70186,7 +70236,7 @@ function create_if_block_3(ctx) {
 			const price_changes = {};
 			if (dirty & /*total*/ 32) price_changes.price = /*total*/ ctx[5];
 
-			if (dirty & /*discount, caseData, currentCount*/ 19) price_changes.oldPrice = /*discount*/ ctx[4]
+			if (dirty & /*discount, currentCount, caseData*/ 19) price_changes.oldPrice = /*discount*/ ctx[4] || /*currentCount*/ ctx[1] === 10
 			? /*caseData*/ ctx[0].price * /*currentCount*/ ctx[1]
 			: null;
 
@@ -70215,16 +70265,16 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (81:20) {#each COUNTS as c}
+// (90:20) {#each COUNTS as c}
 function create_each_block_1(ctx) {
 	let button;
-	let t_value = /*c*/ ctx[19] + "";
+	let t_value = (/*c*/ ctx[22] === 10 ? "×10 · −10%" : "×1") + "";
 	let t;
 	let mounted;
 	let dispose;
 
 	function click_handler_1() {
-		return /*click_handler_1*/ ctx[12](/*c*/ ctx[19]);
+		return /*click_handler_1*/ ctx[13](/*c*/ ctx[22]);
 	}
 
 	return {
@@ -70232,7 +70282,7 @@ function create_each_block_1(ctx) {
 			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ds-count");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*currentCount*/ ctx[1] === /*c*/ ctx[19]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*currentCount*/ ctx[1] === /*c*/ ctx[22]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -70247,7 +70297,7 @@ function create_each_block_1(ctx) {
 			ctx = new_ctx;
 
 			if (dirty & /*currentCount, COUNTS*/ 130) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*currentCount*/ ctx[1] === /*c*/ ctx[19]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "active", /*currentCount*/ ctx[1] === /*c*/ ctx[22]);
 			}
 		},
 		d(detaching) {
@@ -70258,7 +70308,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (105:12) {:else}
+// (118:12) {:else}
 function create_else_block_1(ctx) {
 	let empty_1;
 	let current;
@@ -70294,7 +70344,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (96:12) {#if caseData.items.length}
+// (109:12) {#if caseData.items.length}
 function create_if_block_2(ctx) {
 	let div;
 	let current;
@@ -70383,14 +70433,14 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (98:20) {#each caseData.items as value}
+// (111:20) {#each caseData.items as value}
 function create_each_block(ctx) {
 	let div2;
 	let div0;
 	let img;
 	let t0;
 	let div1;
-	let t1_value = /*value*/ ctx[16].title + "";
+	let t1_value = /*value*/ ctx[19].title + "";
 	let t1;
 	let t2;
 	let div2_class_value;
@@ -70399,8 +70449,8 @@ function create_each_block(ctx) {
 
 	img = new _ui_Img_svelte__WEBPACK_IMPORTED_MODULE_5__.default({
 			props: {
-				src: document.cloud + `img/roulette/${/*value*/ ctx[16].image}.png`,
-				alt: /*value*/ ctx[16].title,
+				src: document.cloud + `img/roulette/${/*value*/ ctx[19].image}.png`,
+				alt: /*value*/ ctx[19].title,
 				icon: "gift"
 			}
 		});
@@ -70416,8 +70466,8 @@ function create_each_block(ctx) {
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-loot__img");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-loot__name");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value = "ds-loot__item " + /*value*/ ctx[16].color);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "title", div2_title_value = /*value*/ ctx[16].title);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value = "ds-loot__item " + /*value*/ ctx[19].color);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "title", div2_title_value = /*value*/ ctx[19].title);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
@@ -70431,16 +70481,16 @@ function create_each_block(ctx) {
 		},
 		p(ctx, dirty) {
 			const img_changes = {};
-			if (dirty & /*caseData*/ 1) img_changes.src = document.cloud + `img/roulette/${/*value*/ ctx[16].image}.png`;
-			if (dirty & /*caseData*/ 1) img_changes.alt = /*value*/ ctx[16].title;
+			if (dirty & /*caseData*/ 1) img_changes.src = document.cloud + `img/roulette/${/*value*/ ctx[19].image}.png`;
+			if (dirty & /*caseData*/ 1) img_changes.alt = /*value*/ ctx[19].title;
 			img.$set(img_changes);
-			if ((!current || dirty & /*caseData*/ 1) && t1_value !== (t1_value = /*value*/ ctx[16].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if ((!current || dirty & /*caseData*/ 1) && t1_value !== (t1_value = /*value*/ ctx[19].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (!current || dirty & /*caseData*/ 1 && div2_class_value !== (div2_class_value = "ds-loot__item " + /*value*/ ctx[16].color)) {
+			if (!current || dirty & /*caseData*/ 1 && div2_class_value !== (div2_class_value = "ds-loot__item " + /*value*/ ctx[19].color)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value);
 			}
 
-			if (!current || dirty & /*caseData*/ 1 && div2_title_value !== (div2_title_value = /*value*/ ctx[16].title)) {
+			if (!current || dirty & /*caseData*/ 1 && div2_title_value !== (div2_title_value = /*value*/ ctx[19].title)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "title", div2_title_value);
 			}
 		},
@@ -70504,7 +70554,7 @@ function create_fragment(ctx) {
 			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[11]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[12]);
 				mounted = true;
 			}
 		},
@@ -70558,15 +70608,17 @@ function create_fragment(ctx) {
 	};
 }
 
+const X10_DISCOUNT = 0.1;
+
 function instance($$self, $$props, $$invalidate) {
 	let total;
 	let discount;
 	let $accountRedbucks;
 	let $accountUnique;
 	let $selectCase;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(14, $accountRedbucks = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(10, $accountUnique = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _state_js__WEBPACK_IMPORTED_MODULE_4__.selectCase, $$value => $$invalidate(15, $selectCase = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(16, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountUnique, $$value => $$invalidate(11, $accountUnique = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _state_js__WEBPACK_IMPORTED_MODULE_4__.selectCase, $$value => $$invalidate(17, $selectCase = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 	let isLoad = false;
 	let failed = false;
@@ -70580,7 +70632,18 @@ function instance($$self, $$props, $$invalidate) {
 		} else $$invalidate(3, failed = true);
 	});
 
-	const COUNTS = [1, 2, 3, 4, 5, 10, 25, 50, 100];
+	// Сервер продаёт кейсы по 1 или по 10 (×10 со скидкой 10%), сразу после покупки открывается рулетка
+	const COUNTS = [1, 10];
+
+	const basePrice = (price, count) => count === 10
+	? Math.round(price * count * (1 - X10_DISCOUNT))
+	: price * count;
+
+	const openRoulette = count => {
+		// даём серверу обработать покупку, затем открываем окно рулетки с автопрокрутом
+		setTimeout(() => window.router.setPopUp("PopupRoulette", { caseId: caseData.index, open: count }), 400);
+	};
+
 	let antiFlud = 0;
 	let currentCount = 1;
 
@@ -70597,12 +70660,13 @@ function instance($$self, $$props, $$invalidate) {
 			icon: "gift",
 			desc: caseData.desc,
 			price: total,
-			oldPrice: discount ? caseData.price * count : null,
-			confirmText: "Открыть",
+			oldPrice: discount || count === 10 ? caseData.price * count : null,
+			confirmText: "Купить и открыть",
 			onConfirm: () => {
 				if (antiFlud > new Date().getTime()) return false;
 				antiFlud = new Date().getTime() + 2500;
 				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.roullete.buy", caseData.index, count);
+				openRoulette(count);
 			}
 		});
 	};
@@ -70614,13 +70678,14 @@ function instance($$self, $$props, $$invalidate) {
 
 	const click_handler = () => ds.go("cases");
 	const click_handler_1 = c => onCurrentCount(c);
+	const click_handler_2 = () => openRoulette(1);
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty & /*caseData, currentCount, $accountUnique*/ 1027) {
-			$: $$invalidate(5, total = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_10__.uniquePrice)(caseData.price * currentCount, "cases", caseData.index, $accountUnique));
+		if ($$self.$$.dirty & /*caseData, currentCount, $accountUnique*/ 2051) {
+			$: $$invalidate(5, total = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_10__.uniquePrice)(basePrice(caseData.price, currentCount), "cases", caseData.index, $accountUnique));
 		}
 
-		if ($$self.$$.dirty & /*$accountUnique, caseData*/ 1025) {
+		if ($$self.$$.dirty & /*$accountUnique, caseData*/ 2049) {
 			$: $$invalidate(4, discount = (0,_ui_pricing_js__WEBPACK_IMPORTED_MODULE_10__.hasUniqueDiscount)($accountUnique, "cases", caseData.index));
 		}
 	};
@@ -70634,11 +70699,13 @@ function instance($$self, $$props, $$invalidate) {
 		total,
 		ds,
 		COUNTS,
+		openRoulette,
 		onOpen,
 		onCurrentCount,
 		$accountUnique,
 		click_handler,
-		click_handler_1
+		click_handler_1,
+		click_handler_2
 	];
 }
 
@@ -73927,14 +73994,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
 /* harmony import */ var store_account__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! store/account */ "./src/store/account.js");
-/* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
-/* harmony import */ var _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/Skeleton.svelte */ "./src/views/donate/ui/Skeleton.svelte");
-/* harmony import */ var _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/Empty.svelte */ "./src/views/donate/ui/Empty.svelte");
-/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
+/* harmony import */ var _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../ui/Icon.svelte */ "./src/views/donate/ui/Icon.svelte");
+/* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../ui/ProductCard.svelte */ "./src/views/donate/ui/ProductCard.svelte");
+/* harmony import */ var _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../ui/Skeleton.svelte */ "./src/views/donate/ui/Skeleton.svelte");
+/* harmony import */ var _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../ui/Empty.svelte */ "./src/views/donate/ui/Empty.svelte");
+/* harmony import */ var _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../ui/toast.js */ "./src/views/donate/ui/toast.js");
 /* src/views/donate/main/sections/Premium.svelte generated by Svelte v3.59.2 */
+
+
+
 
 
 
@@ -73949,19 +74020,57 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[20] = list[i];
+	child_ctx[32] = list[i];
 	return child_ctx;
 }
 
-// (90:0) {:else}
+// (120:0) {:else}
 function create_else_block(ctx) {
-	let t0;
 	let div0;
-	let t2;
+	let t1;
+	let div9;
+	let div4;
 	let div1;
+	let icon0;
+	let t2;
+	let div3;
+	let div2;
+	let t4;
+	let div4_style_value;
+	let t5;
+	let div8;
+	let div5;
+	let icon1;
+	let t6;
+	let div7;
+	let div6;
+	let t8;
+	let t9;
+	let t10;
+	let div10;
+	let t12;
+	let div11;
 	let current;
-	let if_block = /*sub*/ ctx[4] && create_if_block_2(ctx);
-	let each_value = /*vips*/ ctx[3];
+	icon0 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: { name: "crown" } });
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*vipActive*/ ctx[13]) return create_if_block_8;
+		return create_else_block_4;
+	}
+
+	let current_block_type = select_block_type_1(ctx, [-1, -1]);
+	let if_block0 = current_block_type(ctx);
+	icon1 = new _ui_Icon_svelte__WEBPACK_IMPORTED_MODULE_4__.default({ props: { name: "clock" } });
+
+	function select_block_type_2(ctx, dirty) {
+		if (/*subActive*/ ctx[1]) return create_if_block_5;
+		return create_else_block_3;
+	}
+
+	let current_block_type_1 = select_block_type_2(ctx, [-1, -1]);
+	let if_block1 = current_block_type_1(ctx);
+	let if_block2 = /*sub*/ ctx[10] && create_if_block_2(ctx);
+	let each_value = /*vips*/ ctx[9];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value.length; i += 1) {
@@ -73974,61 +74083,161 @@ function create_else_block(ctx) {
 
 	return {
 		c() {
-			if (if_block) if_block.c();
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = "VIP-статусы";
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0.textContent = "Ваш статус";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon0.$$.fragment);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2.textContent = "VIP-статус";
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block0.c();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(icon1.$$.fragment);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div6.textContent = "Подписка";
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block1.c();
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div10.textContent = "VIP-статусы";
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-section-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-grid");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "ds-status__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "ds-status__body");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "ds-status__card");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "style", div4_style_value = /*vipActive*/ ctx[13] && /*vipItem*/ ctx[12]
+			? `--tone:${/*TONE*/ ctx[16][/*vipItem*/ ctx[12].img]}`
+			: "");
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*vipActive*/ ctx[13]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "ds-status__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "ds-status__label");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "ds-status__body");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "ds-status__card");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*subActive*/ ctx[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "ds-status");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "ds-section-title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "ds-grid");
 		},
 		m(target, anchor) {
-			if (if_block) if_block.m(target, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div9, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon0, div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
+			if_block0.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(icon1, div5, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t8);
+			if_block1.m(div7, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t9, anchor);
+			if (if_block2) if_block2.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t10, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div10, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t12, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div11, anchor);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(div1, null);
+					each_blocks[i].m(div11, null);
 				}
 			}
 
 			current = true;
 		},
 		p(ctx, dirty) {
-			if (/*sub*/ ctx[4]) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
+			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block0) {
+				if_block0.p(ctx, dirty);
+			} else {
+				if_block0.d(1);
+				if_block0 = current_block_type(ctx);
 
-					if (dirty & /*sub*/ 16) {
-						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
+				if (if_block0) {
+					if_block0.c();
+					if_block0.m(div3, null);
+				}
+			}
+
+			if (!current || dirty[0] & /*vipActive, vipItem*/ 12288 && div4_style_value !== (div4_style_value = /*vipActive*/ ctx[13] && /*vipItem*/ ctx[12]
+			? `--tone:${/*TONE*/ ctx[16][/*vipItem*/ ctx[12].img]}`
+			: "")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "style", div4_style_value);
+			}
+
+			if (!current || dirty[0] & /*vipActive*/ 8192) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div4, "active", /*vipActive*/ ctx[13]);
+			}
+
+			if (current_block_type_1 === (current_block_type_1 = select_block_type_2(ctx, dirty)) && if_block1) {
+				if_block1.p(ctx, dirty);
+			} else {
+				if_block1.d(1);
+				if_block1 = current_block_type_1(ctx);
+
+				if (if_block1) {
+					if_block1.c();
+					if_block1.m(div7, null);
+				}
+			}
+
+			if (!current || dirty[0] & /*subActive*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div8, "active", /*subActive*/ ctx[1]);
+			}
+
+			if (/*sub*/ ctx[10]) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+
+					if (dirty[0] & /*sub*/ 1024) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
 					}
 				} else {
-					if_block = create_if_block_2(ctx);
-					if_block.c();
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block, 1);
-					if_block.m(t0.parentNode, t0);
+					if_block2 = create_if_block_2(ctx);
+					if_block2.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2, 1);
+					if_block2.m(t10.parentNode, t10);
 				}
-			} else if (if_block) {
+			} else if (if_block2) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block, 1, 1, () => {
-					if_block = null;
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2, 1, 1, () => {
+					if_block2 = null;
 				});
 
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (dirty & /*imgOf, vips, TONE, showPopup*/ 904) {
-				each_value = /*vips*/ ctx[3];
+			if (dirty[0] & /*imgOf, vips, TONE, showPopup*/ 229888) {
+				each_value = /*vips*/ ctx[9];
 				let i;
 
 				for (i = 0; i < each_value.length; i += 1) {
@@ -74041,7 +74250,7 @@ function create_else_block(ctx) {
 						each_blocks[i] = create_each_block(child_ctx);
 						each_blocks[i].c();
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i], 1);
-						each_blocks[i].m(div1, null);
+						each_blocks[i].m(div11, null);
 					}
 				}
 
@@ -74056,7 +74265,9 @@ function create_else_block(ctx) {
 		},
 		i(local) {
 			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block2);
 
 			for (let i = 0; i < each_value.length; i += 1) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(each_blocks[i]);
@@ -74065,7 +74276,9 @@ function create_else_block(ctx) {
 			current = true;
 		},
 		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon0.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(icon1.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block2);
 			each_blocks = each_blocks.filter(Boolean);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
@@ -74075,22 +74288,30 @@ function create_else_block(ctx) {
 			current = false;
 		},
 		d(detaching) {
-			if (if_block) if_block.d(detaching);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon0);
+			if_block0.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(icon1);
+			if_block1.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t9);
+			if (if_block2) if_block2.d(detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t10);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div10);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t12);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div11);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 		}
 	};
 }
 
-// (88:27) 
+// (118:27) 
 function create_if_block_1(ctx) {
 	let empty_1;
 	let current;
 
-	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_8__.default({
+	empty_1 = new _ui_Empty_svelte__WEBPACK_IMPORTED_MODULE_9__.default({
 			props: {
 				icon: "crown",
 				title: "Статусы пока недоступны"
@@ -74121,11 +74342,11 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (86:0) {#if !isLoad}
+// (116:0) {#if !isLoad}
 function create_if_block(ctx) {
 	let skeleton;
 	let current;
-	skeleton = new _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_7__.default({ props: { count: 5 } });
+	skeleton = new _ui_Skeleton_svelte__WEBPACK_IMPORTED_MODULE_8__.default({ props: { count: 5 } });
 
 	return {
 		c() {
@@ -74151,7 +74372,308 @@ function create_if_block(ctx) {
 	};
 }
 
-// (91:4) {#if sub}
+// (130:16) {:else}
+function create_else_block_4(ctx) {
+	let div0;
+	let t1;
+	let div1;
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Нет VIP";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.textContent = "Выберите статус ниже";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-status__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__sub");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (127:16) {#if vipActive}
+function create_if_block_8(ctx) {
+	let div0;
+	let t0;
+
+	let t1_value = (/*vipItem*/ ctx[12]
+	? /*vipItem*/ ctx[12].name
+	: /*$accountVip*/ ctx[5]) + "";
+
+	let t1;
+	let t2;
+	let div1;
+	let t3;
+	let b;
+	let t4_value = /*fmtDate*/ ctx[19](/*$accountVipDate*/ ctx[6]) + "";
+	let t4;
+	let t5;
+	let t6;
+	let t7;
+	let t8_value = /*dayWord*/ ctx[20](/*vipLeft*/ ctx[2]) + "";
+	let t8;
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("VIP ");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("до ");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*vipLeft*/ ctx[2]);
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-status__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__sub");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t8);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*vipItem, $accountVip*/ 4128 && t1_value !== (t1_value = (/*vipItem*/ ctx[12]
+			? /*vipItem*/ ctx[12].name
+			: /*$accountVip*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*$accountVipDate*/ 64 && t4_value !== (t4_value = /*fmtDate*/ ctx[19](/*$accountVipDate*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+			if (dirty[0] & /*vipLeft*/ 4) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, /*vipLeft*/ ctx[2]);
+			if (dirty[0] & /*vipLeft*/ 4 && t8_value !== (t8_value = /*dayWord*/ ctx[20](/*vipLeft*/ ctx[2]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (146:16) {:else}
+function create_else_block_3(ctx) {
+	let div0;
+	let t1;
+	let div1;
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Не активна";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1.textContent = "Ежедневно деньги, RB и кейс — оформите ниже";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-status__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__sub");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+		}
+	};
+}
+
+// (140:16) {#if subActive}
+function create_if_block_5(ctx) {
+	let div0;
+	let t1;
+	let div1;
+	let t2;
+	let if_block0 = /*$accountSubscribeEnd*/ ctx[4] && create_if_block_7(ctx);
+
+	function select_block_type_3(ctx, dirty) {
+		if (/*unixTime*/ ctx[7] > 0) return create_if_block_6;
+		return create_else_block_2;
+	}
+
+	let current_block_type = select_block_type_3(ctx, [-1, -1]);
+	let if_block1 = current_block_type(ctx);
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div0.textContent = "Активна";
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block0) if_block0.c();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if_block1.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ds-status__title");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ds-status__sub");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			if (if_block0) if_block0.m(div1, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
+			if_block1.m(div1, null);
+		},
+		p(ctx, dirty) {
+			if (/*$accountSubscribeEnd*/ ctx[4]) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_7(ctx);
+					if_block0.c();
+					if_block0.m(div1, t2);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (current_block_type === (current_block_type = select_block_type_3(ctx, dirty)) && if_block1) {
+				if_block1.p(ctx, dirty);
+			} else {
+				if_block1.d(1);
+				if_block1 = current_block_type(ctx);
+
+				if (if_block1) {
+					if_block1.c();
+					if_block1.m(div1, null);
+				}
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if (if_block0) if_block0.d();
+			if_block1.d();
+		}
+	};
+}
+
+// (143:24) {#if $accountSubscribeEnd}
+function create_if_block_7(ctx) {
+	let t0;
+	let b;
+	let t1_value = /*fmtDate*/ ctx[19](/*$accountSubscribeEnd*/ ctx[4]) + "";
+	let t1;
+	let t2;
+	let t3;
+	let t4;
+	let t5_value = /*dayWord*/ ctx[20](/*subLeft*/ ctx[11]) + "";
+	let t5;
+	let t6;
+
+	return {
+		c() {
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("до ");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ещё ");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*subLeft*/ ctx[11]);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" ·");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t4, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t5, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t6, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*$accountSubscribeEnd*/ 16 && t1_value !== (t1_value = /*fmtDate*/ ctx[19](/*$accountSubscribeEnd*/ ctx[4]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*subLeft*/ 2048) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, /*subLeft*/ ctx[11]);
+			if (dirty[0] & /*subLeft*/ 2048 && t5_value !== (t5_value = /*dayWord*/ ctx[20](/*subLeft*/ ctx[11]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t3);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t4);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t5);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t6);
+		}
+	};
+}
+
+// (144:101) {:else}
+function create_else_block_2(ctx) {
+	let span;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span.textContent = "награда готова";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ok");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (144:24) {#if unixTime > 0}
+function create_if_block_6(ctx) {
+	let t0;
+	let b;
+	let t1_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm") + "";
+	let t1;
+
+	return {
+		c() {
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("награда через ");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*unixTime*/ 128 && t1_value !== (t1_value = moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
+		}
+	};
+}
+
+// (154:4) {#if sub}
 function create_if_block_2(ctx) {
 	let div0;
 	let t1;
@@ -74163,15 +74685,15 @@ function create_if_block_2(ctx) {
 	const if_block_creators = [create_if_block_3, create_if_block_4, create_else_block_1];
 	const if_blocks = [];
 
-	function select_block_type_1(ctx, dirty) {
-		if (dirty & /*$accountSubscribe*/ 32) show_if = null;
-		if (show_if == null) show_if = !!/*Bool*/ ctx[6](/*$accountSubscribe*/ ctx[5]);
+	function select_block_type_4(ctx, dirty) {
+		if (dirty[0] & /*$accountSubscribe*/ 8) show_if = null;
+		if (show_if == null) show_if = !!/*Bool*/ ctx[14](/*$accountSubscribe*/ ctx[3]);
 		if (show_if) return 0;
-		if (/*unixTime*/ ctx[1] > 0) return 1;
+		if (/*unixTime*/ ctx[7] > 0) return 1;
 		return 2;
 	}
 
-	current_block_type_index = select_block_type_1(ctx, -1);
+	current_block_type_index = select_block_type_4(ctx, [-1, -1]);
 	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
 
 	return {
@@ -74193,7 +74715,7 @@ function create_if_block_2(ctx) {
 		},
 		p(ctx, dirty) {
 			let previous_block_index = current_block_type_index;
-			current_block_type_index = select_block_type_1(ctx, dirty);
+			current_block_type_index = select_block_type_4(ctx, dirty);
 
 			if (current_block_type_index === previous_block_index) {
 				if_blocks[current_block_type_index].p(ctx, dirty);
@@ -74236,19 +74758,19 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (107:12) {:else}
+// (170:12) {:else}
 function create_else_block_1(ctx) {
 	let productcard;
 	let current;
 
-	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[7](/*sub*/ ctx[4]),
+				img: /*imgOf*/ ctx[15](/*sub*/ ctx[10]),
 				icon: "crown",
-				title: /*sub*/ ctx[4].name,
-				perks: /*sub*/ ctx[4].list,
+				title: /*sub*/ ctx[10].name,
+				perks: /*sub*/ ctx[10].list,
 				maxPerks: 6,
-				tone: /*TONE*/ ctx[8][/*sub*/ ctx[4].img],
+				tone: /*TONE*/ ctx[16][/*sub*/ ctx[10].img],
 				active: true,
 				badges: [{ text: "Награда готова", kind: "ok" }],
 				cta: "Забрать награду",
@@ -74257,8 +74779,8 @@ function create_else_block_1(ctx) {
 			}
 		});
 
-	productcard.$on("buy", /*onReward*/ ctx[10]);
-	productcard.$on("open", /*onReward*/ ctx[10]);
+	productcard.$on("buy", /*onReward*/ ctx[18]);
+	productcard.$on("open", /*onReward*/ ctx[18]);
 
 	return {
 		c() {
@@ -74270,12 +74792,12 @@ function create_else_block_1(ctx) {
 		},
 		p(ctx, dirty) {
 			const productcard_changes = {};
-			if (dirty & /*sub*/ 16) productcard_changes.img = /*imgOf*/ ctx[7](/*sub*/ ctx[4]);
-			if (dirty & /*sub*/ 16) productcard_changes.title = /*sub*/ ctx[4].name;
-			if (dirty & /*sub*/ 16) productcard_changes.perks = /*sub*/ ctx[4].list;
-			if (dirty & /*sub*/ 16) productcard_changes.tone = /*TONE*/ ctx[8][/*sub*/ ctx[4].img];
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.img = /*imgOf*/ ctx[15](/*sub*/ ctx[10]);
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.title = /*sub*/ ctx[10].name;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.perks = /*sub*/ ctx[10].list;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.tone = /*TONE*/ ctx[16][/*sub*/ ctx[10].img];
 
-			if (dirty & /*$$scope*/ 8388608) {
+			if (dirty[1] & /*$$scope*/ 16) {
 				productcard_changes.$$scope = { dirty, ctx };
 			}
 
@@ -74296,22 +74818,22 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (99:35) 
+// (162:35) 
 function create_if_block_4(ctx) {
 	let productcard;
 	let current;
 
-	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[7](/*sub*/ ctx[4]),
+				img: /*imgOf*/ ctx[15](/*sub*/ ctx[10]),
 				icon: "crown",
-				title: /*sub*/ ctx[4].name,
-				perks: /*sub*/ ctx[4].list,
+				title: /*sub*/ ctx[10].name,
+				perks: /*sub*/ ctx[10].list,
 				maxPerks: 6,
-				tone: /*TONE*/ ctx[8][/*sub*/ ctx[4].img],
+				tone: /*TONE*/ ctx[16][/*sub*/ ctx[10].img],
 				active: true,
 				badges: [{ text: "Активна", kind: "ok" }],
-				cta: `Награда через ${moment__WEBPACK_IMPORTED_MODULE_5___default().utc(/*unixTime*/ ctx[1]).format("HH:mm")}`,
+				cta: `Награда через ${moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm")}`,
 				ctaKind: "ghost",
 				ctaDisabled: true,
 				$$slots: { price: [create_price_slot] },
@@ -74319,7 +74841,7 @@ function create_if_block_4(ctx) {
 			}
 		});
 
-	productcard.$on("buy", /*onReward*/ ctx[10]);
+	productcard.$on("buy", /*onReward*/ ctx[18]);
 
 	return {
 		c() {
@@ -74331,13 +74853,13 @@ function create_if_block_4(ctx) {
 		},
 		p(ctx, dirty) {
 			const productcard_changes = {};
-			if (dirty & /*sub*/ 16) productcard_changes.img = /*imgOf*/ ctx[7](/*sub*/ ctx[4]);
-			if (dirty & /*sub*/ 16) productcard_changes.title = /*sub*/ ctx[4].name;
-			if (dirty & /*sub*/ 16) productcard_changes.perks = /*sub*/ ctx[4].list;
-			if (dirty & /*sub*/ 16) productcard_changes.tone = /*TONE*/ ctx[8][/*sub*/ ctx[4].img];
-			if (dirty & /*unixTime*/ 2) productcard_changes.cta = `Награда через ${moment__WEBPACK_IMPORTED_MODULE_5___default().utc(/*unixTime*/ ctx[1]).format("HH:mm")}`;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.img = /*imgOf*/ ctx[15](/*sub*/ ctx[10]);
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.title = /*sub*/ ctx[10].name;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.perks = /*sub*/ ctx[10].list;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.tone = /*TONE*/ ctx[16][/*sub*/ ctx[10].img];
+			if (dirty[0] & /*unixTime*/ 128) productcard_changes.cta = `Награда через ${moment__WEBPACK_IMPORTED_MODULE_6___default().utc(/*unixTime*/ ctx[7]).format("HH:mm")}`;
 
-			if (dirty & /*$$scope*/ 8388608) {
+			if (dirty[1] & /*$$scope*/ 16) {
 				productcard_changes.$$scope = { dirty, ctx };
 			}
 
@@ -74358,27 +74880,27 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (94:12) {#if Bool($accountSubscribe)}
+// (157:12) {#if Bool($accountSubscribe)}
 function create_if_block_3(ctx) {
 	let productcard;
 	let current;
 
-	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[7](/*sub*/ ctx[4]),
+				img: /*imgOf*/ ctx[15](/*sub*/ ctx[10]),
 				icon: "crown",
-				title: /*sub*/ ctx[4].name,
-				perks: /*sub*/ ctx[4].list,
+				title: /*sub*/ ctx[10].name,
+				perks: /*sub*/ ctx[10].list,
 				maxPerks: 6,
-				price: /*sub*/ ctx[4].price,
+				price: /*sub*/ ctx[10].price,
 				priceLabel: "30 дней",
-				tone: /*TONE*/ ctx[8][/*sub*/ ctx[4].img],
+				tone: /*TONE*/ ctx[16][/*sub*/ ctx[10].img],
 				badges: [{ text: "Ежедневные награды", kind: "hot" }]
 			}
 		});
 
-	productcard.$on("open", /*open_handler*/ ctx[11]);
-	productcard.$on("buy", /*buy_handler*/ ctx[12]);
+	productcard.$on("open", /*open_handler*/ ctx[21]);
+	productcard.$on("buy", /*buy_handler*/ ctx[22]);
 
 	return {
 		c() {
@@ -74390,11 +74912,11 @@ function create_if_block_3(ctx) {
 		},
 		p(ctx, dirty) {
 			const productcard_changes = {};
-			if (dirty & /*sub*/ 16) productcard_changes.img = /*imgOf*/ ctx[7](/*sub*/ ctx[4]);
-			if (dirty & /*sub*/ 16) productcard_changes.title = /*sub*/ ctx[4].name;
-			if (dirty & /*sub*/ 16) productcard_changes.perks = /*sub*/ ctx[4].list;
-			if (dirty & /*sub*/ 16) productcard_changes.price = /*sub*/ ctx[4].price;
-			if (dirty & /*sub*/ 16) productcard_changes.tone = /*TONE*/ ctx[8][/*sub*/ ctx[4].img];
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.img = /*imgOf*/ ctx[15](/*sub*/ ctx[10]);
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.title = /*sub*/ ctx[10].name;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.perks = /*sub*/ ctx[10].list;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.price = /*sub*/ ctx[10].price;
+			if (dirty[0] & /*sub*/ 1024) productcard_changes.tone = /*TONE*/ ctx[16][/*sub*/ ctx[10].img];
 			productcard.$set(productcard_changes);
 		},
 		i(local) {
@@ -74412,7 +74934,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (112:20) 
+// (175:20) 
 function create_price_slot_1(ctx) {
 	let span;
 
@@ -74433,7 +74955,7 @@ function create_price_slot_1(ctx) {
 	};
 }
 
-// (105:20) 
+// (168:20) 
 function create_price_slot(ctx) {
 	let span;
 
@@ -74454,28 +74976,28 @@ function create_price_slot(ctx) {
 	};
 }
 
-// (120:8) {#each vips as item}
+// (183:8) {#each vips as item}
 function create_each_block(ctx) {
 	let productcard;
 	let current;
 
 	function open_handler_1() {
-		return /*open_handler_1*/ ctx[13](/*item*/ ctx[20]);
+		return /*open_handler_1*/ ctx[23](/*item*/ ctx[32]);
 	}
 
 	function buy_handler_1() {
-		return /*buy_handler_1*/ ctx[14](/*item*/ ctx[20]);
+		return /*buy_handler_1*/ ctx[24](/*item*/ ctx[32]);
 	}
 
-	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_6__.default({
+	productcard = new _ui_ProductCard_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
-				img: /*imgOf*/ ctx[7](/*item*/ ctx[20]),
+				img: /*imgOf*/ ctx[15](/*item*/ ctx[32]),
 				icon: "crown",
-				title: `VIP ${/*item*/ ctx[20].name}`,
-				perks: /*item*/ ctx[20].list,
+				title: `VIP ${/*item*/ ctx[32].name}`,
+				perks: /*item*/ ctx[32].list,
 				maxPerks: 7,
-				price: /*item*/ ctx[20].price,
-				tone: /*TONE*/ ctx[8][/*item*/ ctx[20].img]
+				price: /*item*/ ctx[32].price,
+				tone: /*TONE*/ ctx[16][/*item*/ ctx[32].img]
 			}
 		});
 
@@ -74493,11 +75015,11 @@ function create_each_block(ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 			const productcard_changes = {};
-			if (dirty & /*vips*/ 8) productcard_changes.img = /*imgOf*/ ctx[7](/*item*/ ctx[20]);
-			if (dirty & /*vips*/ 8) productcard_changes.title = `VIP ${/*item*/ ctx[20].name}`;
-			if (dirty & /*vips*/ 8) productcard_changes.perks = /*item*/ ctx[20].list;
-			if (dirty & /*vips*/ 8) productcard_changes.price = /*item*/ ctx[20].price;
-			if (dirty & /*vips*/ 8) productcard_changes.tone = /*TONE*/ ctx[8][/*item*/ ctx[20].img];
+			if (dirty[0] & /*vips*/ 512) productcard_changes.img = /*imgOf*/ ctx[15](/*item*/ ctx[32]);
+			if (dirty[0] & /*vips*/ 512) productcard_changes.title = `VIP ${/*item*/ ctx[32].name}`;
+			if (dirty[0] & /*vips*/ 512) productcard_changes.perks = /*item*/ ctx[32].list;
+			if (dirty[0] & /*vips*/ 512) productcard_changes.price = /*item*/ ctx[32].price;
+			if (dirty[0] & /*vips*/ 512) productcard_changes.tone = /*TONE*/ ctx[16][/*item*/ ctx[32].img];
 			productcard.$set(productcard_changes);
 		},
 		i(local) {
@@ -74524,12 +75046,12 @@ function create_fragment(ctx) {
 	const if_blocks = [];
 
 	function select_block_type(ctx, dirty) {
-		if (!/*isLoad*/ ctx[2]) return 0;
+		if (!/*isLoad*/ ctx[8]) return 0;
 		if (!/*vipLists*/ ctx[0].length) return 1;
 		return 2;
 	}
 
-	current_block_type_index = select_block_type(ctx, -1);
+	current_block_type_index = select_block_type(ctx, [-1, -1]);
 	if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
 
 	return {
@@ -74542,7 +75064,7 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
 			current = true;
 		},
-		p(ctx, [dirty]) {
+		p(ctx, dirty) {
 			let previous_block_index = current_block_type_index;
 			current_block_type_index = select_block_type(ctx, dirty);
 
@@ -74586,12 +75108,23 @@ function create_fragment(ctx) {
 }
 
 function instance($$self, $$props, $$invalidate) {
+	let vipLeft;
+	let vipActive;
+	let vipItem;
+	let subActive;
+	let subLeft;
 	let sub;
 	let vips;
 	let $accountSubscribe;
+	let $accountSubscribeEnd;
+	let $accountVip;
+	let $accountVipDate;
 	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe, $$value => $$invalidate(5, $accountSubscribe = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(16, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe, $$value => $$invalidate(3, $accountSubscribe = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribeEnd, $$value => $$invalidate(4, $accountSubscribeEnd = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountVip, $$value => $$invalidate(5, $accountVip = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountVipDate, $$value => $$invalidate(6, $accountVipDate = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_3__.accountRedbucks, $$value => $$invalidate(26, $accountRedbucks = $$value));
 	const ds = (0,svelte__WEBPACK_IMPORTED_MODULE_1__.getContext)("donate");
 
 	// "false" (строкой) — подписки нет
@@ -74615,8 +75148,8 @@ function instance($$self, $$props, $$invalidate) {
 
 	const showPopup = item => {
 		if (item.id === 0) {
-			if (Bool($accountSubscribe) && $accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__.toast.error("Недостаточно RB на балансе");
-		} else if ($accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_9__.toast.error("Недостаточно RB на балансе");
+			if (Bool($accountSubscribe) && $accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно RB на балансе");
+		} else if ($accountRedbucks < item.price) return _ui_toast_js__WEBPACK_IMPORTED_MODULE_10__.toast.error("Недостаточно RB на балансе");
 
 		const price = getPrice(item.price, item.id, $accountSubscribe);
 
@@ -74628,26 +75161,53 @@ function instance($$self, $$props, $$invalidate) {
 			perks: item.list,
 			price,
 			oldPrice: price < item.price ? item.price : null,
-			onConfirm: () => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buy.premium", item.id)
+			onConfirm: () => {
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.buy.premium", item.id);
+				refreshStatus();
+			}
 		});
 	};
 
-	const onReward = () => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.reward");
+	const onReward = () => {
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.reward");
+		setTimeout(() => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.status"), 600);
+	};
+
+	// «Ваш статус»: актуальные VIP и подписка с сервера (после покупки - обновляем)
+	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.status");
+
+	const refreshStatus = () => setTimeout(() => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.donate.status"), 600);
+
+	const daysLeft = date => {
+		if (!date) return 0;
+		const ms = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)(date).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)());
+		return ms > 0 ? Math.ceil(ms / 86400000) : 0;
+	};
+
+	const fmtDate = date => (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)(date).format("DD.MM.YYYY HH:mm");
+
+	const dayWord = n => {
+		const a = n % 10, b = n % 100;
+		if (a === 1 && b !== 11) return "день";
+		if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return "дня";
+		return "дней";
+	};
+
 	let unixTime = 0;
 	let unixInterval = null;
 
 	const unsub = store_account__WEBPACK_IMPORTED_MODULE_3__.accountSubscribe.subscribe(value => {
 		if (Bool(value)) return;
-		$$invalidate(1, unixTime = value !== false ? (0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)(value).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)()) : 0);
-		if (unixTime > 86500 - 1000 * 60) $$invalidate(1, unixTime -= 1000 * 60);
+		$$invalidate(7, unixTime = value !== false ? (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)(value).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()) : 0);
+		if (unixTime > 86500 - 1000 * 60) $$invalidate(7, unixTime -= 1000 * 60);
 	});
 
 	(0,svelte__WEBPACK_IMPORTED_MODULE_1__.onMount)(() => {
 		unixInterval = setInterval(
 			() => {
 				if (unixTime > 0) {
-					$$invalidate(1, unixTime = (0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)($accountSubscribe).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_4__.GetTime)()));
-					if (unixTime > 86500 - 1000 * 60) $$invalidate(1, unixTime -= 1000 * 60);
+					$$invalidate(7, unixTime = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)($accountSubscribe).diff((0,api_moment__WEBPACK_IMPORTED_MODULE_5__.GetTime)()));
+					if (unixTime > 86500 - 1000 * 60) $$invalidate(7, unixTime -= 1000 * 60);
 				}
 			},
 			1000
@@ -74665,7 +75225,7 @@ function instance($$self, $$props, $$invalidate) {
 	(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClientAsync)("donate.vipLists").then(result => {
 		if (result && typeof result === "string") {
 			$$invalidate(0, vipLists = JSON.parse(result));
-			$$invalidate(2, isLoad = true);
+			$$invalidate(8, isLoad = true);
 		}
 	});
 
@@ -74675,27 +75235,59 @@ function instance($$self, $$props, $$invalidate) {
 	const buy_handler_1 = item => showPopup(item);
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty & /*vipLists*/ 1) {
-			$: $$invalidate(4, sub = vipLists.find(v => v.id === 0));
+		if ($$self.$$.dirty[0] & /*$accountVip, $accountVipDate*/ 96) {
+			$: $$invalidate(2, vipLeft = $accountVip > 0 ? daysLeft($accountVipDate) : 0);
 		}
 
-		if ($$self.$$.dirty & /*vipLists*/ 1) {
-			$: $$invalidate(3, vips = vipLists.filter(v => v.id !== 0));
+		if ($$self.$$.dirty[0] & /*$accountVip, vipLeft*/ 36) {
+			$: $$invalidate(13, vipActive = $accountVip > 0 && vipLeft > 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*vipLists, $accountVip*/ 33) {
+			$: $$invalidate(12, vipItem = vipLists.find(v => v.id === Number($accountVip)));
+		}
+
+		if ($$self.$$.dirty[0] & /*$accountSubscribe*/ 8) {
+			$: $$invalidate(1, subActive = !Bool($accountSubscribe));
+		}
+
+		if ($$self.$$.dirty[0] & /*subActive, $accountSubscribeEnd*/ 18) {
+			$: $$invalidate(11, subLeft = subActive && $accountSubscribeEnd
+			? daysLeft($accountSubscribeEnd)
+			: 0);
+		}
+
+		if ($$self.$$.dirty[0] & /*vipLists*/ 1) {
+			$: $$invalidate(10, sub = vipLists.find(v => v.id === 0));
+		}
+
+		if ($$self.$$.dirty[0] & /*vipLists*/ 1) {
+			$: $$invalidate(9, vips = vipLists.filter(v => v.id !== 0));
 		}
 	};
 
 	return [
 		vipLists,
+		subActive,
+		vipLeft,
+		$accountSubscribe,
+		$accountSubscribeEnd,
+		$accountVip,
+		$accountVipDate,
 		unixTime,
 		isLoad,
 		vips,
 		sub,
-		$accountSubscribe,
+		subLeft,
+		vipItem,
+		vipActive,
 		Bool,
 		imgOf,
 		TONE,
 		showPopup,
 		onReward,
+		fmtDate,
+		dayWord,
 		open_handler,
 		buy_handler,
 		open_handler_1,
@@ -74706,7 +75298,7 @@ function instance($$self, $$props, $$invalidate) {
 class Premium extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {}, null, [-1, -1]);
 	}
 }
 
@@ -244038,6 +244630,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "accountVip": () => (/* binding */ accountVip),
 /* harmony export */   "accountVipDate": () => (/* binding */ accountVipDate),
 /* harmony export */   "accountSubscribe": () => (/* binding */ accountSubscribe),
+/* harmony export */   "accountSubscribeEnd": () => (/* binding */ accountSubscribeEnd),
 /* harmony export */   "accountLogin": () => (/* binding */ accountLogin),
 /* harmony export */   "accountSocialClub": () => (/* binding */ accountSocialClub),
 /* harmony export */   "accountSelectCharId": () => (/* binding */ accountSelectCharId),
@@ -244099,6 +244692,10 @@ window.accountStore.accountVipDate = (value) => accountVipDate.set (value);
 
 const accountSubscribe = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)("false");
 window.accountStore.accountSubscribe = (value) => accountSubscribe.set (value);
+
+// Дата окончания подписки ("" - подписки нет)
+const accountSubscribeEnd = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)("");
+window.accountStore.accountSubscribeEnd = (value) => accountSubscribeEnd.set (value);
 
 //
 const accountLogin = (0,svelte_store__WEBPACK_IMPORTED_MODULE_0__.writable)(-99);

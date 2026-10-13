@@ -1795,6 +1795,13 @@ namespace NeptuneEvo.Chars
                         isAllDone = false;
                 }
                 if (isAllDone) sessionData.RouletteData.Clear();
+                // Выигрыш новой системы кейсов: уже лежит в «Мои выигрыши», забираем / продаём оттуда
+                if (returnPlayerData.WinId != null)
+                {
+                    if (type) Cases.CaseService.Sell(player, returnPlayerData.WinId, true);
+                    else Cases.CaseService.Take(player, returnPlayerData.WinId);
+                    return;
+                }
                 RouletteWinAnnounce(player, returnPlayerData.CaseID, returnPlayerData.Item, returnPlayerData.Amount, type, returnPlayerData.FreeCaseBonus);
                 RouletteGrant(player, returnPlayerData, type);
             }
