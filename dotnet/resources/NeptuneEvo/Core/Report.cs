@@ -313,6 +313,59 @@ namespace NeptuneEvo.Core
         }
         #endregion
         
+        /// <summary>
+        /// «Мои репорты» в главном меню: последние 30 вопросов игрока из questions (Author = имя персонажа)
+        /// → client.reports.my(json [{id, q, status 0 ждёт / 1 отвечен / 2 закрыт без ответа, admin, answer, opened, closed}], queue).
+        /// </summary>
+        [RemoteEvent("server.reports.my")]
+        public static void MyReports(ExtPlayer player)
+        {
+            try
+            {
+                if (!player.IsCharacterData()) return;
+                var name = player.Name;
+                Trigger.SetTask(async () =>
+                {
+                    try
+                    {
+                        await using var db = new ServerBD("MainDB");//В отдельном потоке
+                        var rows = await db.Questions.Where(q => q.Author == name).OrderByDescending(q => q.ID).Take(30).ToListAsync();
+                        Trigger.SetMainTask(() =>
+                        {
+                            try
+                            {
+                                var list = rows.Select(q => new
+                                {
+                                    id = q.ID,
+                                    q = q.Question,
+                                    // открыт только тот, что ещё в очереди; Status 0 без живого репорта — закрыт (игрок вышел и т.п.)
+                                    status = q.Status == 1 ? 1 : (Reports != null && Reports.ContainsKey((int) q.ID) ? 0 : 2),
+                                    admin = q.Respondent ?? "",
+                                    answer = q.Response ?? "",
+                                    opened = q.Opened.ToString("s"),
+                                    closed = q.Closed.HasValue && q.Closed.Value.Year > 2000 ? q.Closed.Value.ToString("s") : "",
+                                }).ToList();
+                                var queue = Reports == null ? 0 : Reports.Count;
+                                Trigger.ClientEvent(player, "client.reports.my", Newtonsoft.Json.JsonConvert.SerializeObject(list), queue);
+                            }
+                            catch (Exception e)
+                            {
+                                Log.Write($"MyReports Main Exception: {e.ToString()}");
+                            }
+                        });
+                    }
+                    catch (Exception e)
+                    {
+                        Log.Write($"MyReports Task Exception: {e.ToString()}");
+                    }
+                });
+            }
+            catch (Exception e)
+            {
+                Log.Write($"MyReports Exception: {e.ToString()}");
+            }
+        }
+
         public static void AddReport(ExtPlayer player, string question, string name)
         {
             try

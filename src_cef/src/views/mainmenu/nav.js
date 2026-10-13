@@ -10,7 +10,7 @@ export const TABS = [
     { id: "rewards", label: "Награды", chips: [c("bp", "Battle Pass"), c("quests", "Задания"), c("daily", "Ежедневные"), c("ach", "Достижения"), c("donate", "Донат-награды"), c("events", "События и новости")] },
     { id: "anim", label: "Анимации", chips: [] },
     { id: "mini", label: "Мини-игры", chips: [] },
-    { id: "support", label: "Поддержка", chips: [c("my", "Мои репорты"), c("new", "Создать репорт"), c("rules", "Правила")] },
+    { id: "support", label: "Поддержка", chips: [c("my", "Мои репорты"), c("new", "Создать репорт"), c("rules", "Правила", true)] },
     { id: "settings", label: "Настройки", chips: [c("ui", "Интерфейс"), c("sound", "Звук"), c("chat", "Чат"), c("keys", "Клавиши"), c("macros", "Макросы", true), c("aim", "Прицел", true), c("sec", "Безопасность", true)] },
 ];
 
@@ -25,6 +25,8 @@ export const READY = {
     "shop/home": true, "shop/packs": true, "shop/premium": true, "shop/numbers": true, "shop/services": true,
     "shop/currency": true, "shop/topup": true, "mini/": true,
     "rewards/bp": true, "rewards/daily": true, "rewards/donate": true,
+    "support/my": true, "support/new": true,
+    "settings/ui": true, "settings/sound": true, "settings/chat": true, "settings/keys": true,
     "faction/home": true, "faction/members": true, "faction/squads": true, "faction/tasks": true, "faction/garage": true, "faction/armory": true,
 };
 

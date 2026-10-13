@@ -61,3 +61,19 @@ gm.events.add('f10report', (report) => {
     mp.events.callRemote('f10helpreport', report);
     global.closeHelpMenu();
 });
+// Главное меню → Поддержка: свои репорты (сервер Core/Report.cs MyReports) и отправка нового (CMD_report: 6–150 символов,
+// раз в минуту, один открытый репорт)
+gm.events.add('client.reports.myLoad', () => {
+    if (!global.loggedin) return;
+    mp.events.callRemote('server.reports.my');
+});
+gm.events.add('client.reports.my', (json, queue) => {
+    mp.gui.emmit(`window.listernEvent('mm.reports.my', ${JSON.stringify(String(json))}, ${Number(queue) || 0})`);
+});
+let mmReportAt = 0;
+gm.events.add('client.reports.send', (text) => {
+    if (!global.loggedin || Date.now() - mmReportAt < 3000) return;
+    mmReportAt = Date.now();
+    mp.events.callRemote('sendReportFromClient', String(text));
+    setTimeout(() => mp.events.callRemote('server.reports.my'), 1500);
+});
