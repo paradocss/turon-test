@@ -1935,7 +1935,7 @@ namespace NeptuneEvo.Core
                 string login = accountData.Login;
                 if (!BusinessManager.BizList.ContainsKey(id)) return;
                 Business biz = BusinessManager.BizList[id];
-                foreach (Product p in biz.Products) p.Lefts = BusinessManager.BusProductsData[p.Name].MaxCount;
+                foreach (Product p in biz.Products) if (BusinessManager.BusProductsData.ContainsKey(p.Name)) p.Lefts = BusinessManager.BusProductsData[p.Name].MaxCount;
                 Trigger.SendChatMessage(player, "~r~Вы полностью пополнили склад бизнеса!");
             }
             catch (Exception e)

@@ -33,6 +33,7 @@
 
     let SelectSlot = -1;
     
+    // только для отображения, должно совпадать с SappeCoef на сервере
     const SlotListCoef = [
         1.1,
         1.2,
@@ -43,65 +44,34 @@
         3,
     ]
 
+    // Поле и выигрыш считает сервер: здесь только отрисовка того, что он прислал
+    const Rows = SlotListToggled.length;
+    const Columns = 5;
     let IsGame = false;
-    function randomInteger(min, max) {
-        const rand = min + Math.random() * (max - min);
-        return Math.round(rand);
+    let IsPending = false;
+    let CurrentWin = 0;
+    let pendingTimer = null;
+
+    const resetBoard = () => {
+        SlotListToggled = SlotListToggled.map(items => items.map(() => false));
+        SlotToggled = SlotToggled.map(() => -1);
+    }
+
+    const fillRow = (row, mineCol) => {
+        SlotListToggled[row] = SlotListToggled[row].map((_, i) => i === mineCol ? 9 : true);
     }
 
     const onSlotUse = (sSlot, index) => {
-        if (IsGame !== true) return;
+        if (IsGame !== true || IsPending) return;
         else if (sSlot !== SelectSlot)
             return;
-
-        const rand = randomInteger (0, 100);
-        SlotListToggled[sSlot][index] = rand < 80 ? true : 9;
-
-        if (SlotListToggled[sSlot][index] === true) {
-            let arrayIndex = [];
-            for (let i = 0; i < 5; i++) {
-                if (i !== index)
-                    arrayIndex.push (i);
-            }
-
-            let mineIndex = arrayIndex [randomInteger (0, 3)];
-            
-            let listData = SlotListToggled[sSlot];
-            for (let i = 0; i < 5; i++) {
-                if (listData[i] === false) {
-                    listData[i] = mineIndex !== i ? true : 9;
-                }
-            }
-            SlotListToggled[sSlot] = listData;
-            SlotToggled[sSlot] = true;
-            if (++SelectSlot >= SlotListToggled.length) onGetWin (SelectSlot);
-        } else {
-            let listData = SlotListToggled[sSlot];
-            for (let i = 0; i < 5; i++) {
-                if (listData[i] === false) {
-                    listData[i] = true;
-                }
-            }
-            SlotListToggled[sSlot] = listData;
-            //
-            listData = SlotListToggled;
-            for (let s = SelectSlot + 1; s < SlotListToggled.length; s++) {
-                const mineIndex = randomInteger (0, 4);
-                
-                for (let i = 0; i < 5; i++) {
-                    if (listData[s][i] === false) {
-                        listData[s][i] = mineIndex !== i ? true : 9;
-                    }
-                }
-            }
-            SlotListToggled = listData;
-            //
-            SlotToggled[sSlot] = false;
-            onGetWin (-2);
-            window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000);
-        }
-
+        IsPending = true;
+        // сервер может отбросить клик (антифлуд) — не блокируем поле навсегда
+        clearTimeout (pendingTimer);
+        pendingTimer = setTimeout (() => IsPending = false, 1000);
+        executeClient ("client.sapper.open", sSlot * Columns + index);
     }
+
 	const onHandleInput = (value, num) => {
         value = Math.round(value.replace(/\D+/g, ""));
         if (value < 0) value = 0;
@@ -110,70 +80,81 @@
     }
 
     const onStartGame = () => {
-        if (IsGame !== false) return;
-        else if (Number (inputCash) > Number ($accountRedbucks)) {            
+        if (IsGame !== false || IsPending) return;
+        else if (Number (inputCash) > Number ($accountRedbucks)) {
             inputCash = $accountRedbucks;
             window.notificationAdd(4, 9, `У Вас нет столько RB!`, 3000);
             return;
-        } else if (Number (inputCash) < betMin) {            
+        } else if (Number (inputCash) < betMin) {
             inputCash = betMin;
             window.notificationAdd(4, 9, `Минимальная ставка составляет ${format("money", betMin)} RB`, 3000);
             return;
-        } else if (Number (inputCash) > Number (betMax)) {            
+        } else if (Number (inputCash) > Number (betMax)) {
             inputCash = betMax;
             window.notificationAdd(4, 9, `Максимальная ставка составляет ${format("money", betMax)} RB`, 3000);
             return;
         }
-        //IsGame = true;//
-        //SelectSlot = 0;//
-        executeClient ("client.sapper.bet", Number (inputCash));
+        executeClient ("client.sapper.start", Number (inputCash));
     }
 
     const startGame = (bet) => {
+        resetBoard ();
         inputCash = bet;
-        IsGame = true;//
-        SelectSlot = 0;//
+        CurrentWin = 0;
+        IsPending = false;
+        IsGame = true;
+        SelectSlot = 0;
         window.notificationAdd(4, 9, `Игра началась`, 3000);
     }
 
+    const onSafe = (row, col, mineCol, opened, win) => {
+        IsPending = false;
+        if (row < 0 || row >= Rows) return;
+        fillRow (row, mineCol);
+        SlotToggled[row] = true;
+        SelectSlot = opened;
+        CurrentWin = win;
+    }
+
+    const onEnd = (result, win, mines, row, col) => {
+        const mineList = String (mines).split(",").map(Number);
+        for (let r = 0; r < Rows; r++) {
+            if (SlotToggled[r] === -1 && mineList[r] >= 0)
+                fillRow (r, mineList[r]);
+        }
+        if (result === 0 && row >= 0 && row < Rows) SlotToggled[row] = false;
+
+        if (result === 0) window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000);
+        else if (result === 1) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${format("money", win)} RB`, 3000);
+        else window.notificationAdd(4, 9, `Ставка возвращена`, 3000);
+
+        CurrentWin = result === 1 ? win : 0;
+        IsGame = false;
+        IsPending = false;
+        SelectSlot = -1;
+    }
+
+    const onCashout = () => {
+        if (IsGame !== true) return;
+        executeClient ("client.sapper.cashout");
+    }
+
     window.events.addEvent("cef.sapper.game", startGame);
+    window.events.addEvent("cef.sapper.safe", onSafe);
+    window.events.addEvent("cef.sapper.end", onEnd);
     import { onDestroy } from 'svelte'
     onDestroy(() => {
-        if (IsGame === -1) executeClient ("client.sapper.end", Number (SelectSlot));
-        else if (IsGame === true) executeClient ("client.sapper.end", -1);
+        clearTimeout (pendingTimer);
+        // выход из окна с активной игрой = «Забрать» (сервер сам решит: выплата или возврат ставки)
+        if (IsGame === true) executeClient ("client.sapper.cashout");
         window.events.removeEvent("cef.sapper.game", startGame);
+        window.events.removeEvent("cef.sapper.safe", onSafe);
+        window.events.removeEvent("cef.sapper.end", onEnd);
     });
 
     const onExit = () => {
         window.router.setView('DonateMain');
     }
-
-    const onGetWin = (type) => {
-        if (type > 0) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${format("money", type < 1 ? 0 : Math.round (inputCash * SlotListCoef [type - 1]))} RB`, 3000);
-        executeClient ("client.sapper.end", type);
-        IsGame = false;
-        SelectSlot = -1;//
-        SlotToggled = [
-            -1, //0,
-            -1, //0,
-            -1, //0,
-            -1, //0,
-            -1, //0,
-            -1, //0,
-            -1, //0,
-        ];
-        let listData = SlotListToggled;
-        for (let s = 0; s < SlotListToggled.length; s++) {
-            for (let i = 0; i < 5; i++) {
-                if (listData[s][i] !== false) {
-                    listData[s][i] = false;
-                }
-            }
-        }
-        SlotListToggled = listData;
-    }
-    
-            
 </script>
 
 <div id="sapper">
@@ -189,7 +170,7 @@
                 
 
                 <div class="win">
-                    <div class="n">{format("money", SelectSlot < 1 ? 0 : Math.round (inputCash * SlotListCoef [SelectSlot - 1]))} RB</div>
+                    <div class="n">{format("money", CurrentWin)} RB</div>
                     <p>{translateText('donate', 'твой выигрыш')}</p>
                 </div>
 
@@ -217,7 +198,7 @@
                     {#if IsGame == false}
                     <div class="btn" on:click={onStartGame}>{translateText('donate', 'Играть')}</div>
                     {:else}                    
-                    <div class="btn" on:click={() => onGetWin (SelectSlot)}>{translateText('donate', 'Забрать')}</div>
+                    <div class="btn" on:click={onCashout}>{translateText('donate', 'Забрать')}</div>
                     {/if}
                     <div class="exit" on:click={onExit}>{translateText('donate', 'Выйти')}</div>
                 </div>

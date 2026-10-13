@@ -211,6 +211,20 @@ namespace NeptuneEvo.Core
                                 changed = true;
                             }
                         }
+                        // Патроны в bus_products не помечены как Gun (type=-1), но без них меню оружейного не откроется
+                        if (BusProductsData.ContainsKey("Патроны") && data.Products.FirstOrDefault(x => x.Name == "Патроны") == null)
+                        {
+                            data.Products.Add(new Product(BusProductsData["Патроны"].Price, 0, 0, "Патроны", false));
+                            changed = true;
+                        }
+                        // Убираем дубли товаров (оставляем первый, его и использует FirstOrDefault)
+                        var gunProductNames = new HashSet<string>();
+                        foreach (var product in data.Products.ToList())
+                        {
+                            if (product == null || gunProductNames.Add(product.Name)) continue;
+                            data.Products.Remove(product);
+                            changed = true;
+                        }
                         break;
                     case 2:
                         foreach (string name in CarsNames[0])
@@ -1922,6 +1936,9 @@ namespace NeptuneEvo.Core
                 if (!BizList.ContainsKey(bizid)) return false;
                 if (addMoney < 0) return false;
                 Business biz = BizList[bizid];
+                // У государственных бизнесов склад никто не пополняет (заказы делает только владелец),
+                // поэтому считаем их склад бесконечным — как в автосалонах (Carroom проверяет IsOwner)
+                if (!biz.IsOwner()) return true;
                 foreach (Product p in biz.Products)
                 {
                     if (p.Name != prodname) continue;
@@ -3724,24 +3741,24 @@ namespace NeptuneEvo.Core
                 {
                     List<Fractions.Manager.CraftData> _CraftsData = new List<Fractions.Manager.CraftData>();
 
-                    foreach (Product g in biz.Products)
+                    // Порядок и состав должны совпадать с GetGunShopCategory — по нему покупка ищет оружие по индексу
+                    foreach (string name in GetGunShopCategory(biz, i))
                     {
-                        if (gunsCat[i].Contains(g.Name))
-                        {
-                            ItemId wType = (ItemId)Enum.Parse(typeof(ItemId), g.Name);
-                            if (Chars.Repository.ItemsInfo.ContainsKey(wType))
-                            {
-                                _CraftsData.Add(new Fractions.Manager.CraftData(Chars.Repository.ItemsInfo[wType].Name, Chars.Repository.ItemsInfo[wType].Icon, g.Price));
-                            }
-                        }
+                        ItemId wType = (ItemId)Enum.Parse(typeof(ItemId), name);
+                        Product g = biz.Products.FirstOrDefault(p => p.Name == name);
+                        _CraftsData.Add(new Fractions.Manager.CraftData(Chars.Repository.ItemsInfo[wType].Name, Chars.Repository.ItemsInfo[wType].Icon, g.Price));
                     }
                     _WeaponsData.Add(_CraftsData);
                 }
-                int ammoPrice = biz.Products.FirstOrDefault(p => p.Name == "Патроны").Price;
+                Product ammoProd = biz.Products.FirstOrDefault(p => p.Name == "Патроны");
+                Product modsProd = biz.Products.FirstOrDefault(p => p.Name == "Модификации");
+                if (ammoProd == null || modsProd == null)
+                    Log.Write($"OpenGunShopMenu: biz({biz.ID}) has no product '{(ammoProd == null ? "Патроны" : "Модификации")}'", nLog.Type.Warn);
+                int ammoPrice = ammoProd?.Price ?? 0;
                 List<int> _AmmoData = new List<int>();
                 foreach (int ammo in AmmoPrices) _AmmoData.Add(Convert.ToInt32(ammo / 100f * ammoPrice));
 
-                Trigger.ClientEvent(player, "client.gunshop.open", JsonConvert.SerializeObject(_WeaponsData), JsonConvert.SerializeObject(_AmmoData), biz.Products.FirstOrDefault(p => p.Name == "Модификации").Price);
+                Trigger.ClientEvent(player, "client.gunshop.open", JsonConvert.SerializeObject(_WeaponsData), JsonConvert.SerializeObject(_AmmoData), modsProd?.Price ?? 0);
                 BattlePass.Repository.UpdateReward(player, 129);
             }
             catch (Exception e)
@@ -3768,7 +3785,12 @@ namespace NeptuneEvo.Core
                 }
                 Business biz = BizList[bizid];
                 Product prod = biz.Products.FirstOrDefault(p => p.Name == "Модификации");
-                string prodName = gunsCat[cat][index];
+                string prodName = GetGunShopProductName(biz, cat, index);
+                if (prod == null || prodName == null)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                    return;
+                }
                 if (!WeaponComponents.WeaponsComponents.ContainsKey((uint)(Hash) WeaponRepository.GetHash(prodName))) return;
                 int totalPrice = 0;
                 uint componentHash = 0;
@@ -3824,7 +3846,12 @@ namespace NeptuneEvo.Core
                 }
                 Business biz = BizList[bizid];
                 Product prod = biz.Products.FirstOrDefault(p => p.Name == "Патроны");
-                if (category < 0 || category > 4) return;
+                if (category < 0 || category >= AmmoTypes.Count || category >= AmmoPrices.Count) return;
+                if (prod == null)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                    return;
+                }
                 if (ammo <= 0)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoInputAmmos), 3000);
@@ -3885,8 +3912,13 @@ namespace NeptuneEvo.Core
                     return;
                 }
                 Business biz = BizList[bizid];
-                string prodName = gunsCat[cat][index];
-                Product prod = biz.Products.FirstOrDefault(p => p.Name == prodName);
+                string prodName = GetGunShopProductName(biz, cat, index);
+                Product prod = prodName == null ? null : biz.Products.FirstOrDefault(p => p.Name == prodName);
+                if (prod == null)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                    return;
+                }
                 if (UpdateData.CanIChange(player, prod.Price, true) != 255) return;
                 ItemId wType = (ItemId)Enum.Parse(typeof(ItemId), prod.Name);
                 if (Chars.Repository.isFreeSlots(player, wType) != 0) return;
@@ -3899,13 +3931,35 @@ namespace NeptuneEvo.Core
                 biz.BuyItemBusiness(characterData.UUID, prod.Name, prod.Price);
                 GameLog.Money($"player({characterData.UUID})", $"biz({biz.ID})", prod.Price, $"buyWShop({prod.Name})");
                 WeaponRepository.GiveWeapon(player, wType, WeaponRepository.GetSerial(false, biz.ID));
-                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы купили {prod.Name} за {prod.Price}$", 3000);
+                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы купили {Chars.Repository.ItemsInfo[wType].Name} за {prod.Price}$", 3000);
                 BattlePass.Repository.UpdateReward(player, 130);
             }
             catch (Exception e)
             {
                 Log.Write($"Event_WShop Exception: {e.ToString()}");
             }
+        }
+        /// <summary>
+        /// Оружие категории, которое реально продаётся в этом бизнесе (есть товар и ItemsInfo), в порядке gunsCat.
+        /// Используется и при открытии меню, и при покупке — чтобы индекс из CEF указывал на то же оружие.
+        /// </summary>
+        private static List<string> GetGunShopCategory(Business biz, int cat)
+        {
+            List<string> names = new List<string>();
+            if (biz == null || cat < 0 || cat >= gunsCat.Count) return names;
+            foreach (string name in gunsCat[cat])
+            {
+                if (!Enum.TryParse(name, out ItemId wType) || !Chars.Repository.ItemsInfo.ContainsKey(wType)) continue;
+                if (biz.Products.FirstOrDefault(p => p.Name == name) == null) continue;
+                names.Add(name);
+            }
+            return names;
+        }
+        private static string GetGunShopProductName(Business biz, int cat, int index)
+        {
+            List<string> names = GetGunShopCategory(biz, cat);
+            if (index < 0 || index >= names.Count) return null;
+            return names[index];
         }
         private static List<List<string>> gunsCat = new List<List<string>>()
         {

@@ -11,10 +11,31 @@ namespace NeptuneEvo.Fractions.Models
 {
     public class FractionData : TableData
     {
-        public int CoalOre { get; set; }
-        public int IronOre { get; set; }
-        public int SulfurOre { get; set; }
-        public int PreciousOre { get; set; }
+        // Руда - тоже склад: изменение помечает IsSaveStock (write-behind Persistence)
+        private int _coalOre;
+        private int _ironOre;
+        private int _sulfurOre;
+        private int _preciousOre;
+        public int CoalOre
+        {
+            get => _coalOre;
+            set { if (_coalOre == value) return; _coalOre = value; IsSaveStock = true; }
+        }
+        public int IronOre
+        {
+            get => _ironOre;
+            set { if (_ironOre == value) return; _ironOre = value; IsSaveStock = true; }
+        }
+        public int SulfurOre
+        {
+            get => _sulfurOre;
+            set { if (_sulfurOre == value) return; _sulfurOre = value; IsSaveStock = true; }
+        }
+        public int PreciousOre
+        {
+            get => _preciousOre;
+            set { if (_preciousOre == value) return; _preciousOre = value; IsSaveStock = true; }
+        }
         public bool IsOpenGunStock { get; set; }
         public int MaxMats { get; set; }
         public int FuelLimit { get; set; }

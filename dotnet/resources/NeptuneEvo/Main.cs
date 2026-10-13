@@ -1694,8 +1694,12 @@ namespace NeptuneEvo
                             Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoMoneyGov), 3000);
                             return;
                         }
-                        MoneySystem.Bank.Change(characterData.Bank, limit);
-                        fractionData.Money -= limit;
+                        // Анти-дюп: казна и банк игрока - в одной транзакции write-behind
+                        using (Persistence.PersistenceService.Atomic())
+                        {
+                            fractionData.Money -= limit;
+                            MoneySystem.Bank.Change(characterData.Bank, limit);
+                        }
                         GameLog.Money($"frac(6)", $"bank({characterData.Bank})", limit, "treasureTake");
                         return;
                     case "mayor_put":
@@ -1712,12 +1716,16 @@ namespace NeptuneEvo
                         if (fractionData == null)
                             return;
                         
-                        if (!MoneySystem.Bank.Change(characterData.Bank, -limit))
+                        // Анти-дюп: банк игрока и казна - в одной транзакции write-behind
+                        using (Persistence.PersistenceService.Atomic())
                         {
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoMoney), 3000);
-                            return;
+                            if (!MoneySystem.Bank.Change(characterData.Bank, -limit))
+                            {
+                                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoMoney), 3000);
+                                return;
+                            }
+                            fractionData.Money += limit;
                         }
-                        fractionData.Money += limit;
                         GameLog.Money($"bank({characterData.Bank})", $"frac(6)", limit, "treasurePut");
                         return;
       

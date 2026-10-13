@@ -777,6 +777,7 @@ namespace NeptuneEvo.Fractions
                         fractionData.IronOre = Convert.ToInt32(dataRow["ironore"]);
                         fractionData.SulfurOre = Convert.ToInt32(dataRow["sulfurore"]);
                         fractionData.PreciousOre = Convert.ToInt32(dataRow["preciousore"]);
+                        fractionData.IsSaveStock = false; // значения только что из БД - писать нечего
                         fractionData.IsOpenStock = Convert.ToBoolean(dataRow["isopen"]);
                         fractionData.IsOpenGunStock = Convert.ToBoolean(dataRow["isopengunstock"]);
                         fractionData.FuelLimit = Convert.ToInt32(dataRow["fuellimit"]);

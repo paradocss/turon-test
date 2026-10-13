@@ -142,8 +142,12 @@ namespace NeptuneEvo.Fractions
                         Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.CarDrugsHowMuchCan, vMain.GetMaxSlots(vehicle.Model) * Chars.Repository.ItemsInfo[ItemId.Drugs].Stack), 8000);
                         return;
                     }
-                    Chars.Repository.AddNewItem(null, VehicleManager.GetVehicleToInventory(vehicle.NumberPlate), "vehicle", ItemId.Drugs, amount, MaxSlots: vMain.GetMaxSlots(vehicle.Model));
-                    fractionData.Money -= amount * Main.DrugsPrice;
+                    // Анти-дюп: деньги фракции и наркотики в багажнике - в одной транзакции write-behind
+                    using (Persistence.PersistenceService.Atomic())
+                    {
+                        Chars.Repository.AddNewItem(null, VehicleManager.GetVehicleToInventory(vehicle.NumberPlate), "vehicle", ItemId.Drugs, amount, MaxSlots: vMain.GetMaxSlots(vehicle.Model));
+                        fractionData.Money -= amount * Main.DrugsPrice;
+                    }
                     Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouBoughtNarcoGrams, amount), 5000);
                     Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMoney, LangFunc.GetText(LangType.Ru, DataName.BuyNarco, amount));
                 }

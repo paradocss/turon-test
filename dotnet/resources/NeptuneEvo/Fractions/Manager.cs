@@ -2435,34 +2435,38 @@ namespace NeptuneEvo.Fractions
                                 return;
                             }
 
-                            if (item == "mats")
+                            // Анти-дюп: склад фракции и инвентарь/деньги игрока - в одной транзакции write-behind
+                            using (Persistence.PersistenceService.Atomic())
                             {
-                                fractionData.Materials += amount;
-                                Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMats, LangFunc.GetText(LangType.Ru, DataName.TakenMats, amount));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetMats, player.Name, player.Value, amount), true);
-                            }
-                            else if (item == "drugs")
-                            {
-                                fractionData.Drugs += amount;
-                                Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeDrugs, LangFunc.GetText(LangType.Ru, DataName.TakenDrugs, amount));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetDurgs, player.Name, player.Value, amount), true);
-                            }
-                            else if (item == "money")
-                            {
-                                fractionData.Money += amount;
-                                MoneySystem.Wallet.Change(player, -amount);
-                                GameLog.Money($"player({characterData.UUID})", $"frac({fractionData.Id})", amount, $"putStock");
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMoney, LangFunc.GetText(LangType.Ru, DataName.TakenMoney, MoneySystem.Wallet.Format(amount)));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetMoney, player.Name, player.Value, MoneySystem.Wallet.Format(amount)), true);
-                            }
-                            else if (item == "medkits")
-                            {
-                                fractionData.MedKits += amount;
-                                Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMedkits, LangFunc.GetText(LangType.Ru, DataName.TakenHealthkits, amount));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetHealthKits, player.Name, player.Value, amount), true);
+                                if (item == "mats")
+                                {
+                                    fractionData.Materials += amount;
+                                    Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMats, LangFunc.GetText(LangType.Ru, DataName.TakenMats, amount));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetMats, player.Name, player.Value, amount), true);
+                                }
+                                else if (item == "drugs")
+                                {
+                                    fractionData.Drugs += amount;
+                                    Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeDrugs, LangFunc.GetText(LangType.Ru, DataName.TakenDrugs, amount));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetDurgs, player.Name, player.Value, amount), true);
+                                }
+                                else if (item == "money")
+                                {
+                                    fractionData.Money += amount;
+                                    MoneySystem.Wallet.Change(player, -amount);
+                                    GameLog.Money($"player({characterData.UUID})", $"frac({fractionData.Id})", amount, $"putStock");
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMoney, LangFunc.GetText(LangType.Ru, DataName.TakenMoney, MoneySystem.Wallet.Format(amount)));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetMoney, player.Name, player.Value, MoneySystem.Wallet.Format(amount)), true);
+                                }
+                                else if (item == "medkits")
+                                {
+                                    fractionData.MedKits += amount;
+                                    Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMedkits, LangFunc.GetText(LangType.Ru, DataName.TakenHealthkits, amount));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FGetHealthKits, player.Name, player.Value, amount), true);
+                                }
                             }
                             GameLog.Stock(fractionData.Id, characterData.UUID, player.Name, item, amount, "in");
                             Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.WarehouseLeft, stockContains + amount, playerHave - amount), 3000);
@@ -2513,37 +2517,41 @@ namespace NeptuneEvo.Fractions
                                 return;
                             }
 
-                            if (item == "mats")
+                            // Анти-дюп: склад фракции и инвентарь/деньги игрока - в одной транзакции write-behind
+                            using (Persistence.PersistenceService.Atomic())
                             {
-                                if (Chars.Repository.isFreeSlots(player, ItemId.Material, amount) != 0) return;
-                                fractionData.Materials -= amount;
-                                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMats, LangFunc.GetText(LangType.Ru, DataName.TakeMats, amount));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenMats, player.Name, player.Value, amount), true);
-                            }
-                            else if (item == "drugs")
-                            {
-                                if (Chars.Repository.isFreeSlots(player, ItemId.Drugs, amount) != 0) return;
-                                fractionData.Drugs -= amount;
-                                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeDrugs, LangFunc.GetText(LangType.Ru, DataName.TakeNarko, amount));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenDrugs, player.Name, player.Value, amount), true);
-                            }
-                            else if (item == "money")
-                            {
-                                fractionData.Money -= amount;
-                                MoneySystem.Wallet.Change(player, amount);
-                                GameLog.Money($"frac({fractionData.Id})", $"player({characterData.UUID})", amount, $"takeStock");
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMoney, LangFunc.GetText(LangType.Ru, DataName.TakeMoney, MoneySystem.Wallet.Format(amount)));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenMoney, player.Name, player.Value, MoneySystem.Wallet.Format(amount)), true);
-                            }
-                            else if (item == "medkits")
-                            {
-                                if (Chars.Repository.isFreeSlots(player, ItemId.HealthKit, amount) != 0) return;
-                                fractionData.MedKits -= amount;
-                                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
-                                Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMedkits, LangFunc.GetText(LangType.Ru, DataName.TakeHealthkits, amount));
-                                Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenHealthKits, player.Name, player.Value, amount), true);
+                                if (item == "mats")
+                                {
+                                    if (Chars.Repository.isFreeSlots(player, ItemId.Material, amount) != 0) return;
+                                    fractionData.Materials -= amount;
+                                    Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMats, LangFunc.GetText(LangType.Ru, DataName.TakeMats, amount));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenMats, player.Name, player.Value, amount), true);
+                                }
+                                else if (item == "drugs")
+                                {
+                                    if (Chars.Repository.isFreeSlots(player, ItemId.Drugs, amount) != 0) return;
+                                    fractionData.Drugs -= amount;
+                                    Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeDrugs, LangFunc.GetText(LangType.Ru, DataName.TakeNarko, amount));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenDrugs, player.Name, player.Value, amount), true);
+                                }
+                                else if (item == "money")
+                                {
+                                    fractionData.Money -= amount;
+                                    MoneySystem.Wallet.Change(player, amount);
+                                    GameLog.Money($"frac({fractionData.Id})", $"player({characterData.UUID})", amount, $"takeStock");
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMoney, LangFunc.GetText(LangType.Ru, DataName.TakeMoney, MoneySystem.Wallet.Format(amount)));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenMoney, player.Name, player.Value, MoneySystem.Wallet.Format(amount)), true);
+                                }
+                                else if (item == "medkits")
+                                {
+                                    if (Chars.Repository.isFreeSlots(player, ItemId.HealthKit, amount) != 0) return;
+                                    fractionData.MedKits -= amount;
+                                    Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
+                                    Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMedkits, LangFunc.GetText(LangType.Ru, DataName.TakeHealthkits, amount));
+                                    Manager.sendFractionMessage(fractionData.Id, LangFunc.GetText(LangType.Ru, DataName.FTakenHealthKits, player.Name, player.Value, amount), true);
+                                }
                             }
                             GameLog.Stock(fractionData.Id, characterData.UUID, player.Name, item, amount, "out");
                             Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.WarehouseLeft, stockContains - amount, playerHave + amount), 3000);

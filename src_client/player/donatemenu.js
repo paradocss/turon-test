@@ -130,17 +130,30 @@ gm.events.add('client.roullete.start', (value) => {
     gm.discord(translateText("Крутит кейсы"));
 });
 
-gm.events.add('client.sapper.bet', (value) => {
-    mp.events.callRemote('server.sapper.bet', value);
+// Сапёр: поле и выигрыш считает сервер, клиент только пересылает действия и результаты
+gm.events.add('client.sapper.start', (bet) => {
+    mp.events.callRemote('server.sapper.start', Number(bet));
 });
 
-gm.events.add('client.sapper.game', (value) => {
-    mp.gui.emmit(`window.events.callEvent("cef.sapper.game", ${value})`);
+gm.events.add('client.sapper.open', (cellIndex) => {
+    mp.events.callRemote('server.sapper.open', Number(cellIndex));
+});
+
+gm.events.add('client.sapper.cashout', () => {
+    mp.events.callRemote('server.sapper.cashout');
+});
+
+gm.events.add('client.sapper.game', (bet) => {
+    mp.gui.emmit(`window.events.callEvent("cef.sapper.game", ${Number(bet)})`);
     gm.discord(translateText("Играет в сапёра"));
 });
 
-gm.events.add('client.sapper.end', (value) => {
-    mp.events.callRemote('server.sapper.end', value);
+gm.events.add('client.sapper.safe', (row, col, mineCol, opened, win) => {
+    mp.gui.emmit(`window.events.callEvent("cef.sapper.safe", ${Number(row)}, ${Number(col)}, ${Number(mineCol)}, ${Number(opened)}, ${Number(win)})`);
+});
+
+gm.events.add('client.sapper.end', (result, win, mines, row, col) => {
+    mp.gui.emmit(`window.events.callEvent("cef.sapper.end", ${Number(result)}, ${Number(win)}, ${JSON.stringify(String(mines))}, ${Number(row)}, ${Number(col)})`);
 });
 
 gm.events.add('client.roullete.updateWin', (_title, _name, _image, _desc) => {

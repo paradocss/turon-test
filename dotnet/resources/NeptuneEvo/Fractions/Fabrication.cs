@@ -398,9 +398,13 @@ namespace NeptuneEvo.Fractions
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.WarehouseFilled), 3000);
                     return;
                 }
-                Chars.Repository.Remove(null, VehicleManager.GetVehicleToInventory(player.Vehicle.NumberPlate), "vehicle", ItemId.Material, matCount);
-                ClubsStocks[club].Materials += matCount;
-                ClubsStocks[club].UpdateLabel();
+                // Анти-дюп: склад клуба и инвентарь/деньги игрока - в одной транзакции write-behind
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    Chars.Repository.Remove(null, VehicleManager.GetVehicleToInventory(player.Vehicle.NumberPlate), "vehicle", ItemId.Material, matCount);
+                    ClubsStocks[club].Materials += matCount;
+                    ClubsStocks[club].UpdateLabel();
+                }
                 Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.FromCarToClubWarehouse), 3000);
                 Fractions.Table.Logs.Repository.AddLogs(player, FractionLogsType.TakeMedkits, LangFunc.GetText(LangType.Ru, DataName.FtableLoadedFromCarToClubWarehouse, matCount));
             }
@@ -523,43 +527,47 @@ namespace NeptuneEvo.Fractions
                         if (Chars.Repository.isFreeSlots(player, invItem) != 0) return;
                         int price = Convert.ToInt32(DrinksPrices[index] * ClubsStocks[fractionId].PriceModifier);
                         if (UpdateData.CanIChange(player, price, true) != 255) return;
-                        MoneySystem.Wallet.Change(player, -price);
-                        fractionData.Money += price;
-                        GameLog.Money($"player({characterData.UUID})", $"frac({fractionId})", price, $"buyAlco");
-                        Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", invItem);
-                        BattlePass.Repository.UpdateReward(player, 37);
-
-                        switch (index)
+                        // Анти-дюп: склад клуба и инвентарь/деньги игрока - в одной транзакции write-behind
+                        using (Persistence.PersistenceService.Atomic())
                         {
-                            case 0:
-                                if (ClubsStocks[fractionId].Alco1 <= 0)
-                                {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
-                                    return;
-                                }
-                                ClubsStocks[fractionId].Alco1--;
-                                break;
-                            case 1:
-                                if (ClubsStocks[fractionId].Alco2 <= 0)
-                                {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
-                                    return;
-                                }
-                                ClubsStocks[fractionId].Alco2--;
-                                break;
-                            case 2:
-                                if (ClubsStocks[fractionId].Alco3 <= 0)
-                                {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
-                                    return;
-                                }
-                                ClubsStocks[fractionId].Alco3--;
-                                break;
-                            default:
-                                // Not supposed to end up here. 
-                                break;
+                            MoneySystem.Wallet.Change(player, -price);
+                            fractionData.Money += price;
+                            GameLog.Money($"player({characterData.UUID})", $"frac({fractionId})", price, $"buyAlco");
+                            Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", invItem);
+                            BattlePass.Repository.UpdateReward(player, 37);
+
+                            switch (index)
+                            {
+                                case 0:
+                                    if (ClubsStocks[fractionId].Alco1 <= 0)
+                                    {
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                                        return;
+                                    }
+                                    ClubsStocks[fractionId].Alco1--;
+                                    break;
+                                case 1:
+                                    if (ClubsStocks[fractionId].Alco2 <= 0)
+                                    {
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                                        return;
+                                    }
+                                    ClubsStocks[fractionId].Alco2--;
+                                    break;
+                                case 2:
+                                    if (ClubsStocks[fractionId].Alco3 <= 0)
+                                    {
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                                        return;
+                                    }
+                                    ClubsStocks[fractionId].Alco3--;
+                                    break;
+                                default:
+                                    // Not supposed to end up here. 
+                                    break;
+                            }
+                            ClubsStocks[fractionId].UpdateLabel();
                         }
-                        ClubsStocks[fractionId].UpdateLabel();
                         //OpenBuyAlcoholMenu(player);
                         Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы купили {Chars.Repository.ItemsInfo[invItem].Name}", 3000);
                         return;
@@ -569,43 +577,47 @@ namespace NeptuneEvo.Fractions
                             Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Недостаточно товара", 3000);
                             return;
                         }
-                        if (Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", invItem) == -1)
+                        // Анти-дюп: склад клуба и инвентарь/деньги игрока - в одной транзакции write-behind
+                        using (Persistence.PersistenceService.Atomic())
                         {
-                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoSpaceInventory), 3000);
-                            return;
-                        }
+                            if (Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", invItem) == -1)
+                            {
+                                Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoSpaceInventory), 3000);
+                                return;
+                            }
 
-                        switch (index)
-                        {
-                            case 0:
-                                if (ClubsStocks[fractionId].Alco1 <= 0)
-                                {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
-                                    return;
-                                }
-                                ClubsStocks[fractionId].Alco1--;
-                                break;
-                            case 1:
-                                if (ClubsStocks[fractionId].Alco2 <= 0)
-                                {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
-                                    return;
-                                }
-                                ClubsStocks[fractionId].Alco2--;
-                                break;
-                            case 2:
-                                if (ClubsStocks[fractionId].Alco3 <= 0)
-                                {
-                                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
-                                    return;
-                                }
-                                ClubsStocks[fractionId].Alco3--;
-                                break;
-                            default:
-                                // Not supposed to end up here. 
-                                break;
+                            switch (index)
+                            {
+                                case 0:
+                                    if (ClubsStocks[fractionId].Alco1 <= 0)
+                                    {
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                                        return;
+                                    }
+                                    ClubsStocks[fractionId].Alco1--;
+                                    break;
+                                case 1:
+                                    if (ClubsStocks[fractionId].Alco2 <= 0)
+                                    {
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                                        return;
+                                    }
+                                    ClubsStocks[fractionId].Alco2--;
+                                    break;
+                                case 2:
+                                    if (ClubsStocks[fractionId].Alco3 <= 0)
+                                    {
+                                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetTovaraNaSkladeBiza), 3000);
+                                        return;
+                                    }
+                                    ClubsStocks[fractionId].Alco3--;
+                                    break;
+                                default:
+                                    // Not supposed to end up here. 
+                                    break;
+                            }
+                            ClubsStocks[fractionId].UpdateLabel();
                         }
-                        ClubsStocks[fractionId].UpdateLabel();
                         //OpenBuyAlcoholMenu(player);
                         Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы взяли {Chars.Repository.ItemsInfo[invItem].Name}. На складе {alcoCounts[index] - 1}шт", 3000);
                         return;
@@ -621,24 +633,28 @@ namespace NeptuneEvo.Fractions
                             return;
                         }
 
-                        ClubsStocks[fractionId].Materials -= DrinksMats[index];
-                        switch (index)
+                        // Анти-дюп: материалы и алкоголь склада клуба - в одном flush
+                        using (Persistence.PersistenceService.Atomic())
                         {
-                            case 0:
-                                ClubsStocks[fractionId].Alco1++;
-                                break;
-                            case 1:
-                                ClubsStocks[fractionId].Alco2++;
-                                break;
-                            case 2:
-                                ClubsStocks[fractionId].Alco3++;
-                                break;
-                            default:
-                                // Not supposed to end up here. 
-                                break;
-                        }
+                            ClubsStocks[fractionId].Materials -= DrinksMats[index];
+                            switch (index)
+                            {
+                                case 0:
+                                    ClubsStocks[fractionId].Alco1++;
+                                    break;
+                                case 1:
+                                    ClubsStocks[fractionId].Alco2++;
+                                    break;
+                                case 2:
+                                    ClubsStocks[fractionId].Alco3++;
+                                    break;
+                                default:
+                                    // Not supposed to end up here. 
+                                    break;
+                            }
 
-                        ClubsStocks[fractionId].UpdateLabel();
+                            ClubsStocks[fractionId].UpdateLabel();
+                        }
                         //OpenBuyAlcoholMenu(player);
                         Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"Вы скрафтили {Chars.Repository.ItemsInfo[invItem].Name}. На складе {alcoCounts[index] + 1}шт", 3000);
                         return;
@@ -679,11 +695,38 @@ namespace NeptuneEvo.Fractions
 
         internal class Stock
         {
-            public int Materials { get; set; }
-            public int Alco1 { get; set; }
-            public int Alco2 { get; set; }
-            public int Alco3 { get; set; }
-            public float PriceModifier { get; set; }
+            /// <summary>Склад клуба изменился - сохранится write-behind сервисом (Persistence) в течение ~3 сек.</summary>
+            public bool IsSave = false;
+            private int _materials;
+            private int _alco1;
+            private int _alco2;
+            private int _alco3;
+            private float _priceModifier;
+            public int Materials
+            {
+                get => _materials;
+                set { if (_materials == value) return; _materials = value; IsSave = true; }
+            }
+            public int Alco1
+            {
+                get => _alco1;
+                set { if (_alco1 == value) return; _alco1 = value; IsSave = true; }
+            }
+            public int Alco2
+            {
+                get => _alco2;
+                set { if (_alco2 == value) return; _alco2 = value; IsSave = true; }
+            }
+            public int Alco3
+            {
+                get => _alco3;
+                set { if (_alco3 == value) return; _alco3 = value; IsSave = true; }
+            }
+            public float PriceModifier
+            {
+                get => _priceModifier;
+                set { if (_priceModifier == value) return; _priceModifier = value; IsSave = true; }
+            }
 
             public ExtTextLabel Label { get; set; }
 
@@ -696,6 +739,7 @@ namespace NeptuneEvo.Fractions
                 Alco2 = a2;
                 Alco3 = a3;
                 PriceModifier = price;
+                IsSave = false; // значения только что из БД - писать нечего
             }
 
             public void UpdateLabel()

@@ -73,6 +73,9 @@ namespace NeptuneEvo.Organizations
             return null;
         }
 
+        /// <summary>Копия списка организаций (для потока сохранения Persistence). Может бросить InvalidOperationException при одновременном изменении.</summary>
+        public static List<OrganizationData> GetOrganizationsList() => Organizations.Values.ToList();
+
         public static int MaxMats = 50_000;
         
         //public static Blip OfficeCreate;
@@ -360,6 +363,7 @@ namespace NeptuneEvo.Organizations
                         BlipColor = blipc,
                         BlipPosition = blippos
                     };
+                    organizationData.IsSaveStock = false; // значения только что из БД - писать нечего
 
                     organizationData.Departments = JsonConvert.DeserializeObject<Dictionary<int, DepartmentData>>(Row["departments"].ToString());
                     organizationData.Discord = Row["discord"].ToString();
@@ -1820,50 +1824,54 @@ namespace NeptuneEvo.Organizations
                             return;
                         }
 
-                        if (item == "mats")
+                        // Анти-дюп: склад организации и инвентарь/деньги игрока - в одной транзакции write-behind
+                        using (Persistence.PersistenceService.Atomic())
                         {
-                            var lastMulti = organizationData.MaterialsMultiplier();
-                            organizationData.Materials += amount;
-                            var newMulti = organizationData.MaterialsMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Materials, newMulti);
+                            if (item == "mats")
+                            {
+                                var lastMulti = organizationData.MaterialsMultiplier();
+                                organizationData.Materials += amount;
+                                var newMulti = organizationData.MaterialsMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Materials, newMulti);
                             
-                            Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMats, $"Положил на склад материалы (x{amount})");
-                        }
-                        else if (item == "drugs")
-                        {
-                            var lastMulti = organizationData.DrugsMultiplier();
-                            organizationData.Drugs += amount;
-                            var newMulti = organizationData.DrugsMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Drugs, newMulti);
+                                Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMats, $"Положил на склад материалы (x{amount})");
+                            }
+                            else if (item == "drugs")
+                            {
+                                var lastMulti = organizationData.DrugsMultiplier();
+                                organizationData.Drugs += amount;
+                                var newMulti = organizationData.DrugsMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Drugs, newMulti);
                             
-                            Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeDrugs, $"Положил на склад наркотики (x{amount})");
-                        }
-                        else if (item == "money")
-                        {
-                            var lastMulti = organizationData.MoneyMultiplier();
-                            organizationData.Money += amount;
-                            var newMulti = organizationData.MoneyMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Money, newMulti);
+                                Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeDrugs, $"Положил на склад наркотики (x{amount})");
+                            }
+                            else if (item == "money")
+                            {
+                                var lastMulti = organizationData.MoneyMultiplier();
+                                organizationData.Money += amount;
+                                var newMulti = organizationData.MoneyMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Money, newMulti);
                             
-                            MoneySystem.Wallet.Change(player, -amount);
-                            GameLog.Money($"player({characterData.UUID})", $"org({organizationData.Id})", amount, $"putStock");
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMoney, $"Положил на склад деньги (${MoneySystem.Wallet.Format(amount)})");
-                        }
-                        else if (item == "medkits")
-                        {
-                            var lastMulti = organizationData.MedKitsMultiplier();
-                            organizationData.MedKits += amount;
-                            var newMulti = organizationData.MedKitsMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.MedKits, newMulti);
+                                MoneySystem.Wallet.Change(player, -amount);
+                                GameLog.Money($"player({characterData.UUID})", $"org({organizationData.Id})", amount, $"putStock");
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMoney, $"Положил на склад деньги (${MoneySystem.Wallet.Format(amount)})");
+                            }
+                            else if (item == "medkits")
+                            {
+                                var lastMulti = organizationData.MedKitsMultiplier();
+                                organizationData.MedKits += amount;
+                                var newMulti = organizationData.MedKitsMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.MedKits, newMulti);
                             
-                            Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMedkits, $"Положил на склад аптечки (x{amount})");
+                                Chars.Repository.Remove(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMedkits, $"Положил на склад аптечки (x{amount})");
+                            }
                         }
                         //GameLog.Stock(cdata.FractionID, cdata.UUID, player.Name, item, amount, "in");
                         Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, $"На складе осталось {stockContains + amount}, у Вас {playerHave - amount}", 3000);
@@ -1909,53 +1917,57 @@ namespace NeptuneEvo.Organizations
                             return;
                         }
 
-                        if (item == "mats")
+                        // Анти-дюп: склад организации и инвентарь/деньги игрока - в одной транзакции write-behind
+                        using (Persistence.PersistenceService.Atomic())
                         {
-                            if (Chars.Repository.isFreeSlots(player, ItemId.Material, amount) != 0) return;
-                            var lastMulti = organizationData.MaterialsMultiplier();
-                            organizationData.Materials -= amount;
-                            var newMulti = organizationData.MaterialsMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Materials, newMulti);
+                            if (item == "mats")
+                            {
+                                if (Chars.Repository.isFreeSlots(player, ItemId.Material, amount) != 0) return;
+                                var lastMulti = organizationData.MaterialsMultiplier();
+                                organizationData.Materials -= amount;
+                                var newMulti = organizationData.MaterialsMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Materials, newMulti);
                             
-                            Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMats, $"Взял со склада материалы (x{amount})");
-                        }
-                        else if (item == "drugs")
-                        {
-                            if (Chars.Repository.isFreeSlots(player, ItemId.Drugs, amount) != 0) return;
-                            var lastMulti = organizationData.DrugsMultiplier();
-                            organizationData.Drugs -= amount;
-                            var newMulti = organizationData.DrugsMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Drugs, newMulti);
+                                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Material, amount);
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMats, $"Взял со склада материалы (x{amount})");
+                            }
+                            else if (item == "drugs")
+                            {
+                                if (Chars.Repository.isFreeSlots(player, ItemId.Drugs, amount) != 0) return;
+                                var lastMulti = organizationData.DrugsMultiplier();
+                                organizationData.Drugs -= amount;
+                                var newMulti = organizationData.DrugsMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Drugs, newMulti);
                             
-                            Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeDrugs, $"Взял со склада наркотики (x{amount})");
-                        }
-                        else if (item == "money")
-                        {
-                            var lastMulti = organizationData.MoneyMultiplier();
-                            organizationData.Money -= amount;
-                            var newMulti = organizationData.MoneyMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Money, newMulti);
+                                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.Drugs, amount);
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeDrugs, $"Взял со склада наркотики (x{amount})");
+                            }
+                            else if (item == "money")
+                            {
+                                var lastMulti = organizationData.MoneyMultiplier();
+                                organizationData.Money -= amount;
+                                var newMulti = organizationData.MoneyMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.Money, newMulti);
                             
-                            MoneySystem.Wallet.Change(player, amount);
-                            GameLog.Money($"org({organizationData.Id})", $"player({characterData.UUID})", amount, $"takeStock");
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMoney, $"Взял со склада деньги (${MoneySystem.Wallet.Format(amount)})");
-                        }
-                        else if (item == "medkits")
-                        {
-                            if (Chars.Repository.isFreeSlots(player, ItemId.HealthKit, amount) != 0) return;
-                            var lastMulti = organizationData.MedKitsMultiplier();
-                            organizationData.MedKits -= amount;
-                            var newMulti = organizationData.MedKitsMultiplier();
-                            if (lastMulti != newMulti) 
-                                UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.MedKits, newMulti);
+                                MoneySystem.Wallet.Change(player, amount);
+                                GameLog.Money($"org({organizationData.Id})", $"player({characterData.UUID})", amount, $"takeStock");
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMoney, $"Взял со склада деньги (${MoneySystem.Wallet.Format(amount)})");
+                            }
+                            else if (item == "medkits")
+                            {
+                                if (Chars.Repository.isFreeSlots(player, ItemId.HealthKit, amount) != 0) return;
+                                var lastMulti = organizationData.MedKitsMultiplier();
+                                organizationData.MedKits -= amount;
+                                var newMulti = organizationData.MedKitsMultiplier();
+                                if (lastMulti != newMulti) 
+                                    UpdateForMembers(organizationData.Id, OrganizationOfficeTypeUpdate.MedKits, newMulti);
                             
-                            Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
-                            Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMedkits, $"Взял со склада аптечки (x{amount})");
+                                Chars.Repository.AddNewItem(player, $"char_{characterData.UUID}", "inventory", ItemId.HealthKit, amount);
+                                Table.Logs.Repository.AddLogs(player, OrganizationLogsType.TakeMedkits, $"Взял со склада аптечки (x{amount})");
+                            }
                         }
                         //GameLog.Stock(cdata.FractionID, cdata.UUID, player.Name, item, amount, "out");
                         Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, $"На складе осталось {stockContains - amount}, у Вас {playerHave + amount}", 3000);

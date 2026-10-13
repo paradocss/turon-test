@@ -100,6 +100,8 @@ namespace NeptuneEvo.Players.Models
         public List<RouletteData> RouletteData { get; set; } = new List<RouletteData>();
         public ChangeAutoNumber ChangeAutoNumber { get; set; } = null;
         public int SappeData { get; set; } = -1;
+        public SapperGameData SapperGame { get; set; } = null;
+        public DateTime SapperAntiFlood { get; set; } = DateTime.MinValue;
         public string AnimationUse { get; set; } = null;
         public KilledData KilledData { get; set; } = new KilledData();
         public ItemsTrade ItemsTrade { get; set; } = null;

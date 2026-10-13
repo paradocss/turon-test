@@ -8404,8 +8404,51 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
 
 
         #region Донат сапер
-        [RemoteEvent("server.sapper.bet")]
-        public static void SappeGame(ExtPlayer player, int amount)
+        // «Сапёр»: вся логика на сервере, клиент присылает только ставку, индекс клетки и «Забрать».
+        // Поле: SapperGameData.Rows рядов по SapperGameData.Columns клеток, в каждом ряду одна мина.
+        // Мины генерируются RandomNumberGenerator и до конца партии клиенту не отправляются
+        // (раскрывается только мина уже пройденного ряда).
+        // Протокол:
+        //   C->S server.sapper.start(bet)      — проверка ставки, списание RB, генерация мин
+        //   C->S server.sapper.open(cellIndex) — cellIndex = row * Columns + col, разрешён только текущий ряд
+        //   C->S server.sapper.cashout()       — забрать выигрыш (если не пройдено ни одного ряда — возврат ставки)
+        //   S->C client.sapper.game(bet)
+        //   S->C client.sapper.safe(row, col, mineCol, opened, win)
+        //   S->C client.sapper.end(result, win, minesCsv, row, col) — result: 0 проигрыш, 1 выигрыш, 2 возврат ставки
+        // Смерть/выход с активной партией: пройден хотя бы один ряд — автоматически «Забрать»,
+        // иначе ставка возвращается (о поле клиент ещё ничего не узнал, риска не было).
+        private const int SapperBetMin = 10;
+        private const int SapperBetMax = 5000;
+        private const int SapperMaxPayout = 15000;
+        private const int SapperCooldownMs = 200;
+
+        // Множитель после N пройденных рядов (шанс пройти ряд 4/5, т.е. честный x1.25 за ряд — таблица ниже честной)
+        private static readonly double[] SappeCoef = { 1.1, 1.2, 1.4, 1.6, 2.0, 2.5, 3.0 };
+
+        private static int SapperPayout(SapperGameData game)
+        {
+            if (game.Opened <= 0) return 0;
+            int idx = Math.Min(game.Opened, SappeCoef.Length) - 1;
+            long win = (long)Math.Round(game.Bet * SappeCoef[idx]);
+            return (int)Math.Min(win, SapperMaxPayout);
+        }
+
+        private static bool SapperFlood(SessionData sessionData)
+        {
+            var now = DateTime.Now;
+            if (sessionData.SapperAntiFlood > now) return true;
+            sessionData.SapperAntiFlood = now.AddMilliseconds(SapperCooldownMs);
+            return false;
+        }
+
+        private static void SapperLog(ExtPlayer player, string text)
+        {
+            var characterData = player.GetCharacterData();
+            GameLog.AddInfo($"(Sapper) player({(characterData != null ? characterData.UUID : -1)}) {text}");
+        }
+
+        [RemoteEvent("server.sapper.start")]
+        public static void SapperStart(ExtPlayer player, int bet)
         {
             try
             {
@@ -8414,66 +8457,139 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
 
                 var sessionData = player.GetSessionData();
                 if (sessionData == null) return;
-                if (sessionData.SappeData != -1) return;
-                // disabled: the payout multiplier is reported by the client (server.sapper.end), so any player
-                // could always claim x3. Re-enable only after the board is generated and validated server-side.
-                Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, "Мини-игра «Сапёр» временно недоступна", 3000);
-                return;
-                if (amount <= 0) return; // отрицательная ставка начисляла RedBucks
-                else if (accountData.RedBucks < amount)
+                if (SapperFlood(sessionData)) return;
+                if (sessionData.SapperGame != null || sessionData.SappeData != -1)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "У вас уже идёт игра в «Сапёр»", 3000);
+                    return;
+                }
+                if (bet < SapperBetMin || bet > SapperBetMax)
+                {
+                    Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, $"Ставка должна быть от {SapperBetMin} до {SapperBetMax} RB", 3000);
+                    return;
+                }
+                if (accountData.RedBucks < bet)
                 {
                     Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NetRB), 3000);
                     return;
                 }
-                UpdateData.RedBucks(player, -amount, msg: "Мини - игра «Сапёр»");
-                sessionData.SappeData = amount;
-                Trigger.ClientEvent(player, "client.sapper.game", amount);
 
+                var game = new SapperGameData { Bet = bet };
+                for (int row = 0; row < SapperGameData.Rows; row++)
+                    game.Mines[row] = System.Security.Cryptography.RandomNumberGenerator.GetInt32(SapperGameData.Columns);
+
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    UpdateData.RedBucks(player, -bet, msg: "Мини - игра «Сапёр»");
+                    sessionData.SappeData = bet;
+                    sessionData.SapperGame = game;
+                }
+                SapperLog(player, $"start bet {bet}");
+                Trigger.ClientEvent(player, "client.sapper.game", bet);
             }
             catch (Exception e)
             {
-                Log.Write($"SappeGame Exception: {e.ToString()}");
+                Log.Write($"SapperStart Exception: {e.ToString()}");
             }
         }
-        private static List<float> SappeCoef = new List<float>()
-        {
-            1.1f,
-            1.2f,
-            1.4f,
-            1.6f,
-            2.0f,
-            2.5f,
-            3.0f,
-        };
 
-        [RemoteEvent("server.sapper.end")]
-        public static void SappeEnd(ExtPlayer player, int type)
+        [RemoteEvent("server.sapper.open")]
+        public static void SapperOpen(ExtPlayer player, int cellIndex)
         {
-            var accountData = player.GetAccountData();
-            if (accountData == null) return;
-            var sessionData = player.GetSessionData();
-            if (sessionData == null) return;
-            BattlePass.Repository.UpdateReward(player, 3);
             try
             {
-                if (sessionData.SappeData == -1) return;
-                if (type != -2)
+                var sessionData = player.GetSessionData();
+                if (sessionData == null) return;
+                var game = sessionData.SapperGame;
+                if (game == null) return;
+                if (SapperFlood(sessionData)) return;
+                if (cellIndex < 0 || cellIndex >= SapperGameData.Rows * SapperGameData.Columns) return;
+
+                lock (game.Lock)
                 {
-                    if (type <= 0 || type > SappeCoef.Count) UpdateData.RedBucks(player, sessionData.SappeData, msg: LangFunc.GetText(LangType.Ru, DataName.SapperGame));
-                    else 
+                    if (game.Finished) return;
+                    int row = cellIndex / SapperGameData.Columns;
+                    int col = cellIndex % SapperGameData.Columns;
+                    if (row != game.Opened) return; // только текущий ряд: повторы и чужие ряды отбрасываются
+
+                    if (game.Mines[row] == col)
                     {
-                        int winrb = Convert.ToInt32(sessionData.SappeData * SappeCoef[type - 1]);
-                        UpdateData.RedBucks(player, winrb, msg: LangFunc.GetText(LangType.Ru, DataName.SapperGameWin));
-                        Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.SappWin, winrb), DateTime.Now);
+                        SapperFinish(player, sessionData, game, 0, row, col, true);
+                        return;
                     }
+                    game.Opened++;
+                    Trigger.ClientEvent(player, "client.sapper.safe", row, col, game.Mines[row], game.Opened, SapperPayout(game));
+                    if (game.Opened >= SapperGameData.Rows)
+                        SapperFinish(player, sessionData, game, 1, row, col, true);
                 }
-                sessionData.SappeData = -1;
             }
             catch (Exception e)
             {
-                sessionData.SappeData = -1;
-                Log.Write($"SappeEnd Exception: {e.ToString()}");
+                Log.Write($"SapperOpen Exception: {e.ToString()}");
             }
+        }
+
+        [RemoteEvent("server.sapper.cashout")]
+        public static void SapperCashout(ExtPlayer player)
+        {
+            try
+            {
+                var sessionData = player.GetSessionData();
+                if (sessionData == null) return;
+                SapperSettle(player, sessionData, true);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"SapperCashout Exception: {e.ToString()}");
+            }
+        }
+
+        /// <summary>
+        /// Закрыть активную партию в пользу игрока: выплата за пройденные ряды или возврат ставки, если рядов нет
+        /// </summary>
+        private static void SapperSettle(ExtPlayer player, SessionData sessionData, bool online)
+        {
+            var game = sessionData.SapperGame;
+            if (game == null)
+            {
+                sessionData.SappeData = -1;
+                return;
+            }
+            lock (game.Lock)
+            {
+                if (game.Finished) return;
+                SapperFinish(player, sessionData, game, game.Opened > 0 ? 1 : 2, -1, -1, online);
+            }
+        }
+
+        /// <summary>
+        /// result: 0 — проигрыш, 1 — выигрыш, 2 — возврат ставки. Вызывать под game.Lock
+        /// </summary>
+        private static void SapperFinish(ExtPlayer player, SessionData sessionData, SapperGameData game, int result, int row, int col, bool online)
+        {
+            game.Finished = true;
+            sessionData.SapperGame = null;
+            sessionData.SappeData = -1;
+
+            int win = 0;
+            if (result == 1) win = SapperPayout(game);
+            else if (result == 2) win = game.Bet;
+
+            if (win > 0)
+            {
+                using (Persistence.PersistenceService.Atomic())
+                {
+                    UpdateData.RedBucks(player, win, msg: LangFunc.GetText(LangType.Ru, result == 1 ? DataName.SapperGameWin : DataName.SapperGameGetBack));
+                }
+            }
+            string resultName = result == 0 ? "lose" : (result == 1 ? "win" : "refund");
+            SapperLog(player, $"end {resultName} bet {game.Bet} rows {game.Opened} payout {win}{(online ? "" : " (disconnect)")} mines {string.Join(",", game.Mines)}");
+
+            if (!online) return;
+            if (result != 2) BattlePass.Repository.UpdateReward(player, 3);
+            if (result == 1 && win > 0)
+                Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.RedAge, LangFunc.GetText(LangType.Ru, DataName.SappWin, win), DateTime.Now);
+            Trigger.ClientEvent(player, "client.sapper.end", result, win, string.Join(",", game.Mines), row, col);
         }
 
         [ServerEvent(Event.PlayerDeath)]
@@ -8483,8 +8599,8 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
             {
                 var sessionData = player.GetSessionData();
                 if (sessionData == null) return;
-                else if (sessionData.SappeData == -1) return;
-                SappeEnd(player, -1);
+                else if (sessionData.SapperGame == null) return;
+                SapperSettle(player, sessionData, true);
             }
             catch (Exception e)
             {
@@ -8495,17 +8611,9 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
         {
             try
             {
-                var accountData = player.GetAccountData();
-                if (accountData == null) return;
-
                 var sessionData = player.GetSessionData();
                 if (sessionData == null) return;
-
-                if (sessionData.SappeData != -1)
-                {
-                    UpdateData.RedBucks(player, sessionData.SappeData, msg: LangFunc.GetText(LangType.Ru, DataName.SapperGameGetBack));
-                    sessionData.SappeData = -1;
-                }
+                SapperSettle(player, sessionData, false);
             }
             catch (Exception e)
             {

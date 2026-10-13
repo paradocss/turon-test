@@ -75874,34 +75874,34 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[17] = list[i];
-	child_ctx[19] = i;
+	child_ctx[24] = list[i];
+	child_ctx[26] = i;
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[20] = list[i];
-	child_ctx[22] = i;
+	child_ctx[27] = list[i];
+	child_ctx[29] = i;
 	return child_ctx;
 }
 
-// (204:32) {#each items as slot, indexSlot}
+// (185:32) {#each items as slot, indexSlot}
 function create_each_block_1(ctx) {
 	let li;
 	let mounted;
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[12](/*index*/ ctx[19], /*indexSlot*/ ctx[22]);
+		return /*click_handler*/ ctx[13](/*index*/ ctx[26], /*indexSlot*/ ctx[29]);
 	}
 
 	return {
 		c() {
 			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[20] === false);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[20] === true);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[20] === 9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[27] === false);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[27] === true);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[27] === 9);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
@@ -75915,15 +75915,15 @@ function create_each_block_1(ctx) {
 			ctx = new_ctx;
 
 			if (dirty & /*SlotListToggled*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[20] === false);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "checked", /*slot*/ ctx[27] === false);
 			}
 
 			if (dirty & /*SlotListToggled*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[20] === true);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "success", /*slot*/ ctx[27] === true);
 			}
 
 			if (dirty & /*SlotListToggled*/ 2) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[20] === 9);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "mine", /*slot*/ ctx[27] === 9);
 			}
 		},
 		d(detaching) {
@@ -75934,17 +75934,17 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (198:20) {#each SlotListToggled as items, index}
+// (179:20) {#each SlotListToggled as items, index}
 function create_each_block(ctx) {
 	let li;
 	let div;
-	let t0_value = /*SlotListCoef*/ ctx[6][/*index*/ ctx[19]] + "";
+	let t0_value = /*SlotListCoef*/ ctx[7][/*index*/ ctx[26]] + "";
 	let t0;
 	let t1;
 	let t2;
 	let ul;
 	let t3;
-	let each_value_1 = /*items*/ ctx[17];
+	let each_value_1 = /*items*/ ctx[24];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value_1.length; i += 1) {
@@ -75966,9 +75966,9 @@ function create_each_block(ctx) {
 
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[19]] === true);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[19]] === false);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[19]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === true);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === false);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[26]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "items");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", "group");
 		},
@@ -75990,19 +75990,19 @@ function create_each_block(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty & /*SlotToggled*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[19]] === true);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "success", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === true);
 			}
 
 			if (dirty & /*SlotToggled*/ 4) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[19]] === false);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "fail", /*SlotToggled*/ ctx[2][/*index*/ ctx[26]] === false);
 			}
 
 			if (dirty & /*SelectSlot*/ 8) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[19]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "half", /*SelectSlot*/ ctx[3] === /*index*/ ctx[26]);
 			}
 
-			if (dirty & /*SlotListToggled, onSlotUse*/ 130) {
-				each_value_1 = /*items*/ ctx[17];
+			if (dirty & /*SlotListToggled, onSlotUse*/ 258) {
+				each_value_1 = /*items*/ ctx[24];
 				let i;
 
 				for (i = 0; i < each_value_1.length; i += 1) {
@@ -76031,7 +76031,7 @@ function create_each_block(ctx) {
 	};
 }
 
-// (219:20) {:else}
+// (200:20) {:else}
 function create_else_block(ctx) {
 	let div;
 	let mounted;
@@ -76047,7 +76047,7 @@ function create_else_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*click_handler_1*/ ctx[15]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*onCashout*/ ctx[11]);
 				mounted = true;
 			}
 		},
@@ -76060,7 +76060,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (217:20) {#if IsGame == false}
+// (198:20) {#if IsGame == false}
 function create_if_block(ctx) {
 	let div;
 	let mounted;
@@ -76076,7 +76076,7 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*onStartGame*/ ctx[9]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*onStartGame*/ ctx[10]);
 				mounted = true;
 			}
 		},
@@ -76110,17 +76110,13 @@ function create_fragment(ctx) {
 	let t8;
 	let t9;
 	let span1;
-	let t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*$accountRedbucks*/ ctx[5]) + "";
+	let t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*$accountRedbucks*/ ctx[6]) + "";
 	let t10;
 	let t11;
 	let t12;
 	let div3;
 	let div2;
-
-	let t13_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*SelectSlot*/ ctx[3] < 1
-	? 0
-	: Math.round(/*inputCash*/ ctx[0] * /*SlotListCoef*/ ctx[6][/*SelectSlot*/ ctx[3] - 1])) + "";
-
+	let t13_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*CurrentWin*/ ctx[5]) + "";
 	let t13;
 	let t14;
 	let t15;
@@ -76263,22 +76259,19 @@ function create_fragment(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[13]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[14]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", /*onExit*/ ctx[10])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[14]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[15]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div4, "click", /*onExit*/ ctx[12])
 				];
 
 				mounted = true;
 			}
 		},
 		p(ctx, [dirty]) {
-			if (dirty & /*$accountRedbucks*/ 32 && t10_value !== (t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*$accountRedbucks*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
+			if (dirty & /*$accountRedbucks*/ 64 && t10_value !== (t10_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*$accountRedbucks*/ ctx[6]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
+			if (dirty & /*CurrentWin*/ 32 && t13_value !== (t13_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*CurrentWin*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, t13_value);
 
-			if (dirty & /*SelectSlot, inputCash*/ 9 && t13_value !== (t13_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", /*SelectSlot*/ ctx[3] < 1
-			? 0
-			: Math.round(/*inputCash*/ ctx[0] * /*SlotListCoef*/ ctx[6][/*SelectSlot*/ ctx[3] - 1])) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t13, t13_value);
-
-			if (dirty & /*SlotListToggled, onSlotUse, SlotToggled, SelectSlot, SlotListCoef*/ 206) {
+			if (dirty & /*SlotListToggled, onSlotUse, SlotToggled, SelectSlot, SlotListCoef*/ 398) {
 				each_value = /*SlotListToggled*/ ctx[1];
 				let i;
 
@@ -76335,15 +76328,11 @@ function create_fragment(ctx) {
 
 const betMin = 10;
 const betMax = 5000;
-
-function randomInteger(min, max) {
-	const rand = min + Math.random() * (max - min);
-	return Math.round(rand);
-}
+const Columns = 5;
 
 function instance($$self, $$props, $$invalidate) {
 	let $accountRedbucks;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(5, $accountRedbucks = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_account__WEBPACK_IMPORTED_MODULE_4__.accountRedbucks, $$value => $$invalidate(6, $accountRedbucks = $$value));
 	let inputCash = "10";
 
 	let SlotListToggled = [
@@ -76371,65 +76360,36 @@ function instance($$self, $$props, $$invalidate) {
 	//0,
 
 	let SelectSlot = -1;
+
+	// только для отображения, должно совпадать с SappeCoef на сервере
 	const SlotListCoef = [1.1, 1.2, 1.4, 1.6, 2, 2.5, 3];
+
+	// Поле и выигрыш считает сервер: здесь только отрисовка того, что он прислал
+	const Rows = SlotListToggled.length;
+
 	let IsGame = false;
+	let IsPending = false;
+	let CurrentWin = 0;
+	let pendingTimer = null;
+
+	const resetBoard = () => {
+		$$invalidate(1, SlotListToggled = SlotListToggled.map(items => items.map(() => false)));
+		$$invalidate(2, SlotToggled = SlotToggled.map(() => -1));
+	};
+
+	const fillRow = (row, mineCol) => {
+		$$invalidate(1, SlotListToggled[row] = SlotListToggled[row].map((_, i) => i === mineCol ? 9 : true), SlotListToggled);
+	};
 
 	const onSlotUse = (sSlot, index) => {
-		if (IsGame !== true) return; else if (sSlot !== SelectSlot) return;
-		const rand = randomInteger(0, 100);
-		$$invalidate(1, SlotListToggled[sSlot][index] = rand < 80 ? true : 9, SlotListToggled);
+		if (IsGame !== true || IsPending) return; else if (sSlot !== SelectSlot) return;
+		IsPending = true;
 
-		if (SlotListToggled[sSlot][index] === true) {
-			let arrayIndex = [];
+		// сервер может отбросить клик (антифлуд) — не блокируем поле навсегда
+		clearTimeout(pendingTimer);
 
-			for (let i = 0; i < 5; i++) {
-				if (i !== index) arrayIndex.push(i);
-			}
-
-			let mineIndex = arrayIndex[randomInteger(0, 3)];
-			let listData = SlotListToggled[sSlot];
-
-			for (let i = 0; i < 5; i++) {
-				if (listData[i] === false) {
-					listData[i] = mineIndex !== i ? true : 9;
-				}
-			}
-
-			$$invalidate(1, SlotListToggled[sSlot] = listData, SlotListToggled);
-			$$invalidate(2, SlotToggled[sSlot] = true, SlotToggled);
-			if ($$invalidate(3, ++SelectSlot) >= SlotListToggled.length) onGetWin(SelectSlot);
-		} else {
-			let listData = SlotListToggled[sSlot];
-
-			for (let i = 0; i < 5; i++) {
-				if (listData[i] === false) {
-					listData[i] = true;
-				}
-			}
-
-			$$invalidate(1, SlotListToggled[sSlot] = listData, SlotListToggled);
-
-			//
-			listData = SlotListToggled;
-
-			for (let s = SelectSlot + 1; s < SlotListToggled.length; s++) {
-				const mineIndex = randomInteger(0, 4);
-
-				for (let i = 0; i < 5; i++) {
-					if (listData[s][i] === false) {
-						listData[s][i] = mineIndex !== i ? true : 9;
-					}
-				}
-			}
-
-			$$invalidate(1, SlotListToggled = listData);
-
-			//
-			$$invalidate(2, SlotToggled[sSlot] = false, SlotToggled);
-
-			onGetWin(-2);
-			window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000);
-		}
+		pendingTimer = setTimeout(() => IsPending = false, 1000);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.open", sSlot * Columns + index);
 	};
 
 	const onHandleInput = (value, num) => {
@@ -76439,7 +76399,7 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const onStartGame = () => {
-		if (IsGame !== false) return; else if (Number(inputCash) > Number($accountRedbucks)) {
+		if (IsGame !== false || IsPending) return; else if (Number(inputCash) > Number($accountRedbucks)) {
 			$$invalidate(0, inputCash = $accountRedbucks);
 			window.notificationAdd(4, 9, `У Вас нет столько RB!`, 3000);
 			return;
@@ -76453,62 +76413,65 @@ function instance($$self, $$props, $$invalidate) {
 			return;
 		}
 
-		//IsGame = true;//
-		//SelectSlot = 0;//
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.bet", Number(inputCash));
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.start", Number(inputCash));
 	};
 
 	const startGame = bet => {
+		resetBoard();
 		$$invalidate(0, inputCash = bet);
-		$$invalidate(4, IsGame = true); //
-		$$invalidate(3, SelectSlot = 0); //
+		$$invalidate(5, CurrentWin = 0);
+		IsPending = false;
+		$$invalidate(4, IsGame = true);
+		$$invalidate(3, SelectSlot = 0);
 		window.notificationAdd(4, 9, `Игра началась`, 3000);
 	};
 
+	const onSafe = (row, col, mineCol, opened, win) => {
+		IsPending = false;
+		if (row < 0 || row >= Rows) return;
+		fillRow(row, mineCol);
+		$$invalidate(2, SlotToggled[row] = true, SlotToggled);
+		$$invalidate(3, SelectSlot = opened);
+		$$invalidate(5, CurrentWin = win);
+	};
+
+	const onEnd = (result, win, mines, row, col) => {
+		const mineList = String(mines).split(",").map(Number);
+
+		for (let r = 0; r < Rows; r++) {
+			if (SlotToggled[r] === -1 && mineList[r] >= 0) fillRow(r, mineList[r]);
+		}
+
+		if (result === 0 && row >= 0 && row < Rows) $$invalidate(2, SlotToggled[row] = false, SlotToggled);
+		if (result === 0) window.notificationAdd(4, 9, `К сожалению, вы проиграли.`, 3000); else if (result === 1) window.notificationAdd(4, 9, `Игра закончилась, вы выиграли ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", win)} RB`, 3000); else window.notificationAdd(4, 9, `Ставка возвращена`, 3000);
+		$$invalidate(5, CurrentWin = result === 1 ? win : 0);
+		$$invalidate(4, IsGame = false);
+		IsPending = false;
+		$$invalidate(3, SelectSlot = -1);
+	};
+
+	const onCashout = () => {
+		if (IsGame !== true) return;
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.cashout");
+	};
+
 	window.events.addEvent("cef.sapper.game", startGame);
+	window.events.addEvent("cef.sapper.safe", onSafe);
+	window.events.addEvent("cef.sapper.end", onEnd);
 
 	(0,svelte__WEBPACK_IMPORTED_MODULE_7__.onDestroy)(() => {
-		if (IsGame === -1) (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.end", Number(SelectSlot)); else if (IsGame === true) (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.end", -1);
+		clearTimeout(pendingTimer);
+
+		// выход из окна с активной игрой = «Забрать» (сервер сам решит: выплата или возврат ставки)
+		if (IsGame === true) (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.cashout");
+
 		window.events.removeEvent("cef.sapper.game", startGame);
+		window.events.removeEvent("cef.sapper.safe", onSafe);
+		window.events.removeEvent("cef.sapper.end", onEnd);
 	});
 
 	const onExit = () => {
 		window.router.setView('DonateMain');
-	};
-
-	const onGetWin = type => {
-		if (type > 0) window.notificationAdd(
-			4,
-			9,
-			`Игра закончилась, вы выиграли ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_3__.format)("money", type < 1
-			? 0
-			: Math.round(inputCash * SlotListCoef[type - 1]))} RB`,
-			3000
-		);
-
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)("client.sapper.end", type);
-		$$invalidate(4, IsGame = false);
-		$$invalidate(3, SelectSlot = -1); //
-
-		$$invalidate(2, SlotToggled = [-1, -1, -1, -1, -1, -1, -1]); //0,
-		//0,
-		//0,
-		//0,
-		//0,
-		//0,
-		//0,
-
-		let listData = SlotListToggled;
-
-		for (let s = 0; s < SlotListToggled.length; s++) {
-			for (let i = 0; i < 5; i++) {
-				if (listData[s][i] !== false) {
-					listData[s][i] = false;
-				}
-			}
-		}
-
-		$$invalidate(1, SlotListToggled = listData);
 	};
 
 	const click_handler = (index, indexSlot) => onSlotUse(index, indexSlot);
@@ -76519,7 +76482,6 @@ function instance($$self, $$props, $$invalidate) {
 	}
 
 	const input_handler = event => onHandleInput(event.target.value, 10);
-	const click_handler_1 = () => onGetWin(SelectSlot);
 
 	return [
 		inputCash,
@@ -76527,17 +76489,17 @@ function instance($$self, $$props, $$invalidate) {
 		SlotToggled,
 		SelectSlot,
 		IsGame,
+		CurrentWin,
 		$accountRedbucks,
 		SlotListCoef,
 		onSlotUse,
 		onHandleInput,
 		onStartGame,
+		onCashout,
 		onExit,
-		onGetWin,
 		click_handler,
 		input_input_handler,
-		input_handler,
-		click_handler_1
+		input_handler
 	];
 }
 

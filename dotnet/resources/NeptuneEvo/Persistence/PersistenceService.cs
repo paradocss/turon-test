@@ -15,8 +15,8 @@ namespace NeptuneEvo.Persistence
     /// <summary>
     /// Write-behind сервис почти мгновенного сохранения критичных данных.
     ///
-    /// Любое изменение денег (наличные / банк), RedBucks, предметов, владельцев домов/бизнесов/гаражей
-    /// и владельца авто помечается "грязным". Фоновый поток раз в FlushIntervalMs (или сразу по RequestFlush)
+    /// Любое изменение денег (наличные / банк), RedBucks, предметов, владельцев домов/бизнесов/гаражей,
+    /// владельца авто и складов фракций/организаций (деньги, наркотики, материалы, аптечки, руда), складов клубов (алкоголь) помечается "грязным". Фоновый поток раз в FlushIntervalMs (или сразу по RequestFlush)
     /// забирает весь набор изменений и пишет его в БД ОДНОЙ транзакцией узкими UPDATE-ами.
     ///
     /// Атомарность передач: изменения обеих сторон, сделанные внутри using (PersistenceService.Atomic()),
@@ -46,6 +46,30 @@ namespace NeptuneEvo.Persistence
             public string Holder;
         }
 
+        private class StockSnapshot
+        {
+            public int Id;
+            public int Money;
+            public int Drugs;
+            public int Materials;
+            public int MedKits;
+            // только для фракций
+            public int CoalOre;
+            public int IronOre;
+            public int SulfurOre;
+            public int PreciousOre;
+        }
+
+        private class ClubStockSnapshot
+        {
+            public int Id;
+            public int Materials;
+            public int Alco1;
+            public int Alco2;
+            public int Alco3;
+            public int PriceModifier;
+        }
+
         private class FlushBatch
         {
             public List<KeyValuePair<int, long>> Money = new List<KeyValuePair<int, long>>();
@@ -57,6 +81,9 @@ namespace NeptuneEvo.Persistence
             public List<Houses.Garage> Garages = new List<Houses.Garage>();
             public List<Core.Business> Businesses = new List<Core.Business>();
             public List<BankSnapshot> Banks = new List<BankSnapshot>();
+            public List<StockSnapshot> FractionStocks = new List<StockSnapshot>();
+            public List<StockSnapshot> OrganizationStocks = new List<StockSnapshot>();
+            public List<ClubStockSnapshot> ClubStocks = new List<ClubStockSnapshot>();
             public List<KeyValuePair<(string, int), int>> CaseOwned = new List<KeyValuePair<(string, int), int>>();
             public List<KeyValuePair<string, (int, string)>> CaseStates = new List<KeyValuePair<string, (int, string)>>();
             public List<KeyValuePair<string, CaseWins>> CaseWinInserts = new List<KeyValuePair<string, CaseWins>>();
@@ -65,7 +92,7 @@ namespace NeptuneEvo.Persistence
             public bool IsEmpty =>
                 Money.Count == 0 && RedBucks.Count == 0 && ItemUpdates.Count == 0 && ItemDeletes.Count == 0 &&
                 VehicleHolders.Count == 0 && Houses.Count == 0 && Garages.Count == 0 && Businesses.Count == 0 &&
-                Banks.Count == 0 && CaseOwned.Count == 0 && CaseStates.Count == 0 &&
+                Banks.Count == 0 && FractionStocks.Count == 0 && OrganizationStocks.Count == 0 && ClubStocks.Count == 0 && CaseOwned.Count == 0 && CaseStates.Count == 0 &&
                 CaseWinInserts.Count == 0 && CaseWinDeletes.Count == 0;
         }
 
@@ -313,7 +340,47 @@ namespace NeptuneEvo.Persistence
                    MoneySystem.Bank.Accounts.Values.Any(b => b.IsSave) ||
                    NeptuneEvo.Houses.HouseManager.Houses.ToList().Any(h => h != null && h.IsSave) ||
                    NeptuneEvo.Houses.GarageManager.Garages.Values.ToList().Any(g => g != null && g.IsSave) ||
-                   Core.BusinessManager.BizList.Values.Any(b => b.IsSave);
+                   Core.BusinessManager.BizList.Values.Any(b => b.IsSave) ||
+                   GetFractionsList().Any(f => f.IsSaveStock) ||
+                   GetOrganizationsList().Any(o => o.IsSaveStock) ||
+                   GetClubStocksList().Any(c => c.Value.IsSave);
+        }
+
+        private static List<KeyValuePair<int, Fractions.AlcoFabrication.Stock>> GetClubStocksList()
+        {
+            try
+            {
+                return Fractions.AlcoFabrication.ClubsStocks.Where(c => c.Value != null).ToList();
+            }
+            catch (InvalidOperationException)
+            {
+                return new List<KeyValuePair<int, Fractions.AlcoFabrication.Stock>>();
+            }
+        }
+
+        // Словари фракций/организаций - обычные Dictionary (main-поток), копируем с защитой от одновременного изменения.
+        private static List<Fractions.Models.FractionData> GetFractionsList()
+        {
+            try
+            {
+                return Fractions.Manager.Fractions.Values.Where(f => f != null).ToList();
+            }
+            catch (InvalidOperationException)
+            {
+                return new List<Fractions.Models.FractionData>(); // возьмём в следующий раз
+            }
+        }
+
+        private static List<Organizations.Models.OrganizationData> GetOrganizationsList()
+        {
+            try
+            {
+                return Organizations.Manager.GetOrganizationsList().Where(o => o != null).ToList();
+            }
+            catch (InvalidOperationException)
+            {
+                return new List<Organizations.Models.OrganizationData>();
+            }
         }
 
         private static List<KeyValuePair<TKey, TValue>> Drain<TKey, TValue>(ConcurrentDictionary<TKey, TValue> dict)
@@ -361,6 +428,9 @@ namespace NeptuneEvo.Persistence
                 .Where(b => b.IsSave)
                 .Take(MaxPropertyPerFlush)
                 .ToList();
+            var fractions = GetFractionsList();
+            var organizations = GetOrganizationsList();
+            var clubStocks = GetClubStocksList();
 
             BatchLock.EnterWriteLock();
             try
@@ -404,6 +474,54 @@ namespace NeptuneEvo.Persistence
                         holder = bank.Holder;
                     }
                     batch.Banks.Add(new BankSnapshot { Id = bank.ID, Balance = bank.Balance, Holder = holder });
+                }
+
+                // Склады фракций/организаций: флаг сбрасываем ДО чтения значений (новое изменение снова поставит флаг)
+                foreach (var fractionData in fractions)
+                {
+                    if (!fractionData.IsSaveStock) continue;
+                    fractionData.IsSaveStock = false;
+                    batch.FractionStocks.Add(new StockSnapshot
+                    {
+                        Id = fractionData.Id,
+                        Money = fractionData.Money,
+                        Drugs = fractionData.Drugs,
+                        Materials = fractionData.Materials,
+                        MedKits = fractionData.MedKits,
+                        CoalOre = fractionData.CoalOre,
+                        IronOre = fractionData.IronOre,
+                        SulfurOre = fractionData.SulfurOre,
+                        PreciousOre = fractionData.PreciousOre
+                    });
+                }
+                foreach (var organizationData in organizations)
+                {
+                    if (!organizationData.IsSaveStock) continue;
+                    organizationData.IsSaveStock = false;
+                    batch.OrganizationStocks.Add(new StockSnapshot
+                    {
+                        Id = organizationData.Id,
+                        Money = organizationData.Money,
+                        Drugs = organizationData.Drugs,
+                        Materials = organizationData.Materials,
+                        MedKits = organizationData.MedKits
+                    });
+                }
+                // Склады клубов (алкоголь)
+                foreach (var club in clubStocks)
+                {
+                    var stock = club.Value;
+                    if (!stock.IsSave) continue;
+                    stock.IsSave = false;
+                    batch.ClubStocks.Add(new ClubStockSnapshot
+                    {
+                        Id = club.Key,
+                        Materials = stock.Materials,
+                        Alco1 = stock.Alco1,
+                        Alco2 = stock.Alco2,
+                        Alco3 = stock.Alco3,
+                        PriceModifier = Convert.ToInt32(stock.PriceModifier * 100)
+                    });
                 }
             }
             finally
@@ -454,6 +572,47 @@ namespace NeptuneEvo.Persistence
                         update = update.Set(m => m.Holder, holder);
                     }
                     await update.UpdateAsync();
+                }
+
+                foreach (var stock in batch.FractionStocks)
+                {
+                    var id = stock.Id;
+                    await db.Fractions
+                        .Where(f => f.Id == id)
+                        .Set(f => f.Money, stock.Money)
+                        .Set(f => f.Drugs, stock.Drugs)
+                        .Set(f => f.Mats, stock.Materials)
+                        .Set(f => f.Medkits, stock.MedKits)
+                        .Set(f => f.Coalore, stock.CoalOre)
+                        .Set(f => f.Ironore, stock.IronOre)
+                        .Set(f => f.Sulfurore, stock.SulfurOre)
+                        .Set(f => f.Preciousore, stock.PreciousOre)
+                        .UpdateAsync();
+                }
+
+                foreach (var stock in batch.OrganizationStocks)
+                {
+                    var id = stock.Id;
+                    await db.Organizations
+                        .Where(o => o.Organization == id)
+                        .Set(o => o.Money, stock.Money)
+                        .Set(o => o.Drugs, stock.Drugs)
+                        .Set(o => o.Mats, stock.Materials)
+                        .Set(o => o.MedKits, stock.MedKits)
+                        .UpdateAsync();
+                }
+
+                foreach (var club in batch.ClubStocks)
+                {
+                    var id = (uint) club.Id;
+                    await db.Alcoclubs
+                        .Where(a => a.Id == id)
+                        .Set(a => a.Mats, club.Materials)
+                        .Set(a => a.Alco1, club.Alco1)
+                        .Set(a => a.Alco2, club.Alco2)
+                        .Set(a => a.Alco3, club.Alco3)
+                        .Set(a => a.Pricemod, club.PriceModifier)
+                        .UpdateAsync();
                 }
 
                 foreach (var kv in batch.ItemUpdates)
@@ -583,6 +742,23 @@ namespace NeptuneEvo.Persistence
                 data.IsSave = true;
                 if (bank.Holder != null)
                     data.IsSaveHolder = true;
+            }
+            foreach (var stock in batch.FractionStocks)
+            {
+                var fractionData = Fractions.Manager.GetFractionData(stock.Id);
+                if (fractionData != null)
+                    fractionData.IsSaveStock = true;
+            }
+            foreach (var stock in batch.OrganizationStocks)
+            {
+                var organizationData = Organizations.Manager.GetOrganizationData(stock.Id);
+                if (organizationData != null)
+                    organizationData.IsSaveStock = true;
+            }
+            foreach (var club in batch.ClubStocks)
+            {
+                if (Fractions.AlcoFabrication.ClubsStocks.TryGetValue(club.Id, out var stock) && stock != null)
+                    stock.IsSave = true;
             }
         }
 

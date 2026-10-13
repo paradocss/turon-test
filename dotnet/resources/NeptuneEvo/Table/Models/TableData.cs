@@ -15,10 +15,36 @@ namespace NeptuneEvo.Table.Models
         public string Name { get; set; } 
         public int Id { get; set; }
         public bool IsOpenStock { get; set; } = false;
-        public int Drugs { get; set; } = 0;
-        public int Materials { get; set; } = 0;
-        public int MedKits { get; set; } = 0; 
-        public int Money { get; set; } = 0;
+        /// <summary>
+        /// Склад (деньги/наркотики/материалы/аптечки) изменился - сохранится write-behind сервисом (Persistence) в течение ~3 сек.
+        /// Ставится автоматически любым изменением значений ниже.
+        /// </summary>
+        [JsonIgnore]
+        public bool IsSaveStock = false;
+        private int _drugs = 0;
+        private int _materials = 0;
+        private int _medKits = 0;
+        private int _money = 0;
+        public int Drugs
+        {
+            get => _drugs;
+            set { if (_drugs == value) return; _drugs = value; IsSaveStock = true; }
+        }
+        public int Materials
+        {
+            get => _materials;
+            set { if (_materials == value) return; _materials = value; IsSaveStock = true; }
+        }
+        public int MedKits
+        {
+            get => _medKits;
+            set { if (_medKits == value) return; _medKits = value; IsSaveStock = true; }
+        }
+        public int Money
+        {
+            get => _money;
+            set { if (_money == value) return; _money = value; IsSaveStock = true; }
+        }
         public string Discord;
 
         public List<BoardData> BoardsList = new List<BoardData>();
