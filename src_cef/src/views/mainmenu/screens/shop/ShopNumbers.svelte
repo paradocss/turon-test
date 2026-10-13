@@ -25,15 +25,16 @@
     let busy = false;
     let busyTimer = null;
     const setBusy = () => { busy = true; clearTimeout(busyTimer); busyTimer = setTimeout(() => busy = false, 3000); };
+    const onPlate = (json) => {
+        try { st = typeof json === "string" ? JSON.parse(json) : json; } catch (e) { st = null; }
+        busy = false;
+        clearTimeout(busyTimer);
+    };
     onMount(() => {
-        window.events.addEvent("cef.donate.plate", (json) => {
-            try { st = typeof json === "string" ? JSON.parse(json) : json; } catch (e) { st = null; }
-            busy = false;
-            clearTimeout(busyTimer);
-        });
+        window.events.addEvent("cef.donate.plate", onPlate);
         executeClient("client.donate.plate.state");
     });
-    onDestroy(() => { window.events.removeEvent("cef.donate.plate"); clearTimeout(busyTimer); });
+    onDestroy(() => { window.events.removeEvent("cef.donate.plate", onPlate); clearTimeout(busyTimer); });
 
     $: draft = st && st.draft;
     $: letterSets = (st && st.letterSets) || [];

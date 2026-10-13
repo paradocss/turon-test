@@ -552971,14 +552971,24 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 .srv-ui .pl-plate--s,
 .pl-plate--s {
-  --pl-h: calc(1.5 * var(--srv-rem));
-  --pl-fs: calc(1 * var(--srv-rem));
-  border-width: 1px;
+  --pl-h: calc(1.375 * var(--srv-rem));
+  --pl-fs: calc(0.9375 * var(--srv-rem));
+  border-width: 1.5px;
+  border-radius: calc(0.25 * var(--srv-rem));
+  letter-spacing: 0.02em;
 }
-.srv-ui .pl-plate--s .pl-plate__region, .srv-ui .pl-plate--s .pl-plate__flag,
-.pl-plate--s .pl-plate__region,
+.srv-ui .pl-plate--s .pl-plate__region,
+.pl-plate--s .pl-plate__region {
+  border-width: 1.5px;
+  padding: 0 0.3em;
+}
+.srv-ui .pl-plate--s .pl-plate__main,
+.pl-plate--s .pl-plate__main {
+  padding: 0 0.4em;
+}
+.srv-ui .pl-plate--s .pl-plate__flag,
 .pl-plate--s .pl-plate__flag {
-  border-width: 1px;
+  display: none;
 }
 .srv-ui .pl-plate--m,
 .pl-plate--m {
@@ -553762,9 +553772,18 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 .srv-ui .cs-toolbar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   margin-bottom: calc(1 * var(--srv-rem));
+}
+.srv-ui .cs-toolbar > .ui-seg {
+  flex: none;
+  margin: 0 calc(1 * var(--srv-rem)) calc(0.5 * var(--srv-rem)) 0;
+}
+.srv-ui .cs-toolbar > .cs-small {
+  margin-bottom: calc(0.5 * var(--srv-rem));
+  white-space: nowrap;
 }
 .srv-ui .cs-tile {
   position: relative;
@@ -553901,6 +553920,22 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 .srv-ui .cs-case__rar {
   font-size: calc(0.75 * var(--srv-rem));
+}
+.srv-ui .cs-case .ui-card__foot > * + * {
+  margin-left: calc(0.5 * var(--srv-rem));
+}
+.srv-ui .cs-case .ui-card__foot > :first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.srv-ui .cs-case .ui-card__foot > .ui-btn {
+  flex: none;
+}
+.srv-ui .cs-case .ui-card__title {
+  display: block;
+  max-width: 100%;
 }
 .srv-ui .cs-case .ui-card__title {
   font-size: calc(1.0625 * var(--srv-rem));
@@ -896363,6 +896398,33 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 .popup__war .popup__war_button:hover {
   opacity: 0.9;
+}
+@charset "UTF-8";
+/* Единый скроллбар всего интерфейса (CEF игры, Chromium 97): тонкий, без стрелок, в цветах дизайн-системы.
+   Окна со своим ::-webkit-scrollbar (донат, биндер, репорты, КПК полиции) переопределяют его более точным селектором. */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 /*# sourceMappingURL=bundle.css.map*/

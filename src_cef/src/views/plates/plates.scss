@@ -78,7 +78,8 @@
         letter-spacing: 0.02em;
     }
 
-    &--s { --pl-h: #{r(1.5)}; --pl-fs: #{r(1.0)}; border-width: 1px; .pl-plate__region, .pl-plate__flag { border-width: 1px; } }
+    // S — в списках: флаг на такой высоте не читается, показываем только «регион | номер»
+    &--s { --pl-h: #{r(1.375)}; --pl-fs: #{r(0.9375)}; border-width: 1.5px; border-radius: r(0.25); letter-spacing: 0.02em; .pl-plate__region { border-width: 1.5px; padding: 0 0.3em; } .pl-plate__main { padding: 0 0.4em; } .pl-plate__flag { display: none; } }
     &--m { --pl-h: #{r(2.25)}; --pl-fs: #{r(1.6)}; }
     &--l { --pl-h: #{r(5.5)}; --pl-fs: #{r(4.1)}; border-width: 3px; border-radius: r(0.5); box-shadow: var(--elevation-2); .pl-plate__region, .pl-plate__flag { border-width: 3px; } }
 

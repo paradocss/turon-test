@@ -30,6 +30,9 @@
     window.events.addEvent("cef.donate.vipOffers", onOffers);
     onDestroy(() => window.events.removeEvent("cef.donate.vipOffers", onOffers));
     const refresh = () => setTimeout(() => executeClient("client.donate.status"), 600);
+    // Ответ не пришёл — повторный запрос
+    const retry = setTimeout(() => { if (!offers) executeClient("client.donate.status"); }, 2500);
+    onDestroy(() => clearTimeout(retry));
 
     $: sub = (list || []).find((v) => v.id === 0);
     $: vips = (list || []).filter((v) => v.id !== 0);
@@ -61,11 +64,12 @@
         const o = offerOf(v.id);
         const full = o ? (term === 90 ? o.full90 : o.full30) : v.price;
         const pay = o ? (term === 90 ? o.price90 : o.price30) : v.price;
-        const kind = o ? o.type : "buy";
-        const blocked = kind === "lower" || kind === "max";
+        // Пока сервер не прислал предложения (vipOffers) — тип неизвестен: не показываем «Купить» вслепую
+        const kind = o ? o.type : "loading";
+        const blocked = kind === "lower" || kind === "max" || kind === "loading";
         return {
             v, o, kind, pay, full, blocked, isCurrent: myVip && myVip.id === v.id && vipActive,
-            cta: kind === "lower" ? "Ниже вашего статуса" : kind === "max" ? (isMedia ? "У вас Media VIP" : "Максимальный срок") : `${CTA[kind] || "Купить"} · ${don(pay)}`,
+            cta: kind === "loading" ? "Загрузка…" : kind === "lower" ? "Ниже вашего статуса" : kind === "max" ? (isMedia ? "У вас Media VIP" : "Максимальный срок") : `${CTA[kind] || "Купить"} · ${don(pay)}`,
             note: kind === "upgrade" ? `Зачёт ${don(o.credit)} за оставшиеся дни, срок станет ${dn(term)}` : kind === "extend" ? `${dn(term)} добавятся к текущему сроку` : "",
             noteIcon: kind === "upgrade" ? "percent" : "calendar",
         };

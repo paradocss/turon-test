@@ -1,4 +1,5 @@
 import App from './App.svelte';
+import './ui/ds/scrollbar.css';
 
 import moment from 'moment';
 import momentDurationFormatSetup from 'moment-duration-format';

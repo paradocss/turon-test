@@ -1,0 +1,22 @@
+/* Единый скроллбар всего интерфейса (CEF игры, Chromium 97): тонкий, без стрелок, в цветах дизайн-системы.
+   Окна со своим ::-webkit-scrollbar (донат, биндер, репорты, КПК полиции) переопределяют его более точным селектором. */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}

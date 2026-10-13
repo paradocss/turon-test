@@ -91,7 +91,7 @@
 
 <div class="mm-scr mm-scr--MiniGames">
 <div class="win-body">
-    <aside style="width: calc(21 * var(--srv-rem)); flex: none; display: flex; flex-direction: column; gap: calc(0.75 * var(--srv-rem));">
+    <aside style="width: calc(17.5 * var(--srv-rem)); flex: none; display: flex; flex-direction: column; gap: calc(0.75 * var(--srv-rem));">
         <div class="tile" style="padding: calc(1.125 * var(--srv-rem)); display: flex; flex-direction: column; gap: calc(0.875 * var(--srv-rem));">
             <div style="display: flex; align-items: center; gap: calc(0.75 * var(--srv-rem));"><span class="li__icon" style="width: calc(3 * var(--srv-rem)); height: calc(3 * var(--srv-rem));"><i class="ic ic-lg ic-gem" aria-hidden="true"></i></span><div><h2 class="mm-h2" style="font-size: calc(1.25 * var(--srv-rem));">Сапёр</h2><div class="t-muted" style="font-size: calc(0.75 * var(--srv-rem));">Ставка в {DONATE} · поле {ROWS}×{COLS}</div></div></div>
             <div><div class="tile__k" style="margin-bottom: calc(0.625 * var(--srv-rem));">Правила</div>
@@ -112,7 +112,7 @@
     </aside>
 
     <section class="win-col" style="min-height: 0;">
-        <div class="tile" style="flex: 1; padding: calc(1.5 * var(--srv-rem)); display: flex; gap: calc(1.75 * var(--srv-rem)); min-height: 0;">
+        <div class="tile" style="flex: 1; padding: calc(1.25 * var(--srv-rem)); display: flex; gap: calc(1.25 * var(--srv-rem)); min-height: 0;">
             <div style="display: flex; flex-direction: column; gap: calc(0.75 * var(--srv-rem));">
                 <div style="display: flex; align-items: center; gap: calc(0.625 * var(--srv-rem));"><h2 class="mm-h2" style="flex: 1;">{game ? "Идёт партия" : "Поле"}</h2><span class="t-muted" style="font-size: calc(0.8125 * var(--srv-rem));">{game ? `ряд ${cur + 1} из ${ROWS}` : `${ROWS} рядов · ×${COEF[ROWS - 1]}`}</span></div>
                 <div class="board">
@@ -134,14 +134,14 @@
                 {#if cap}<div class="cap"><i class="ic ic-sm ic-info" aria-hidden="true"></i><span>Выплата не больше {don(cap)} за партию</span></div>{/if}
             </div>
 
-            <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: calc(0.25 * var(--srv-rem));">
+            <div style="flex: 1; min-width: calc(15 * var(--srv-rem)); display: flex; flex-direction: column; gap: calc(0.25 * var(--srv-rem));">
                 {#if !game}
                     <div class="tile__k" style="margin-bottom: calc(0.625 * var(--srv-rem));">Ставка</div>
                     <div style="display: flex; align-items: center; gap: calc(0.5 * var(--srv-rem)); flex-wrap: wrap;">
                         {#each BETS.filter((b) => b >= betMin && b <= betMax) as b}<button class="chip bet" class:is-selected={Number(bet) === b} type="button" on:click={() => bet = b}>{fmt(b)}</button>{/each}
                         <button class="chip bet" class:is-selected={Number(bet) === betMax} type="button" on:click={() => bet = Math.min(betMax, balance) || betMin}>Макс.</button>
                     </div>
-                    <label class="ui-input-wrap" style="width: calc(14 * var(--srv-rem)); margin-top: calc(0.625 * var(--srv-rem));"><i class="ic ic-sm ic-gem ui-icon" aria-hidden="true"></i><input class="ui-input" type="text" placeholder="Своя сумма" aria-label={"Ставка в " + DONATE} value={bet} on:input={(e) => { bet = Math.min(betMax, Number(String(e.target.value).replace(/\D+/g, "")) || 0); }}></label>
+                    <label class="ui-input-wrap" style="width: 100%; box-sizing: border-box; margin-top: calc(0.625 * var(--srv-rem));"><i class="ic ic-sm ic-gem ui-icon" aria-hidden="true"></i><input class="ui-input" type="text" placeholder="Своя сумма" aria-label={"Ставка в " + DONATE} value={bet} on:input={(e) => { bet = Math.min(betMax, Number(String(e.target.value).replace(/\D+/g, "")) || 0); }}></label>
                     <div class="t-muted" style="font-size: calc(0.75 * var(--srv-rem)); margin-top: calc(0.5 * var(--srv-rem));">От {fmt(betMin)} до {don(betMax)}</div>
                     {#if result !== null}
                         <div class="pill-warn" style="align-self: flex-start; margin-top: calc(0.75 * var(--srv-rem)); background: var({result === 0 ? '--danger-soft' : '--success-soft'}); color: var({result === 0 ? '--danger' : '--success'});"><i class="ic ic-sm ic-{result === 0 ? 'bomb' : 'circle-check'}" aria-hidden="true"></i><span>{result === 0 ? "Мина — ставка сгорела" : result === 1 ? `Выигрыш ${don(win)}` : "Ставка возвращена"}</span></div>
@@ -167,7 +167,7 @@
         </div>
     </section>
 
-    <aside class="tile" style="width: calc(23 * var(--srv-rem)); flex: none; padding: 0; display: flex; flex-direction: column; overflow: hidden;">
+    <aside class="tile" style="width: calc(19 * var(--srv-rem)); flex: none; padding: 0; display: flex; flex-direction: column; overflow: hidden;">
         <div style="padding: calc(0.875 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.5 * var(--srv-rem)); display: flex; align-items: center;"><span class="tile__k" style="flex: 1;"><i class="ic ic-clock-3" aria-hidden="true"></i>Последние партии</span><span class="t-muted" style="font-size: calc(0.6875 * var(--srv-rem));">за эту сессию</span></div>
         <div style="flex: 1; overflow: auto;">
             {#if !history.length}

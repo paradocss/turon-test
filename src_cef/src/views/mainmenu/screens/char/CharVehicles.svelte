@@ -33,6 +33,10 @@
         : c.where === "street" ? (c.dist >= 0 ? (c.dist < 50 ? "рядом с вами" : `на улице · ${c.dist >= 1000 ? (c.dist / 1000).toFixed(1).replace(".", ",") + " км" : c.dist + " м"}`) : "на улице")
         : "на парковке";
     const lvl = (v) => v >= 0 ? `${v + 1} ур.` : "сток";
+    // Картинки машин — те же, что у телефона (client_packages/interface/cloud/inventoryItems/vehicle); нет файла — значок
+    const img = (c) => c && c.m ? `${document.cloud || ""}inventoryItems/vehicle/${String(c.m).toLowerCase()}.png` : "";
+    let noImg = {};
+    const imgFail = (m) => { noImg = { ...noImg, [m]: true }; };
 
     $: cars = (data && data.cars) || [];
     $: car = cars[sel] || null;
@@ -79,7 +83,7 @@
             {#each cars as c, i (c.n)}
                 {@const rr = rarity(c)}
                 <button class="li {rr[1]}" class:is-selected={i === sel} type="button" on:click={() => sel = i}>
-                    <span class="li__icon"><i class="ic ic-{c.air ? 'plane' : 'car'}" aria-hidden="true"></i></span>
+                    <span class="li__icon" style="overflow: hidden;">{#if !noImg[c.m]}<img src={img(c)} alt="" on:error={() => imgFail(c.m)} style="width: 140%; height: 140%; object-fit: contain;">{:else}<i class="ic ic-{c.air ? 'plane' : 'car'}" aria-hidden="true"></i>{/if}</span>
                     <span class="li__main"><span class="li__title" style="display: block;">{title(c)}</span><span class="li__sub" style="display: flex; align-items: center; gap: calc(0.375 * var(--srv-rem)); margin-top: calc(0.1875 * var(--srv-rem)); color: {c.where === 'impound' ? 'var(--warning)' : 'var(--text-muted)'};"><Plate number={c.n} size="s" /><span>{c.own ? "" : "дома · "}{where(c)}</span></span></span>
                     <i class="ic ic-sm ic-chevron-right" aria-hidden="true" style="color: var(--text-muted);"></i>
                 </button>
@@ -98,7 +102,7 @@
     {:else if car}
         <section class="win-col {r[1]}" style="gap: calc(1 * var(--srv-rem));">
             <div style="position: relative; height: calc(22 * var(--srv-rem)); flex: none; border-radius: var(--radius-lg); overflow: hidden; background: var(--r-grad); box-shadow: inset 0 0 0 1px var(--r-c);">
-                <div class="mm-shot" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: transparent;"><i class="ic ic-{car.air ? 'plane' : 'car'}" aria-hidden="true" style="color: var(--r); max-width: calc(11 * var(--srv-rem)); max-height: calc(11 * var(--srv-rem)); width: calc(11 * var(--srv-rem)); height: calc(11 * var(--srv-rem));"></i></div>
+                <div class="mm-shot" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: transparent;">{#if !noImg[car.m]}<img src={img(car)} alt="" on:error={() => imgFail(car.m)} style="position: absolute; right: 6%; top: 8%; width: 58%; height: 78%; object-fit: contain; filter: drop-shadow(0 calc(1.5 * var(--srv-rem)) calc(2 * var(--srv-rem)) rgba(0, 0, 0, 0.55));">{:else}<i class="ic ic-{car.air ? 'plane' : 'car'}" aria-hidden="true" style="color: var(--r); max-width: calc(11 * var(--srv-rem)); max-height: calc(11 * var(--srv-rem)); width: calc(11 * var(--srv-rem)); height: calc(11 * var(--srv-rem));"></i>{/if}</div>
                 <div style="position: absolute; left: calc(1.75 * var(--srv-rem)); bottom: calc(1.5 * var(--srv-rem));">
                     <span class="ui-badge ui-badge--rarity">{r[2]}</span>
                     <div style="font-family: var(--font-display); font-size: calc(2.25 * var(--srv-rem)); font-weight: 800; margin-top: calc(0.5 * var(--srv-rem));">{title(car)}</div>

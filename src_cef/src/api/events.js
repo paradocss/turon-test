@@ -15,7 +15,12 @@ window.events.addEvent = (eventName, callback) => {
     eventsPool [eventName] = callback;
 };
 
-window.events.removeEvent = (eventName) => {
+// callback — снять только свой обработчик: при смене экрана новый регистрируется раньше,
+// чем уничтожается старый, и removeEvent старого без проверки снял бы уже новый обработчик
+window.events.removeEvent = (eventName, callback) => {
+
+    if (callback && eventsPool [eventName] !== callback)
+        return;
 
     if (eventsPool [eventName]) {
         eventsPool [eventName] = null;
