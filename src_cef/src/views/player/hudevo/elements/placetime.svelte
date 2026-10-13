@@ -4,8 +4,8 @@
     import { isInputToggled, isWaterMark, isPlayer, isHelp, isPhone } from 'store/hud'
     import keys from 'store/keys'
     import keysName from 'json/keys.js'
-    import { charFractionID, charOrganizationID } from 'store/chars'
-    import CustomKey from './Key.svelte'
+    import { keyLabel } from '../keyLabel.js'
+    import { charFractionID, charOrganizationID, charSim } from 'store/chars'
 
     export let SafeSone;
 
@@ -52,11 +52,7 @@
     window.hudStore.radio = (value) => radio = value;
 
     
-    let serverPlayerId = 0;
-    window.serverStore.serverPlayerId = (value) => serverPlayerId = value;
-
-    let serverOnline = 0;
-    window.serverStore.serverOnline = (value) => serverOnline = value;
+    // ID и онлайн — в playerinfo (справа сверху), здесь window.serverStore не перехватываем
 
     const getOnlineName = (online) => {
         if(online <= 99)
@@ -66,74 +62,38 @@
 
         return "Высокий";
     }
+    $: hasSim = $charSim !== undefined && $charSim !== null && Number($charSim) > 0;
 </script>
 
-<div class="hudevo__placetime">
-    <div class="hudevo__placetime_image">
-        <div class="hudevo__placetime_cirlce"><div class="hudevoicon-person"></div></div>
-        <div class="hudevo__placetime_title">Онлайн</div>
-        <div class="hudevo__placetime_subtitle">{serverOnline} игроков</div>
-    </div>
+<!-- Макет Hud.dc.html: снизу слева справа от радара — улица/район, время, ряд значков (только индикаторы) -->
+<div class="srv-ui hd hd-bl">
     {#if isWorld}
-    <div class="hudevo__placetime_image">
-        <div class="hudevo__placetime_cirlce">{direction}</div>
-        <div class="hudevo__placetime_title">{street}</div>
-        <div class="hudevo__placetime_subtitle">{area}</div>
-    </div>
+        <div class="pl inf__r" title={`${street} · ${area}`}>
+            <span class="inf__i num">{direction}</span>
+            <div style="min-width: 0;"><div class="inf__t ell">{street || "—"}</div><div class="inf__s ell">{area}</div></div>
+        </div>
     {/if}
     {#if $isPlayer}
-    <div class="hudevo__placetime_image">
-        <div class="hudevo__placetime_cirlce"><div class="hudevoicon-clock"></div></div>
-        <div class="hudevo__placetime_title">{TimeFormat ($serverDateTime, "H:mm")}</div>
-        <div class="hudevo__placetime_subtitle">{TimeFormat ($serverDateTime, "DD.MM.YYYY")}</div>
-    </div>
+        <div class="pl inf__r"><span class="inf__i"><i class="ic ic-sm ic-clock-3" aria-hidden="true"></i></span><div><div class="inf__t num">{TimeFormat ($serverDateTime, "H:mm")}</div><div class="inf__s">{TimeFormat ($serverDateTime, "DD.MM.YYYY")}</div></div></div>
     {/if}
-    <div class="placetime__buttons">
-        <div class="playerinfo__box">
-            <CustomKey bottom={true} keyCode={$keys[36]} nonactive={isMute || $isInputToggled}>
-                <span class="{micIcon} placetime__icon" class:active={microphone} class:polygon={polygon} class:mute={isMute} />
-                <div class="playerinfo__box_key">{keysName[$keys[36]]}</div>
-            </CustomKey>
-        </div>
-        {#if $charFractionID > 0 || $charOrganizationID > 0}
-            <div class="playerinfo__box">
-                <CustomKey bottom={true} keyCode={$keys[50]} nonactive={isMute || $isInputToggled}>
-                    <span class="hudevoicon-radio placetime__icon" class:active={radio} class:polygon={polygon} class:mute={isMute} />
-                    <div class="playerinfo__box_key">{keysName[$keys[50]]}</div>
-                </CustomKey>
-            </div>
-        {/if}
+    <div class="ib" role="toolbar" aria-label="Значки">
+        <span class="ibt" class:is-talk={microphone && !isMute} class:is-off={!microphone && !isMute} class:is-mute={isMute} title={isMute ? "Голосовой чат заблокирован администратором" : microphone ? "Микрофон включён" : "Микрофон выключен"}>
+            {#if microphone && !isMute}<span class="eq" class:is-anim={polygon} aria-hidden="true"><i></i><i></i><i></i></span>{:else}<i class="ic ic-mic-off" aria-hidden="true"></i>{/if}
+            {#if isMute}<span class="cap is-red">мут</span>{/if}
+            <span class="k" class:is-none={!keyLabel($keys[36])}>{keyLabel($keys[36]) || "—"}</span>
+        </span>
         {#if $isHelp}
-            <div class="playerinfo__box">
-                <CustomKey bottom={true} keyCode={$keys[63]} nonactive={isMute || $isInputToggled}>
-                    <span class="hud__icon-user placetime__icon"></span>
-                    <div class="playerinfo__box_key">{keysName[$keys[63]]}</div>
-                </CustomKey>
-            </div>
-            <div class="playerinfo__box">
-                <CustomKey bottom={true} keyCode={$keys[30]} nonactive={isMute || $isInputToggled}>
-                    <span class="hud__icon-phone placetime__icon" class:active={$isPhone} />
-                    <div class="playerinfo__box_key">{keysName[$keys[30]]}</div>
-                </CustomKey>
-            </div>
-            <div class="playerinfo__box">
-                <CustomKey bottom={true} keyCode={$keys[12]} nonactive={isMute || $isInputToggled}>
-                    <span class="hud__icon-inventory placetime__icon"></span>
-                    <div class="playerinfo__box_key">{keysName[$keys[12]]}</div>
-                </CustomKey>
-            </div>
-            <div class="playerinfo__box">
-                <CustomKey bottom={true} keyCode={$keys[21]} nonactive={isMute || $isInputToggled} keyDonate={true}>
-                    <span class="hud__icon-money placetime__icon"></span>
-                    <div class="playerinfo__box_key">{keysName[$keys[21]]}</div>
-                </CustomKey>
-            </div>
+            <span class="ibt" title="Главное меню"><i class="ic ic-sliders-horizontal" aria-hidden="true"></i><span class="k" class:is-none={!keyLabel($keys[63])}>{keyLabel($keys[63]) || "—"}</span></span>
+            <span class="ibt" class:is-dim={!hasSim} class:is-on={$isPhone} title={hasSim ? "Телефон" : "Телефон — нет SIM-карты"}><i class="ic ic-smartphone" aria-hidden="true"></i>{#if !hasSim}<span class="cap">нет SIM</span>{/if}<span class="k" class:is-none={!keyLabel($keys[30])}>{keyLabel($keys[30]) || "—"}</span></span>
+            <span class="ibt" title="Инвентарь"><i class="ic ic-package" aria-hidden="true"></i><span class="k" class:is-none={!keyLabel($keys[12])}>{keyLabel($keys[12]) || "—"}</span></span>
+            <span class="ibt" title="Магазин"><i class="ic ic-shopping-bag" aria-hidden="true"></i><span class="k" class:is-none={!keyLabel($keys[21])}>{keyLabel($keys[21]) || "—"}</span></span>
+        {/if}
+        <!-- рация последней: без фракции ряд не сдвигается -->
+        {#if $charFractionID > 0 || $charOrganizationID > 0}
+            <span class="ibt is-fac" class:is-talk={radio && !isMute} title="Рация фракции"><i class="ic ic-megaphone" aria-hidden="true"></i><span class="k" class:is-none={!keyLabel($keys[50])}>{keyLabel($keys[50]) || "—"}</span></span>
         {/if}
     </div>
     {#if greenZone}
-        <div class="hudevo__greenzone" style="margin-bottom: -{SafeSone.y}px">
-            <div class="hudevoicon-shield"></div>
-            <div class="hudevo__greenzone_text"><b>Зеленая</b> зона</div>
-        </div>
+        <div class="gz" style="margin-bottom: -{SafeSone.y}px"><span class="gz__i"><i class="ic ic-sm ic-shield-check" aria-hidden="true"></i></span><b>Вы в зелёной зоне</b><span>Стрельба и драки запрещены</span></div>
     {/if}
 </div>

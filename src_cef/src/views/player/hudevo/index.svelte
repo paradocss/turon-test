@@ -5,6 +5,9 @@
     export let visible;
     import { isPlayer, isPhone } from 'store/hud'
     import './main.sass';
+    import '@/ui/ds/tokens.css';
+    import './hud-ds.scss';
+    import './hud-icons.css';
     import './fonts/style.css';
     import './fonts/hudfonts/style.css';
     import { fly } from 'svelte/transition';
@@ -88,6 +91,7 @@
         updateMapSize: (status) => {
             lastStatus = status;
             const map = document.querySelector('.hudevo__map');
+            if (map) map.style.visibility = status == 3 ? 'hidden' : 'visible'; // рамка радара не видна, когда радар скрыт
             if (status == 2) {
                 map.style.width = (screenX * 12.545 * aspectRatio) + "px";
                 map.style.height = (screenY * 23.96 * aspectRatio) + "px";
@@ -190,9 +194,10 @@
         </div>
     </div>
     <div class="hudevo__right">
-        <div class="box-flex flex-start justify-start">
-            <Quest />
+        <!-- Макет Hud.dc.html: одна колонка справа — ID/онлайн/логотип, балансы, затем задание -->
+        <div class="hd-rightcol">
             <PlayerInfo {SafeSone}/>
+            <Quest />
         </div>
         <!-- <Lobby /> -->
         <AdminInfo />

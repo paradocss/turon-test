@@ -1,0 +1,110 @@
+// HUD в дизайн-системе TURON UZ RP (макет Claude Design Hud.dc.html). Корень — .srv-ui.hd: токены ДС +
+// масштаб --u = 1px при 1080p (от высоты экрана, через --srv-rem), поэтому HUD пропорционален на 720p/1440p.
+// Chromium 97: flex gap можно, без :has/:is/вложенного CSS в рантайме (SCSS разворачивается при сборке).
+// HUD без курсора: всё ниже — индикаторы, без hover-состояний.
+
+.srv-ui.hd {
+    --u: calc(var(--srv-rem) / 16);
+    font-size: calc(var(--u) * 15);
+    line-height: 1.5;
+    color: var(--text-primary);
+    text-shadow: 0 calc(var(--u) * 1) calc(var(--u) * 2) rgba(0, 0, 0, 0.85);
+    pointer-events: none;
+}
+
+.hd {
+    .pl { background: rgba(10, 14, 28, 0.78); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: calc(var(--u) * 10); box-shadow: 0 calc(var(--u) * 2) calc(var(--u) * 10) rgba(0, 0, 0, 0.25); }
+    .k { display: inline-flex; align-items: center; justify-content: center; flex: none; min-width: calc(var(--u) * 24); height: calc(var(--u) * 24); padding: 0 calc(var(--u) * 6); box-sizing: border-box; border-radius: calc(var(--u) * 6); background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); border-bottom-width: calc(var(--u) * 2); font-family: var(--font-display); font-size: calc(var(--u) * 12); font-weight: 700; color: #fff; line-height: 1; white-space: nowrap; text-shadow: none; }
+    .k.is-none { background: transparent; border-style: dashed; border-color: rgba(255, 255, 255, 0.22); border-bottom-width: 1px; color: var(--text-muted); font-weight: 500; }
+    .num { font-family: var(--font-display); font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+    .ell { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .clamp2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .ui-icon { width: calc(var(--u) * 16); height: calc(var(--u) * 16); flex: none; }
+
+    // ── Справа сверху: одна колонка, ничего не наезжает ──
+    &.hd-tr { display: flex; flex-direction: column; align-items: flex-end; gap: calc(var(--u) * 6); width: calc(var(--u) * 360); margin-left: auto; }
+    .tr__row { display: flex; align-items: center; gap: calc(var(--u) * 6); }
+    .chip { display: inline-flex; align-items: center; gap: calc(var(--u) * 6); height: calc(var(--u) * 30); padding: 0 calc(var(--u) * 10); box-sizing: border-box; font-size: calc(var(--u) * 13); font-weight: 700; white-space: nowrap; }
+    .chip .ui-icon { color: var(--text-muted); }
+    .chip .num { min-width: calc(var(--u) * 36); text-align: right; }
+    .logo { display: flex; align-items: center; height: calc(var(--u) * 48); padding: 0 calc(var(--u) * 10); box-sizing: border-box; }
+    .logo img { display: block; height: calc(var(--u) * 40); width: auto; }
+    .wst { display: flex; align-items: center; gap: calc(var(--u) * 4); height: calc(var(--u) * 30); padding: 0 calc(var(--u) * 10); box-sizing: border-box; font-size: calc(var(--u) * 12); font-weight: 700; color: var(--text-secondary); }
+    .wst b { margin-right: calc(var(--u) * 4); }
+    .wst .on { color: var(--warning); }
+    .wst .off { color: rgba(255, 255, 255, 0.2); }
+    .bal { position: relative; display: flex; align-items: center; gap: calc(var(--u) * 10); height: calc(var(--u) * 38); padding: 0 calc(var(--u) * 4) 0 calc(var(--u) * 14); box-sizing: border-box; min-width: calc(var(--u) * 240); max-width: calc(var(--u) * 360); justify-content: flex-end; }
+    .bal__v { font-size: calc(var(--u) * 22); font-weight: 700; line-height: 1; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+    .bal__v.is-zero { color: var(--text-muted) !important; }
+    .bal__d { position: absolute; right: calc(var(--u) * 44); font-size: calc(var(--u) * 18); font-weight: 700; white-space: nowrap; }
+    .bal__i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: calc(var(--u) * 30); height: calc(var(--u) * 30); border-radius: calc(var(--u) * 7); }
+    .is-hidden { visibility: hidden; }
+    .wpn { display: flex; align-items: center; gap: calc(var(--u) * 10); height: calc(var(--u) * 44); padding: 0 calc(var(--u) * 12) 0 calc(var(--u) * 6); box-sizing: border-box; }
+    .wpn__img { width: calc(var(--u) * 72); height: calc(var(--u) * 34); background-size: contain; background-position: center; background-repeat: no-repeat; }
+    .wpn__n { font-size: calc(var(--u) * 12); color: var(--text-secondary); font-weight: 600; max-width: calc(var(--u) * 140); }
+    .wpn__a { font-size: calc(var(--u) * 20); font-weight: 700; }
+    .wpn__a small { font-size: calc(var(--u) * 13); color: var(--text-muted); }
+    .x-don { padding: calc(var(--u) * 8) calc(var(--u) * 12); border-left: calc(var(--u) * 3) solid var(--donate); font-size: calc(var(--u) * 13); font-weight: 700; }
+
+    // ── Задание ──
+    .q { width: calc(var(--u) * 330); box-sizing: border-box; padding: calc(var(--u) * 10) calc(var(--u) * 12) calc(var(--u) * 11); margin-top: calc(var(--u) * 4); border-left: calc(var(--u) * 3) solid var(--warning); }
+    .q__h { display: flex; align-items: flex-start; gap: calc(var(--u) * 8); font-size: calc(var(--u) * 14); font-weight: 800; line-height: 1.3; }
+    .q__h .ui-icon { color: var(--warning); margin-top: 1px; }
+    .q__h > span { flex: 1; min-width: 0; }
+    .q__s { margin-top: calc(var(--u) * 4); font-size: calc(var(--u) * 13); color: var(--text-secondary); line-height: 1.4; }
+    .q__bar { display: flex; gap: calc(var(--u) * 3); margin-top: calc(var(--u) * 8); }
+    .q__bar i { flex: 1; height: calc(var(--u) * 4); border-radius: calc(var(--u) * 2); background: rgba(255, 255, 255, 0.14); }
+    .q__bar i.on { background: var(--warning); }
+    .q__f { display: flex; align-items: center; gap: calc(var(--u) * 6); margin-top: calc(var(--u) * 8); font-size: calc(var(--u) * 12); color: var(--text-muted); }
+}
+
+// Колонка справа сверху (index.svelte): блок игрока и задание под ним, по правому краю
+.hd-rightcol { display: flex; flex-direction: column; align-items: flex-end; }
+.srv-ui.hd.hd-q { display: flex; justify-content: flex-end; }
+
+// ── Снизу слева (placetime): улица, время, значки; рамка радара — на .hudevo__map (размер ставит игра, updateMapSize) ──
+.hd {
+    &.hd-bl { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: calc(var(--u) * 6); margin-left: calc(var(--u) * 14); position: relative; }
+    .inf__r { display: flex; align-items: center; gap: calc(var(--u) * 10); max-width: calc(var(--u) * 330); padding: calc(var(--u) * 6) calc(var(--u) * 14) calc(var(--u) * 6) calc(var(--u) * 6); box-sizing: border-box; }
+    .inf__r > div { min-width: 0; }
+    .inf__i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: calc(var(--u) * 32); height: calc(var(--u) * 32); border-radius: calc(var(--u) * 8); background: rgba(255, 255, 255, 0.08); color: var(--accent); font-size: calc(var(--u) * 12); font-weight: 800; }
+    .inf__t { font-size: calc(var(--u) * 15); font-weight: 700; line-height: 1.25; }
+    .inf__s { font-size: calc(var(--u) * 12); color: var(--text-muted); line-height: 1.3; }
+    .ib { display: flex; gap: calc(var(--u) * 6); margin-top: calc(var(--u) * 6); }
+    .ibt { position: relative; display: inline-flex; align-items: center; justify-content: center; width: calc(var(--u) * 46); height: calc(var(--u) * 46); box-sizing: border-box; border-radius: calc(var(--u) * 10); background: rgba(10, 14, 28, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-secondary); }
+    .ibt .k { position: absolute; right: calc(var(--u) * -5); bottom: calc(var(--u) * -7); min-width: calc(var(--u) * 20); height: calc(var(--u) * 18); padding: 0 calc(var(--u) * 4); font-size: calc(var(--u) * 10); background: #1a2133; border-color: rgba(255, 255, 255, 0.22); }
+    .ibt .k.is-none { background: #1a2133; border-style: dashed; }
+    .ibt.is-talk { color: var(--success); border-color: rgba(61, 220, 151, 0.5); background: rgba(16, 40, 34, 0.85); }
+    .ibt.is-off { color: var(--text-muted); }
+    .ibt.is-on { color: #fff; border-color: rgba(255, 255, 255, 0.3); }
+    .ibt.is-mute { color: #fff; background: rgba(120, 18, 26, 0.9); border-color: var(--danger); }
+    .ibt.is-fac { color: var(--info); }
+    .ibt.is-fac.is-talk { color: var(--success); }
+    .ibt.is-dim { color: var(--text-disabled); background: rgba(10, 14, 28, 0.6); }
+    .ibt.is-dim .k { color: var(--text-disabled); }
+    .cap { position: absolute; left: 50%; bottom: 100%; margin-bottom: calc(var(--u) * 6); transform: translateX(-50%); padding: 1px calc(var(--u) * 7); border-radius: 999px; background: rgba(10, 14, 28, 0.9); border: 1px solid rgba(255, 255, 255, 0.14); font-size: calc(var(--u) * 10); font-weight: 700; color: var(--text-secondary); white-space: nowrap; }
+    .cap.is-red { background: var(--danger-fill); border-color: var(--danger); color: #fff; }
+    .eq { display: flex; align-items: flex-end; gap: calc(var(--u) * 3); height: calc(var(--u) * 18); }
+    .eq i { display: block; width: calc(var(--u) * 4); height: calc(var(--u) * 9); border-radius: calc(var(--u) * 2); background: currentColor; }
+    .eq.is-anim i { animation: hd-eq 0.9s ease-in-out infinite; }
+    .eq.is-anim i:nth-child(2) { animation-delay: 0.15s; }
+    .eq.is-anim i:nth-child(3) { animation-delay: 0.3s; }
+    .gz { position: absolute; left: calc(var(--u) * 0); bottom: calc(100% + var(--u) * 8); display: flex; align-items: center; gap: calc(var(--u) * 10); padding: calc(var(--u) * 8) calc(var(--u) * 18) calc(var(--u) * 8) calc(var(--u) * 10); border-radius: 999px; background: rgba(8, 40, 30, 0.82); border: 1px solid rgba(61, 220, 151, 0.5); white-space: nowrap; }
+    .gz__i { display: inline-flex; align-items: center; justify-content: center; width: calc(var(--u) * 28); height: calc(var(--u) * 28); border-radius: 50%; background: var(--success); color: #062016; }
+    .gz b { font-size: calc(var(--u) * 15); }
+    .gz span { font-size: calc(var(--u) * 13); color: #bfeedb; }
+}
+@keyframes hd-eq { 0%, 100% { height: calc(var(--u) * 5); } 50% { height: calc(var(--u) * 18); } }
+
+// Рамка вокруг радара GTA: сам радар рисует игра, мы только обводим его место (размер — updateMapSize)
+#hudevo .hudevo__map { box-sizing: border-box; border: 2px solid rgba(10, 14, 28, 0.9); border-radius: 12px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+.hd .hd-bals { display: flex; flex-direction: column; align-items: flex-end; gap: calc(var(--u) * 6); }
+.hd .hd-bals.is-gone { display: none; }
+
+// ── Подсказки клавиш слева ──
+.hd.hd-keys { display: flex; flex-direction: column; align-items: flex-start; gap: calc(var(--u) * 4); }
+.hd .kr { display: flex; align-items: center; gap: calc(var(--u) * 8); height: calc(var(--u) * 30); padding: 0 calc(var(--u) * 12) 0 calc(var(--u) * 4); box-sizing: border-box; font-size: calc(var(--u) * 13); font-weight: 600; border-radius: calc(var(--u) * 8); }
+.hd .kr--foot { height: calc(var(--u) * 22); padding: 0 calc(var(--u) * 8); font-size: calc(var(--u) * 11); font-weight: 500; color: var(--text-muted); background: rgba(10, 14, 28, 0.6); }
+// старые стили HUD задают свой шрифт тегам — внутри нового HUD всё на шрифтах ДС
+#hudevo .hd b, #hudevo .hd span, #hudevo .hd div { font-family: inherit; }
+#hudevo .hd .num, #hudevo .hd .k { font-family: var(--font-display); }
