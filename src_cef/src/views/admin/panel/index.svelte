@@ -1,3 +1,7 @@
+<script context="module">
+    let lastTab = null;
+</script>
+
 <script>
     import './main.css';
     import { onMount, onDestroy } from 'svelte';
@@ -28,14 +32,16 @@
     ];
 
     let LS_KEY = 'adminpanel.tab';
-    let current = 'players';
-    try {
-        const saved = window.localStorage.getItem(LS_KEY);
-        if (saved && tabs.find(t => t.id === saved)) current = saved;
-    } catch (e) {}
+    // Последняя вкладка: в памяти интерфейса (живёт всю игровую сессию) + localStorage, если он работает
+    let current = lastTab;
+    if (!current) {
+        try { current = window.localStorage.getItem(LS_KEY); } catch (e) {}
+    }
+    if (!current || !tabs.find(t => t.id === current)) current = 'players';
 
     const select = (id) => {
         current = id;
+        lastTab = id;
         try { window.localStorage.setItem(LS_KEY, id); } catch (e) {}
     };
 
