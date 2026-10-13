@@ -194521,7 +194521,7 @@ function create_if_block_3(ctx) {
 }
 
 // (93:12) <CustomKey bottom={true} keyCode={$keys[36]} nonactive={isMute || $isInputToggled}>
-function create_default_slot_4(ctx) {
+function create_default_slot_5(ctx) {
 	let span;
 	let span_class_value;
 	let t0;
@@ -194585,7 +194585,7 @@ function create_if_block_2(ctx) {
 				bottom: true,
 				keyCode: /*$keys*/ ctx[14][50],
 				nonactive: /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15],
-				$$slots: { default: [create_default_slot_3] },
+				$$slots: { default: [create_default_slot_4] },
 				$$scope: { ctx }
 			}
 		});
@@ -194629,7 +194629,7 @@ function create_if_block_2(ctx) {
 }
 
 // (100:16) <CustomKey bottom={true} keyCode={$keys[50]} nonactive={isMute || $isInputToggled}>
-function create_default_slot_3(ctx) {
+function create_default_slot_4(ctx) {
 	let span;
 	let t0;
 	let div;
@@ -194687,9 +194687,22 @@ function create_if_block_1(ctx) {
 	let t1;
 	let div2;
 	let customkey2;
+	let t2;
+	let div3;
+	let customkey3;
 	let current;
 
 	customkey0 = new _Key_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+			props: {
+				bottom: true,
+				keyCode: /*$keys*/ ctx[14][63],
+				nonactive: /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15],
+				$$slots: { default: [create_default_slot_3] },
+				$$scope: { ctx }
+			}
+		});
+
+	customkey1 = new _Key_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
 				bottom: true,
 				keyCode: /*$keys*/ ctx[14][30],
@@ -194699,7 +194712,7 @@ function create_if_block_1(ctx) {
 			}
 		});
 
-	customkey1 = new _Key_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+	customkey2 = new _Key_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
 				bottom: true,
 				keyCode: /*$keys*/ ctx[14][12],
@@ -194709,7 +194722,7 @@ function create_if_block_1(ctx) {
 			}
 		});
 
-	customkey2 = new _Key_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
+	customkey3 = new _Key_svelte__WEBPACK_IMPORTED_MODULE_7__.default({
 			props: {
 				bottom: true,
 				keyCode: /*$keys*/ ctx[14][21],
@@ -194730,9 +194743,13 @@ function create_if_block_1(ctx) {
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(customkey2.$$.fragment);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(customkey3.$$.fragment);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "playerinfo__box");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "playerinfo__box");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "playerinfo__box");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "playerinfo__box");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
@@ -194743,29 +194760,32 @@ function create_if_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(customkey2, div2, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(customkey3, div3, null);
 			current = true;
 		},
 		p(ctx, dirty) {
 			const customkey0_changes = {};
-			if (dirty & /*$keys*/ 16384) customkey0_changes.keyCode = /*$keys*/ ctx[14][30];
+			if (dirty & /*$keys*/ 16384) customkey0_changes.keyCode = /*$keys*/ ctx[14][63];
 			if (dirty & /*isMute, $isInputToggled*/ 33024) customkey0_changes.nonactive = /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15];
 
-			if (dirty & /*$$scope, $keys, $isPhone*/ 8929280) {
+			if (dirty & /*$$scope, $keys*/ 8404992) {
 				customkey0_changes.$$scope = { dirty, ctx };
 			}
 
 			customkey0.$set(customkey0_changes);
 			const customkey1_changes = {};
-			if (dirty & /*$keys*/ 16384) customkey1_changes.keyCode = /*$keys*/ ctx[14][12];
+			if (dirty & /*$keys*/ 16384) customkey1_changes.keyCode = /*$keys*/ ctx[14][30];
 			if (dirty & /*isMute, $isInputToggled*/ 33024) customkey1_changes.nonactive = /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15];
 
-			if (dirty & /*$$scope, $keys*/ 8404992) {
+			if (dirty & /*$$scope, $keys, $isPhone*/ 8929280) {
 				customkey1_changes.$$scope = { dirty, ctx };
 			}
 
 			customkey1.$set(customkey1_changes);
 			const customkey2_changes = {};
-			if (dirty & /*$keys*/ 16384) customkey2_changes.keyCode = /*$keys*/ ctx[14][21];
+			if (dirty & /*$keys*/ 16384) customkey2_changes.keyCode = /*$keys*/ ctx[14][12];
 			if (dirty & /*isMute, $isInputToggled*/ 33024) customkey2_changes.nonactive = /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15];
 
 			if (dirty & /*$$scope, $keys*/ 8404992) {
@@ -194773,18 +194793,29 @@ function create_if_block_1(ctx) {
 			}
 
 			customkey2.$set(customkey2_changes);
+			const customkey3_changes = {};
+			if (dirty & /*$keys*/ 16384) customkey3_changes.keyCode = /*$keys*/ ctx[14][21];
+			if (dirty & /*isMute, $isInputToggled*/ 33024) customkey3_changes.nonactive = /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15];
+
+			if (dirty & /*$$scope, $keys*/ 8404992) {
+				customkey3_changes.$$scope = { dirty, ctx };
+			}
+
+			customkey3.$set(customkey3_changes);
 		},
 		i(local) {
 			if (current) return;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(customkey0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(customkey1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(customkey2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(customkey3.$$.fragment, local);
 			current = true;
 		},
 		o(local) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(customkey0.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(customkey1.$$.fragment, local);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(customkey2.$$.fragment, local);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(customkey3.$$.fragment, local);
 			current = false;
 		},
 		d(detaching) {
@@ -194796,11 +194827,48 @@ function create_if_block_1(ctx) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(customkey2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(customkey3);
 		}
 	};
 }
 
-// (108:16) <CustomKey bottom={true} keyCode={$keys[30]} nonactive={isMute || $isInputToggled}>
+// (108:16) <CustomKey bottom={true} keyCode={$keys[63]} nonactive={isMute || $isInputToggled}>
+function create_default_slot_3(ctx) {
+	let span;
+	let t0;
+	let div;
+	let t1_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[14][63]] + "";
+	let t1;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "hud__icon-user placetime__icon");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "playerinfo__box_key");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty & /*$keys*/ 16384 && t1_value !== (t1_value = json_keys_js__WEBPACK_IMPORTED_MODULE_5__.default[/*$keys*/ ctx[14][63]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (114:16) <CustomKey bottom={true} keyCode={$keys[30]} nonactive={isMute || $isInputToggled}>
 function create_default_slot_2(ctx) {
 	let span;
 	let t0;
@@ -194839,7 +194907,7 @@ function create_default_slot_2(ctx) {
 	};
 }
 
-// (114:16) <CustomKey bottom={true} keyCode={$keys[12]} nonactive={isMute || $isInputToggled}>
+// (120:16) <CustomKey bottom={true} keyCode={$keys[12]} nonactive={isMute || $isInputToggled}>
 function create_default_slot_1(ctx) {
 	let span;
 	let t0;
@@ -194873,7 +194941,7 @@ function create_default_slot_1(ctx) {
 	};
 }
 
-// (120:16) <CustomKey bottom={true} keyCode={$keys[21]} nonactive={isMute || $isInputToggled} keyDonate={true}>
+// (126:16) <CustomKey bottom={true} keyCode={$keys[21]} nonactive={isMute || $isInputToggled} keyDonate={true}>
 function create_default_slot(ctx) {
 	let span;
 	let t0;
@@ -194907,7 +194975,7 @@ function create_default_slot(ctx) {
 	};
 }
 
-// (127:4) {#if greenZone}
+// (133:4) {#if greenZone}
 function create_if_block(ctx) {
 	let div2;
 	let div0;
@@ -194971,7 +195039,7 @@ function create_fragment(ctx) {
 				bottom: true,
 				keyCode: /*$keys*/ ctx[14][36],
 				nonactive: /*isMute*/ ctx[8] || /*$isInputToggled*/ ctx[15],
-				$$slots: { default: [create_default_slot_4] },
+				$$slots: { default: [create_default_slot_5] },
 				$$scope: { ctx }
 			}
 		});
@@ -196208,7 +196276,7 @@ function create_if_block(ctx) {
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8.textContent = "Информация";
+			div8.textContent = "Меню → Задания";
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "hudevo__quest_circle");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "hudevo__quest_title");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box-flex mb-6");

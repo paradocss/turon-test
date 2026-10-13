@@ -552883,7 +552883,7 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 .srv-ui .pl-plate,
 .pl-plate {
   --pl-h: calc(2.25 * var(--srv-rem));
-  --pl-fs: calc(1.25 * var(--srv-rem));
+  --pl-fs: calc(1.6 * var(--srv-rem));
   display: inline-flex;
   align-items: stretch;
   height: var(--pl-h);
@@ -552892,17 +552892,18 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
   color: #111;
   border: 2px solid #111;
   border-radius: calc(0.3 * var(--srv-rem));
-  font-family: "Arial Narrow", "Roboto Condensed", var(--font-display), Arial, sans-serif;
-  font-weight: 700;
+  font-family: "Arial Narrow", "Roboto Condensed", "DIN Condensed", var(--font-display), Arial, sans-serif;
+  font-weight: 600;
   font-size: var(--pl-fs);
   line-height: 1;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   white-space: nowrap;
   vertical-align: middle;
   -webkit-user-select: none;
      -moz-user-select: none;
           user-select: none;
   overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9);
 }
 .srv-ui .pl-plate__region, .srv-ui .pl-plate__main, .srv-ui .pl-plate__flag,
 .pl-plate__region,
@@ -552910,40 +552911,38 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 .pl-plate__flag {
   display: inline-flex;
   align-items: center;
-  padding: 0 0.45em;
+  padding: 0 0.4em;
 }
 .srv-ui .pl-plate__region,
 .pl-plate__region {
   border-right: 2px solid #111;
-  font-size: 0.9em;
+  padding: 0 0.32em;
 }
 .srv-ui .pl-plate__main,
 .pl-plate__main {
   flex: 1;
   justify-content: center;
-  padding: 0 0.55em;
+  padding: 0 0.3em 0 0.5em;
+  word-spacing: -0.08em;
 }
 .srv-ui .pl-plate__flag,
 .pl-plate__flag {
   flex-direction: column;
-  justify-content: center;
-  padding: 0 0.35em;
-  border-left: 2px solid #111;
-  background: #1e58c8;
-  color: #fff;
+  justify-content: space-between;
+  align-self: stretch;
+  padding: 0.24em 0.3em 0.22em 0.05em;
+  justify-content: flex-start;
 }
 .srv-ui .pl-plate__flag > * + *,
 .pl-plate__flag > * + * {
-  margin-top: 0.15em;
+  margin-top: 0.12em;
 }
 .srv-ui .pl-plate__stripes,
 .pl-plate__stripes {
   display: block;
-  width: 1.2em;
-  height: 0.75em;
-  border-radius: 1px;
+  width: 0.72em;
+  height: 0.34em;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.35);
 }
 .srv-ui .pl-plate__stripes i,
 .pl-plate__stripes i {
@@ -552952,7 +552951,7 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 .srv-ui .pl-plate__stripes i:nth-child(1),
 .pl-plate__stripes i:nth-child(1) {
-  background: #1eb5ec;
+  background: #0099d8;
 }
 .srv-ui .pl-plate__stripes i:nth-child(2),
 .pl-plate__stripes i:nth-child(2) {
@@ -552967,14 +552966,17 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 }
 .srv-ui .pl-plate__uz,
 .pl-plate__uz {
-  font-size: 0.5em;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  align-self: center;
+  color: #1a8fd6;
+  font-family: Arial, sans-serif;
+  font-size: 0.32em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 .srv-ui .pl-plate--s,
 .pl-plate--s {
   --pl-h: calc(1.5 * var(--srv-rem));
-  --pl-fs: calc(0.8125 * var(--srv-rem));
+  --pl-fs: calc(1 * var(--srv-rem));
   border-width: 1px;
 }
 .srv-ui .pl-plate--s .pl-plate__region, .srv-ui .pl-plate--s .pl-plate__flag,
@@ -552985,12 +552987,12 @@ input[type=range]:focus + .rangeslider .rangeslider__handle {
 .srv-ui .pl-plate--m,
 .pl-plate--m {
   --pl-h: calc(2.25 * var(--srv-rem));
-  --pl-fs: calc(1.25 * var(--srv-rem));
+  --pl-fs: calc(1.6 * var(--srv-rem));
 }
 .srv-ui .pl-plate--l,
 .pl-plate--l {
   --pl-h: calc(5.5 * var(--srv-rem));
-  --pl-fs: calc(3.25 * var(--srv-rem));
+  --pl-fs: calc(4.1 * var(--srv-rem));
   border-width: 3px;
   border-radius: calc(0.5 * var(--srv-rem));
   box-shadow: var(--elevation-2);

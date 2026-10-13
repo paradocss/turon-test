@@ -55,7 +55,9 @@ gm.events.add(clientName + "finger", (direction) => {
 })
 
 
-global.binderFunctions.openPlayerMenu = () => {// M key
+global.binderFunctions.openPlayerMenu = () => {// стрелка вверх (раньше M — теперь там главное меню)
+    // Стрелки заняты редактором объектов (мебель) и редактором позы сидения
+    if ((global.objectEditor && global.objectEditor.toggled) || global.isEditor) return;
     mp.events.call(clientName + "open")
 };
 

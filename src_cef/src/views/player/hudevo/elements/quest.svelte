@@ -70,8 +70,9 @@
                 <div class="hudevo__quest_subtitle">{@html quest.Text}</div>
             </div>
             <div class="box-flex ml-13">
+                <!-- I открывает меню с инвентарём; задания — его вкладка «Задания» -->
                 <div class="hudevo__quest_button">{keysName[$keys[12]]}</div>
-                <div class="hudevo__quest_info">Информация</div>
+                <div class="hudevo__quest_info">Меню → Задания</div>
             </div>
         </div>
     <!--     <div class="hudevo__quest">
