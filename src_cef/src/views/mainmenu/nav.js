@@ -4,7 +4,7 @@ const c = (id, label, dim = false) => ({ id, label, dim });
 
 export const TABS = [
     { id: "char", label: "Персонаж", chips: [c("main", "Основное"), c("stats", "Статистика"), c("veh", "Транспорт"), c("prop", "Имущество"), c("skills", "Навыки"), c("jobs", "Работы"), c("inv", "Инвентарь · I")] },
-    { id: "faction", label: "Фракция", chips: [c("home", "Главная"), c("members", "Состав и ранги"), c("squads", "Отряды"), c("tasks", "Задания"), c("garage", "Гараж"), c("armory", "Склад оружия"), c("complaints", "Жалобы"), c("war", "Война за бизнесы", true), c("top", "Лучшие", true), c("form", "Анкета", true)] },
+    { id: "faction", label: "Фракция", chips: [c("home", "Главная"), c("members", "Состав и ранги"), c("squads", "Отряды"), c("tasks", "Задания"), c("garage", "Гараж"), c("armory", "Склад"), c("complaints", "Жалобы", true), c("war", "Война за бизнесы", true), c("top", "Лучшие", true), c("form", "Анкета", true)] },
     { id: "shop", label: "Магазин", chips: [c("home", "Витрина"), c("packs", "Наборы"), c("premium", "VIP и подписка"), c("numbers", "Номера"), c("services", "Услуги"), c("currency", "Обмен валюты"), c("history", "История", true), c("topup", "Пополнить"), c("clothes", "Одежда", true), c("cars", "Транспорт", true)] },
     { id: "cases", label: "Кейсы", chips: [c("list", "Все кейсы"), c("mine", "Мои кейсы"), c("wins", "Мои выигрыши")] },
     { id: "rewards", label: "Награды", chips: [c("bp", "Battle Pass"), c("quests", "Задания"), c("daily", "Ежедневные"), c("ach", "Достижения"), c("donate", "Донат-награды"), c("events", "События и новости")] },
@@ -25,6 +25,7 @@ export const READY = {
     "shop/home": true, "shop/packs": true, "shop/premium": true, "shop/numbers": true, "shop/services": true,
     "shop/currency": true, "shop/topup": true, "mini/": true,
     "rewards/bp": true, "rewards/daily": true, "rewards/donate": true,
+    "faction/home": true, "faction/members": true, "faction/squads": true, "faction/tasks": true, "faction/garage": true, "faction/armory": true,
 };
 
 // Подраздел меню «Магазин» -> раздел донат-магазина (views/donate/main/sections)
