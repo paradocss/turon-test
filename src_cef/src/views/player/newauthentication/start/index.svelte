@@ -36,13 +36,13 @@
     onDestroy(() => { window.events.removeEvent("cef.authentication.restoreStep", SetStep); clearTimeout(busyTimer); });
 
     // Проверки как в макете; окончательно проверяет сервер (ответ — уведомлением)
-    $: lOk = /^[A-Za-z0-9_]{3,20}$/.test(login) || (view === "login" && /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(login));
+    $: lOk = /^[A-Za-z0-9]{3,32}$/.test(login) || (view === "login" && /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(login));
     $: pOk = pass.length >= 6 || (view === "login" && pass.length > 0);
     $: mOk = /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail);
     $: p2Ok = pass2.length > 0 && pass2 === pass;
     $: promoOk = !promo || /^[A-Z0-9_]{3,24}$/i.test(promo);
     $: formOk = view === "register" ? (lOk && pass.length >= 6 && mOk && p2Ok && rules && promoOk) : (lOk && pOk);
-    $: lErr = !login ? "Введите логин" : !lOk ? (view === "register" ? "От 3 до 20 символов: латиница, цифры и «_»" : "Проверьте логин") : "";
+    $: lErr = !login ? "Введите логин" : !lOk ? (view === "register" ? "От 3 до 32 символов: латиница и цифры" : "Проверьте логин") : "";
     $: pErr = !pass ? "Введите пароль" : (view === "register" && pass.length < 6) ? "Не короче 6 символов" : "";
 
     const setBusy = () => { busy = true; clearTimeout(busyTimer); busyTimer = setTimeout(() => busy = false, 4000); };
@@ -111,7 +111,7 @@
                 </div>
                 <div class="row"><button class="lnk" type="button" on:click={() => go("login")}>← Назад ко входу</button></div>
             {:else}
-                <div class="f"><label><span>Логин</span><small>{view === "register" ? 'латиница, 3–20' : ''}</small></label>
+                <div class="f"><label><span>Логин</span><small>{view === "register" ? 'латиница и цифры, 3–32' : ''}</small></label>
                     <div class="in" class:is-bad={touched && lErr} class:is-ok={view === "register" && lOk}><i class="ic ic-sm ic-user" aria-hidden="true"></i>
                         <input type="text" bind:value={login} bind:this={loginEl} on:focus={focusIn} on:blur={focusOut} placeholder={view === "register" ? 'Например, jasur2005' : 'Логин или почта'} maxlength="50" aria-label="Логин"></div>
                     {#if touched && lErr}<div class="err">{lErr}</div>{/if}

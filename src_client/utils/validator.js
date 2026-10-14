@@ -4,7 +4,7 @@ global.isInvalidLogin = (str) =>
 	{
 		if(str.length > 32) return true;
 		else if(str.length < 3) return true;
-		else return !(/^[a-zA-Z1-9]*$/g.test(str));
+		else return !(/^[a-zA-Z0-9]*$/.test(str)); // раньше [1-9] — ноль в логине считался ошибкой
 	}
 	catch (e) 
 	{

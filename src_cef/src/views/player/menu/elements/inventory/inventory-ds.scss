@@ -164,6 +164,9 @@
     .imod__t span { margin-left: calc(var(--u) * 6); color: var(--text-muted); }
     .imod__row { display: flex; align-items: center; gap: calc(var(--u) * 8); }
     .imod__range { padding: calc(var(--u) * 4) 0; }
+    .rangeslider { background: var(--surface-3); box-shadow: none; }
+    .rangeslider__fill { background: var(--accent); box-shadow: none; }
+    .rangeslider__handle { background: #fff; border: 2px solid var(--accent); box-shadow: 0 0 0 calc(var(--u) * 3) var(--accent-soft); }
     .imod__f { display: flex; justify-content: flex-end; gap: calc(var(--u) * 8); margin-top: calc(var(--u) * 4); }
     .iin { width: calc(var(--u) * 120); height: calc(var(--u) * 38); padding: 0 calc(var(--u) * 12); border: calc(var(--u) * 1) solid var(--border-control); border-radius: calc(var(--u) * 8); background: var(--surface-2); color: var(--text-primary); font: inherit; font-size: calc(var(--u) * 16); font-weight: 700; text-align: center; outline: none; }
     .iin:focus { border-color: var(--accent); box-shadow: 0 0 0 calc(var(--u) * 2) var(--accent-soft); }
