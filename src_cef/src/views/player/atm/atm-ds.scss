@@ -1,0 +1,87 @@
+// Банкомат — макет Claude Design Atm.dc.html. Размеры макета через u(N) = N px при 1080p.
+@function u($n) { @return calc(var(--u) * #{$n}); }
+
+.srv-ui.atm-ds {
+    --u: calc(var(--srv-rem) / 16);
+    position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 10;
+    background: rgba(4, 6, 10, 0.55);
+    font-family: var(--font-text); color: var(--text-primary); line-height: 1.45;
+    -webkit-user-select: none; user-select: none;
+}
+.atm-ds {
+    *, *::before, *::after { box-sizing: border-box; }
+    button, input { font: inherit; }
+    .ic { width: u(20); height: u(20); }
+    .ic-sm { width: u(16); height: u(16); }
+
+    .aw { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: u(1040); height: u(660); display: flex; border-radius: var(--radius-lg); background: var(--bg); border: 1px solid var(--glass-border); box-shadow: var(--elevation-3); overflow: hidden; }
+    .as { width: u(300); flex: none; display: flex; flex-direction: column; padding: u(24) u(18); background: var(--bg-elevated); border-right: 1px solid var(--border); }
+    .abank { display: flex; align-items: center; gap: u(10); margin-bottom: u(22); }
+    .abank__i { width: u(42); height: u(42); border-radius: u(12); background: linear-gradient(135deg, #0099b5, #1eb53a); display: flex; align-items: center; justify-content: center; color: #fff; }
+    .abank b { display: block; font-family: var(--font-display); font-size: u(17); letter-spacing: 0.02em; }
+    .abank small { font-size: u(12); color: var(--text-muted); }
+    .acard { padding: u(16); border-radius: u(16); background: linear-gradient(135deg, #0b5a6c, #0c2234); margin-bottom: u(18); }
+    .acard small { display: block; font-size: u(12); color: rgba(255, 255, 255, 0.65); }
+    .acard b { display: block; font-family: var(--font-display); font-size: u(28); margin: u(4) 0 u(10); font-variant-numeric: tabular-nums; }
+    .acard > span { font-size: u(12); color: rgba(255, 255, 255, 0.75); letter-spacing: 0.04em; }
+    .anav2 { display: flex; flex-direction: column; gap: u(4); }
+    .anav2 button { height: u(44); padding: 0 u(14); border-radius: u(12); border: 0; background: none; color: var(--text-secondary); font-size: u(15); font-weight: 600; display: flex; align-items: center; gap: u(10); cursor: pointer; text-align: left; }
+    .anav2 button:hover { background: var(--glass-highlight); color: var(--text-primary); }
+    .anav2 button.is-on { background: var(--surface-2); color: var(--text-primary); }
+    .anav2 button.is-on .ic { color: var(--accent); }
+    .acash { margin-top: auto; font-size: u(13); color: var(--text-muted); display: flex; justify-content: space-between; }
+    .acash b { color: var(--money); font-variant-numeric: tabular-nums; }
+
+    .am { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .mh { display: flex; align-items: center; padding: u(22) u(26) u(6); }
+    .mh h2 { flex: 1; margin: 0; font-family: var(--font-display); font-size: u(24); letter-spacing: 0.02em; }
+    .ax { width: u(38); height: u(38); border-radius: u(10); border: 1px solid var(--glass-border); background: var(--surface-1); color: var(--text-primary); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    .mb { flex: 1; min-height: 0; overflow-y: auto; padding: u(12) u(26) u(20); }
+    .mf { padding: u(16) u(26) u(22); border-top: 1px solid var(--border); display: flex; gap: u(10); align-items: center; }
+    .lbl { font-size: u(13); font-weight: 600; color: var(--text-secondary); margin-bottom: u(8); display: flex; justify-content: space-between; }
+    .lbl small { color: var(--text-muted); font-weight: 500; font-size: u(12); }
+    .amt { position: relative; margin-bottom: u(12); }
+    .amt input { width: 100%; height: u(58); padding: 0 u(48) 0 u(18); border-radius: u(14); background: var(--surface-2); border: 1px solid var(--border-control); color: var(--text-primary); font-size: u(26); font-weight: 700; font-variant-numeric: tabular-nums; outline: none; }
+    .amt input:focus { border-color: var(--accent); box-shadow: 0 0 0 u(3) var(--accent-soft); }
+    .amt input.is-bad { border-color: var(--danger); }
+    .amt span { position: absolute; right: u(18); top: 50%; transform: translateY(-50%); font-size: u(22); color: var(--text-muted); }
+    .qk { display: grid; grid-template-columns: repeat(5, 1fr); gap: u(8); margin-bottom: u(16); }
+    .qk button { height: u(40); border-radius: u(10); border: 1px solid var(--glass-border); background: var(--surface-1); color: var(--text-primary); font-size: u(14); font-weight: 700; cursor: pointer; }
+    .qk button:hover { border-color: var(--accent); }
+    .inp { width: 100%; height: u(46); padding: 0 u(14); border-radius: u(12); background: var(--surface-2); border: 1px solid var(--border-control); color: var(--text-primary); font-size: u(15); outline: none; margin-bottom: u(12); }
+    .inp:focus { border-color: var(--accent); }
+    .inp.is-bad { border-color: var(--danger); }
+    .err { font-size: u(12); color: var(--danger); margin: u(-6) 0 u(12); }
+    .akv { display: grid; grid-template-columns: 1fr auto; gap: u(10) u(16); padding: u(14) u(16); border-radius: u(14); background: var(--surface-1); font-size: u(14); color: var(--text-muted); margin-bottom: u(12); }
+    .akv b { color: var(--text-primary); text-align: right; font-variant-numeric: tabular-nums; }
+    .akv b.m { color: var(--money); }
+    .aop { display: flex; align-items: center; gap: u(12); width: 100%; padding: u(12) u(14); border-radius: u(12); background: var(--surface-1); border: 1px solid transparent; margin-bottom: u(6); font-size: u(14); color: var(--text-primary); text-align: left; }
+    .aop--btn { cursor: pointer; }
+    .aop--btn:hover { border-color: var(--accent); }
+    .aop__m { flex: 1; min-width: 0; }
+    .apick { display: grid; grid-template-columns: 1fr 1fr; gap: u(10); }
+    .apick button { display: flex; align-items: center; gap: u(12); padding: u(18); border-radius: u(14); border: 1px solid var(--glass-border); background: var(--surface-1); color: var(--text-primary); cursor: pointer; text-align: left; }
+    .apick button:hover { border-color: var(--accent); }
+    .apick .ic { width: u(28); height: u(28); color: var(--accent); }
+    .apick b { display: block; font-size: u(16); }
+    .apick small { font-size: u(12); color: var(--text-muted); }
+    .aprop { padding: u(16); border-radius: u(14); background: var(--surface-1); margin-bottom: u(14); }
+    .aprop__h { display: flex; align-items: center; gap: u(10); margin-bottom: u(10); }
+    .aprop__h b { flex: 1; font-size: u(15); }
+    .left { font-size: u(13); font-weight: 700; }
+    .left.ok { color: var(--success); }
+    .left.warn { color: var(--warning); }
+    .left.bad { color: var(--danger); }
+    .adays { display: flex; gap: u(6); }
+    .adays button { flex: 1; height: u(38); border-radius: u(10); border: 1px solid var(--glass-border); background: var(--surface-2); color: var(--text-primary); font-size: u(12.5); font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: u(6); white-space: nowrap; }
+    .adays button:hover { border-color: var(--accent); }
+    .adays button[disabled] { color: var(--text-disabled); cursor: not-allowed; background: none; }
+    .adays .ic { width: u(12); height: u(12); }
+    .abtn2 { height: u(48); padding: 0 u(22); border-radius: u(12); border: 1px solid var(--glass-border); background: var(--surface-1); color: var(--text-primary); font-size: u(15); font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: u(8); white-space: nowrap; }
+    .abtn2--pri { background: var(--accent); border-color: var(--accent); color: var(--text-on-accent); margin-left: auto; }
+    .abtn2--pri:hover { background: var(--accent-hover); }
+    .hint { font-size: u(12); color: var(--text-muted); line-height: 1.5; }
+    .aok { display: flex; gap: u(10); align-items: center; padding: u(12) u(14); border-radius: u(12); background: rgba(61, 220, 151, 0.12); color: #9ff0c8; font-size: u(13); margin-bottom: u(12); }
+    .sk { height: u(56); border-radius: u(12); margin-bottom: u(8); background: linear-gradient(90deg, var(--surface-1), var(--surface-2), var(--surface-1)); background-size: 200% 100%; animation: atm-sk 1.4s linear infinite; }
+}
+@keyframes atm-sk { to { background-position: -200% 0; } }

@@ -88653,427 +88653,530 @@ body #newauthentication.cs-legacy .cs-legacy__gap {
   flex: none;
   pointer-events: none;
 }
-.rd-body-inventory-u {
-  background: rgba(0, 0, 0, 0.4);
-  display: flex;
-  width: 100%;
-  height: 100%;
-  flex-direction: column;
+@charset "UTF-8";
+/* Иконки .atm-ds — СГЕНЕРИРОВАНО ui/ds/gen_icons.mjs из views/mainmenu/menu.gen.css. Не править руками. */
+.atm-ds .ic {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  -webkit-mask: var(--i) center/contain no-repeat;
+  mask: var(--i) center/contain no-repeat;
+  vertical-align: middle;
+}
+
+.atm-ds .ic-sm {
+  width: 16px;
+  height: 16px;
+}
+
+.atm-ds .ic-lg {
+  width: 32px;
+  height: 32px;
+}
+
+.atm-ds .ic-landmark {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 18v-7'/%3E%3Cpath d='M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z'/%3E%3Cpath d='M14 18v-7'/%3E%3Cpath d='M18 18v-7'/%3E%3Cpath d='M3 22h18'/%3E%3Cpath d='M6 18v-7'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-x {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18'/%3E%3Cpath d='m6 6 12 12'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-banknote {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='20' height='12' x='2' y='6' rx='2'/%3E%3Ccircle cx='12' cy='12' r='2'/%3E%3Cpath d='M6 12h.01M18 12h.01'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-arrow-up-right {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10'/%3E%3Cpath d='M7 17 17 7'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-hand-coins {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17'/%3E%3Cpath d='m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9'/%3E%3Cpath d='m2 16 6 6'/%3E%3Ccircle cx='16' cy='9' r='2.9'/%3E%3Ccircle cx='6' cy='5' r='3'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-users {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/%3E%3Cpath d='M16 3.128a4 4 0 0 1 0 7.744'/%3E%3Cpath d='M22 21v-2a4 4 0 0 0-3-3.87'/%3E%3Ccircle cx='9' cy='7' r='4'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-shopping-bag {
+  --i:url("data:image/svg+xml,%3Csvg class='lucide lucide-shopping-bag' xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E %3Cpath d='M16 10a4 4 0 0 1-8 0'%3E%3C/path%3E %3Cpath d='M3.103 6.034h17.794'%3E%3C/path%3E %3Cpath d='M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z'%3E%3C/path%3E %3C/svg%3E");
+}
+
+.atm-ds .ic-circle-check {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E");
+}
+
+.atm-ds .ic-lock {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='18' height='11' x='3' y='11' rx='2' ry='2'/%3E%3Cpath d='M7 11V7a5 5 0 0 1 10 0v4'/%3E%3C/svg%3E");
+}
+.srv-ui.atm-ds {
+  --u: calc(var(--srv-rem) / 16);
+  position: fixed;
   left: 0;
+  top: 0;
   right: 0;
-  top: 0;
-  position: absolute;
   bottom: 0;
+  z-index: 10;
+  background: rgba(4, 6, 10, 0.55);
+  font-family: var(--font-text);
+  color: var(--text-primary);
+  line-height: 1.45;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+       user-select: none;
+}
+
+.atm-ds *, .atm-ds *::before, .atm-ds *::after {
+  box-sizing: border-box;
+}
+.atm-ds button, .atm-ds input {
+  font: inherit;
+}
+.atm-ds .ic {
+  width: calc(var(--u) * 20);
+  height: calc(var(--u) * 20);
+}
+.atm-ds .ic-sm {
+  width: calc(var(--u) * 16);
+  height: calc(var(--u) * 16);
+}
+.atm-ds .aw {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(var(--u) * 1040);
+  height: calc(var(--u) * 660);
+  display: flex;
+  border-radius: var(--radius-lg);
+  background: var(--bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--elevation-3);
   overflow: hidden;
-  justify-content: center;
-  align-items: center;
 }
-
-.module_atm.page {
+.atm-ds .as {
+  width: calc(var(--u) * 300);
+  flex: none;
   display: flex;
-  max-width: 830px;
-  width: 100%;
-  position: relative;
   flex-direction: column;
-  max-height: 625px;
-  height: 100%;
-  border-radius: 10px;
-  overflow: hidden;
+  padding: calc(var(--u) * 24) calc(var(--u) * 18);
+  background: var(--bg-elevated);
+  border-right: 1px solid var(--border);
 }
-
-.module_atm .banner:after {
-  background: url(/src/views/player/atm/images/atm-banner.svg);
-  width: 100%;
-  height: 100%;
-  background-color: #fff;
-  content: "";
-  position: absolute;
-  top: 0;
-  max-height: 228px;
-  max-width: 830px;
-  z-index: 0;
-}
-
-.module_atm .banner {
-  height: 228px;
-  width: 100%;
-}
-
-.module_atm .title {
-  font-weight: 500;
-  font-size: 36px;
-  margin-bottom: 9px;
-  color: #1D1A21;
+.atm-ds .abank {
   display: flex;
   align-items: center;
+  gap: calc(var(--u) * 10);
+  margin-bottom: calc(var(--u) * 22);
 }
-
-.module_atm .head p {
-  color: #969696;
-  max-width: 364px;
-  font-weight: 500;
-  font-size: 16px;
-  margin-bottom: 30px;
-}
-
-.module_atm .title div {
-  margin-right: 16px;
-}
-
-.module_atm .title .bold {
-  font-weight: bold;
-  color: #E79B4E;
-}
-
-.module_atm .title .logo {
-  background: url(/src/views/player/atm/images/atm-logo.svg);
-  width: 38px;
-  height: 38px;
-  display: flex;
-}
-
-.module_atm .head {
-  position: relative;
-  z-index: 1;
-  padding-top: 27px;
-  padding-left: 27px;
-  padding-right: 40px;
-  padding-bottom: 27px;
-}
-
-.module_atm .head .prevButton {
-  background: #E79B4E;
-  border-radius: 2px;
-  max-width: 167px;
-  height: 37px;
+.atm-ds .abank__i {
+  width: calc(var(--u) * 42);
+  height: calc(var(--u) * 42);
+  border-radius: calc(var(--u) * 12);
+  background: linear-gradient(135deg, #0099b5, #1eb53a);
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
-  font-weight: bold;
-  font-size: 14px;
-  color: #FFFFFF;
-}
-
-.module_atm .head .prevButton::after {
-  position: absolute;
-  background: #855D34;
-  border-radius: 6px;
-  content: "";
-  height: 100%;
-  width: 100%;
-  bottom: -3px;
-  z-index: -2;
-}
-
-.module_atm .head .prevButton::before {
-  background: #E79B4E;
-  border-radius: 2px;
-  content: "";
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  z-index: -1;
-}
-
-.module_atm .cont {
-  background: url(/src/views/player/atm/images/background.svg);
-  max-height: 397px;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  padding-top: 28px;
-  padding-bottom: 28px;
-  padding-left: 43px;
-  padding-right: 43px;
-}
-
-.module_atm .info_atm {
-  background: rgba(106, 51, 51, 0.8);
-  border-radius: 2px;
-  display: flex;
-  justify-content: space-around;
-  padding: 15px;
-  height: 100%;
-  margin-bottom: 16px;
-  max-height: 134px;
-  max-width: 744px;
-  width: 100%;
-}
-
-.module_atm .info_atm .info_head {
-  font-weight: bold;
-  color: #FFFFFF;
-  font-size: 16px;
-}
-
-.module_atm .info_atm .info_val {
-  font-weight: bold;
-  font-size: 16px;
-  color: #FF8484;
-  height: 22px;
-}
-
-.module_atm .info_atm li {
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-  align-items: center;
-  width: 200px;
-}
-
-.module_atm .info_atm .ib {
-  display: flex;
-  flex-direction: column;
-  height: 60px;
-  width: 100px;
-}
-
-.module_atm .info_atm .bank-card {
-  background: url(/src/views/player/atm/images/bank-card.svg);
-}
-
-.module_atm .info_atm .bank-user {
-  background: url(/src/views/player/atm/images/bank-user.svg);
-}
-
-.module_atm .info_atm .bank-fill {
-  background: url(/src/views/player/atm/images/bank-fill.svg);
-}
-
-.module_atm .ic-user-shared-fill {
-  background: url(/src/views/player/atm/images/user-shared-fill.svg);
-}
-
-.module_atm .ic-user-received-fill {
-  background: url(/src/views/player/atm/images/user-received-fill.svg);
-}
-
-.module_atm .ic-home-fill {
-  background: url(/src/views/player/atm/images/home-fill.svg);
-}
-
-.module_atm .ic-store-fill {
-  background: url(/src/views/player/atm/images/store-fill.svg);
-}
-
-.module_atm .ic-article-fill {
-  background: url(/src/views/player/atm/images/article-fill.svg);
-}
-
-.module_atm .m1 {
-  background: url(/src/views/player/atm/images/m1.svg);
-  height: 118px;
-  width: 130px;
-}
-
-.module_atm .m2 {
-  background: url(/src/views/player/atm/images/m2.svg);
-  height: 175px;
-  width: 149px;
-}
-
-.module_atm .inp_atm .after.dollar:before {
-  background: url(/src/views/player/atm/images/dollar.svg);
-  width: 15px;
-  height: 19px;
-}
-
-.module_atm .inp_atm .after.card:before {
-  background: url(/src/views/player/atm/images/card.svg);
-  width: 19px;
-  height: 17px;
-}
-
-.module_atm .inp_atm .after::before {
-  content: "";
-  position: absolute;
-}
-
-.module_atm .inp_atm .after {
-  width: 37px;
-  height: 100%;
-  display: flex;
-  left: 15px;
-  justify-content: center;
-  align-items: center;
-  position: absolute;
-}
-
-.module_atm .info_atm_main li {
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 2px;
-  max-width: 136px;
-  width: 100%;
-  max-height: 136px;
-  height: 100%;
-  display: flex;
-  transition: all ease 0.3s;
-  font-weight: 500;
-  flex-direction: column;
-  align-items: center;
-  font-size: 13px;
   color: #fff;
-  padding: 15px;
-  text-align: center;
-  padding-top: 34px;
 }
-
-.module_atm .info_atm_main {
+.atm-ds .abank b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: calc(var(--u) * 17);
+  letter-spacing: 0.02em;
+}
+.atm-ds .abank small {
+  font-size: calc(var(--u) * 12);
+  color: var(--text-muted);
+}
+.atm-ds .acard {
+  padding: calc(var(--u) * 16);
+  border-radius: calc(var(--u) * 16);
+  background: linear-gradient(135deg, #0b5a6c, #0c2234);
+  margin-bottom: calc(var(--u) * 18);
+}
+.atm-ds .acard small {
+  display: block;
+  font-size: calc(var(--u) * 12);
+  color: rgba(255, 255, 255, 0.65);
+}
+.atm-ds .acard b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: calc(var(--u) * 28);
+  margin: calc(var(--u) * 4) 0 calc(var(--u) * 10);
+  font-variant-numeric: tabular-nums;
+}
+.atm-ds .acard > span {
+  font-size: calc(var(--u) * 12);
+  color: rgba(255, 255, 255, 0.75);
+  letter-spacing: 0.04em;
+}
+.atm-ds .anav2 {
   display: flex;
-  justify-content: space-between;
-  max-height: 136px;
-  margin-bottom: 16px;
-  height: 100%;
-}
-
-.module_atm .info_atm_main .atm_ic {
-  width: 45px;
-  height: 45px;
-}
-
-.module_atm .inp_ic {
-  width: 54px;
-  height: 54px;
-  background-size: 100%;
-}
-
-.module_atm .info_atm_main li:hover {
-  background: rgba(255, 255, 255, 0.15);
-}
-
-.module_atm .info_atm_button li:hover {
-  background: rgba(255, 255, 255, 0.15);
-}
-
-.flex-center {
-  display: flex;
-  align-items: center;
-}
-
-.module_atm .info_atm_button li {
-  height: 52px;
-  justify-content: center;
-  display: flex;
-  align-items: center;
-  max-width: 200px;
-  transition: all ease 0.3s;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 2px;
-  color: #fff;
-  font-weight: bold;
-  width: 100%;
-}
-
-.module_atm .info_atm_button {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-}
-
-.module_atm .inp_atm {
-  max-width: 416px;
-  width: 100%;
-  position: relative;
-  margin-bottom: 16px;
-}
-
-.module_atm .head_vertical .inp_ic {
-  margin-right: 18px;
-}
-
-.module_atm .head_column {
   flex-direction: column;
+  gap: calc(var(--u) * 4);
 }
-
-.module_atm .head_vertical .yellow {
-  color: #F9B616;
-}
-
-.module_atm .head_vertical .small {
-  font-weight: bold;
-  color: #DCB7B7;
-  font-size: 14px;
-}
-
-.module_atm .head_vertical {
-  justify-content: start !important;
-  padding-left: 14px;
-}
-
-.module_atm .head_inp {
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 2px 2px 0px 0px;
-  color: #fff;
-  font-weight: bold;
-  font-size: 20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 97px;
-  border-top: #FF5959 2px solid;
-}
-
-.module_atm .inp_atm input {
-  border: 1px solid rgba(255, 255, 255, 0.2);
+.atm-ds .anav2 button {
+  height: calc(var(--u) * 44);
+  padding: 0 calc(var(--u) * 14);
+  border-radius: calc(var(--u) * 12);
+  border: 0;
   background: none;
-  width: 100%;
-  height: 39px;
-  padding-left: 14px;
-  font-family: UniNeue;
-  color: #DCB7B7;
-  padding-left: 53px;
-  font-weight: bold;
-  font-size: 16px;
-  border-radius: 0px 0px 2px 2px;
-}
-
-.module_atm .inp_atm input::-webkit-outer-spin-button,
-.module_atm .inp_atm input::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.module_atm .inp_atm input::-moz-placeholder {
-  color: #DCB7B7;
-}
-
-.module_atm .inp_atm input::placeholder {
-  color: #DCB7B7;
-}
-
-.module_atm .mdatm .info_atm_button li {
-  width: 100%;
-  max-width: 100%;
-}
-
-.module_atm .mdatm .info_atm_button li:nth-child(1) {
-  margin-right: 16px;
-}
-
-.module_atm .bf_img {
+  color: var(--text-secondary);
+  font-size: calc(var(--u) * 15);
+  font-weight: 600;
   display: flex;
-  height: 100%;
   align-items: center;
-  padding-bottom: 16px;
+  gap: calc(var(--u) * 10);
+  cursor: pointer;
+  text-align: left;
 }
-
-.module_atm .bf_img span {
-  display: flex;
+.atm-ds .anav2 button:hover {
+  background: var(--glass-highlight);
+  color: var(--text-primary);
 }
-
-.atm_step {
+.atm-ds .anav2 button.is-on {
+  background: var(--surface-2);
+  color: var(--text-primary);
+}
+.atm-ds .anav2 button.is-on .ic {
+  color: var(--accent);
+}
+.atm-ds .acash {
+  margin-top: auto;
+  font-size: calc(var(--u) * 13);
+  color: var(--text-muted);
   display: flex;
-  width: 100%;
   justify-content: space-between;
-  height: 100%;
+}
+.atm-ds .acash b {
+  color: var(--money);
+  font-variant-numeric: tabular-nums;
+}
+.atm-ds .am {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.atm-ds .mh {
+  display: flex;
+  align-items: center;
+  padding: calc(var(--u) * 22) calc(var(--u) * 26) calc(var(--u) * 6);
+}
+.atm-ds .mh h2 {
+  flex: 1;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: calc(var(--u) * 24);
+  letter-spacing: 0.02em;
+}
+.atm-ds .ax {
+  width: calc(var(--u) * 38);
+  height: calc(var(--u) * 38);
+  border-radius: calc(var(--u) * 10);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.atm-ds .mb {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: calc(var(--u) * 12) calc(var(--u) * 26) calc(var(--u) * 20);
+}
+.atm-ds .mf {
+  padding: calc(var(--u) * 16) calc(var(--u) * 26) calc(var(--u) * 22);
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: calc(var(--u) * 10);
+  align-items: center;
+}
+.atm-ds .lbl {
+  font-size: calc(var(--u) * 13);
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: calc(var(--u) * 8);
+  display: flex;
+  justify-content: space-between;
+}
+.atm-ds .lbl small {
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: calc(var(--u) * 12);
+}
+.atm-ds .amt {
+  position: relative;
+  margin-bottom: calc(var(--u) * 12);
+}
+.atm-ds .amt input {
+  width: 100%;
+  height: calc(var(--u) * 58);
+  padding: 0 calc(var(--u) * 48) 0 calc(var(--u) * 18);
+  border-radius: calc(var(--u) * 14);
+  background: var(--surface-2);
+  border: 1px solid var(--border-control);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 26);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  outline: none;
+}
+.atm-ds .amt input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 calc(var(--u) * 3) var(--accent-soft);
+}
+.atm-ds .amt input.is-bad {
+  border-color: var(--danger);
+}
+.atm-ds .amt span {
+  position: absolute;
+  right: calc(var(--u) * 18);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: calc(var(--u) * 22);
+  color: var(--text-muted);
+}
+.atm-ds .qk {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: calc(var(--u) * 8);
+  margin-bottom: calc(var(--u) * 16);
+}
+.atm-ds .qk button {
+  height: calc(var(--u) * 40);
+  border-radius: calc(var(--u) * 10);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 14);
+  font-weight: 700;
+  cursor: pointer;
+}
+.atm-ds .qk button:hover {
+  border-color: var(--accent);
+}
+.atm-ds .inp {
+  width: 100%;
+  height: calc(var(--u) * 46);
+  padding: 0 calc(var(--u) * 14);
+  border-radius: calc(var(--u) * 12);
+  background: var(--surface-2);
+  border: 1px solid var(--border-control);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 15);
+  outline: none;
+  margin-bottom: calc(var(--u) * 12);
+}
+.atm-ds .inp:focus {
+  border-color: var(--accent);
+}
+.atm-ds .inp.is-bad {
+  border-color: var(--danger);
+}
+.atm-ds .err {
+  font-size: calc(var(--u) * 12);
+  color: var(--danger);
+  margin: calc(var(--u) * -6) 0 calc(var(--u) * 12);
+}
+.atm-ds .akv {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: calc(var(--u) * 10) calc(var(--u) * 16);
+  padding: calc(var(--u) * 14) calc(var(--u) * 16);
+  border-radius: calc(var(--u) * 14);
+  background: var(--surface-1);
+  font-size: calc(var(--u) * 14);
+  color: var(--text-muted);
+  margin-bottom: calc(var(--u) * 12);
+}
+.atm-ds .akv b {
+  color: var(--text-primary);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.atm-ds .akv b.m {
+  color: var(--money);
+}
+.atm-ds .aop {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 12);
+  width: 100%;
+  padding: calc(var(--u) * 12) calc(var(--u) * 14);
+  border-radius: calc(var(--u) * 12);
+  background: var(--surface-1);
+  border: 1px solid transparent;
+  margin-bottom: calc(var(--u) * 6);
+  font-size: calc(var(--u) * 14);
+  color: var(--text-primary);
+  text-align: left;
+}
+.atm-ds .aop--btn {
+  cursor: pointer;
+}
+.atm-ds .aop--btn:hover {
+  border-color: var(--accent);
+}
+.atm-ds .aop__m {
+  flex: 1;
+  min-width: 0;
+}
+.atm-ds .apick {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--u) * 10);
+}
+.atm-ds .apick button {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 12);
+  padding: calc(var(--u) * 18);
+  border-radius: calc(var(--u) * 14);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  cursor: pointer;
+  text-align: left;
+}
+.atm-ds .apick button:hover {
+  border-color: var(--accent);
+}
+.atm-ds .apick .ic {
+  width: calc(var(--u) * 28);
+  height: calc(var(--u) * 28);
+  color: var(--accent);
+}
+.atm-ds .apick b {
+  display: block;
+  font-size: calc(var(--u) * 16);
+}
+.atm-ds .apick small {
+  font-size: calc(var(--u) * 12);
+  color: var(--text-muted);
+}
+.atm-ds .aprop {
+  padding: calc(var(--u) * 16);
+  border-radius: calc(var(--u) * 14);
+  background: var(--surface-1);
+  margin-bottom: calc(var(--u) * 14);
+}
+.atm-ds .aprop__h {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 10);
+  margin-bottom: calc(var(--u) * 10);
+}
+.atm-ds .aprop__h b {
+  flex: 1;
+  font-size: calc(var(--u) * 15);
+}
+.atm-ds .left {
+  font-size: calc(var(--u) * 13);
+  font-weight: 700;
+}
+.atm-ds .left.ok {
+  color: var(--success);
+}
+.atm-ds .left.warn {
+  color: var(--warning);
+}
+.atm-ds .left.bad {
+  color: var(--danger);
+}
+.atm-ds .adays {
+  display: flex;
+  gap: calc(var(--u) * 6);
+}
+.atm-ds .adays button {
+  flex: 1;
+  height: calc(var(--u) * 38);
+  border-radius: calc(var(--u) * 10);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 12.5);
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--u) * 6);
+  white-space: nowrap;
+}
+.atm-ds .adays button:hover {
+  border-color: var(--accent);
+}
+.atm-ds .adays button[disabled] {
+  color: var(--text-disabled);
+  cursor: not-allowed;
+  background: none;
+}
+.atm-ds .adays .ic {
+  width: calc(var(--u) * 12);
+  height: calc(var(--u) * 12);
+}
+.atm-ds .abtn2 {
+  height: calc(var(--u) * 48);
+  padding: 0 calc(var(--u) * 22);
+  border-radius: calc(var(--u) * 12);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 15);
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--u) * 8);
+  white-space: nowrap;
+}
+.atm-ds .abtn2--pri {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--text-on-accent);
+  margin-left: auto;
+}
+.atm-ds .abtn2--pri:hover {
+  background: var(--accent-hover);
+}
+.atm-ds .hint {
+  font-size: calc(var(--u) * 12);
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.atm-ds .aok {
+  display: flex;
+  gap: calc(var(--u) * 10);
+  align-items: center;
+  padding: calc(var(--u) * 12) calc(var(--u) * 14);
+  border-radius: calc(var(--u) * 12);
+  background: rgba(61, 220, 151, 0.12);
+  color: #9ff0c8;
+  font-size: calc(var(--u) * 13);
+  margin-bottom: calc(var(--u) * 12);
+}
+.atm-ds .sk {
+  height: calc(var(--u) * 56);
+  border-radius: calc(var(--u) * 12);
+  margin-bottom: calc(var(--u) * 8);
+  background: linear-gradient(90deg, var(--surface-1), var(--surface-2), var(--surface-1));
+  background-size: 200% 100%;
+  animation: atm-sk 1.4s linear infinite;
 }
 
-.module_atm .mdatm {
-  max-width: 416px;
-  width: 100%;
-  margin-bottom: 16px;
-  position: relative;
+@keyframes atm-sk {
+  to {
+    background-position: -200% 0;
+  }
 }
 .binder-box {
   display: flex;
