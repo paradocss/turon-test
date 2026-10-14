@@ -3,7 +3,11 @@
     import { translateText } from 'lang'
     import weaponsinfo from './assets/js/weaponsinfo'
     import { format } from 'api/formatter'
-    import './assets/sass/weaponshop.sass'
+    import '@/ui/ds/tokens.css';
+    import '@/ui/ds/store-ds.scss';
+    import './weapon-ds.scss';
+    import './weapon-icons.css';
+    import { charMoney } from 'store/chars';
 
     const wComponentsType = {
         1: "inv-item-Varmod",//-
@@ -17,7 +21,7 @@
         9: "inv-item-Varmod", //Grip2,
     }
 
-    let category = ['Пистолеты','Дробовики','Пистолеты пулеметы', 'Штурмовые винтовки'],
+    let category = ['Пистолеты', 'Дробовики', 'Пистолеты-пулемёты', 'Винтовки'],
         sumAmmo = 0,
         activeWeaponId = 0,
         activeWeaponCategory = 0,
@@ -33,6 +37,10 @@
     let activeWeaponInfo = weaponsinfo[selectIWeapon.Name];
     let activeComponentInfo = components[activeComponentId];
     
+    // Названия типов модулей (ctypes с сервера, как wComponentsType) и строки характеристик
+    const CTYPE_NAME = { 1: "Раскраска", 2: "Магазин", 3: "Глушитель", 4: "Прицел", 5: "Дульный тормоз", 6: "Ствол", 7: "Фонарик", 8: "Рукоятка", 9: "Раскраска" };
+    const STATS = [["Урон", "damage"], ["Скорострельность", "ratefire"], ["Точность", "accuracy"], ["Дальность", "range"]];
+
     const maxAmmo = [
         100,
         50,
@@ -186,156 +194,78 @@
     }
 </script>
 <svelte:window on:keyup={HandleKeyDown} />
-
-
-        
-<div id="weaponshop">
-    <div class="box-ch">
-        
-        <div class="box-info">
-            <div class="l">
-                <div class="title">{translateText('business', 'Магазин Оружия')}</div>
-                <p>{translateText('business', 'Легальный магазин огнестрельного оружия, если вы имеете лицензию на ношение оружия, то сможете приобрести любое понравившееся вам оружие для самообороны')}.</p>
-            </div>
-            <div class="button-box">
-                {#if (ctypes.length)}
-                    <div class="btn blue" on:click={onBack}>{translateText('business', 'Назад')}</div>
-                {:else}
-                    <div class="btn red" on:click={onExit}>{translateText('business', 'Выйти')}</div>
-                {/if}
-            </div>
-        
+<!-- Ammu-Nation по макету Store.dc.html (общая панель магазина + weapon-ds.scss). Логика и события клиента прежние:
+     client.weaponshop.buy(кат., №), .buyAmmo(кат., кол-во), .components(имя) → weaponshopcomponents, .buyComponent, .close -->
+<div class="srv-ui st-ds wp-ds">
+    <div class="sp" role="dialog" aria-label="Ammu-Nation">
+        <div class="sp__h">
+            <span class="sp__i" style="background: linear-gradient(135deg, #8a2a1c, #d76a3a);"><i class="ic ic-crosshair" aria-hidden="true"></i></span>
+            <div class="sp__t"><b>Ammu-Nation</b><small>{ctypes.length ? `Модули для ${selectIWeapon.Name}` : 'Нужна лицензия на оружие · оплата наличными'}</small></div>
+            <button class="spx" type="button" on:click={ctypes.length ? onBack : onExit} aria-label={ctypes.length ? 'Назад' : 'Закрыть (Esc)'}><i class="ic ic-sm ic-x" aria-hidden="true"></i></button>
         </div>
-
-        {#if (ctypes.length)}
-        <ul class="main">
-            {#each ctypes as value, index}
-                <li on:click={() => onClickComponentCategory(value)} key={index} class={"main-icon" + (activeComponentCategory === value ? " active" : "")}><span class={`${wComponentsType [value]} iconData`} /></li>
-            {/each}
-        </ul>
-        {:else}
-        <ul class="main">
-            {#each category as value, index}
-                <li on:click={() => onClickWeaponCategory(index)} key={index} class={"main-small" + (activeWeaponCategory === index ? " active" : "")}>{@html value}</li>
-            {/each}
-        </ul>
-        {/if}
-
-        <div class="item-info">
-                        
-            {#if (ctypes.length)}
-                <ul class="items">
-                    {#each getLengthFixToComponents(activeComponentCategory) as item, index}
-                    <li class={item != 0 ? 'item' : 'empty'} class:active={item && activeComponentId === item.index} key={index} on:click={item != 0 ? () => onClickComponent(item.index) : null}>
-                        {#if item != 0}
-                            <div class="box"><div class="item-title"><div>{@html item.Name}</div><div></div></div>
-                            <span class="item-img {wComponentsType [activeComponentCategory]}" />
-                            <div class={true ? 'price' : 'disabled'}><span>$</span>{format("money", item.Mats)}</div></div>
-                        {:else}
-                            <div>{translateText('business', 'Пусто')}</div>
-                        {/if}
-                    </li>
-                    {/each}
-                </ul>
+        <div class="sp__w"><i class="ic ic-sm ic-banknote" aria-hidden="true"></i><span>Наличные</span><span class="grow"></span><b>{format("money", $charMoney)} $</b></div>
+        <div class="spc">
+            {#if ctypes.length}
+                {#each ctypes as value}<button type="button" class:is-on={activeComponentCategory === value} on:click={() => onClickComponentCategory(value)}>{CTYPE_NAME[value] || 'Модуль'}</button>{/each}
+            {:else}
+                {#each category as value, index}<button type="button" class:is-on={activeWeaponCategory === index} on:click={() => onClickWeaponCategory(index)}>{value}</button>{/each}
+            {/if}
+        </div>
+        <div class="sp__b">
+            {#if ctypes.length}
+                {#each components.map((c, i) => ({ c, i })).filter(x => x.c.type == activeComponentCategory) as x (x.i)}
+                    <button class="spr" class:is-on={activeComponentId === x.i} type="button" on:click={() => onClickComponent(x.i)}>
+                        <span class="spr__i"><span class="wp-ic {wComponentsType[activeComponentCategory]}"></span></span>
+                        <span class="spr__m"><b>{@html x.c.Name}</b><small>{CTYPE_NAME[x.c.type] || 'Модуль'}</small></span>
+                        <span class="spr__p">{format("money", x.c.Mats)} $</span>
+                    </button>
                 {:else}
-                <ul class="items">
-                    {#each new Array(getLengthFix (weapons.length)).fill(0) as _, index}
-                    <li class={weapons[activeWeaponCategory][index] ? 'item' : 'empty'} class:active={activeWeaponId === index} on:click={weapons[activeWeaponCategory][index] ? () => onClickWeapon(index) : null}>
-                        {#if weapons[activeWeaponCategory][index]}
-                        <div class="box"><div class="item-title"><div>{@html weapons[activeWeaponCategory][index].Name}</div><div></div></div>
-                        <span class={"item-img " + weapons[activeWeaponCategory][index].Icon} />
-                        <div class={true ? 'price': 'disabled'}><span>$</span>{format("money", weapons[activeWeaponCategory][index].Mats)}</div></div>
-                        {:else}
-                        <div>{translateText('business', 'Пусто')}</div>
-                        {/if}
-                    </li>
+                    <div class="sst"><span class="sst__i"><i class="ic ic-crosshair" aria-hidden="true"></i></span><b>Нет модулей</b><span>Для этого оружия модули не продаются.</span></div>
+                {/each}
+            {:else}
+                {#each (weapons[activeWeaponCategory] || []) as w, index}
+                    <button class="spr" class:is-on={activeWeaponId === index} type="button" on:click={() => onClickWeapon(index)}>
+                        <span class="spr__i"><span class="wp-ic {w.Icon}"></span></span>
+                        <span class="spr__m"><b>{@html w.Name}</b><small>{category[activeWeaponCategory]}</small></span>
+                        <span class="spr__p">{format("money", w.Mats)} $</span>
+                    </button>
+                {/each}
+            {/if}
+
+            <!-- Карточка выбранного: характеристики и описание -->
+            <div class="wp-card">
+                <div class="wp-card__h"><b>{@html ctypes.length && activeComponentInfo ? activeComponentInfo.Name : selectIWeapon.Name}</b></div>
+                <div class="wp-stats">
+                    {#each STATS as st}
+                        <div class="wp-stat"><span>{st[0]}</span><span class="wp-bar">{#each [0, 1, 2, 3, 4] as k}<i class:on={activeWeaponInfo && k < activeWeaponInfo[st[1]]}></i>{/each}</span></div>
                     {/each}
-                </ul>
-                {/if}
-
-
-                {#if (ctypes.length)}
-
-                <div class="c">
-                
-                    <div class="specification">
-                        <div class="contein">
-                            <span>{translateText('business', 'Урон')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.damage : 0)}</ul>
-                        </div>
-                        <div class="contein">
-                            <span>{translateText('business', 'Скорострельность')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.ratefire : 0)}</ul>
-                        </div>
-                        <div class="contein">
-                            <span>{translateText('business', 'Точность')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.accuracy : 0)}</ul>
-                        </div>
-                        <div class="contein">
-                            <span>{translateText('business', 'Дальность')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.range : 0)}</ul>
-                        </div>
-                    </div>
-                    <div class="box-column">
-                        <div class="title x2">
-                            <span>{@html activeComponentInfo.Name}</span>
-                        </div>
-                    
-                        <p>{@html activeComponentInfo.Desc}</p>
-                    </div>
-                    <div class='btn white' on:click={onBuyComponent}>
-                        {translateText('business', 'Купить за')} {format("money", activeComponentInfo.Mats)}$
-                    </div>
                 </div>
-                {:else}
-                <div class="c">
-                    <div class="specification">
-                        <div class="contein">
-                            <span>{translateText('business', 'Урон')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.damage : 0)}</ul>
-                        </div>
-                        <div class="contein">
-                            <span>{translateText('business', 'Скорострельность')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.ratefire : 0)}</ul>
-                        </div>
-                        <div class="contein">
-                            <span>{translateText('business', 'Точность')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.accuracy : 0)}</ul>
-                        </div>
-                        <div class="contein">
-                            <span>{translateText('business', 'Дальность')}</span>
-                            <ul>{@html Specifications(activeWeaponInfo ? activeWeaponInfo.range : 0)}</ul>
-                        </div>
-                    </div>
-                    <div class="box-column">
-                        <div class="title x2">
-                            <span>{selectIWeapon.Name}</span>
-                        </div>
-                        <p>{activeWeaponInfo ? activeWeaponInfo.desc : "Нет"}</p>
-                    </div>
-                
-                    <div class="title x3">
-                        <div>{translateText('business', 'Купить патроны')} <span>1 {translateText('business', 'патрон')} = {ammo[activeWeaponCategory]}$</span></div>
-        
-                        {#if sumAmmo > 0}
-                            <div><span class="priceAmmo">{sumAmmo} <b>$</b></span> <span>{translateText('business', 'Цена')}</span></div>
-                        {/if}
-        
-                    </div>
-                    <div class="inputblock">
-                        <input bind:value={cntAmmo} on:input={(event) => onHandleInput (event.target.value)} class="input" placeholder="Введите кол-во патронов" maxLength="6"/>
-                        <div class="butammo" on:click={onBuyAmmo}>{translateText('business', 'Купить')}</div>
-                    </div>
-                    <div class='box-btn'>
-                        <div class='btn white' on:click={onBuy} style='width: 58%'>
-                            {translateText('business', 'Купить за')} {format("money", selectIWeapon.Mats)}$
-                        </div>
-                        <div class='btn min blue' on:click={onSelectComponent} style='width: 38%'>
-                            {translateText('business', 'Модификации')}
-                        </div>
-                    </div>
+                <p>{@html ctypes.length && activeComponentInfo ? activeComponentInfo.Desc : (activeWeaponInfo ? activeWeaponInfo.desc : '')}</p>
+            </div>
+            {#if !ctypes.length}
+                <div class="spl"><span>Патроны</span><span>1 шт. = {ammo[activeWeaponCategory]} $</span></div>
+                <div class="wp-ammo">
+                    <input value={cntAmmo || ''} on:input={(event) => onHandleInput (event.target.value)} placeholder="Сколько патронов (до {maxAmmo[activeWeaponCategory]})" maxLength="6" aria-label="Количество патронов">
+                    <button class="sbt" type="button" disabled={!cntAmmo} on:click={onBuyAmmo}>{sumAmmo > 0 ? `Купить · ${format("money", sumAmmo)} $` : 'Купить'}</button>
                 </div>
-                {/if}
+            {/if}
+            <div class="info2"><i class="ic ic-sm ic-info" aria-hidden="true"></i><span>Без лицензии на оружие покупка не пройдёт. Оружие и модули кладутся в инвентарь — нужен свободный слот.</span></div>
+        </div>
+        <div class="sp__f">
+            {#if ctypes.length}
+                <div class="sp__sum"><span>{@html activeComponentInfo ? activeComponentInfo.Name : 'Выберите модуль'}</span>{#if activeComponentInfo}<b class:bad={activeComponentInfo.Mats > $charMoney}>{format("money", activeComponentInfo.Mats)} $</b>{/if}</div>
+                <div class="sp__btns">
+                    <button class="sbt" type="button" on:click={onBack}>Назад</button>
+                    <button class="sbt sbt--pri" type="button" disabled={!activeComponentInfo || activeComponentInfo.Mats > $charMoney} on:click={onBuyComponent}>{activeComponentInfo && activeComponentInfo.Mats > $charMoney ? `Не хватает ${format("money", activeComponentInfo.Mats - $charMoney)} $` : 'Купить модуль'}</button>
+                </div>
+            {:else}
+                <div class="sp__sum"><span>{selectIWeapon.Name}</span><b class:bad={selectIWeapon.Mats > $charMoney}>{format("money", selectIWeapon.Mats)} $</b></div>
+                <div class="sp__btns">
+                    <button class="sbt" type="button" on:click={onSelectComponent}>Модули</button>
+                    <button class="sbt sbt--pri" type="button" disabled={selectIWeapon.Mats > $charMoney} on:click={onBuy}>{selectIWeapon.Mats > $charMoney ? `Не хватает ${format("money", selectIWeapon.Mats - $charMoney)} $` : 'Купить оружие'}</button>
+                </div>
+            {/if}
+            <div class="sp__k"><span><kbd>Esc</kbd>выйти</span></div>
         </div>
     </div>
 </div>
