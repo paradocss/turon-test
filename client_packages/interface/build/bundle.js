@@ -191769,6 +191769,7 @@ function create_each_block_3(ctx) {
 // (434:12) {#each Messages as msgs, index}
 function create_each_block_2(ctx) {
 	let p;
+	let span;
 	let t;
 	let each_value_3 = /*msgs*/ ctx[52].parts;
 	let each_blocks = [];
@@ -191780,24 +191781,27 @@ function create_each_block_2(ctx) {
 	return {
 		c() {
 			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "cl__in");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(p, "oldshadow", /*chatShadow*/ ctx[13]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, p, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(p, span);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(p, null);
+					each_blocks[i].m(span, null);
 				}
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(p, t);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*Messages, TimeStamp*/ 264) {
@@ -191812,7 +191816,7 @@ function create_each_block_2(ctx) {
 					} else {
 						each_blocks[i] = create_each_block_3(child_ctx);
 						each_blocks[i].c();
-						each_blocks[i].m(p, t);
+						each_blocks[i].m(span, t);
 					}
 				}
 
@@ -192300,7 +192304,7 @@ function create_fragment(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", !/*noActive*/ ctx[5] ? 1 : 1 / 100 * /*Alpha*/ ctx[6]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.add_render_callback)(() => /*div1_elementresize_handler*/ ctx[24].call(div1));
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "noactive", /*noActive*/ ctx[5]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "hudevo__chat-block");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "hudevo__chat-block srv-ui hdchat");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "height", /*heightChat*/ ctx[14] + "px");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "margin-top", /*SafeSone*/ ctx[0].y + "px");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "margin-left", /*SafeSone*/ ctx[0].x + "px");

@@ -427,19 +427,19 @@
 </script>
 
 <svelte:window on:keyup={handleKeyUp} on:keydown={handleKeyDown}/>
-<div class="hudevo__chat-block" style="height: {heightChat}px; margin-top: {SafeSone.y}px; margin-left: {SafeSone.x}px;">
+<div class="hudevo__chat-block srv-ui hdchat" style="height: {heightChat}px; margin-top: {SafeSone.y}px; margin-left: {SafeSone.x}px;">
     <div class="hudevo__chat" class:noactive={noActive} style="opacity: {!noActive ? 1 : 1 / 100 * Alpha}" bind:clientHeight={heightChat}>
         <div class="hudevo__chat_messages"
             style="width: {WidthSize}%;font-size: {FontSize}px;line-height: {FontSize * 1.25}px;height: {MessageHeight * PageSize}px;transition: opacity {1 / 100 * Transition}s;overflow-y: {$isInputToggled ? 'auto' : 'hidden'};" class:scroll={(Messages.length > pagesize ? (!$isInputToggled ? false : true) : false)}>
             {#each Messages as msgs, index}
-                <p class:oldshadow={chatShadow}>
+                <p class:oldshadow={chatShadow}><span class="cl__in">
                     {#each msgs.parts as msgpart}
                         <span style="color: {msgpart.color}">
                             {@html TimeStamp ? ((msgpart.text.includes('color:')) ? '<' + msgpart.text.split('<')[1].split('>')[0] + '>' + `[${msgs.time}] ` + '</span>' : `[${msgs.time}] `) : ""}
                             {@html msgpart.text}
                         </span>
                     {/each}
-                </p>
+                </span></p>
             {/each}
         </div>
         {#if $isInputToggled}

@@ -155,3 +155,26 @@
 .hd .jp__t { margin-top: calc(var(--u) * 3); font-size: calc(var(--u) * 15); font-weight: 700; line-height: 1.35; }
 .hd .jp__t em { font-style: normal; color: var(--r, #ff5a63); }
 .hd .jp__s { font-size: calc(var(--u) * 12); color: var(--text-muted); }
+// ── Чат (макет Hud.dc.html): строки на тёмной плашке, ввод и каналы в стиле ДС. Логика chat.svelte не тронута;
+// селекторы с body #hudevo — чтобы перекрыть старые стили main.sass. Размер шрифта / строк / ширина — из настроек (inline).
+body #hudevo .hudevo__chat-block.hdchat {
+    --u: calc(var(--srv-rem) / 16);
+    .hudevo__chat { padding-bottom: calc(var(--u) * 8); }
+    .hudevo__chat .hudevo__chat_messages { padding-left: 0; }
+    .hudevo__chat .hudevo__chat_messages p { font-family: var(--font-text); font-weight: 600; margin: 0 0 calc(var(--u) * 2); line-height: 1.45; text-shadow: 0 1px 2px #000, 0 0 3px rgba(0, 0, 0, 0.8); }
+    .hudevo__chat .hudevo__chat_messages p .cl__in { display: inline; padding: calc(var(--u) * 2) calc(var(--u) * 8); border-radius: calc(var(--u) * 4); background: rgba(10, 14, 28, 0.5); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .hudevo__chat .hudevo__chat_messages p.oldshadow .cl__in { background: transparent; }
+    .hudevo__chat .hudevo__chat_input_block { margin-top: calc(var(--u) * 10); width: calc(var(--u) * 520); margin-left: 0; }
+    .hudevo__chat .hudevo__chat_input_block .hudevo__chat_input_box { height: calc(var(--u) * 40); background: rgba(10, 14, 28, 0.86); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: calc(var(--u) * 10); box-shadow: 0 calc(var(--u) * 2) calc(var(--u) * 10) rgba(0, 0, 0, 0.3); }
+    .hudevo__chat .hudevo__chat_input_block .hudevo__chat_input_box .hudevo__chat_input_chat { left: calc(var(--u) * 6); width: auto; height: calc(var(--u) * 26); padding: 0 calc(var(--u) * 10); border: 0; border-radius: calc(var(--u) * 6); background: var(--accent-soft); color: var(--accent); font-family: var(--font-display); font-size: calc(var(--u) * 12); font-weight: 700; letter-spacing: 0.04em; }
+    .hudevo__chat .hudevo__chat_input_block .hudevo__chat_input_box .hudevo__chat_input { padding-left: calc(var(--u) * 70); font-family: var(--font-text); font-size: calc(var(--u) * 15); color: var(--text-primary); }
+    .hudevo__chat .hudevo__chat_input_block .hudevo__chat_input_box .hudevo__chat_input::-webkit-input-placeholder { color: var(--text-muted); }
+    .hudevo__chat .hudevo__chat_buttons_block { margin-top: calc(var(--u) * 6); }
+    .hudevo__chat .hudevo__chat_buttons { display: flex; align-items: center; gap: calc(var(--u) * 4); }
+    .hudevo__chat .hudevo__chat_buttons .hudevo__chat_button { height: calc(var(--u) * 24); padding: 0 calc(var(--u) * 10); display: inline-flex; align-items: center; border-radius: 999px; background: rgba(10, 14, 28, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-secondary); font-family: var(--font-display); font-size: calc(var(--u) * 11); font-weight: 700; letter-spacing: 0.04em; }
+    .hudevo__chat .hudevo__chat_buttons .hudevo__chat_button.active { background: var(--accent); border-color: var(--accent); color: #04121a; }
+    .hudevo__chat .hudevo__chat_buttons_helpcmd { margin-top: calc(var(--u) * 6); width: calc(var(--u) * 520); padding: calc(var(--u) * 6) calc(var(--u) * 10); box-sizing: border-box; background: rgba(10, 14, 28, 0.86); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: calc(var(--u) * 10); }
+    .hudevo__chat .hudevo__chat_buttons_helpcmd .hudevo__chat_buttons_helpcmd_text { font-family: var(--font-text); font-size: calc(var(--u) * 13); color: var(--text-primary); line-height: 1.6; }
+    .hudevo__chat .hudevo__chat_buttons_helpcmd .hudevo__chat_buttons_helpcmd_text b { color: var(--accent); }
+    .hudevo__chat .hudevo__chat_buttons_helpcmd .hudevo__chat_buttons_helpcmd_text .desc { color: var(--text-muted); }
+}
