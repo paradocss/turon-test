@@ -1,0 +1,65 @@
+// Экран входа — макет Claude Design Auth.dc.html. Размеры макета (1920×1080) через u(N) = N px при 1080p.
+@function u($n) { @return calc(var(--u) * #{$n}); }
+
+.srv-ui.au-ds {
+    --u: calc(var(--srv-rem) / 16);
+    position: fixed; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden;
+    font-family: var(--font-text); color: var(--text-primary); line-height: 1.45;
+    background: radial-gradient(ellipse 60% 70% at 28% 45%, rgba(0, 153, 181, 0.22), transparent 70%), radial-gradient(ellipse 50% 60% at 85% 90%, rgba(30, 181, 58, 0.1), transparent 70%), linear-gradient(180deg, #0a1220 0%, #05070b 100%);
+    -webkit-user-select: none; user-select: none;
+}
+.au-ds {
+    *, *::before, *::after { box-sizing: border-box; }
+    button, input { font: inherit; }
+    .ic { width: u(20); height: u(20); }
+    .ic-sm { width: u(16); height: u(16); }
+
+    .au__city { position: absolute; left: 0; right: 0; bottom: 0; height: u(420); opacity: 0.5; background: repeating-linear-gradient(90deg, transparent 0 u(46), rgba(255, 255, 255, 0.03) u(46) u(48)), linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.6)); }
+    .au__brand { position: absolute; left: 8.3%; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: u(22); max-width: u(620); }
+    .au__brand img { height: u(150); width: auto; align-self: flex-start; }
+    .au__tag { font-size: u(20); color: var(--text-secondary); line-height: 1.5; }
+    .au__facts { display: flex; gap: u(28); color: var(--text-muted); font-size: u(14); }
+    .au__facts b { display: block; font-family: var(--font-display); font-size: u(22); color: var(--text-primary); }
+
+    .card { position: absolute; right: 10.4%; top: 50%; transform: translateY(-50%); width: u(520); padding: u(32) u(36); border-radius: var(--radius-lg); background: var(--bg-elevated); border: 1px solid var(--glass-border); box-shadow: var(--elevation-3); }
+    .tabs { display: flex; gap: u(4); padding: u(4); border-radius: 999px; background: var(--surface-1); margin-bottom: u(24); }
+    .tabs button { flex: 1; height: u(40); border: 0; border-radius: 999px; background: none; color: var(--text-secondary); font-size: u(15); font-weight: 700; cursor: pointer; }
+    .tabs button.is-on { background: var(--accent); color: var(--text-on-accent); }
+    .h { font-family: var(--font-display); font-size: u(26); font-weight: 800; margin: 0 0 u(4); letter-spacing: 0.02em; }
+    .sub { color: var(--text-muted); font-size: u(14); margin: 0 0 u(22); }
+    .sub b { color: var(--text-primary); }
+    .f { display: flex; flex-direction: column; gap: u(6); margin-bottom: u(14); }
+    .f label { font-size: u(13); font-weight: 600; color: var(--text-secondary); display: flex; justify-content: space-between; }
+    .f label small { font-weight: 500; color: var(--text-muted); font-size: u(12); }
+    .in { position: relative; display: flex; align-items: center; }
+    .in > .ic { position: absolute; left: u(14); color: var(--text-muted); pointer-events: none; }
+    .in input { width: 100%; height: u(46); padding: 0 u(44) 0 u(42); border-radius: var(--radius-md); background: var(--surface-2); border: 1px solid var(--border-control); color: var(--text-primary); font-size: u(15); outline: none; }
+    .in input::-webkit-input-placeholder { color: var(--text-disabled); }
+    .in input:focus { border-color: var(--accent); box-shadow: 0 0 0 u(3) var(--accent-soft); }
+    .in.is-bad input { border-color: var(--danger); box-shadow: 0 0 0 u(3) rgba(255, 90, 99, 0.15); }
+    .in.is-ok input { border-color: var(--success); }
+    .eye { position: absolute; right: u(8); width: u(32); height: u(32); border: 0; border-radius: u(8); background: none; color: var(--text-muted); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    .eye:hover { color: var(--text-primary); }
+    .err { font-size: u(12); color: var(--danger); }
+    .hint { font-size: u(12); color: var(--text-muted); }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: u(12); margin: u(4) 0 u(18); font-size: u(13); color: var(--text-secondary); }
+    .chk { display: inline-flex; align-items: center; gap: u(8); cursor: pointer; background: none; border: 0; color: inherit; font-size: u(13); padding: 0; }
+    .chk > i { width: u(18); height: u(18); border-radius: u(5); border: 1.5px solid var(--border-control); display: inline-flex; align-items: center; justify-content: center; }
+    .chk > i .ic { width: u(12); height: u(12); opacity: 0; }
+    .chk.is-on > i { background: var(--accent); border-color: var(--accent); color: var(--text-on-accent); }
+    .chk.is-on > i .ic { opacity: 1; }
+    .lnk { background: none; border: 0; color: var(--accent); font-size: u(13); cursor: pointer; padding: 0; }
+    .go { width: 100%; height: u(52); border: 0; border-radius: var(--radius-md); background: var(--accent); color: var(--text-on-accent); font-size: u(16); font-weight: 800; letter-spacing: 0.02em; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: u(10); }
+    .go:hover { background: var(--accent-hover); }
+    .go[disabled] { background: var(--surface-3); color: var(--text-disabled); cursor: not-allowed; }
+    .spin { width: u(18); height: u(18); border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.2); border-top-color: currentColor; animation: au-sp 0.8s linear infinite; }
+    .alert { display: flex; gap: u(10); align-items: flex-start; padding: u(12) u(14); border-radius: var(--radius-md); margin-bottom: u(16); font-size: u(13); line-height: 1.45; }
+    .alert .ic { flex: none; margin-top: 1px; }
+    .alert--info { background: var(--surface-1); color: var(--text-secondary); }
+    .foot { margin-top: u(18); font-size: u(12); color: var(--text-muted); text-align: center; line-height: 1.5; }
+    .ok { display: flex; flex-direction: column; align-items: center; text-align: center; gap: u(14); padding: u(30) 0 u(10); }
+    .ok__ic { width: u(64); height: u(64); border-radius: 50%; background: rgba(61, 220, 151, 0.14); color: var(--success); display: flex; align-items: center; justify-content: center; }
+    .ok__ic .ic { width: u(30); height: u(30); }
+    .ver { position: absolute; left: u(24); bottom: u(18); font-size: u(12); color: var(--text-disabled); }
+}
+@keyframes au-sp { to { transform: rotate(360deg); } }

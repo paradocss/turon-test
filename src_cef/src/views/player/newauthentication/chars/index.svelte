@@ -1,17 +1,21 @@
 <script>
     import { translateText } from 'lang'
     import {executeClient, executeClientAsync} from 'api/rage'
-	import News from './../news/index.svelte';
 	import Chars from './chars.svelte';
 	import Merger from './merger/index.svelte';
     import { isInput } from '@/views/player/newauthentication/store.js';
     import { accountRedbucks } from 'store/account'
     import { format } from 'api/formatter'
+    import { accountLogin } from 'store/account'
+    import { selectType, settings } from './store.js';
+    import '@/ui/ds/tokens.css';
+    import './chars-icons.css';
+    import './chars-ds.scss';
+    import logoUrl from '@/ui/ds/brand/logo.svg';
 	//import Registration from './registration/index.svelte';
-    let PagesSorted = ["News", "Chars"];
+    let PagesSorted = ["Chars"];
 
     const Views = {
-        News,
         Chars,
         Merger,
     }
@@ -78,38 +82,22 @@
     executeClientAsync("isMerger").then((result) => {
         isMergerToggled = result;
         if (isMergerToggled)
-            PagesSorted = ["News", "Chars", "Merger"];
+            PagesSorted = ["Chars", "Merger"];
         else
-            PagesSorted = ["News", "Chars"];
+            PagesSorted = ["Chars"];
     });
 </script>
 <svelte:window on:keyup={onKeyUp} />
 
-<div id="newauthentication">
-    <div class="header box-center">
-        <div class="header__logo"/>
-        <div class="box-flex" on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
-            <div class="header-key box-center" on:click={onClickQ}>
-                Q
-            </div>
-            <div class="header__element" class:active={SelectViews === "News"} on:click={() => OnSelectViews("News")}>
-                {translateText('player2', 'Новости')}
-            </div>
-            <div class="header__element" class:active={SelectViews === "Chars"} on:click={() => OnSelectViews("Chars")}>
-                {translateText('player2', 'Авторизация')}
-            </div>
-            {#if isMergerToggled}
-            <div class="header__element" class:active={SelectViews === "Merger"} on:click={() => OnSelectViews("Merger")}>
-                {translateText('player2', 'Перенести персонажей с White/Red')}
-            </div>
-            {/if}
-            <div class="header-key box-center" on:click={onClickE}>
-                E
-            </div>
-        </div>
-        <div class="header__money">
-            {format("money", $accountRedbucks)} <span class="header__money_redbucks"></span>
-        </div>
+<!-- Шапка по макету CharSelect.dc.html; старые вкладки Q/E «Новости / Авторизация» убраны (новостей RedAge нет) -->
+<div class="srv-ui cs-ds" class:is-create={$selectType === settings.create}>
+    <div class="top" on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
+        <img src={logoUrl} alt="TURON UZ RP">
+        <span class="top__t">{SelectViews === "Merger" ? 'Перенос персонажей' : $selectType === settings.create ? 'Создание персонажа' : 'Выбор персонажа'}</span>
+        {#if isMergerToggled}
+            <button class="btn btn--ghost" type="button" on:click={() => OnSelectViews (SelectViews === "Merger" ? "Chars" : "Merger")}>{SelectViews === "Merger" ? '← К персонажам' : 'Перенести персонажей'}</button>
+        {/if}
+        <span class="top__acc"><span class="top__uzc"><i class="ic ic-sm ic-gem" aria-hidden="true"></i>{format("money", $accountRedbucks)} UZC</span><span>Аккаунт</span><b>{$accountLogin}</b></span>
     </div>
     <div class="newauthentification__characters">
         <svelte:component this={Views[SelectViews]} {SetMerger} {isMerger} />
