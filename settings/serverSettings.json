@@ -10,7 +10,7 @@
   "EventRewardLimit": 100000,
   "CaptureNextTimeMinutes": 30,
   "IsMerger": false,
-  "IsHouseBlips": false,
+  "IsHouseBlips": true,
   "NumberWinners": 3,
   "MaxGameSlots": 1350,
   "SiteUrl": "",

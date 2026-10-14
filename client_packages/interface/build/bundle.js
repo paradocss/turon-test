@@ -130269,65 +130269,65 @@ const { Boolean: Boolean_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.glob
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[40] = list[i];
+	child_ctx[41] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[43] = list[i];
+	child_ctx[44] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[46] = list[i];
+	child_ctx[47] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_5(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[55] = list[i];
+	child_ctx[56] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_6(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[49] = list[i];
+	child_ctx[50] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_7(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[60] = list[i];
+	child_ctx[61] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_8(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[63] = list[i];
+	child_ctx[64] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_9(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[43] = list[i];
+	child_ctx[44] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_4(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[52] = list[i];
+	child_ctx[53] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_3(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[49] = list[i];
+	child_ctx[50] = list[i];
 	return child_ctx;
 }
 
-// (119:4) {:else}
+// (121:4) {:else}
 function create_else_block(ctx) {
 	let div2;
 	let div0;
@@ -130344,7 +130344,7 @@ function create_else_block(ctx) {
 	}
 
 	let each_value_5 = /*props*/ ctx[9];
-	const get_key = ctx => /*p*/ ctx[55].kind + /*p*/ ctx[55].id;
+	const get_key = ctx => /*p*/ ctx[56].kind + /*p*/ ctx[56].id;
 
 	for (let i = 0; i < each_value_5.length; i += 1) {
 		let child_ctx = get_each_context_5(ctx, each_value_5, i);
@@ -130418,7 +130418,7 @@ function create_else_block(ctx) {
 				each_blocks_1.length = each_value_9.length;
 			}
 
-			if (dirty[0] & /*props, mp, modal, openPay, mark, carName*/ 920066) {
+			if (dirty[0] & /*props, mp, modal, openPay, mark, carName*/ 1706498) {
 				each_value_5 = /*props*/ ctx[9];
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_5, each1_lookup, div1, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block_5, null, get_each_context_5);
@@ -130456,10 +130456,17 @@ function create_else_block(ctx) {
 function create_if_block_4(ctx) {
 	let div5;
 	let div3;
+	let span0;
+	let t0;
+	let div2;
 	let t3;
-	let h2;
+	let button;
 	let t5;
+	let h2;
+	let t7;
 	let div4;
+	let mounted;
+	let dispose;
 
 	let each_value_4 = [
 		[
@@ -130489,20 +130496,37 @@ function create_if_block_4(ctx) {
 		c() {
 			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div3.innerHTML = `<span style="display: flex; align-items: center; justify-content: center; width: calc(4 * var(--srv-rem)); height: calc(4 * var(--srv-rem)); border-radius: 50%; background: var(--surface-2); color: var(--text-muted); flex: none;"><i class="ic ic-house ic-lg" aria-hidden="true"></i></span> 
-                <div><div class="mid">Имущества пока нет</div><div class="t-secondary" style="font-size: calc(0.875 * var(--srv-rem));">Купленные дома и бизнесы появятся здесь вместе с налогом, гаражом и доходом.</div></div>`;
-
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.innerHTML = `<i class="ic ic-house ic-lg" aria-hidden="true"></i>`;
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div2.innerHTML = `<div class="mid">Имущества пока нет</div><div class="t-secondary" style="font-size: calc(0.875 * var(--srv-rem));">Купленные дома и бизнесы появятся здесь вместе с налогом, гаражом и доходом. Свободные дома видны значком «Дом» на мини-карте, список — у риелтора.</div>`;
 			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button.innerHTML = `<i class="ic ic-sm ic-map-pin" aria-hidden="true"></i><span>Метка на риелтора</span>`;
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			h2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("h2");
 			h2.textContent = "С чего начать";
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 
 			for (let i = 0; i < 3; i += 1) {
 				each_blocks[i].c();
 			}
 
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "display", "flex");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "align-items", "center");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "justify-content", "center");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "width", "calc(4 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "height", "calc(4 * var(--srv-rem))");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "border-radius", "50%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "background", "var(--surface-2)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "color", "var(--text-muted)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "flex", "none");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div2, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--primary");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "flex", "none");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "tile pempty");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(h2, "class", "mm-h2");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "pkinds");
@@ -130513,15 +130537,25 @@ function create_if_block_4(ctx) {
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div5, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, h2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, button);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, h2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t7);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
 
 			for (let i = 0; i < 3; i += 1) {
 				if (each_blocks[i]) {
 					each_blocks[i].m(div4, null);
 				}
+			}
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*click_handler*/ ctx[30]);
+				mounted = true;
 			}
 		},
 		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
@@ -130530,6 +130564,8 @@ function create_if_block_4(ctx) {
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div5);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			mounted = false;
+			dispose();
 		}
 	};
 }
@@ -130579,18 +130615,18 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (122:16) {#each sum as s}
+// (124:16) {#each sum as s}
 function create_each_block_9(ctx) {
 	let div2;
 	let div0;
 	let i;
 	let i_class_value;
 	let span0;
-	let t0_value = /*s*/ ctx[43][1] + "";
+	let t0_value = /*s*/ ctx[44][1] + "";
 	let t0;
 	let div1;
 	let span1;
-	let t1_value = /*s*/ ctx[43][2] + "";
+	let t1_value = /*s*/ ctx[44][2] + "";
 	let t1;
 
 	return {
@@ -130603,11 +130639,11 @@ function create_each_block_9(ctx) {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*s*/ ctx[43][0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + /*s*/ ctx[44][0]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "tile__k");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "psum__v");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*s*/ ctx[43][3] || 'inherit');
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*s*/ ctx[44][3] || 'inherit');
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "tile");
 		},
 		m(target, anchor) {
@@ -130621,15 +130657,15 @@ function create_each_block_9(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*sum*/ 8192 && i_class_value !== (i_class_value = "ic ic-" + /*s*/ ctx[43][0])) {
+			if (dirty[0] & /*sum*/ 8192 && i_class_value !== (i_class_value = "ic ic-" + /*s*/ ctx[44][0])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value);
 			}
 
-			if (dirty[0] & /*sum*/ 8192 && t0_value !== (t0_value = /*s*/ ctx[43][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*sum*/ 8192 && t1_value !== (t1_value = /*s*/ ctx[43][2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*sum*/ 8192 && t0_value !== (t0_value = /*s*/ ctx[44][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*sum*/ 8192 && t1_value !== (t1_value = /*s*/ ctx[44][2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
 			if (dirty[0] & /*sum*/ 8192) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*s*/ ctx[43][3] || 'inherit');
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*s*/ ctx[44][3] || 'inherit');
 			}
 		},
 		d(detaching) {
@@ -130638,15 +130674,15 @@ function create_each_block_9(ctx) {
 	};
 }
 
-// (132:47) {#each p.cells as c}
+// (134:47) {#each p.cells as c}
 function create_each_block_8(ctx) {
 	let div2;
 	let div0;
-	let t0_value = /*c*/ ctx[63][0] + "";
+	let t0_value = /*c*/ ctx[64][0] + "";
 	let t0;
 	let div1;
 	let span;
-	let t1_value = /*c*/ ctx[63][1] + "";
+	let t1_value = /*c*/ ctx[64][1] + "";
 	let t1;
 
 	return {
@@ -130659,7 +130695,7 @@ function create_each_block_8(ctx) {
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pc__k");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pc__v");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*c*/ ctx[63][2] || 'inherit');
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*c*/ ctx[64][2] || 'inherit');
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "pc__cell");
 		},
 		m(target, anchor) {
@@ -130671,11 +130707,11 @@ function create_each_block_8(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*props*/ 512 && t0_value !== (t0_value = /*c*/ ctx[63][0] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*props*/ 512 && t1_value !== (t1_value = /*c*/ ctx[63][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*props*/ 512 && t0_value !== (t0_value = /*c*/ ctx[64][0] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*props*/ 512 && t1_value !== (t1_value = /*c*/ ctx[64][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
 			if (dirty[0] & /*props*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*c*/ ctx[63][2] || 'inherit');
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "color", /*c*/ ctx[64][2] || 'inherit');
 			}
 		},
 		d(detaching) {
@@ -130684,12 +130720,12 @@ function create_each_block_8(ctx) {
 	};
 }
 
-// (133:24) {#if !p.isBiz && p.slots}
+// (135:24) {#if !p.isBiz && p.slots}
 function create_if_block_7(ctx) {
 	let div;
 	let t;
 	let current;
-	let each_value_7 = /*p*/ ctx[55].cars || [];
+	let each_value_7 = /*p*/ ctx[56].cars || [];
 	let each_blocks_1 = [];
 
 	for (let i = 0; i < each_value_7.length; i += 1) {
@@ -130700,7 +130736,7 @@ function create_if_block_7(ctx) {
 		each_blocks_1[i] = null;
 	});
 
-	let each_value_6 = /*p*/ ctx[55].free;
+	let each_value_6 = /*p*/ ctx[56].free;
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value_6.length; i += 1) {
@@ -130744,7 +130780,7 @@ function create_if_block_7(ctx) {
 		},
 		p(ctx, dirty) {
 			if (dirty[0] & /*carName, props*/ 131584) {
-				each_value_7 = /*p*/ ctx[55].cars || [];
+				each_value_7 = /*p*/ ctx[56].cars || [];
 				let i;
 
 				for (i = 0; i < each_value_7.length; i += 1) {
@@ -130771,7 +130807,7 @@ function create_if_block_7(ctx) {
 			}
 
 			if (dirty[0] & /*props*/ 512) {
-				each_value_6 = /*p*/ ctx[55].free;
+				each_value_6 = /*p*/ ctx[56].free;
 				let i;
 
 				for (i = 0; i < each_value_6.length; i += 1) {
@@ -130819,17 +130855,17 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (135:32) {#each p.cars || [] as v}
+// (137:32) {#each p.cars || [] as v}
 function create_each_block_7(ctx) {
 	let div;
 	let plate;
 	let span;
-	let t_value = /*carName*/ ctx[17](/*v*/ ctx[60]) + "";
+	let t_value = /*carName*/ ctx[17](/*v*/ ctx[61]) + "";
 	let t;
 	let current;
 
 	plate = new _plates_Plate_svelte__WEBPACK_IMPORTED_MODULE_8__.default({
-			props: { number: /*v*/ ctx[60].n, size: "s" }
+			props: { number: /*v*/ ctx[61].n, size: "s" }
 		});
 
 	return {
@@ -130849,9 +130885,9 @@ function create_each_block_7(ctx) {
 		},
 		p(ctx, dirty) {
 			const plate_changes = {};
-			if (dirty[0] & /*props*/ 512) plate_changes.number = /*v*/ ctx[60].n;
+			if (dirty[0] & /*props*/ 512) plate_changes.number = /*v*/ ctx[61].n;
 			plate.$set(plate_changes);
-			if ((!current || dirty[0] & /*props*/ 512) && t_value !== (t_value = /*carName*/ ctx[17](/*v*/ ctx[60]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			if ((!current || dirty[0] & /*props*/ 512) && t_value !== (t_value = /*carName*/ ctx[17](/*v*/ ctx[61]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 		},
 		i(local) {
 			if (current) return;
@@ -130869,7 +130905,7 @@ function create_each_block_7(ctx) {
 	};
 }
 
-// (136:32) {#each p.free as _}
+// (138:32) {#each p.free as _}
 function create_each_block_6(ctx) {
 	let div;
 
@@ -130889,13 +130925,13 @@ function create_each_block_6(ctx) {
 	};
 }
 
-// (142:28) {#if p.own}
+// (144:28) {#if p.own}
 function create_if_block_5(ctx) {
 	let button;
 	let i;
 	let span;
 
-	let t0_value = (/*p*/ ctx[55].balance >= /*p*/ ctx[55].max
+	let t0_value = (/*p*/ ctx[56].balance >= /*p*/ ctx[56].max
 	? "Оплачено на максимум"
 	: "Оплатить налог") + "";
 
@@ -130908,11 +130944,11 @@ function create_if_block_5(ctx) {
 	let mounted;
 	let dispose;
 
-	function click_handler_1() {
-		return /*click_handler_1*/ ctx[30](/*p*/ ctx[55]);
+	function click_handler_2() {
+		return /*click_handler_2*/ ctx[32](/*p*/ ctx[56]);
 	}
 
-	let if_block = /*p*/ ctx[55].sell && create_if_block_6(ctx);
+	let if_block = /*p*/ ctx[56].sell && create_if_block_6(ctx);
 
 	return {
 		c() {
@@ -130925,11 +130961,11 @@ function create_if_block_5(ctx) {
 			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", "ic ic-sm ic-receipt");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value = "ui-btn ui-btn--" + (/*p*/ ctx[55].hours <= 6 ? 'danger' : 'primary') + " ui-btn--s");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value = "ui-btn ui-btn--" + (/*p*/ ctx[56].hours <= 6 ? 'danger' : 'primary') + " ui-btn--s");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			button.disabled = button_disabled_value = /*p*/ ctx[55].balance >= /*p*/ ctx[55].max;
+			button.disabled = button_disabled_value = /*p*/ ctx[56].balance >= /*p*/ ctx[56].max;
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = /*p*/ ctx[55].balance >= /*p*/ ctx[55].max
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value = /*p*/ ctx[56].balance >= /*p*/ ctx[56].max
 			? "Оплачено на максимум"
 			: "");
 		},
@@ -130943,32 +130979,32 @@ function create_if_block_5(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_2);
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*props*/ 512 && t0_value !== (t0_value = (/*p*/ ctx[55].balance >= /*p*/ ctx[55].max
+			if (dirty[0] & /*props*/ 512 && t0_value !== (t0_value = (/*p*/ ctx[56].balance >= /*p*/ ctx[56].max
 			? "Оплачено на максимум"
 			: "Оплатить налог") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
 
-			if (dirty[0] & /*props*/ 512 && button_class_value !== (button_class_value = "ui-btn ui-btn--" + (/*p*/ ctx[55].hours <= 6 ? 'danger' : 'primary') + " ui-btn--s")) {
+			if (dirty[0] & /*props*/ 512 && button_class_value !== (button_class_value = "ui-btn ui-btn--" + (/*p*/ ctx[56].hours <= 6 ? 'danger' : 'primary') + " ui-btn--s")) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", button_class_value);
 			}
 
-			if (dirty[0] & /*props*/ 512 && button_disabled_value !== (button_disabled_value = /*p*/ ctx[55].balance >= /*p*/ ctx[55].max)) {
+			if (dirty[0] & /*props*/ 512 && button_disabled_value !== (button_disabled_value = /*p*/ ctx[56].balance >= /*p*/ ctx[56].max)) {
 				button.disabled = button_disabled_value;
 			}
 
-			if (dirty[0] & /*props*/ 512 && button_title_value !== (button_title_value = /*p*/ ctx[55].balance >= /*p*/ ctx[55].max
+			if (dirty[0] & /*props*/ 512 && button_title_value !== (button_title_value = /*p*/ ctx[56].balance >= /*p*/ ctx[56].max
 			? "Оплачено на максимум"
 			: "")) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "title", button_title_value);
 			}
 
-			if (/*p*/ ctx[55].sell) {
+			if (/*p*/ ctx[56].sell) {
 				if (if_block) {
 					if_block.p(ctx, dirty);
 				} else {
@@ -130992,14 +131028,14 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (144:32) {#if p.sell}
+// (146:32) {#if p.sell}
 function create_if_block_6(ctx) {
 	let button;
 	let mounted;
 	let dispose;
 
-	function click_handler_2() {
-		return /*click_handler_2*/ ctx[31](/*p*/ ctx[55]);
+	function click_handler_3() {
+		return /*click_handler_3*/ ctx[33](/*p*/ ctx[56]);
 	}
 
 	return {
@@ -131013,7 +131049,7 @@ function create_if_block_6(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_2);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_3);
 				mounted = true;
 			}
 		},
@@ -131028,7 +131064,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (125:16) {#each props as p (p.kind + p.id)}
+// (127:16) {#each props as p (p.kind + p.id)}
 function create_each_block_5(key_1, ctx) {
 	let article;
 	let div3;
@@ -131038,16 +131074,16 @@ function create_each_block_5(key_1, ctx) {
 	let t0;
 	let div2;
 	let div0;
-	let t1_value = /*p*/ ctx[55].title + "";
+	let t1_value = /*p*/ ctx[56].title + "";
 	let t1;
 	let div1;
 	let i1;
 	let span1;
-	let t2_value = /*p*/ ctx[55].addr + "";
+	let t2_value = /*p*/ ctx[56].addr + "";
 	let t2;
 	let t3;
 	let span2;
-	let t4_value = /*p*/ ctx[55].kindLabel + "";
+	let t4_value = /*p*/ ctx[56].kindLabel + "";
 	let t4;
 	let t5;
 	let div4;
@@ -131057,7 +131093,7 @@ function create_each_block_5(key_1, ctx) {
 	let i2;
 	let i2_class_value;
 	let span3;
-	let t8_value = /*p*/ ctx[55].st[2] + "";
+	let t8_value = /*p*/ ctx[56].st[2] + "";
 	let t8;
 	let div5_class_value;
 	let t9;
@@ -131069,20 +131105,20 @@ function create_each_block_5(key_1, ctx) {
 	let current;
 	let mounted;
 	let dispose;
-	let each_value_8 = /*p*/ ctx[55].cells;
+	let each_value_8 = /*p*/ ctx[56].cells;
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value_8.length; i += 1) {
 		each_blocks[i] = create_each_block_8(get_each_context_8(ctx, each_value_8, i));
 	}
 
-	let if_block0 = !/*p*/ ctx[55].isBiz && /*p*/ ctx[55].slots && create_if_block_7(ctx);
+	let if_block0 = !/*p*/ ctx[56].isBiz && /*p*/ ctx[56].slots && create_if_block_7(ctx);
 
-	function click_handler() {
-		return /*click_handler*/ ctx[29](/*p*/ ctx[55]);
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[31](/*p*/ ctx[56]);
 	}
 
-	let if_block1 = /*p*/ ctx[55].own && create_if_block_5(ctx);
+	let if_block1 = /*p*/ ctx[56].own && create_if_block_5(ctx);
 
 	return {
 		key: key_1,
@@ -131124,7 +131160,7 @@ function create_each_block_5(key_1, ctx) {
 			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block1) if_block1.c();
 			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-" + /*p*/ ctx[55].icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-" + /*p*/ ctx[56].icon);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "pc__ic");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "pc__t");
@@ -131136,13 +131172,13 @@ function create_each_block_5(key_1, ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "pc__kind");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "pc__head");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "pc__cells");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "class", i2_class_value = "ic ic-sm ic-" + /*p*/ ctx[55].st[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "class", i2_class_value = "ic ic-sm ic-" + /*p*/ ctx[56].st[1]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", div5_class_value = "pc__st " + /*p*/ ctx[55].st[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", div5_class_value = "pc__st " + /*p*/ ctx[56].st[0]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--secondary ui-btn--s");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "pc__btns");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(article, "class", article_class_value = "tile pc " + (/*p*/ ctx[55].st[0] === 'is-debt' ? 'is-debt' : ''));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(article, "class", article_class_value = "tile pc " + (/*p*/ ctx[56].st[0] === 'is-debt' ? 'is-debt' : ''));
 			this.first = article;
 		},
 		m(target, anchor) {
@@ -131186,23 +131222,23 @@ function create_each_block_5(key_1, ctx) {
 			current = true;
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (!current || dirty[0] & /*props*/ 512 && i0_class_value !== (i0_class_value = "ic ic-" + /*p*/ ctx[55].icon)) {
+			if (!current || dirty[0] & /*props*/ 512 && i0_class_value !== (i0_class_value = "ic ic-" + /*p*/ ctx[56].icon)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value);
 			}
 
-			if ((!current || dirty[0] & /*props*/ 512) && t1_value !== (t1_value = /*p*/ ctx[55].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
-			if ((!current || dirty[0] & /*props*/ 512) && t2_value !== (t2_value = /*p*/ ctx[55].addr + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-			if ((!current || dirty[0] & /*props*/ 512) && t4_value !== (t4_value = /*p*/ ctx[55].kindLabel + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
+			if ((!current || dirty[0] & /*props*/ 512) && t1_value !== (t1_value = /*p*/ ctx[56].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if ((!current || dirty[0] & /*props*/ 512) && t2_value !== (t2_value = /*p*/ ctx[56].addr + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+			if ((!current || dirty[0] & /*props*/ 512) && t4_value !== (t4_value = /*p*/ ctx[56].kindLabel + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t4, t4_value);
 
 			if (dirty[0] & /*props*/ 512) {
-				each_value_8 = /*p*/ ctx[55].cells;
+				each_value_8 = /*p*/ ctx[56].cells;
 				let i;
 
 				for (i = 0; i < each_value_8.length; i += 1) {
@@ -131224,7 +131260,7 @@ function create_each_block_5(key_1, ctx) {
 				each_blocks.length = each_value_8.length;
 			}
 
-			if (!/*p*/ ctx[55].isBiz && /*p*/ ctx[55].slots) {
+			if (!/*p*/ ctx[56].isBiz && /*p*/ ctx[56].slots) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 
@@ -131247,17 +131283,17 @@ function create_each_block_5(key_1, ctx) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
 			}
 
-			if (!current || dirty[0] & /*props*/ 512 && i2_class_value !== (i2_class_value = "ic ic-sm ic-" + /*p*/ ctx[55].st[1])) {
+			if (!current || dirty[0] & /*props*/ 512 && i2_class_value !== (i2_class_value = "ic ic-sm ic-" + /*p*/ ctx[56].st[1])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "class", i2_class_value);
 			}
 
-			if ((!current || dirty[0] & /*props*/ 512) && t8_value !== (t8_value = /*p*/ ctx[55].st[2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+			if ((!current || dirty[0] & /*props*/ 512) && t8_value !== (t8_value = /*p*/ ctx[56].st[2] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
 
-			if (!current || dirty[0] & /*props*/ 512 && div5_class_value !== (div5_class_value = "pc__st " + /*p*/ ctx[55].st[0])) {
+			if (!current || dirty[0] & /*props*/ 512 && div5_class_value !== (div5_class_value = "pc__st " + /*p*/ ctx[56].st[0])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", div5_class_value);
 			}
 
-			if (/*p*/ ctx[55].own) {
+			if (/*p*/ ctx[56].own) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
@@ -131270,7 +131306,7 @@ function create_each_block_5(key_1, ctx) {
 				if_block1 = null;
 			}
 
-			if (!current || dirty[0] & /*props*/ 512 && article_class_value !== (article_class_value = "tile pc " + (/*p*/ ctx[55].st[0] === 'is-debt' ? 'is-debt' : ''))) {
+			if (!current || dirty[0] & /*props*/ 512 && article_class_value !== (article_class_value = "tile pc " + (/*p*/ ctx[56].st[0] === 'is-debt' ? 'is-debt' : ''))) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(article, "class", article_class_value);
 			}
 		},
@@ -131294,17 +131330,17 @@ function create_each_block_5(key_1, ctx) {
 	};
 }
 
-// (110:16) {#each [["house", "Дом или квартира", "Точка появления, шкаф, жильцы и гараж для машин. Налог платится каждый час со счёта дома."], ["briefcase", "Бизнес", "Магазин, заправка или СТО с доходом от продаж. Налог зависит от цены бизнеса."], ["landmark", "Аукцион", "Дома и бизнесы, изъятые за неуплату налога, выставляются на аукцион в телефоне."]] as k}
+// (112:16) {#each [["house", "Дом или квартира", "Точка появления, шкаф, жильцы и гараж для машин. Налог платится каждый час со счёта дома."], ["briefcase", "Бизнес", "Магазин, заправка или СТО с доходом от продаж. Налог зависит от цены бизнеса."], ["landmark", "Аукцион", "Дома и бизнесы, изъятые за неуплату налога, выставляются на аукцион в телефоне."]] as k}
 function create_each_block_4(ctx) {
 	let article;
 	let span;
 	let t0;
 	let div0;
-	let t1_value = /*k*/ ctx[52][1] + "";
+	let t1_value = /*k*/ ctx[53][1] + "";
 	let t1;
 	let t2;
 	let div1;
-	let t3_value = /*k*/ ctx[52][2] + "";
+	let t3_value = /*k*/ ctx[53][2] + "";
 	let t3;
 	let t4;
 
@@ -131312,7 +131348,7 @@ function create_each_block_4(ctx) {
 		c() {
 			article = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("article");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span.innerHTML = `<i class="ic ic-${/*k*/ ctx[52][0]} ic-lg" aria-hidden="true"></i>`;
+			span.innerHTML = `<i class="ic ic-${/*k*/ ctx[53][0]} ic-lg" aria-hidden="true"></i>`;
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
@@ -131366,7 +131402,7 @@ function create_each_block_3(ctx) {
 	};
 }
 
-// (154:0) {#if modal === "pay" && mp}
+// (156:0) {#if modal === "pay" && mp}
 function create_if_block_2(ctx) {
 	let div18;
 	let div17;
@@ -131657,8 +131693,8 @@ function create_if_block_2(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_5*/ ctx[34]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*pay*/ ctx[20])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_6*/ ctx[36]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*pay*/ ctx[21])
 				];
 
 				mounted = true;
@@ -131749,66 +131785,17 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (160:100) {#each opts as o}
+// (162:100) {#each opts as o}
 function create_each_block_2(ctx) {
 	let button;
 	let span;
-	let t_value = /*o*/ ctx[46][1] + "";
-	let t;
-	let mounted;
-	let dispose;
-
-	function click_handler_3() {
-		return /*click_handler_3*/ ctx[32](/*o*/ ctx[46]);
-	}
-
-	return {
-		c() {
-			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-seg__item");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*o*/ ctx[46][0] === /*payOpt*/ ctx[2] || /*opts*/ ctx[8].length === 1);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_3);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty[0] & /*opts*/ 256 && t_value !== (t_value = /*o*/ ctx[46][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-
-			if (dirty[0] & /*opts, payOpt*/ 260) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*o*/ ctx[46][0] === /*payOpt*/ ctx[2] || /*opts*/ ctx[8].length === 1);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (161:104) {#each [["cash", `Наличные · ${usd(cash)}`], ["bank", `Банк · ${usd(bank)}`]] as s}
-function create_each_block_1(ctx) {
-	let button;
-	let span;
-	let t_value = /*s*/ ctx[43][1] + "";
+	let t_value = /*o*/ ctx[47][1] + "";
 	let t;
 	let mounted;
 	let dispose;
 
 	function click_handler_4() {
-		return /*click_handler_4*/ ctx[33](/*s*/ ctx[43]);
+		return /*click_handler_4*/ ctx[34](/*o*/ ctx[47]);
 	}
 
 	return {
@@ -131819,7 +131806,7 @@ function create_each_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-seg__item");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "flex", "1");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*s*/ ctx[43][0] === /*paySrc*/ ctx[3]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*o*/ ctx[47][0] === /*payOpt*/ ctx[2] || /*opts*/ ctx[8].length === 1);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
@@ -131833,10 +131820,10 @@ function create_each_block_1(ctx) {
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty[0] & /*cash, bank*/ 192 && t_value !== (t_value = /*s*/ ctx[43][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+			if (dirty[0] & /*opts*/ 256 && t_value !== (t_value = /*o*/ ctx[47][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 
-			if (dirty[0] & /*usd, cash, bank, paySrc*/ 32968) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*s*/ ctx[43][0] === /*paySrc*/ ctx[3]);
+			if (dirty[0] & /*opts, payOpt*/ 260) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*o*/ ctx[47][0] === /*payOpt*/ ctx[2] || /*opts*/ ctx[8].length === 1);
 			}
 		},
 		d(detaching) {
@@ -131847,7 +131834,56 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (174:0) {#if modal === "sell" && mp}
+// (163:104) {#each [["cash", `Наличные · ${usd(cash)}`], ["bank", `Банк · ${usd(bank)}`]] as s}
+function create_each_block_1(ctx) {
+	let button;
+	let span;
+	let t_value = /*s*/ ctx[44][1] + "";
+	let t;
+	let mounted;
+	let dispose;
+
+	function click_handler_5() {
+		return /*click_handler_5*/ ctx[35](/*s*/ ctx[44]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-seg__item");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "flex", "1");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*s*/ ctx[44][0] === /*paySrc*/ ctx[3]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_5);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if (dirty[0] & /*cash, bank*/ 192 && t_value !== (t_value = /*s*/ ctx[44][1] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty[0] & /*usd, cash, bank, paySrc*/ 32968) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-selected", /*s*/ ctx[44][0] === /*paySrc*/ ctx[3]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (176:0) {#if modal === "sell" && mp}
 function create_if_block_1(ctx) {
 	let div7;
 	let div6;
@@ -131887,7 +131923,7 @@ function create_if_block_1(ctx) {
 	let t14;
 	let t15;
 	let p1;
-	let t16_value = /*NOTE*/ ctx[22][/*mp*/ ctx[1].kind] + "";
+	let t16_value = /*NOTE*/ ctx[23][/*mp*/ ctx[1].kind] + "";
 	let t16;
 	let t17;
 	let t18;
@@ -132012,8 +132048,8 @@ function create_if_block_1(ctx) {
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_6*/ ctx[35]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*sell*/ ctx[21])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*click_handler_7*/ ctx[37]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*sell*/ ctx[22])
 				];
 
 				mounted = true;
@@ -132029,7 +132065,7 @@ function create_if_block_1(ctx) {
 			: 0) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
 
 			if (dirty[0] & /*mp*/ 2 && t14_value !== (t14_value = /*usd*/ ctx[15](/*mp*/ ctx[1].sell) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t14, t14_value);
-			if (dirty[0] & /*mp*/ 2 && t16_value !== (t16_value = /*NOTE*/ ctx[22][/*mp*/ ctx[1].kind] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
+			if (dirty[0] & /*mp*/ 2 && t16_value !== (t16_value = /*NOTE*/ ctx[23][/*mp*/ ctx[1].kind] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
 			if (dirty[0] & /*mp*/ 2 && t23_value !== (t23_value = /*usd*/ ctx[15](/*mp*/ ctx[1].sell) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t23, t23_value);
 		},
 		d(detaching) {
@@ -132040,13 +132076,13 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (189:0) {#if toasts.length}
+// (191:0) {#if toasts.length}
 function create_if_block(ctx) {
 	let div;
 	let each_blocks = [];
 	let each_1_lookup = new Map();
 	let each_value = /*toasts*/ ctx[10];
-	const get_key = ctx => /*n*/ ctx[40].id;
+	const get_key = ctx => /*n*/ ctx[41].id;
 
 	for (let i = 0; i < each_value.length; i += 1) {
 		let child_ctx = get_each_context(ctx, each_value, i);
@@ -132092,7 +132128,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (191:8) {#each toasts as n (n.id)}
+// (193:8) {#each toasts as n (n.id)}
 function create_each_block(key_1, ctx) {
 	let div4;
 	let div0;
@@ -132100,10 +132136,10 @@ function create_each_block(key_1, ctx) {
 	let i_class_value;
 	let div3;
 	let div1;
-	let t0_value = /*n*/ ctx[40].t + "";
+	let t0_value = /*n*/ ctx[41].t + "";
 	let t0;
 	let div2;
-	let t1_value = /*n*/ ctx[40].text + "";
+	let t1_value = /*n*/ ctx[41].text + "";
 	let t1;
 
 	return {
@@ -132118,7 +132154,7 @@ function create_each_block(key_1, ctx) {
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*n*/ ctx[40].icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*n*/ ctx[41].icon);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "ui-toast__icon");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "ui-toast__title");
@@ -132141,12 +132177,12 @@ function create_each_block(key_1, ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*toasts*/ 1024 && i_class_value !== (i_class_value = "ic ic-sm ic-" + /*n*/ ctx[40].icon)) {
+			if (dirty[0] & /*toasts*/ 1024 && i_class_value !== (i_class_value = "ic ic-sm ic-" + /*n*/ ctx[41].icon)) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value);
 			}
 
-			if (dirty[0] & /*toasts*/ 1024 && t0_value !== (t0_value = /*n*/ ctx[40].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty[0] & /*toasts*/ 1024 && t1_value !== (t1_value = /*n*/ ctx[40].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*toasts*/ 1024 && t0_value !== (t0_value = /*n*/ ctx[41].t + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*toasts*/ 1024 && t1_value !== (t1_value = /*n*/ ctx[41].text + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
@@ -132318,8 +132354,8 @@ function instance($$self, $$props, $$invalidate) {
 	let $charBankMoney;
 	let $charMoney;
 	let $profile;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charBankMoney, $$value => $$invalidate(27, $charBankMoney = $$value));
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charMoney, $$value => $$invalidate(28, $charMoney = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charBankMoney, $$value => $$invalidate(28, $charBankMoney = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charMoney, $$value => $$invalidate(29, $charMoney = $$value));
 	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, _data_js__WEBPACK_IMPORTED_MODULE_9__.profile, $$value => $$invalidate(14, $profile = $$value));
 	let data = null;
 
@@ -132408,33 +132444,38 @@ function instance($$self, $$props, $$invalidate) {
 		return false;
 	};
 
-	const click_handler = p => mark(p);
-	const click_handler_1 = p => openPay(p);
+	const click_handler = () => {
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.mainmenu.waypoint", -710.49, 267.87);
+		toast("map-pin", "Метка поставлена", "Риелтор — агентство недвижимости");
+	};
 
-	const click_handler_2 = p => {
+	const click_handler_1 = p => mark(p);
+	const click_handler_2 = p => openPay(p);
+
+	const click_handler_3 = p => {
 		$$invalidate(1, mp = p);
 		$$invalidate(11, modal = "sell");
 	};
 
-	const click_handler_3 = o => $$invalidate(2, payOpt = o[0]);
-	const click_handler_4 = s => $$invalidate(3, paySrc = s[0]);
-	const click_handler_5 = () => $$invalidate(11, modal = null);
+	const click_handler_4 = o => $$invalidate(2, payOpt = o[0]);
+	const click_handler_5 = s => $$invalidate(3, paySrc = s[0]);
 	const click_handler_6 = () => $$invalidate(11, modal = null);
+	const click_handler_7 = () => $$invalidate(11, modal = null);
 
 	$$self.$$.update = () => {
 		if ($$self.$$.dirty[0] & /*data*/ 1) {
-			$: $$invalidate(26, list = data && data.list || []);
+			$: $$invalidate(27, list = data && data.list || []);
 		}
 
-		if ($$self.$$.dirty[0] & /*$charMoney, data*/ 268435457) {
+		if ($$self.$$.dirty[0] & /*$charMoney, data*/ 536870913) {
 			$: $$invalidate(7, cash = Number($charMoney) || (data ? data.cash : 0));
 		}
 
-		if ($$self.$$.dirty[0] & /*$charBankMoney, data*/ 134217729) {
+		if ($$self.$$.dirty[0] & /*$charBankMoney, data*/ 268435457) {
 			$: $$invalidate(6, bank = Number($charBankMoney) || (data ? data.bank : 0));
 		}
 
-		if ($$self.$$.dirty[0] & /*list*/ 67108864) {
+		if ($$self.$$.dirty[0] & /*list*/ 134217728) {
 			$: $$invalidate(9, props = list.map(p => {
 				const isBiz = p.kind === "biz";
 				const hours = p.tax > 0 ? Math.floor(p.balance / p.tax) : 0;
@@ -132497,10 +132538,10 @@ function instance($$self, $$props, $$invalidate) {
 		}
 
 		if ($$self.$$.dirty[0] & /*props*/ 512) {
-			$: $$invalidate(25, owned = props.filter(p => p.own));
+			$: $$invalidate(26, owned = props.filter(p => p.own));
 		}
 
-		if ($$self.$$.dirty[0] & /*props, owned*/ 33554944) {
+		if ($$self.$$.dirty[0] & /*props, owned*/ 67109376) {
 			$: $$invalidate(13, sum = [
 				["house", "Объектов", String(props.length), ""],
 				[
@@ -132531,10 +132572,10 @@ function instance($$self, $$props, $$invalidate) {
 		}
 
 		if ($$self.$$.dirty[0] & /*mp*/ 2) {
-			$: $$invalidate(24, room = mp ? Math.max(0, mp.max - mp.balance) : 0);
+			$: $$invalidate(25, room = mp ? Math.max(0, mp.max - mp.balance) : 0);
 		}
 
-		if ($$self.$$.dirty[0] & /*mp, room, data*/ 16777219) {
+		if ($$self.$$.dirty[0] & /*mp, room, data*/ 33554435) {
 			$: $$invalidate(8, opts = mp
 			? [
 					["d1", "+1 день", Math.min(room, mp.tax * 24)],
@@ -132576,6 +132617,7 @@ function instance($$self, $$props, $$invalidate) {
 		usd,
 		left,
 		carName,
+		toast,
 		mark,
 		openPay,
 		pay,
@@ -132593,18 +132635,19 @@ function instance($$self, $$props, $$invalidate) {
 		click_handler_3,
 		click_handler_4,
 		click_handler_5,
-		click_handler_6
+		click_handler_6,
+		click_handler_7
 	];
 }
 
 class CharProperty extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { handleEsc: 23 }, null, [-1, -1, -1]);
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { handleEsc: 24 }, null, [-1, -1, -1]);
 	}
 
 	get handleEsc() {
-		return this.$$.ctx[23];
+		return this.$$.ctx[24];
 	}
 }
 
@@ -162822,7 +162865,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function add_css(target) {
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append_styles)(target, "svelte-xhred5", ".dlg__head.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.75 * var(--srv-rem));padding:calc(1 * var(--srv-rem)) calc(1.5 * var(--srv-rem));border-bottom:1px solid var(--border)}.dlg__feed.svelte-xhred5.svelte-xhred5{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:calc(0.5 * var(--srv-rem));padding:calc(1 * var(--srv-rem)) calc(1.5 * var(--srv-rem))}.dlg__day.svelte-xhred5.svelte-xhred5,.dlg__sys.svelte-xhred5.svelte-xhred5{display:flex;justify-content:center;margin:calc(0.375 * var(--srv-rem)) 0}.dlg__day.svelte-xhred5 span.svelte-xhred5,.dlg__sys.svelte-xhred5 span.svelte-xhred5{padding:calc(0.25 * var(--srv-rem)) calc(0.75 * var(--srv-rem));border-radius:var(--radius-pill);background:var(--surface-2);color:var(--text-muted);font-size:calc(0.75 * var(--srv-rem));font-weight:600}.dlg__sys.svelte-xhred5 span.svelte-xhred5{background:transparent;border:1px dashed var(--border)}.dlg__row.svelte-xhred5.svelte-xhred5{display:flex;align-items:flex-end;gap:calc(0.5 * var(--srv-rem));max-width:78%}.dlg__row.is-me.svelte-xhred5.svelte-xhred5{align-self:flex-end;flex-direction:row-reverse}.dlg__ava.svelte-xhred5.svelte-xhred5{flex:none;width:calc(2 * var(--srv-rem));height:calc(2 * var(--srv-rem));font-size:calc(0.6875 * var(--srv-rem));background:var(--accent-soft);color:var(--accent)}.dlg__msg.svelte-xhred5.svelte-xhred5{position:relative;padding:calc(0.5 * var(--srv-rem)) calc(0.875 * var(--srv-rem)) calc(0.375 * var(--srv-rem));border-radius:calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.25 * var(--srv-rem));background:var(--surface-2);min-width:0}.is-me.svelte-xhred5 .dlg__msg.svelte-xhred5{border-radius:calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.25 * var(--srv-rem)) calc(1 * var(--srv-rem));background:var(--accent-soft)}.dlg__msg.is-adm.svelte-xhred5.svelte-xhred5{background:var(--surface-3)}.dlg__who.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.5 * var(--srv-rem));margin-bottom:calc(0.125 * var(--srv-rem));font-size:calc(0.8125 * var(--srv-rem));color:var(--accent)}.dlg__txt.svelte-xhred5.svelte-xhred5{white-space:pre-wrap;word-break:break-word;font-size:calc(0.9375 * var(--srv-rem));line-height:1.4}.dlg__at.svelte-xhred5.svelte-xhred5{margin-top:calc(0.125 * var(--srv-rem));text-align:right;color:var(--text-muted);font-size:calc(0.6875 * var(--srv-rem))}.dlg__input.svelte-xhred5.svelte-xhred5{padding:calc(0.75 * var(--srv-rem)) calc(1.5 * var(--srv-rem)) calc(1 * var(--srv-rem));border-top:1px solid var(--border)}.dlg__ta.svelte-xhred5.svelte-xhred5{min-height:calc(3.5 * var(--srv-rem));height:calc(3.5 * var(--srv-rem));resize:none}.dlg__bar.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.5 * var(--srv-rem));margin-top:calc(0.5 * var(--srv-rem))}.dlg__closed.svelte-xhred5.svelte-xhred5{display:flex;align-items:center;gap:calc(0.75 * var(--srv-rem));padding:calc(0.875 * var(--srv-rem)) calc(1.5 * var(--srv-rem));border-top:1px solid var(--border)}.is-confirm.svelte-xhred5.svelte-xhred5{color:var(--danger)}");
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append_styles)(target, "svelte-fwkewr", ".dlg__head.svelte-fwkewr.svelte-fwkewr{display:flex;align-items:center;gap:calc(0.75 * var(--srv-rem));padding:calc(1 * var(--srv-rem)) calc(1.5 * var(--srv-rem));border-bottom:1px solid var(--border)}.dlg__feed.svelte-fwkewr.svelte-fwkewr{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:calc(0.5 * var(--srv-rem));padding:calc(1 * var(--srv-rem)) calc(1.5 * var(--srv-rem))}.dlg__day.svelte-fwkewr.svelte-fwkewr,.dlg__sys.svelte-fwkewr.svelte-fwkewr{display:flex;justify-content:center;margin:calc(0.375 * var(--srv-rem)) 0}.dlg__day.svelte-fwkewr span.svelte-fwkewr,.dlg__sys.svelte-fwkewr span.svelte-fwkewr{padding:calc(0.25 * var(--srv-rem)) calc(0.75 * var(--srv-rem));border-radius:var(--radius-pill);background:var(--surface-2);color:var(--text-muted);font-size:calc(0.75 * var(--srv-rem));font-weight:600}.dlg__sys.svelte-fwkewr span.svelte-fwkewr{background:transparent;border:1px dashed var(--border)}.dlg__row.svelte-fwkewr.svelte-fwkewr{display:flex;align-items:flex-end;gap:calc(0.5 * var(--srv-rem));max-width:78%}.dlg__row.is-me.svelte-fwkewr.svelte-fwkewr{align-self:flex-end;flex-direction:row-reverse}.dlg__ava.svelte-fwkewr.svelte-fwkewr{flex:none;width:calc(2 * var(--srv-rem));height:calc(2 * var(--srv-rem));font-size:calc(0.6875 * var(--srv-rem));background:var(--accent-soft);color:var(--accent)}.dlg__msg.svelte-fwkewr.svelte-fwkewr{position:relative;padding:calc(0.5 * var(--srv-rem)) calc(0.875 * var(--srv-rem)) calc(0.375 * var(--srv-rem));border-radius:calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.25 * var(--srv-rem));background:var(--surface-2);min-width:0}.is-me.svelte-fwkewr .dlg__msg.svelte-fwkewr{border-radius:calc(1 * var(--srv-rem)) calc(1 * var(--srv-rem)) calc(0.25 * var(--srv-rem)) calc(1 * var(--srv-rem));background:var(--accent-soft)}.dlg__msg.is-adm.svelte-fwkewr.svelte-fwkewr{background:var(--surface-3)}.dlg__who.svelte-fwkewr.svelte-fwkewr{display:flex;align-items:center;gap:calc(0.5 * var(--srv-rem));margin-bottom:calc(0.125 * var(--srv-rem));font-size:calc(0.8125 * var(--srv-rem));color:var(--accent)}.dlg__txt.svelte-fwkewr.svelte-fwkewr{white-space:pre-wrap;word-break:break-word;font-size:calc(0.9375 * var(--srv-rem));line-height:1.4}.dlg__at.svelte-fwkewr.svelte-fwkewr{margin-top:calc(0.125 * var(--srv-rem));text-align:right;color:var(--text-muted);font-size:calc(0.6875 * var(--srv-rem))}.dlg__input.svelte-fwkewr.svelte-fwkewr{padding:calc(0.75 * var(--srv-rem)) calc(1.5 * var(--srv-rem)) calc(1 * var(--srv-rem));border-top:1px solid var(--border)}.dlg__ta.svelte-fwkewr.svelte-fwkewr{display:block;width:100%;height:calc(3.5 * var(--srv-rem));box-sizing:border-box;padding:calc(0.625 * var(--srv-rem)) calc(0.875 * var(--srv-rem));border:1px solid var(--border-control);border-radius:var(--radius-md);background:var(--surface-2);color:var(--text-primary);font:inherit;font-size:calc(0.9375 * var(--srv-rem));line-height:1.5;resize:none;outline:none}.dlg__ta.svelte-fwkewr.svelte-fwkewr:focus{border-color:var(--accent)}.dlg__ta.svelte-fwkewr.svelte-fwkewr::-webkit-input-placeholder{color:var(--text-muted)}.dlg__bar.svelte-fwkewr .cnt.svelte-fwkewr{font-size:calc(0.75 * var(--srv-rem));font-variant-numeric:tabular-nums}.dlg__bar.svelte-fwkewr.svelte-fwkewr{display:flex;align-items:center;gap:calc(0.5 * var(--srv-rem));margin-top:calc(0.5 * var(--srv-rem))}.dlg__closed.svelte-fwkewr.svelte-fwkewr{display:flex;align-items:center;gap:calc(0.75 * var(--srv-rem));padding:calc(0.875 * var(--srv-rem)) calc(1.5 * var(--srv-rem));border-top:1px solid var(--border)}.is-confirm.svelte-fwkewr.svelte-fwkewr{color:var(--danger)}");
 }
 
 function get_each_context_1(ctx, list, i) {
@@ -163920,8 +163963,8 @@ function create_else_block_1(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "flex", "1");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "t-muted");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "font-size", "calc(0.8125 * var(--srv-rem))");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__head svelte-xhred5");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__feed ui-scroll--compact svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__head svelte-fwkewr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__feed ui-scroll--compact svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
@@ -164182,11 +164225,11 @@ function create_else_block_4(ctx) {
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t4_value);
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__txt svelte-xhred5");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__at svelte-xhred5");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "dlg__msg svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__txt svelte-fwkewr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__at svelte-fwkewr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "dlg__msg svelte-fwkewr");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "is-adm", /*it*/ ctx[50].m.k === 1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "dlg__row svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "dlg__row svelte-fwkewr");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div3, "is-me", /*it*/ ctx[50].m.k === 0);
 		},
 		m(target, anchor) {
@@ -164266,8 +164309,8 @@ function create_if_block_7(ctx) {
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" · ");
 			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "svelte-xhred5");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__sys svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "svelte-fwkewr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__sys svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
@@ -164298,8 +164341,8 @@ function create_if_block_6(ctx) {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "svelte-xhred5");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__day svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "svelte-fwkewr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__day svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
@@ -164325,7 +164368,7 @@ function create_if_block_9(ctx) {
 		c() {
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ui-avatar dlg__ava svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "ui-avatar dlg__ava svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
@@ -164356,7 +164399,7 @@ function create_if_block_8(ctx) {
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			span.textContent = "Администратор";
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "abadge");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__who svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__who svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
@@ -164461,7 +164504,7 @@ function create_else_block_2(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "ui-btn ui-btn--secondary ui-btn--s");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
 			button.disabled = button_disabled_value = !!/*open*/ ctx[17];
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__closed svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "dlg__closed svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
@@ -164544,12 +164587,12 @@ function create_if_block_4(ctx) {
 			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			span3.textContent = "Отправить";
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "class", "ta dlg__ta svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "class", "ta dlg__ta svelte-fwkewr");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "rows", "2");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "maxlength", SAY_MAX);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "placeholder", "Сообщение администратору — Enter отправит, Shift+Enter — новая строка");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(textarea, "aria-label", "Сообщение");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "cnt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "cnt svelte-fwkewr");
 
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "color", "var(" + (/*say*/ ctx[9].length >= SAY_MAX
 			? '--danger'
@@ -164558,16 +164601,16 @@ function create_if_block_4(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span1, "flex", "1");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", "ic ic-sm ic-lock");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ui-btn ui-btn--ghost ui-btn--s svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "ui-btn ui-btn--ghost ui-btn--s svelte-fwkewr");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button0, "is-confirm", /*confirmClose*/ ctx[10]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "ic ic-sm ic-send");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "ic ic-sm ic-message-square");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "ui-btn ui-btn--primary ui-btn--s");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
 			button1.disabled = button1_disabled_value = !/*say*/ ctx[9].trim();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__bar svelte-xhred5");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__input svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "dlg__bar svelte-fwkewr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "dlg__input svelte-fwkewr");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
@@ -164736,7 +164779,7 @@ function create_each_block(ctx) {
 			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*t*/ ctx[47][2] + " svelte-xhred5");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-sm ic-" + /*t*/ ctx[47][2] + " svelte-fwkewr");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "chip");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
