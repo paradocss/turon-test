@@ -500643,55 +500643,272 @@ body #hudevo .hudevo__chat-block.hdchat .hudevo__chat .hudevo__chat_buttons_help
   justify-content: center;
   display: flex;
 }
-.petrol-menu {
-  position: absolute;
-  background-image: url(/src/views/player/gasStation/assets/images/background.png);
-  background-repeat: no-repeat;
-  background-size: contain;
-  margin-left: -375px;
-  height: 550px;
-  width: 750px;
-  left: 50%;
+@charset "UTF-8";
+/* Иконки .pt-ds — СГЕНЕРИРОВАНО ui/ds/gen_icons.mjs из views/mainmenu/menu.gen.css. Не править руками. */
+.pt-ds .ic {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  -webkit-mask: var(--i) center/contain no-repeat;
+  mask: var(--i) center/contain no-repeat;
+  vertical-align: middle;
+}
+
+.pt-ds .ic-sm {
+  width: 16px;
+  height: 16px;
+}
+
+.pt-ds .ic-lg {
+  width: 32px;
+  height: 32px;
+}
+
+.pt-ds .ic-fuel {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='3' x2='15' y1='22' y2='22'/%3E%3Cline x1='4' x2='14' y1='9' y2='9'/%3E%3Cpath d='M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18'/%3E%3Cpath d='M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5'/%3E%3C/svg%3E");
+}
+
+.pt-ds .ic-x {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18'/%3E%3Cpath d='m6 6 12 12'/%3E%3C/svg%3E");
+}
+
+.pt-ds .ic-landmark {
+  --i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 18v-7'/%3E%3Cpath d='M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z'/%3E%3Cpath d='M14 18v-7'/%3E%3Cpath d='M18 18v-7'/%3E%3Cpath d='M3 22h18'/%3E%3Cpath d='M6 18v-7'/%3E%3C/svg%3E");
+}
+.srv-ui.pt-ds {
+  --u: calc(var(--srv-rem) / 16);
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
   bottom: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 6, 10, 0.45);
+  font-family: var(--font-text);
+  color: var(--text-primary);
+  line-height: 1.45;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+       user-select: none;
 }
 
-.petrol-menu input {
-  text-align: center;
-  margin-left: 290px;
-  margin-top: 400px;
-  background: none;
-  font-size: 25pt;
-  border: none;
-  height: 30px;
-  width: 140px;
-  float: left;
+.pt-ds *, .pt-ds *::before, .pt-ds *::after {
+  box-sizing: border-box;
 }
-
-.petrol-menu .btns {
-  margin-left: 45px;
-  margin-top: 369px;
-  height: 136px;
-  width: 63px;
-  float: left;
+.pt-ds button, .pt-ds input {
+  font: inherit;
 }
-
-.petrol-menu .btn {
+.pt-ds .ic {
+  width: calc(var(--u) * 20);
+  height: calc(var(--u) * 20);
+}
+.pt-ds .ic-sm {
+  width: calc(var(--u) * 16);
+  height: calc(var(--u) * 16);
+}
+.pt-ds .pt {
+  width: calc(var(--u) * 460);
+  border-radius: var(--radius-lg);
+  background: var(--bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--elevation-3);
+  overflow: hidden;
+}
+.pt-ds .pt__h {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 14);
+  padding: calc(var(--u) * 20) calc(var(--u) * 20) calc(var(--u) * 14);
+}
+.pt-ds .pt__i {
+  width: calc(var(--u) * 48);
+  height: calc(var(--u) * 48);
+  flex: none;
+  border-radius: calc(var(--u) * 14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #b0402a, #ffb547);
+  color: #fff;
+}
+.pt-ds .pt__t {
+  flex: 1;
+  min-width: 0;
+}
+.pt-ds .pt__t b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: calc(var(--u) * 22);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.pt-ds .pt__t small {
+  display: block;
+  font-size: calc(var(--u) * 12.5);
+  color: var(--text-muted);
+  margin-top: calc(var(--u) * 2);
+}
+.pt-ds .pt__x {
+  width: calc(var(--u) * 38);
+  height: calc(var(--u) * 38);
+  flex: none;
+  border-radius: calc(var(--u) * 10);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
   cursor: pointer;
-  height: 34px;
-  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-
-.petrol-menu .no {
-  margin-top: 0px;
+.pt-ds .pt__b {
+  padding: calc(var(--u) * 4) calc(var(--u) * 20) calc(var(--u) * 16);
 }
-
-.petrol-menu input[type=number] {
-  -moz-appearance: textfield;
+.pt-ds .pt__lbl {
+  font-size: calc(var(--u) * 13);
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: calc(var(--u) * 8);
 }
-
-.petrol-menu input::-webkit-outer-spin-button,
-.petrol-menu input::-webkit-inner-spin-button {
-  -webkit-appearance: none;
+.pt-ds .pt__amt {
+  position: relative;
+  margin-bottom: calc(var(--u) * 10);
+}
+.pt-ds .pt__amt input {
+  width: 100%;
+  height: calc(var(--u) * 58);
+  padding: 0 calc(var(--u) * 48) 0 calc(var(--u) * 18);
+  border-radius: calc(var(--u) * 14);
+  background: var(--surface-2);
+  border: 1px solid var(--border-control);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 26);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  outline: none;
+}
+.pt-ds .pt__amt input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 calc(var(--u) * 3) var(--accent-soft);
+}
+.pt-ds .pt__amt.is-bad input {
+  border-color: var(--danger);
+}
+.pt-ds .pt__amt span {
+  position: absolute;
+  right: calc(var(--u) * 18);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: calc(var(--u) * 20);
+  color: var(--text-muted);
+}
+.pt-ds .pt__err {
+  font-size: calc(var(--u) * 12);
+  color: var(--danger);
+  margin: calc(var(--u) * -4) 0 calc(var(--u) * 10);
+}
+.pt-ds .pt__qk {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: calc(var(--u) * 8);
+  margin-bottom: calc(var(--u) * 10);
+}
+.pt-ds .pt__qk button {
+  height: calc(var(--u) * 40);
+  border-radius: calc(var(--u) * 10);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 14);
+  font-weight: 700;
+  cursor: pointer;
+}
+.pt-ds .pt__qk button:hover, .pt-ds .pt__qk button.is-on {
+  border-color: var(--accent);
+}
+.pt-ds .pt__qk button.is-on {
+  background: var(--accent-soft);
+}
+.pt-ds .pt__full {
+  width: 100%;
+  height: calc(var(--u) * 44);
+  border-radius: calc(var(--u) * 12);
+  border: 1px dashed var(--border-control);
+  background: none;
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 14);
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--u) * 8);
+}
+.pt-ds .pt__full:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.pt-ds .pt__f {
+  display: flex;
+  gap: calc(var(--u) * 8);
+  padding: calc(var(--u) * 14) calc(var(--u) * 20) calc(var(--u) * 4);
+  border-top: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+.pt-ds .pt__btn {
+  height: calc(var(--u) * 50);
+  padding: 0 calc(var(--u) * 16);
+  border-radius: calc(var(--u) * 12);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  font-size: calc(var(--u) * 14);
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--u) * 8);
+  white-space: nowrap;
+}
+.pt-ds .pt__btn--pri {
+  flex: 1;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--text-on-accent);
+}
+.pt-ds .pt__btn--pri:hover {
+  background: var(--accent-hover);
+}
+.pt-ds .pt__k {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--u) * 6) calc(var(--u) * 14);
+  padding: calc(var(--u) * 8) calc(var(--u) * 20) calc(var(--u) * 16);
+  background: var(--bg-elevated);
+  font-size: calc(var(--u) * 12);
+  color: var(--text-muted);
+}
+.pt-ds .pt__k kbd {
+  display: inline-flex;
+  min-width: calc(var(--u) * 22);
+  height: calc(var(--u) * 20);
+  padding: 0 calc(var(--u) * 5);
+  border-radius: calc(var(--u) * 5);
+  background: var(--surface-2);
+  border: 1px solid var(--glass-border);
+  font: inherit;
+  font-size: calc(var(--u) * 11);
+  font-weight: 700;
+  align-items: center;
+  justify-content: center;
+  margin-right: calc(var(--u) * 4);
 }
 .dial {
   font-family: "UniNeue";

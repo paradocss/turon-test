@@ -575,6 +575,8 @@ namespace NeptuneEvo.MoneySystem
                         //BattlePass.Repository.UpdateReward(player, 41);
                         //Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SucTransact), 3000);
                         Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.Bank, LangFunc.GetText(LangType.Ru, DataName.SucTransactH, myamount, (bankBalance+myamount), maxMoney), DateTime.Now);
+                        // окно банкомата заново получает баланс — уже с учётом пополнения (раньше уходил старый, «хватит на 0 ч»)
+                        bankBalance = Bank.GetBalance(house.BankID);
 
                         switch (accountData.VipLvl)
                         {
@@ -648,6 +650,8 @@ namespace NeptuneEvo.MoneySystem
                         GameLog.Money($"player({characterData.UUID})", $"bank({biz.BankID})", myamount, $"atmBiz");
                         //Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.SucTransact), 3000);
                         Players.Phone.Messages.Repository.AddSystemMessage(player, (int)DefaultNumber.Bank, LangFunc.GetText(LangType.Ru, DataName.SucTransactB, myamount, (bankBalance+myamount), maxMoney), DateTime.Now);
+                        // окно банкомата заново получает баланс — уже с учётом пополнения (раньше уходил старый, «хватит на 0 ч»)
+                        bankBalance = Bank.GetBalance(biz.BankID);
                         switch (accountData.VipLvl)
                         {
                             case 0:
