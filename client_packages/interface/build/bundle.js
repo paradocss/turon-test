@@ -11819,6 +11819,16 @@ if (true) {
 
 /***/ }),
 
+/***/ "./src/ui/ds/store-ds.scss":
+/*!*********************************!*\
+  !*** ./src/ui/ds/store-ds.scss ***!
+  \*********************************/
+/***/ (() => {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
 /***/ "./src/ui/ds/tokens.css":
 /*!******************************!*\
   !*** ./src/ui/ds/tokens.css ***!
@@ -11979,20 +11989,30 @@ if (true) {
 
 /***/ }),
 
-/***/ "./src/views/business/clothes/main.sass":
-/*!**********************************************!*\
-  !*** ./src/views/business/clothes/main.sass ***!
-  \**********************************************/
+/***/ "./src/views/business/clothes/clothes-ds.scss":
+/*!****************************************************!*\
+  !*** ./src/views/business/clothes/clothes-ds.scss ***!
+  \****************************************************/
 /***/ (() => {
 
 // extracted by mini-css-extract-plugin
 
 /***/ }),
 
-/***/ "./src/views/business/menu/css/main.sass":
-/*!***********************************************!*\
-  !*** ./src/views/business/menu/css/main.sass ***!
-  \***********************************************/
+/***/ "./src/views/business/clothes/clothes-icons.css":
+/*!******************************************************!*\
+  !*** ./src/views/business/clothes/clothes-icons.css ***!
+  \******************************************************/
+/***/ (() => {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
+/***/ "./src/views/business/menu/store-icons.css":
+/*!*************************************************!*\
+  !*** ./src/views/business/menu/store-icons.css ***!
+  \*************************************************/
 /***/ (() => {
 
 // extracted by mini-css-extract-plugin
@@ -12013,6 +12033,26 @@ if (true) {
 /*!*******************************************************************!*\
   !*** ./src/views/business/weaponshop/assets/sass/weaponshop.sass ***!
   \*******************************************************************/
+/***/ (() => {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
+/***/ "./src/views/business/weaponshop/weapon-ds.scss":
+/*!******************************************************!*\
+  !*** ./src/views/business/weaponshop/weapon-ds.scss ***!
+  \******************************************************/
+/***/ (() => {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
+/***/ "./src/views/business/weaponshop/weapon-icons.css":
+/*!********************************************************!*\
+  !*** ./src/views/business/weaponshop/weapon-icons.css ***!
+  \********************************************************/
 /***/ (() => {
 
 // extracted by mini-css-extract-plugin
@@ -68249,18 +68289,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
-/* harmony import */ var _main_sass__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./main.sass */ "./src/views/business/clothes/main.sass");
-/* harmony import */ var _main_sass__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_main_sass__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! lang */ "./lang/index.js");
-/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
-/* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
-/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
-/* harmony import */ var json_clothes_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! json/clothes.js */ "./src/json/clothes.js");
-/* harmony import */ var _views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @/views/player/menu/elements/inventory/functions.js */ "./src/views/player/menu/elements/inventory/functions.js");
-/* harmony import */ var _input_item_svelte__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./input_item.svelte */ "./src/views/business/clothes/input_item.svelte");
-/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/ui/ds/tokens.css */ "./src/ui/ds/tokens.css");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/ui/ds/store-ds.scss */ "./src/ui/ds/store-ds.scss");
+/* harmony import */ var _ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _clothes_ds_scss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./clothes-ds.scss */ "./src/views/business/clothes/clothes-ds.scss");
+/* harmony import */ var _clothes_ds_scss__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_clothes_ds_scss__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var _clothes_icons_css__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./clothes-icons.css */ "./src/views/business/clothes/clothes-icons.css");
+/* harmony import */ var _clothes_icons_css__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_clothes_icons_css__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
+/* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! lang */ "./lang/index.js");
+/* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_server__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! store/server */ "./src/store/server.js");
+/* harmony import */ var api_moment__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! api/moment */ "./src/api/moment.js");
+/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
+/* harmony import */ var json_clothes_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! json/clothes.js */ "./src/json/clothes.js");
+/* harmony import */ var _views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @/views/player/menu/elements/inventory/functions.js */ "./src/views/player/menu/elements/inventory/functions.js");
+/* harmony import */ var _input_item_svelte__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./input_item.svelte */ "./src/views/business/clothes/input_item.svelte");
+/* harmony import */ var svelte__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! svelte */ "./node_modules/svelte/index.mjs");
 /* src\views\business\clothes\index.svelte generated by Svelte v3.59.2 */
 
 
@@ -68279,110 +68325,181 @@ const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.global
 
 
 
+
+
+
+
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[66] = list[i];
-	child_ctx[68] = i;
+	child_ctx[63] = list[i];
+	child_ctx[65] = i;
 	return child_ctx;
 }
 
 function get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[66] = list[i];
-	child_ctx[68] = i;
+	child_ctx[63] = list[i];
+	child_ctx[65] = i;
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[68] = list[i];
-	child_ctx[71] = i;
+	child_ctx[65] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_3(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[66] = list[i];
-	child_ctx[68] = i;
+	child_ctx[63] = list[i];
+	child_ctx[65] = i;
 	return child_ctx;
 }
 
 function get_each_context_4(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[66] = list[i];
-	child_ctx[68] = i;
+	child_ctx[63] = list[i];
 	return child_ctx;
 }
 
-// (757:12) {#each menuData as data, index}
+// (775:8) {#if !isFraction}
+function create_if_block_11(ctx) {
+	let div;
+	let i;
+	let span0;
+	let span1;
+	let b;
+	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*$charMoney*/ ctx[17]) + "";
+	let t1;
+	let t2;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Наличные";
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", "ic ic-sm ic-banknote");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "grow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "sp__w");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*$charMoney*/ 131072 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*$charMoney*/ ctx[17]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (779:12) {#each menuData as data}
 function create_each_block_4(ctx) {
-	let div1;
-	let div0;
-	let div0_class_value;
+	let button;
+	let t_value = /*catName*/ ctx[18](/*data*/ ctx[63].title) + "";
+	let t;
 	let mounted;
 	let dispose;
 
 	function click_handler() {
-		return /*click_handler*/ ctx[30](/*data*/ ctx[66]);
+		return /*click_handler*/ ctx[35](/*data*/ ctx[63]);
 	}
 
 	return {
 		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", div0_class_value = "" + (/*data*/ ctx[66].icon + " newbarbershop__category_icon"));
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newbarbershop__category");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*selectMenu*/ ctx[1] == /*data*/ ctx[66]);
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectMenu*/ ctx[2] == /*data*/ ctx[63]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div1, "click", click_handler);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
+			if (dirty[0] & /*menuData*/ 2 && t_value !== (t_value = /*catName*/ ctx[18](/*data*/ ctx[63].title) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
 
-			if (dirty[0] & /*menuData*/ 1 && div0_class_value !== (div0_class_value = "" + (/*data*/ ctx[66].icon + " newbarbershop__category_icon"))) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", div0_class_value);
-			}
-
-			if (dirty[0] & /*selectMenu, menuData*/ 3) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div1, "active", /*selectMenu*/ ctx[1] == /*data*/ ctx[66]);
+			if (dirty[0] & /*selectMenu, menuData*/ 6) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectMenu*/ ctx[2] == /*data*/ ctx[63]);
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-// (786:64) 
-function create_if_block_5(ctx) {
+// (794:12) {:else}
+function create_else_block(ctx) {
 	let div;
+	let span0;
+	let i;
+	let i_class_value;
+	let b;
+	let t0_value = (/*isLoad*/ ctx[3] ? 'Загрузка…' : 'Пусто') + "";
 	let t0;
-	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*data*/ ctx[66].Price) + "";
+	let span1;
+
+	let t1_value = (/*isLoad*/ ctx[3]
+	? 'Подбираем ассортимент'
+	: 'В этой категории пока ничего нет.') + "";
+
 	let t1;
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("$ ");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newbarbershop__menu_price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value = "ic ic-" + (/*SHOP_ICON*/ ctx[20][/*viewData*/ ctx[0].type] || 'shirt'));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "sst__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "sst");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, i);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*dictionaryData*/ 16 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*data*/ ctx[66].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*viewData*/ 1 && i_class_value !== (i_class_value = "ic ic-" + (/*SHOP_ICON*/ ctx[20][/*viewData*/ ctx[0].type] || 'shirt'))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", i_class_value);
+			}
+
+			if (dirty[0] & /*isLoad*/ 8 && t0_value !== (t0_value = (/*isLoad*/ ctx[3] ? 'Загрузка…' : 'Пусто') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+
+			if (dirty[0] & /*isLoad*/ 8 && t1_value !== (t1_value = (/*isLoad*/ ctx[3]
+			? 'Подбираем ассортимент'
+			: 'В этой категории пока ничего нет.') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
@@ -68390,1077 +68507,278 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (784:24) {#if data.Donate > 0 && !isFraction}
-function create_if_block_4(ctx) {
-	let div;
-	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*data*/ ctx[66].Donate) + "";
+// (787:78) {#if data.Textures && data.Textures.length > 1}
+function create_if_block_10(ctx) {
+	let small;
+	let t0_value = /*data*/ ctx[63].Textures.length + "";
 	let t0;
 	let t1;
 
 	return {
 		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" вариаций");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, small, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*dictionaryData*/ 64 && t0_value !== (t0_value = /*data*/ ctx[63].Textures.length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(small);
+		}
+	};
+}
+
+// (790:60) 
+function create_if_block_9(ctx) {
+	let span;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*data*/ ctx[63].Price) + "";
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "spr__p");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*dictionaryData*/ 64 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*data*/ ctx[63].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (788:20) {#if data.Donate > 0 && !isFraction}
+function create_if_block_8(ctx) {
+	let span;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*data*/ ctx[63].Donate) + "";
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newbarbershop__menu_price");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "spr__p cl-uzc");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*dictionaryData*/ 16 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_6__.format)("money", /*data*/ ctx[66].Donate) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*dictionaryData*/ 64 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*data*/ ctx[63].Donate) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
 		}
 	};
 }
 
-// (780:16) {#each dictionaryData as data, index}
+// (785:12) {#each dictionaryData as data, index}
 function create_each_block_3(ctx) {
-	let div2;
-	let div0;
+	let button;
+	let span;
+	let b;
+	let raw_value = /*getName*/ ctx[29](/*data*/ ctx[63].descName) + "";
 	let t0;
-	let div1;
-	let raw_value = /*getName*/ ctx[23](/*data*/ ctx[66].descName) + "";
 	let t1;
-	let t2;
-	let div2_id_value;
+	let button_id_value;
 	let mounted;
 	let dispose;
+	let if_block0 = /*data*/ ctx[63].Textures && /*data*/ ctx[63].Textures.length > 1 && create_if_block_10(ctx);
 
 	function select_block_type(ctx, dirty) {
-		if (/*data*/ ctx[66].Donate > 0 && !/*isFraction*/ ctx[16]) return create_if_block_4;
-		if (/*data*/ ctx[66].Price > 0 && !/*isFraction*/ ctx[16]) return create_if_block_5;
+		if (/*data*/ ctx[63].Donate > 0 && !/*isFraction*/ ctx[22]) return create_if_block_8;
+		if (/*data*/ ctx[63].Price > 0 && !/*isFraction*/ ctx[22]) return create_if_block_9;
 	}
 
 	let current_block_type = select_block_type(ctx, [-1, -1, -1]);
-	let if_block = current_block_type && current_block_type(ctx);
+	let if_block1 = current_block_type && current_block_type(ctx);
 
 	function click_handler_1() {
-		return /*click_handler_1*/ ctx[33](/*data*/ ctx[66]);
+		return /*click_handler_1*/ ctx[36](/*data*/ ctx[63]);
 	}
 
 	return {
 		c() {
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block) if_block.c();
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newbarbershop__menu_element-absolute");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newbarbershop__menu_name");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newbarbershop__menu_element");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "id", div2_id_value = "menu_" + /*index*/ ctx[68]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "active", /*data*/ ctx[66] === /*selectDictionary*/ ctx[2]);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			div1.innerHTML = raw_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t1);
-			if (if_block) if_block.m(div2, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t2);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", click_handler_1);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty[0] & /*dictionaryData*/ 16 && raw_value !== (raw_value = /*getName*/ ctx[23](/*data*/ ctx[66].descName) + "")) div1.innerHTML = raw_value;;
-
-			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
-			} else {
-				if (if_block) if_block.d(1);
-				if_block = current_block_type && current_block_type(ctx);
-
-				if (if_block) {
-					if_block.c();
-					if_block.m(div2, t2);
-				}
-			}
-
-			if (dirty[0] & /*dictionaryData, selectDictionary*/ 20) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div2, "active", /*data*/ ctx[66] === /*selectDictionary*/ ctx[2]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-
-			if (if_block) {
-				if_block.d();
-			}
-
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (792:12) {#if (selectDictionary.Textures && selectDictionary.Textures.length > 0)}
-function create_if_block_3(ctx) {
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Вариаций') + "";
-	let t1;
-	let t2;
-	let t3_value = /*selectDictionary*/ ctx[2].Textures.length + "";
-	let t3;
-	let t4;
-	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'шт') + "";
-	let t5;
-	let t6;
-	let t7;
-	let div2;
-	let mounted;
-	let dispose;
-	let each_value_2 = /*textureSort*/ ctx[5];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value_2.length; i += 1) {
-		each_blocks[i] = create_each_block_2(get_each_context_2(ctx, each_value_2, i));
-	}
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.innerHTML = `<span class="newbarbershopicons-leftright"></span>`;
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(": ");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newbarbershop__menu_info box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", /*selectSort*/ ctx[6] == 0 ? 1 : 0.5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newbarbershop__menu_colors textures");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t7, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div2, null);
-				}
-			}
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "mouseenter", /*mouseenter_handler_2*/ ctx[38]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "mouseleave", /*mouseleave_handler_2*/ ctx[39])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*selectDictionary*/ 4 && t3_value !== (t3_value = /*selectDictionary*/ ctx[2].Textures.length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-
-			if (dirty[0] & /*selectSort*/ 64) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", /*selectSort*/ ctx[6] == 0 ? 1 : 0.5);
-			}
-
-			if (dirty[0] & /*textureSort, selectTexture, OnSelectClothes*/ 524328) {
-				each_value_2 = /*textureSort*/ ctx[5];
-				let i;
-
-				for (i = 0; i < each_value_2.length; i += 1) {
-					const child_ctx = get_each_context_2(ctx, each_value_2, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block_2(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div2, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value_2.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t7);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-// (800:20) {#each textureSort as index, _}
-function create_each_block_2(ctx) {
-	let div;
-	let t_value = /*index*/ ctx[68] + "";
-	let t;
-	let div_id_value;
-	let mounted;
-	let dispose;
-
-	function click_handler_2() {
-		return /*click_handler_2*/ ctx[37](/*index*/ ctx[68]);
-	}
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newbarbershop__menu_color");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "id", div_id_value = "texture_" + /*index*/ ctx[68]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*selectTexture*/ ctx[3] === /*index*/ ctx[68]);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", click_handler_2);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty[0] & /*textureSort*/ 32 && t_value !== (t_value = /*index*/ ctx[68] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-
-			if (dirty[0] & /*textureSort*/ 32 && div_id_value !== (div_id_value = "texture_" + /*index*/ ctx[68])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "id", div_id_value);
-			}
-
-			if (dirty[0] & /*selectTexture, textureSort*/ 40) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*selectTexture*/ ctx[3] === /*index*/ ctx[68]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (808:12) {#if selectMenu.color && colorsData.length > 0}
-function create_if_block_2(ctx) {
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'На выбор') + "";
-	let t1;
-	let t2;
-	let t3_value = /*colorsData*/ ctx[8].length + "";
-	let t3;
-	let t4;
-	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'цвета') + "";
-	let t5;
-	let t6;
-	let div2;
-	let mounted;
-	let dispose;
-	let each_value_1 = /*colorsDataSort*/ ctx[9];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value_1.length; i += 1) {
-		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
-	}
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.innerHTML = `<span class="newbarbershopicons-leftright"></span>`;
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newbarbershop__menu_info box-flex box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", /*selectSort*/ ctx[6] == 1 ? 1 : 0.5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newbarbershop__menu_colors");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t6, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div2, null);
-				}
-			}
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "mouseenter", /*mouseenter_handler_3*/ ctx[41]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "mouseleave", /*mouseleave_handler_3*/ ctx[42])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*colorsData*/ 256 && t3_value !== (t3_value = /*colorsData*/ ctx[8].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-
-			if (dirty[0] & /*selectSort*/ 64) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", /*selectSort*/ ctx[6] == 1 ? 1 : 0.5);
-			}
-
-			if (dirty[0] & /*colorsDataSort, selectColor, OnSelectColor*/ 1050112) {
-				each_value_1 = /*colorsDataSort*/ ctx[9];
-				let i;
-
-				for (i = 0; i < each_value_1.length; i += 1) {
-					const child_ctx = get_each_context_1(ctx, each_value_1, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block_1(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div2, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value_1.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t6);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-// (816:20) {#each colorsDataSort as data, index}
-function create_each_block_1(ctx) {
-	let div;
-	let t_value = /*data*/ ctx[66].gtaid + "";
-	let t;
-	let div_id_value;
-	let mounted;
-	let dispose;
-
-	function click_handler_3() {
-		return /*click_handler_3*/ ctx[40](/*data*/ ctx[66]);
-	}
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newbarbershop__menu_color");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background", "rgba(" + /*data*/ ctx[66].r + ", " + /*data*/ ctx[66].g + ", " + /*data*/ ctx[66].b + ", " + /*data*/ ctx[66].a + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "id", div_id_value = "colors_" + /*index*/ ctx[68]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*selectColor*/ ctx[10] === /*data*/ ctx[66].gtaid);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", click_handler_3);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty[0] & /*colorsDataSort*/ 512 && t_value !== (t_value = /*data*/ ctx[66].gtaid + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-
-			if (dirty[0] & /*colorsDataSort*/ 512) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background", "rgba(" + /*data*/ ctx[66].r + ", " + /*data*/ ctx[66].g + ", " + /*data*/ ctx[66].b + ", " + /*data*/ ctx[66].a + ")");
-			}
-
-			if (dirty[0] & /*selectColor, colorsDataSort*/ 1536) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*selectColor*/ ctx[10] === /*data*/ ctx[66].gtaid);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (825:12) {#if selectMenu.colorHighlight && colorsHighlightData.length > 0}
-function create_if_block_1(ctx) {
-	let div1;
-	let div0;
-	let t0;
-	let t1_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Второй цвет - тоже') + "";
-	let t1;
-	let t2;
-	let t3_value = /*colorsHighlightData*/ ctx[11].length + "";
-	let t3;
-	let t4;
-	let t5_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'шт') + "";
-	let t5;
-	let t6;
-	let t7;
-	let div2;
-	let mounted;
-	let dispose;
-	let each_value = /*colorsHighlightDataSort*/ ctx[12];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.innerHTML = `<span class="newbarbershopicons-leftright"></span>`;
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "newbarbershop__menu_info box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", /*selectSort*/ ctx[6] == 2 ? 1 : 0.5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "newbarbershop__menu_colors");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t7, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div2, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div2, null);
-				}
-			}
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "mouseenter", /*mouseenter_handler_4*/ ctx[44]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "mouseleave", /*mouseleave_handler_4*/ ctx[45])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*colorsHighlightData*/ 2048 && t3_value !== (t3_value = /*colorsHighlightData*/ ctx[11].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-
-			if (dirty[0] & /*selectSort*/ 64) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "opacity", /*selectSort*/ ctx[6] == 2 ? 1 : 0.5);
-			}
-
-			if (dirty[0] & /*colorsHighlightDataSort, selectColorHighlight, OnSelectColorHighlight*/ 2109440) {
-				each_value = /*colorsHighlightDataSort*/ ctx[12];
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div2, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t7);
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			mounted = false;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
-		}
-	};
-}
-
-// (833:20) {#each colorsHighlightDataSort as data, index}
-function create_each_block(ctx) {
-	let div;
-	let t_value = /*data*/ ctx[66].gtaid + "";
-	let t;
-	let div_id_value;
-	let mounted;
-	let dispose;
-
-	function click_handler_4() {
-		return /*click_handler_4*/ ctx[43](/*data*/ ctx[66]);
-	}
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "newbarbershop__menu_color");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background", "rgba(" + /*data*/ ctx[66].r + ", " + /*data*/ ctx[66].g + ", " + /*data*/ ctx[66].b + ", " + /*data*/ ctx[66].a + ")");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "id", div_id_value = "colorsHighlight_" + /*index*/ ctx[68]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*selectColorHighlight*/ ctx[13] === /*data*/ ctx[66].gtaid);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", click_handler_4);
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-			if (dirty[0] & /*colorsHighlightDataSort*/ 4096 && t_value !== (t_value = /*data*/ ctx[66].gtaid + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
-
-			if (dirty[0] & /*colorsHighlightDataSort*/ 4096) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div, "background", "rgba(" + /*data*/ ctx[66].r + ", " + /*data*/ ctx[66].g + ", " + /*data*/ ctx[66].b + ", " + /*data*/ ctx[66].a + ")");
-			}
-
-			if (dirty[0] & /*selectColorHighlight, colorsHighlightDataSort*/ 12288) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "active", /*selectColorHighlight*/ ctx[13] === /*data*/ ctx[66].gtaid);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (842:12) {#if selectMenu.opacity}
-function create_if_block(ctx) {
-	let inputblock;
-	let current;
-
-	inputblock = new _input_item_svelte__WEBPACK_IMPORTED_MODULE_10__.default({
-			props: {
-				id: "selectOpacity",
-				leftText: "0",
-				centerText: "Насыщенность",
-				rightText: "100",
-				step: 0.1,
-				min: 0,
-				max: 1,
-				value: /*selectOpacity*/ ctx[14],
-				callback: /*func*/ ctx[46]
-			}
-		});
-
-	return {
-		c() {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(inputblock.$$.fragment);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(inputblock, target, anchor);
-			current = true;
-		},
-		p(ctx, dirty) {
-			const inputblock_changes = {};
-			if (dirty[0] & /*selectOpacity*/ 16384) inputblock_changes.value = /*selectOpacity*/ ctx[14];
-			inputblock.$set(inputblock_changes);
-		},
-		i(local) {
-			if (current) return;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(inputblock.$$.fragment, local);
-			current = true;
-		},
-		o(local) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(inputblock.$$.fragment, local);
-			current = false;
-		},
-		d(detaching) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(inputblock, detaching);
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let div32;
-	let div2;
-	let div1;
-	let div0;
-	let t0_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.TimeFormat)(/*$serverDateTime*/ ctx[15], "H:mm") + "";
-	let t0;
-	let t1;
-	let t2_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.TimeFormat)(/*$serverDateTime*/ ctx[15], "DD.MM.YYYY") + "";
-	let t2;
-	let t3;
-	let div7;
-	let div5;
-	let div3;
-	let t5;
-	let t6;
-	let div4;
-	let t8;
-	let div6;
-	let t10;
-	let div24;
-	let div13;
-	let div10;
-	let div8;
-	let t11;
-	let div9;
-	let t12_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Выбор') + "";
-	let t12;
-	let t13;
-	let t14_value = /*selectMenu*/ ctx[1].title + "";
-	let t14;
-	let t15;
-	let div11;
-	let t16_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'В ассортименте') + "";
-	let t16;
-	let t17;
-	let t18_value = /*dictionaryData*/ ctx[4].length + "";
-	let t18;
-	let t19;
-	let t20_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'шт.') + "";
-	let t20;
-	let t21;
-	let t22;
-	let div12;
-	let t23;
-	let t24;
-	let t25;
-	let t26;
-	let t27;
-	let div23;
-	let div14;
-	let t28;
-	let div22;
-	let div15;
-	let t31;
-	let div21;
-	let t37;
-	let div31;
-	let div27;
-	let div25;
-	let t39;
-	let div26;
-	let t41;
-	let div30;
-	let div28;
-	let t43;
-	let div29;
-	let current;
-	let mounted;
-	let dispose;
-	let each_value_4 = /*menuData*/ ctx[0];
-	let each_blocks_1 = [];
-
-	for (let i = 0; i < each_value_4.length; i += 1) {
-		each_blocks_1[i] = create_each_block_4(get_each_context_4(ctx, each_value_4, i));
-	}
-
-	let each_value_3 = /*dictionaryData*/ ctx[4];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value_3.length; i += 1) {
-		each_blocks[i] = create_each_block_3(get_each_context_3(ctx, each_value_3, i));
-	}
-
-	let if_block0 = /*selectDictionary*/ ctx[2].Textures && /*selectDictionary*/ ctx[2].Textures.length > 0 && create_if_block_3(ctx);
-	let if_block1 = /*selectMenu*/ ctx[1].color && /*colorsData*/ ctx[8].length > 0 && create_if_block_2(ctx);
-	let if_block2 = /*selectMenu*/ ctx[1].colorHighlight && /*colorsHighlightData*/ ctx[11].length > 0 && create_if_block_1(ctx);
-	let if_block3 = /*selectMenu*/ ctx[1].opacity && create_if_block(ctx);
-
-	return {
-		c() {
-			div32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3.textContent = "Q";
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-
-			for (let i = 0; i < each_blocks_1.length; i += 1) {
-				each_blocks_1[i].c();
-			}
-
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4.textContent = "E";
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Выбор категории')}`;
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div8.innerHTML = `<span class="newbarbershopicons-updown"></span>`;
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t12_value);
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t14_value);
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t18_value);
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t20_value);
-			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(".");
-			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
 			if (if_block0) if_block0.c();
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			if (if_block1) if_block1.c();
-			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block2) if_block2.c();
-			t26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block3) if_block3.c();
-			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div15.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Используйте горячие клавиши для быстрого перемещения по интерфейсу')}:`;
-			t31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-
-			div21.innerHTML = `<div class="newbarbershop__button"><span class="newbarbershopicons-leftright"></span></div> 
-                    <div class="newbarbershop__button"><div class="newbarbershop__button"><span class="newbarbershopicons-updown"></span></div></div> 
-                    <div class="newbarbershop__button">Q</div> 
-                    <div class="newbarbershop__button">E</div>`;
-
-			t37 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div25.textContent = "Enter";
-			t39 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div26 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div26.textContent = `${!/*isFraction*/ ctx[16] ? "Купить" : "Установить"}`;
-			t41 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div30 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div28.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Выйти')}`;
-			t43 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div29.textContent = "ESC";
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "time");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "box-time");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "box-date");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "newbarbershop__top_header");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "newbarbershop__text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "newbarbershop__top");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "newbarbershop__menu_info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "newbarbershop__menu_list");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "newbarbershop__menu");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "newbarbershop__help_img");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div15, "class", "newbarbershop__help_text");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div21, "class", "box-between");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div22, "class", "newbarbershop__help_main");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div23, "class", "newbarbershop__help");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div24, "class", "newbarbershop__center");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div25, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div27, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div29, "class", "newbarbershop__button");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div30, "class", "box-flex");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div31, "class", "newbarbershop__bottom");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div32, "id", "newbarbershop");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "spr__m");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "spr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "id", button_id_value = "menu_" + /*index*/ ctx[65]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*data*/ ctx[63] === /*selectDictionary*/ ctx[4]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div32, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t5);
-
-			for (let i = 0; i < each_blocks_1.length; i += 1) {
-				if (each_blocks_1[i]) {
-					each_blocks_1[i].m(div5, null);
-				}
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, div24);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div24, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t22);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(div12, null);
-				}
-			}
-
-			/*div12_binding*/ ctx[34](div12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t23);
-			if (if_block0) if_block0.m(div13, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t24);
-			if (if_block1) if_block1.m(div13, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t25);
-			if (if_block2) if_block2.m(div13, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t26);
-			if (if_block3) if_block3.m(div13, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div24, t27);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div24, div23);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, div14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, t28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div23, div22);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, div15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, t31);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div22, div21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, t37);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div32, div31);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div31, div27);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div27, div25);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div27, t39);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div27, div26);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div31, t41);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div31, div30);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div30, div28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div30, t43);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div30, div29);
-			current = true;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, b);
+			b.innerHTML = raw_value;
+			if (if_block0) if_block0.m(span, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			if (if_block1) if_block1.m(button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t1);
 
 			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*handleKeyUp*/ ctx[26]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keydown", /*handleKeyDown*/ ctx[25]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "mouseenter", /*mouseenter_handler*/ ctx[31]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div5, "mouseleave", /*mouseleave_handler*/ ctx[32]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div12, "mouseenter", /*mouseenter_handler_1*/ ctx[35]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div12, "mouseleave", /*mouseleave_handler_1*/ ctx[36]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div26, "click", /*OnBuy*/ ctx[28]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div29, "click", /*OnExit*/ ctx[27])
-				];
-
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
 				mounted = true;
 			}
 		},
-		p(ctx, dirty) {
-			if ((!current || dirty[0] & /*$serverDateTime*/ 32768) && t0_value !== (t0_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.TimeFormat)(/*$serverDateTime*/ ctx[15], "H:mm") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if ((!current || dirty[0] & /*$serverDateTime*/ 32768) && t2_value !== (t2_value = (0,api_moment__WEBPACK_IMPORTED_MODULE_5__.TimeFormat)(/*$serverDateTime*/ ctx[15], "DD.MM.YYYY") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if (dirty[0] & /*dictionaryData*/ 64 && raw_value !== (raw_value = /*getName*/ ctx[29](/*data*/ ctx[63].descName) + "")) b.innerHTML = raw_value;;
 
-			if (dirty[0] & /*selectMenu, menuData, onSelectMenu*/ 131075) {
-				each_value_4 = /*menuData*/ ctx[0];
-				let i;
-
-				for (i = 0; i < each_value_4.length; i += 1) {
-					const child_ctx = get_each_context_4(ctx, each_value_4, i);
-
-					if (each_blocks_1[i]) {
-						each_blocks_1[i].p(child_ctx, dirty);
-					} else {
-						each_blocks_1[i] = create_each_block_4(child_ctx);
-						each_blocks_1[i].c();
-						each_blocks_1[i].m(div5, t6);
-					}
-				}
-
-				for (; i < each_blocks_1.length; i += 1) {
-					each_blocks_1[i].d(1);
-				}
-
-				each_blocks_1.length = each_value_4.length;
-			}
-
-			if ((!current || dirty[0] & /*selectMenu*/ 2) && t14_value !== (t14_value = /*selectMenu*/ ctx[1].title + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t14, t14_value);
-			if ((!current || dirty[0] & /*dictionaryData*/ 16) && t18_value !== (t18_value = /*dictionaryData*/ ctx[4].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t18, t18_value);
-
-			if (dirty[0] & /*dictionaryData, selectDictionary, OnSelectDictionary, isFraction, getName*/ 8716308) {
-				each_value_3 = /*dictionaryData*/ ctx[4];
-				let i;
-
-				for (i = 0; i < each_value_3.length; i += 1) {
-					const child_ctx = get_each_context_3(ctx, each_value_3, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block_3(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(div12, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value_3.length;
-			}
-
-			if (/*selectDictionary*/ ctx[2].Textures && /*selectDictionary*/ ctx[2].Textures.length > 0) {
+			if (/*data*/ ctx[63].Textures && /*data*/ ctx[63].Textures.length > 1) {
 				if (if_block0) {
 					if_block0.p(ctx, dirty);
 				} else {
-					if_block0 = create_if_block_3(ctx);
+					if_block0 = create_if_block_10(ctx);
 					if_block0.c();
-					if_block0.m(div13, t24);
+					if_block0.m(span, null);
 				}
 			} else if (if_block0) {
 				if_block0.d(1);
 				if_block0 = null;
 			}
 
-			if (/*selectMenu*/ ctx[1].color && /*colorsData*/ ctx[8].length > 0) {
+			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block1) {
+				if_block1.p(ctx, dirty);
+			} else {
+				if (if_block1) if_block1.d(1);
+				if_block1 = current_block_type && current_block_type(ctx);
+
+				if (if_block1) {
+					if_block1.c();
+					if_block1.m(button, t1);
+				}
+			}
+
+			if (dirty[0] & /*dictionaryData, selectDictionary*/ 80) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*data*/ ctx[63] === /*selectDictionary*/ ctx[4]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			if (if_block0) if_block0.d();
+
+			if (if_block1) {
+				if_block1.d();
+			}
+
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (800:8) {#if (selectDictionary && selectDictionary.Textures && selectDictionary.Textures.length > 0) || (selectMenu.color && colorsData.length > 0) || (selectMenu.colorHighlight && colorsHighlightData.length > 0) || selectMenu.opacity}
+function create_if_block_3(ctx) {
+	let div;
+	let t0;
+	let t1;
+	let t2;
+	let current;
+	let if_block0 = /*selectDictionary*/ ctx[4] && /*selectDictionary*/ ctx[4].Textures && /*selectDictionary*/ ctx[4].Textures.length > 0 && create_if_block_7(ctx);
+	let if_block1 = /*selectMenu*/ ctx[2].color && /*colorsData*/ ctx[10].length > 0 && create_if_block_6(ctx);
+	let if_block2 = /*selectMenu*/ ctx[2].colorHighlight && /*colorsHighlightData*/ ctx[13].length > 0 && create_if_block_5(ctx);
+	let if_block3 = /*selectMenu*/ ctx[2].opacity && create_if_block_4(ctx);
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			if (if_block0) if_block0.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block3) if_block3.c();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "cl-opts");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			if (if_block0) if_block0.m(div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
+			if (if_block1) if_block1.m(div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
+			if (if_block2) if_block2.m(div, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t2);
+			if (if_block3) if_block3.m(div, null);
+			current = true;
+		},
+		p(ctx, dirty) {
+			if (/*selectDictionary*/ ctx[4] && /*selectDictionary*/ ctx[4].Textures && /*selectDictionary*/ ctx[4].Textures.length > 0) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_7(ctx);
+					if_block0.c();
+					if_block0.m(div, t0);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (/*selectMenu*/ ctx[2].color && /*colorsData*/ ctx[10].length > 0) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
-					if_block1 = create_if_block_2(ctx);
+					if_block1 = create_if_block_6(ctx);
 					if_block1.c();
-					if_block1.m(div13, t25);
+					if_block1.m(div, t1);
 				}
 			} else if (if_block1) {
 				if_block1.d(1);
 				if_block1 = null;
 			}
 
-			if (/*selectMenu*/ ctx[1].colorHighlight && /*colorsHighlightData*/ ctx[11].length > 0) {
+			if (/*selectMenu*/ ctx[2].colorHighlight && /*colorsHighlightData*/ ctx[13].length > 0) {
 				if (if_block2) {
 					if_block2.p(ctx, dirty);
 				} else {
-					if_block2 = create_if_block_1(ctx);
+					if_block2 = create_if_block_5(ctx);
 					if_block2.c();
-					if_block2.m(div13, t26);
+					if_block2.m(div, t2);
 				}
 			} else if (if_block2) {
 				if_block2.d(1);
 				if_block2 = null;
 			}
 
-			if (/*selectMenu*/ ctx[1].opacity) {
+			if (/*selectMenu*/ ctx[2].opacity) {
 				if (if_block3) {
 					if_block3.p(ctx, dirty);
 
-					if (dirty[0] & /*selectMenu*/ 2) {
+					if (dirty[0] & /*selectMenu*/ 4) {
 						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
 					}
 				} else {
-					if_block3 = create_if_block(ctx);
+					if_block3 = create_if_block_4(ctx);
 					if_block3.c();
 					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block3, 1);
-					if_block3.m(div13, null);
+					if_block3.m(div, null);
 				}
 			} else if (if_block3) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
@@ -69482,14 +68800,998 @@ function create_fragment(ctx) {
 			current = false;
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div32);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-			/*div12_binding*/ ctx[34](null);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
 			if (if_block0) if_block0.d();
 			if (if_block1) if_block1.d();
 			if (if_block2) if_block2.d();
 			if (if_block3) if_block3.d();
+		}
+	};
+}
+
+// (802:16) {#if selectDictionary && selectDictionary.Textures && selectDictionary.Textures.length > 0}
+function create_if_block_7(ctx) {
+	let div0;
+	let span0;
+	let span1;
+	let t1_value = /*selectDictionary*/ ctx[4].Textures.length + "";
+	let t1;
+	let t2;
+	let t3;
+	let div1;
+	let each_value_2 = /*textureSort*/ ctx[7];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_2.length; i += 1) {
+		each_blocks[i] = create_each_block_2(get_each_context_2(ctx, each_value_2, i));
+	}
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Вариация · ← →";
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" шт.");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "spl");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "is-dim", /*selectSort*/ ctx[8] != 0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "cl-vars");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*selectDictionary*/ 16 && t1_value !== (t1_value = /*selectDictionary*/ ctx[4].Textures.length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*selectSort*/ 256) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "is-dim", /*selectSort*/ ctx[8] != 0);
+			}
+
+			if (dirty[0] & /*textureSort, selectTexture, OnSelectClothes*/ 33554592) {
+				each_value_2 = /*textureSort*/ ctx[7];
+				let i;
+
+				for (i = 0; i < each_value_2.length; i += 1) {
+					const child_ctx = get_each_context_2(ctx, each_value_2, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_2(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div1, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_2.length;
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t3);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (805:24) {#each textureSort as index}
+function create_each_block_2(ctx) {
+	let button;
+	let t_value = /*index*/ ctx[65] + "";
+	let t;
+	let button_id_value;
+	let mounted;
+	let dispose;
+
+	function click_handler_2() {
+		return /*click_handler_2*/ ctx[38](/*index*/ ctx[65]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "vn");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "id", button_id_value = "texture_" + /*index*/ ctx[65]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectTexture*/ ctx[5] === /*index*/ ctx[65]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_2);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if (dirty[0] & /*textureSort*/ 128 && t_value !== (t_value = /*index*/ ctx[65] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty[0] & /*textureSort*/ 128 && button_id_value !== (button_id_value = "texture_" + /*index*/ ctx[65])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "id", button_id_value);
+			}
+
+			if (dirty[0] & /*selectTexture, textureSort*/ 160) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectTexture*/ ctx[5] === /*index*/ ctx[65]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (810:16) {#if selectMenu.color && colorsData.length > 0}
+function create_if_block_6(ctx) {
+	let div0;
+	let span0;
+	let span1;
+	let t1_value = /*colorsData*/ ctx[10].length + "";
+	let t1;
+	let t2;
+	let div1;
+	let each_value_1 = /*colorsDataSort*/ ctx[11];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Цвет";
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "spl");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "is-dim", /*selectSort*/ ctx[8] != 1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "cl-vars");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*colorsData*/ 1024 && t1_value !== (t1_value = /*colorsData*/ ctx[10].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*selectSort*/ 256) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "is-dim", /*selectSort*/ ctx[8] != 1);
+			}
+
+			if (dirty[0] & /*colorsDataSort, selectColor, OnSelectColor*/ 67115008) {
+				each_value_1 = /*colorsDataSort*/ ctx[11];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div1, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_1.length;
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (813:24) {#each colorsDataSort as data, index}
+function create_each_block_1(ctx) {
+	let button;
+	let button_id_value;
+	let button_aria_label_value;
+	let mounted;
+	let dispose;
+
+	function click_handler_3() {
+		return /*click_handler_3*/ ctx[39](/*data*/ ctx[63]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "sw");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--sw", "rgba(" + /*data*/ ctx[63].r + ", " + /*data*/ ctx[63].g + ", " + /*data*/ ctx[63].b + ", " + /*data*/ ctx[63].a + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "id", button_id_value = "colors_" + /*index*/ ctx[65]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = "Цвет " + /*data*/ ctx[63].gtaid);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectColor*/ ctx[12] === /*data*/ ctx[63].gtaid);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_3);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (dirty[0] & /*colorsDataSort*/ 2048) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--sw", "rgba(" + /*data*/ ctx[63].r + ", " + /*data*/ ctx[63].g + ", " + /*data*/ ctx[63].b + ", " + /*data*/ ctx[63].a + ")");
+			}
+
+			if (dirty[0] & /*colorsDataSort*/ 2048 && button_aria_label_value !== (button_aria_label_value = "Цвет " + /*data*/ ctx[63].gtaid)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value);
+			}
+
+			if (dirty[0] & /*selectColor, colorsDataSort*/ 6144) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectColor*/ ctx[12] === /*data*/ ctx[63].gtaid);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (818:16) {#if selectMenu.colorHighlight && colorsHighlightData.length > 0}
+function create_if_block_5(ctx) {
+	let div0;
+	let span0;
+	let span1;
+	let t1_value = /*colorsHighlightData*/ ctx[13].length + "";
+	let t1;
+	let t2;
+	let div1;
+	let each_value = /*colorsHighlightDataSort*/ ctx[14];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
+	}
+
+	return {
+		c() {
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.textContent = "Второй цвет";
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "spl");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "is-dim", /*selectSort*/ ctx[8] != 2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "cl-vars");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t2, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div1, null);
+				}
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*colorsHighlightData*/ 8192 && t1_value !== (t1_value = /*colorsHighlightData*/ ctx[13].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*selectSort*/ 256) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div0, "is-dim", /*selectSort*/ ctx[8] != 2);
+			}
+
+			if (dirty[0] & /*colorsHighlightDataSort, selectColorHighlight, OnSelectColorHighlight*/ 134266880) {
+				each_value = /*colorsHighlightDataSort*/ ctx[14];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div1, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value.length;
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t2);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+		}
+	};
+}
+
+// (821:24) {#each colorsHighlightDataSort as data, index}
+function create_each_block(ctx) {
+	let button;
+	let button_id_value;
+	let button_aria_label_value;
+	let mounted;
+	let dispose;
+
+	function click_handler_4() {
+		return /*click_handler_4*/ ctx[40](/*data*/ ctx[63]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "sw");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--sw", "rgba(" + /*data*/ ctx[63].r + ", " + /*data*/ ctx[63].g + ", " + /*data*/ ctx[63].b + ", " + /*data*/ ctx[63].a + ")");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "id", button_id_value = "colorsHighlight_" + /*index*/ ctx[65]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = "Цвет " + /*data*/ ctx[63].gtaid);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectColorHighlight*/ ctx[15] === /*data*/ ctx[63].gtaid);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_4);
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (dirty[0] & /*colorsHighlightDataSort*/ 16384) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(button, "--sw", "rgba(" + /*data*/ ctx[63].r + ", " + /*data*/ ctx[63].g + ", " + /*data*/ ctx[63].b + ", " + /*data*/ ctx[63].a + ")");
+			}
+
+			if (dirty[0] & /*colorsHighlightDataSort*/ 16384 && button_aria_label_value !== (button_aria_label_value = "Цвет " + /*data*/ ctx[63].gtaid)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value);
+			}
+
+			if (dirty[0] & /*selectColorHighlight, colorsHighlightDataSort*/ 49152) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*selectColorHighlight*/ ctx[15] === /*data*/ ctx[63].gtaid);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (826:16) {#if selectMenu.opacity}
+function create_if_block_4(ctx) {
+	let div;
+	let t1;
+	let inputblock;
+	let current;
+
+	inputblock = new _input_item_svelte__WEBPACK_IMPORTED_MODULE_13__.default({
+			props: {
+				id: "selectOpacity",
+				leftText: "0",
+				centerText: "",
+				rightText: "100",
+				step: 0.1,
+				min: 0,
+				max: 1,
+				value: /*selectOpacity*/ ctx[16],
+				callback: /*func*/ ctx[41]
+			}
+		});
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `<span>Насыщенность</span>`;
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.create_component)(inputblock.$$.fragment);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "spl");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.mount_component)(inputblock, target, anchor);
+			current = true;
+		},
+		p(ctx, dirty) {
+			const inputblock_changes = {};
+			if (dirty[0] & /*selectOpacity*/ 65536) inputblock_changes.value = /*selectOpacity*/ ctx[16];
+			inputblock.$set(inputblock_changes);
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(inputblock.$$.fragment, local);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(inputblock.$$.fragment, local);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_component)(inputblock, detaching);
+		}
+	};
+}
+
+// (836:16) {#if selectDictionary && !isFraction}
+function create_if_block(ctx) {
+	let if_block_anchor;
+
+	function select_block_type_1(ctx, dirty) {
+		if (/*selectDictionary*/ ctx[4].Donate > 0) return create_if_block_1;
+		if (/*selectDictionary*/ ctx[4].Price > 0) return create_if_block_2;
+	}
+
+	let current_block_type = select_block_type_1(ctx, [-1, -1, -1]);
+	let if_block = current_block_type && current_block_type(ctx);
+
+	return {
+		c() {
+			if (if_block) if_block.c();
+			if_block_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			if (if_block) if_block.m(target, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, if_block_anchor, anchor);
+		},
+		p(ctx, dirty) {
+			if (current_block_type === (current_block_type = select_block_type_1(ctx, dirty)) && if_block) {
+				if_block.p(ctx, dirty);
+			} else {
+				if (if_block) if_block.d(1);
+				if_block = current_block_type && current_block_type(ctx);
+
+				if (if_block) {
+					if_block.c();
+					if_block.m(if_block_anchor.parentNode, if_block_anchor);
+				}
+			}
+		},
+		d(detaching) {
+			if (if_block) {
+				if_block.d(detaching);
+			}
+
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(if_block_anchor);
+		}
+	};
+}
+
+// (838:57) 
+function create_if_block_2(ctx) {
+	let b;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*selectDictionary*/ ctx[4].Price) + "";
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*selectDictionary*/ ctx[4].Price > /*$charMoney*/ ctx[17]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*selectDictionary*/ 16 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*selectDictionary*/ ctx[4].Price) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+
+			if (dirty[0] & /*selectDictionary, $charMoney*/ 131088) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*selectDictionary*/ ctx[4].Price > /*$charMoney*/ ctx[17]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
+		}
+	};
+}
+
+// (837:20) {#if selectDictionary.Donate > 0}
+function create_if_block_1(ctx) {
+	let b;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*selectDictionary*/ ctx[4].Donate) + "";
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" UZC");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(b, "class", "cl-uzc");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*selectDictionary*/ 16 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*selectDictionary*/ ctx[4].Donate) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div10;
+	let div9;
+	let div1;
+	let span0;
+	let i0;
+	let i0_class_value;
+	let t0;
+	let div0;
+	let b;
+	let t1_value = (/*SHOP_TITLE*/ ctx[19][/*viewData*/ ctx[0].type] || 'Магазин') + "";
+	let t1;
+	let small;
+	let t3;
+	let button0;
+	let t4;
+	let t5;
+	let div2;
+	let t6;
+	let div4;
+	let div3;
+	let span1;
+	let t7_value = /*catName*/ ctx[18](/*selectMenu*/ ctx[2].title) + "";
+	let t7;
+	let span2;
+	let t8_value = /*dictionaryData*/ ctx[6].length + "";
+	let t8;
+	let t9;
+	let t10;
+	let t11;
+	let t12;
+	let div8;
+	let div5;
+	let span3;
+
+	let raw_value = (/*selectDictionary*/ ctx[4]
+	? /*getName*/ ctx[29](/*selectDictionary*/ ctx[4].descName)
+	: 'Выберите позицию') + "";
+
+	let t13;
+	let t14;
+	let div6;
+	let button1;
+	let t16;
+	let button2;
+
+	let t17_value = (!/*selectDictionary*/ ctx[4]
+	? 'Выберите позицию'
+	: /*isFraction*/ ctx[22]
+		? 'Установить'
+		: !(/*selectDictionary*/ ctx[4].Donate > 0) && /*selectDictionary*/ ctx[4].Price > /*$charMoney*/ ctx[17]
+			? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*selectDictionary*/ ctx[4].Price - /*$charMoney*/ ctx[17])} $`
+			: 'Купить') + "";
+
+	let t17;
+	let button2_disabled_value;
+	let t18;
+	let div7;
+	let div9_aria_label_value;
+	let current;
+	let mounted;
+	let dispose;
+	let if_block0 = !/*isFraction*/ ctx[22] && create_if_block_11(ctx);
+	let each_value_4 = /*menuData*/ ctx[1];
+	let each_blocks_1 = [];
+
+	for (let i = 0; i < each_value_4.length; i += 1) {
+		each_blocks_1[i] = create_each_block_4(get_each_context_4(ctx, each_value_4, i));
+	}
+
+	let each_value_3 = /*dictionaryData*/ ctx[6];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_3.length; i += 1) {
+		each_blocks[i] = create_each_block_3(get_each_context_3(ctx, each_value_3, i));
+	}
+
+	let each1_else = null;
+
+	if (!each_value_3.length) {
+		each1_else = create_else_block(ctx);
+	}
+
+	let if_block1 = (/*selectDictionary*/ ctx[4] && /*selectDictionary*/ ctx[4].Textures && /*selectDictionary*/ ctx[4].Textures.length > 0 || /*selectMenu*/ ctx[2].color && /*colorsData*/ ctx[10].length > 0 || /*selectMenu*/ ctx[2].colorHighlight && /*colorsHighlightData*/ ctx[13].length > 0 || /*selectMenu*/ ctx[2].opacity) && create_if_block_3(ctx);
+	let if_block2 = /*selectDictionary*/ ctx[4] && !/*isFraction*/ ctx[22] && create_if_block(ctx);
+
+	return {
+		c() {
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			i0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+
+			small.textContent = `${/*isFraction*/ ctx[22]
+			? 'Форма фракции'
+			: 'Примерка бесплатна · оплата при покупке'}`;
+
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button0.innerHTML = `<i class="ic ic-sm ic-x" aria-hidden="true"></i>`;
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks_1.length; i += 1) {
+				each_blocks_1[i].c();
+			}
+
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t7_value);
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t8_value);
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" шт.");
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			if (each1_else) {
+				each1_else.c();
+			}
+
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button1.textContent = "Выйти";
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t17_value);
+			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div7.innerHTML = `<span><kbd>↑↓</kbd>позиция</span><span><kbd>←→</kbd>вариация</span><span><kbd>Q</kbd><kbd>E</kbd>категория</span><span><kbd>Enter</kbd>купить</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-" + (/*SHOP_ICON*/ ctx[20][/*viewData*/ ctx[0].type] || 'shirt'));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "sp__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "background", /*SHOP_BG*/ ctx[21][/*viewData*/ ctx[0].type] || 'linear-gradient(135deg, #0099b5, #1eb53a)');
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "sp__t");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "spx");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "aria-label", "Закрыть (Esc)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "sp__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "spc");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "spl");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "sp__b");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "sp__sum");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "sbt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "class", "sbt sbt--pri");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "type", "button");
+			button2.disabled = button2_disabled_value = !/*selectDictionary*/ ctx[4] || !/*isFraction*/ ctx[22] && !(/*selectDictionary*/ ctx[4].Donate > 0) && /*selectDictionary*/ ctx[4].Price > /*$charMoney*/ ctx[17];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "sp__btns");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "sp__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "sp__f");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "sp");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "role", "dialog");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "aria-label", div9_aria_label_value = /*SHOP_TITLE*/ ctx[19][/*viewData*/ ctx[0].type] || 'Магазин');
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "srv-ui st-ds cl-ds");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div10, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, i0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, small);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t4);
+			if (if_block0) if_block0.m(div9, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div2);
+
+			for (let i = 0; i < each_blocks_1.length; i += 1) {
+				if (each_blocks_1[i]) {
+					each_blocks_1[i].m(div2, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t10);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div4, null);
+				}
+			}
+
+			if (each1_else) {
+				each1_else.m(div4, null);
+			}
+
+			/*div4_binding*/ ctx[37](div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t11);
+			if (if_block1) if_block1.m(div9, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span3);
+			span3.innerHTML = raw_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t13);
+			if (if_block2) if_block2.m(div5, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, button2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button2, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t18);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			current = true;
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*handleKeyUp*/ ctx[32]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keydown", /*handleKeyDown*/ ctx[31]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*OnExit*/ ctx[33]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*OnExit*/ ctx[33]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button2, "click", /*OnBuy*/ ctx[34]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "mouseenter", /*mouseenter_handler*/ ctx[42]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "mouseleave", /*mouseleave_handler*/ ctx[43])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (!current || dirty[0] & /*viewData*/ 1 && i0_class_value !== (i0_class_value = "ic ic-" + (/*SHOP_ICON*/ ctx[20][/*viewData*/ ctx[0].type] || 'shirt'))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value);
+			}
+
+			if (!current || dirty[0] & /*viewData*/ 1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "background", /*SHOP_BG*/ ctx[21][/*viewData*/ ctx[0].type] || 'linear-gradient(135deg, #0099b5, #1eb53a)');
+			}
+
+			if ((!current || dirty[0] & /*viewData*/ 1) && t1_value !== (t1_value = (/*SHOP_TITLE*/ ctx[19][/*viewData*/ ctx[0].type] || 'Магазин') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (!/*isFraction*/ ctx[22]) if_block0.p(ctx, dirty);
+
+			if (dirty[0] & /*selectMenu, menuData, onSelectMenu, catName*/ 8650758) {
+				each_value_4 = /*menuData*/ ctx[1];
+				let i;
+
+				for (i = 0; i < each_value_4.length; i += 1) {
+					const child_ctx = get_each_context_4(ctx, each_value_4, i);
+
+					if (each_blocks_1[i]) {
+						each_blocks_1[i].p(child_ctx, dirty);
+					} else {
+						each_blocks_1[i] = create_each_block_4(child_ctx);
+						each_blocks_1[i].c();
+						each_blocks_1[i].m(div2, null);
+					}
+				}
+
+				for (; i < each_blocks_1.length; i += 1) {
+					each_blocks_1[i].d(1);
+				}
+
+				each_blocks_1.length = each_value_4.length;
+			}
+
+			if ((!current || dirty[0] & /*selectMenu*/ 4) && t7_value !== (t7_value = /*catName*/ ctx[18](/*selectMenu*/ ctx[2].title) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t7, t7_value);
+			if ((!current || dirty[0] & /*dictionaryData*/ 64) && t8_value !== (t8_value = /*dictionaryData*/ ctx[6].length + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t8, t8_value);
+
+			if (dirty[0] & /*dictionaryData, selectDictionary, OnSelectDictionary, isFraction, getName, isLoad, SHOP_ICON, viewData*/ 558891097) {
+				each_value_3 = /*dictionaryData*/ ctx[6];
+				let i;
+
+				for (i = 0; i < each_value_3.length; i += 1) {
+					const child_ctx = get_each_context_3(ctx, each_value_3, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_3(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div4, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_3.length;
+
+				if (!each_value_3.length && each1_else) {
+					each1_else.p(ctx, dirty);
+				} else if (!each_value_3.length) {
+					each1_else = create_else_block(ctx);
+					each1_else.c();
+					each1_else.m(div4, null);
+				} else if (each1_else) {
+					each1_else.d(1);
+					each1_else = null;
+				}
+			}
+
+			if (/*selectDictionary*/ ctx[4] && /*selectDictionary*/ ctx[4].Textures && /*selectDictionary*/ ctx[4].Textures.length > 0 || /*selectMenu*/ ctx[2].color && /*colorsData*/ ctx[10].length > 0 || /*selectMenu*/ ctx[2].colorHighlight && /*colorsHighlightData*/ ctx[13].length > 0 || /*selectMenu*/ ctx[2].opacity) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+
+					if (dirty[0] & /*selectDictionary, selectMenu, colorsData, colorsHighlightData*/ 9236) {
+						(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					}
+				} else {
+					if_block1 = create_if_block_3(ctx);
+					if_block1.c();
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1, 1);
+					if_block1.m(div9, t12);
+				}
+			} else if (if_block1) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1, 1, 1, () => {
+					if_block1 = null;
+				});
+
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.check_outros)();
+			}
+
+			if ((!current || dirty[0] & /*selectDictionary*/ 16) && raw_value !== (raw_value = (/*selectDictionary*/ ctx[4]
+			? /*getName*/ ctx[29](/*selectDictionary*/ ctx[4].descName)
+			: 'Выберите позицию') + "")) span3.innerHTML = raw_value;;
+
+			if (/*selectDictionary*/ ctx[4] && !/*isFraction*/ ctx[22]) {
+				if (if_block2) {
+					if_block2.p(ctx, dirty);
+				} else {
+					if_block2 = create_if_block(ctx);
+					if_block2.c();
+					if_block2.m(div5, null);
+				}
+			} else if (if_block2) {
+				if_block2.d(1);
+				if_block2 = null;
+			}
+
+			if ((!current || dirty[0] & /*selectDictionary, $charMoney*/ 131088) && t17_value !== (t17_value = (!/*selectDictionary*/ ctx[4]
+			? 'Выберите позицию'
+			: /*isFraction*/ ctx[22]
+				? 'Установить'
+				: !(/*selectDictionary*/ ctx[4].Donate > 0) && /*selectDictionary*/ ctx[4].Price > /*$charMoney*/ ctx[17]
+					? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_10__.format)("money", /*selectDictionary*/ ctx[4].Price - /*$charMoney*/ ctx[17])} $`
+					: 'Купить') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t17, t17_value);
+
+			if (!current || dirty[0] & /*selectDictionary, $charMoney*/ 131088 && button2_disabled_value !== (button2_disabled_value = !/*selectDictionary*/ ctx[4] || !/*isFraction*/ ctx[22] && !(/*selectDictionary*/ ctx[4].Donate > 0) && /*selectDictionary*/ ctx[4].Price > /*$charMoney*/ ctx[17])) {
+				button2.disabled = button2_disabled_value;
+			}
+
+			if (!current || dirty[0] & /*viewData*/ 1 && div9_aria_label_value !== (div9_aria_label_value = /*SHOP_TITLE*/ ctx[19][/*viewData*/ ctx[0].type] || 'Магазин')) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "aria-label", div9_aria_label_value);
+			}
+		},
+		i(local) {
+			if (current) return;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_in)(if_block1);
+			current = true;
+		},
+		o(local) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.transition_out)(if_block1);
+			current = false;
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div10);
+			if (if_block0) if_block0.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks_1, detaching);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (each1_else) each1_else.d();
+			/*div4_binding*/ ctx[37](null);
+			if (if_block1) if_block1.d();
+			if (if_block2) if_block2.d();
 			mounted = false;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
@@ -69499,8 +69801,8 @@ function create_fragment(ctx) {
 const length = 8;
 
 function instance($$self, $$props, $$invalidate) {
-	let $serverDateTime;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_server__WEBPACK_IMPORTED_MODULE_4__.serverDateTime, $$value => $$invalidate(15, $serverDateTime = $$value));
+	let $charMoney;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_5__.charMoney, $$value => $$invalidate(17, $charMoney = $$value));
 	let { viewData } = $$props;
 
 	if (!viewData) {
@@ -69515,33 +69817,88 @@ function instance($$self, $$props, $$invalidate) {
 
 	const gender = viewData.gender ? "Male" : "Female";
 	let menuData = [];
+
+	// Вкладки: в json/clothes.js названия в родительном падеже (для старого «Выбор …») — здесь именительный
+	const CAT_NAME = {
+		"аксессуара": "Аксессуары",
+		"бороды": "Борода",
+		"ботинок": "Обувь",
+		"браслетов": "Браслеты",
+		"бровей": "Брови",
+		"бронежелет": "Бронежилеты",
+		"верхней одежды": "Верх",
+		"волос на груди": "Волосы на груди",
+		"головного убора": "Головные уборы",
+		"декали": "Декали",
+		"линз": "Линзы",
+		"маски": "Маски",
+		"нижней одежды": "Под верх",
+		"очков": "Очки",
+		"перчаток": "Перчатки",
+		"помады": "Помада",
+		"прически": "Причёски",
+		"румянца": "Румяна",
+		"рюкзаков": "Рюкзаки",
+		"серёжек": "Серьги",
+		"тату на голове": "Голова",
+		"тату на левой ноге": "Левая нога",
+		"тату на левой руке": "Левая рука",
+		"тату на правой ноге": "Правая нога",
+		"тату на правой руке": "Правая рука",
+		"тату на торсе": "Торс",
+		"теней": "Тени",
+		"часов": "Часы",
+		"штанов": "Штаны"
+	};
+
+	const catName = t => CAT_NAME[t] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "");
+
+	// Шапка окна по типу магазина (viewData.type)
+	const SHOP_TITLE = {
+		clothes: "Магазин одежды",
+		barber: "Барбершоп",
+		tattoo: "Тату-салон"
+	};
+
+	const SHOP_ICON = {
+		clothes: "shirt",
+		barber: "user",
+		tattoo: "sparkles"
+	};
+
+	const SHOP_BG = {
+		clothes: "linear-gradient(135deg, #0099b5, #1eb53a)",
+		barber: "linear-gradient(135deg, #5a2c7a, #c43a7a)",
+		tattoo: "linear-gradient(135deg, #3a1a5a, #8e2a3a)"
+	};
+
 	let selectMenu = {};
 	let isFraction = viewData.priceType === 2;
 	let isLoad = false;
 
 	const onSelectMenu = data => {
 		if (selectMenu == data) return;
-		$$invalidate(2, selectDictionary = false);
-		isLoad = true;
-		$$invalidate(1, selectMenu = data);
-		$$invalidate(6, selectSort = 0);
+		$$invalidate(4, selectDictionary = false);
+		$$invalidate(3, isLoad = true);
+		$$invalidate(2, selectMenu = data);
+		$$invalidate(8, selectSort = 0);
 
 		switch (viewData.type) {
 			case "clothes":
-				$$invalidate(3, selectTexture = 0);
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.getDictionary', getDictionary(selectMenu.dictionary, (0,json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.getClothesDictionary)(gender, selectMenu.dictionary)));
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.updateCameraToBone', selectMenu.camera);
+				$$invalidate(5, selectTexture = 0);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.getDictionary', getDictionary(selectMenu.dictionary, (0,json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.getClothesDictionary)(gender, selectMenu.dictionary)));
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.updateCameraToBone', selectMenu.camera);
 				break;
 			case "barber":
-				$$invalidate(10, selectColor = 0);
-				$$invalidate(13, selectColorHighlight = 0);
-				$$invalidate(14, selectOpacity = 100);
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.getDictionary', getDictionary(selectMenu.dictionary, (0,json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.getBarberDictionary)(gender, selectMenu.dictionary)));
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.updateCameraToBone', selectMenu.camera);
+				$$invalidate(12, selectColor = 0);
+				$$invalidate(15, selectColorHighlight = 0);
+				$$invalidate(16, selectOpacity = 100);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.getDictionary', getDictionary(selectMenu.dictionary, (0,json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.getBarberDictionary)(gender, selectMenu.dictionary)));
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.updateCameraToBone', selectMenu.camera);
 				break;
 			case "tattoo":
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.getDictionary', getDictionary(selectMenu.dictionary, (0,json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.getTattooDictionary)(selectMenu.dictionary)));
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.updateCameraToBone', selectMenu.camera);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.getDictionary', getDictionary(selectMenu.dictionary, (0,json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.getTattooDictionary)(selectMenu.dictionary)));
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.updateCameraToBone', selectMenu.camera);
 				break;
 		}
 	};
@@ -69550,13 +69907,13 @@ function instance($$self, $$props, $$invalidate) {
 		if (menuList) menuList = JSON.parse(menuList); else menuList = false;
 		let newMenu = [];
 
-		json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.menu.forEach(data => {
+		json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.menu.forEach(data => {
 			if (data.type == type && (!menuList || menuList.includes(data.dictionary)) && (!data.gender || data.gender === gender)) {
 				newMenu.push(data);
 			}
 		});
 
-		$$invalidate(0, menuData = newMenu);
+		$$invalidate(1, menuData = newMenu);
 		onSelectMenu(menuData[0]);
 	};
 
@@ -69603,7 +69960,7 @@ function instance($$self, $$props, $$invalidate) {
 		return JSON.stringify(returnData);
 	};
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_11__.onDestroy)(() => {
+	(0,svelte__WEBPACK_IMPORTED_MODULE_14__.onDestroy)(() => {
 		window.events.removeEvent("cef.clothes.updateDictionary", UpdateDictionary);
 		window.events.removeEvent("cef.clothes.setName", setName);
 		window.events.removeEvent("cef.clothes.getTorso", GetTorso);
@@ -69611,7 +69968,7 @@ function instance($$self, $$props, $$invalidate) {
 		window.events.removeEvent("cef.clothes.getTop", GetTop);
 	});
 
-	(0,svelte__WEBPACK_IMPORTED_MODULE_11__.onMount)(() => {
+	(0,svelte__WEBPACK_IMPORTED_MODULE_14__.onMount)(() => {
 		OnOpen(viewData.type, viewData.menuList);
 	});
 
@@ -69622,17 +69979,17 @@ function instance($$self, $$props, $$invalidate) {
 	let dictionaryData = [];
 	let textureSort = [];
 	let selectSort = 0;
-	let torso = json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3];
+	let torso = json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3];
 	let torsos = {};
 	let torsosTexture = 0;
 
 	const UpdateDictionary = json => {
-		if (refCategory) $$invalidate(7, refCategory.scrollTop = 0, refCategory);
-		$$invalidate(4, dictionaryData = JSON.parse(json));
+		if (refCategory) $$invalidate(9, refCategory.scrollTop = 0, refCategory);
+		$$invalidate(6, dictionaryData = JSON.parse(json));
 		OnSelectDictionary(dictionaryData[0]);
 		OnSettingConditions();
 		window.loaderData.delay("clothes.OnBuy", 1.5, false);
-		isLoad = false;
+		$$invalidate(3, isLoad = false);
 		window.loaderData.delay("clothes.OnBuy", 1.5, false);
 	};
 
@@ -69641,7 +69998,7 @@ function instance($$self, $$props, $$invalidate) {
 	const setName = name => {
 		for (let i = 0; i < dictionaryData.length; i++) {
 			if (dictionaryData[i] === selectDictionary) {
-				$$invalidate(4, dictionaryData[i].descName = name, dictionaryData);
+				$$invalidate(6, dictionaryData[i].descName = name, dictionaryData);
 				break;
 			}
 		}
@@ -69652,18 +70009,18 @@ function instance($$self, $$props, $$invalidate) {
 
 	const OnSelectDictionary = data => {
 		if (selectDictionary == data) return;
-		$$invalidate(2, selectDictionary = data);
+		$$invalidate(4, selectDictionary = data);
 
 		switch (viewData.type) {
 			case "clothes":
-				$$invalidate(6, selectSort = 0);
+				$$invalidate(8, selectSort = 0);
 				if (selectDictionary.Textures) {
-					$$invalidate(5, textureSort = selectDictionary.Textures.slice(0, length));
+					$$invalidate(7, textureSort = selectDictionary.Textures.slice(0, length));
 					OnSelectClothes(selectDictionary.Textures[0]);
 				}
 				break;
 			case "barber":
-				$$invalidate(6, selectSort = 1);
+				$$invalidate(8, selectSort = 1);
 				if (selectMenu.dictionary == "Hair") {
 					OnSelectHair();
 					OnSelectColor(selectColor);
@@ -69679,24 +70036,24 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const OnSelectClothes = index => {
-		$$invalidate(6, selectSort = 0);
-		$$invalidate(3, selectTexture = index);
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.shop.getIndexToTextureName', selectDictionary.Name, selectDictionary.TName, selectTexture, selectDictionary.Id);
+		$$invalidate(8, selectSort = 0);
+		$$invalidate(5, selectTexture = index);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.shop.getIndexToTextureName', selectDictionary.Name, selectDictionary.TName, selectTexture, selectDictionary.Id);
 		const func = selectMenu.function;
 
 		if (func && func[0] && func[0].event) {
 			if (selectMenu.dictionary === "Torsos") {
 				if (selectDictionary.Torsos[torso]) {
-					(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, selectDictionary.Torsos[torso], selectTexture);
+					(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, selectDictionary.Torsos[torso], selectTexture);
 				}
 			} else {
 				let variation = selectDictionary.Variation;
 
 				if (selectDictionary.Id == -1) {
-					if (func[0].event === "setComponentVariation") variation = json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][func[0].componentId]; else variation = -1;
+					if (func[0].event === "setComponentVariation") variation = json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][func[0].componentId]; else variation = -1;
 				}
 
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.' + func[0].event, func[0].componentId, variation, selectTexture);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.' + func[0].event, func[0].componentId, variation, selectTexture);
 			}
 		}
 
@@ -69705,24 +70062,24 @@ function instance($$self, $$props, $$invalidate) {
 
 	const OnSelectHair = () => {
 		const func = selectMenu.function;
-		if (func && func[0] && func[0].event) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', func[0].componentId, selectDictionary.Variation, 0);
+		if (func && func[0] && func[0].event) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', func[0].componentId, selectDictionary.Variation, 0);
 		OnInitConditions();
 	};
 
 	const OnSelectEyes = () => {
 		const func = selectMenu.function;
-		if (func && func[0] && func[0].event) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setEyeColor', selectDictionary.Variation);
+		if (func && func[0] && func[0].event) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setEyeColor', selectDictionary.Variation);
 		OnInitConditions();
 	};
 
 	const OnSelectOverlay = () => {
 		const func = selectMenu.function;
-		if (func && func[0] && func[0].event) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setHeadOverlay', func[0].overlayID, selectDictionary.Variation, selectOpacity);
+		if (func && func[0] && func[0].event) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setHeadOverlay', func[0].overlayID, selectDictionary.Variation, selectOpacity);
 		OnInitConditions();
 	};
 
 	const OnSetDecoration = () => {
-		if (gender == "Male") (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setDecoration', selectMenu.tattooId, JSON.stringify(selectDictionary.Slots), selectDictionary.Dictionary, selectDictionary.MaleHash); else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setDecoration', selectMenu.tattooId, JSON.stringify(selectDictionary.Slots), selectDictionary.Dictionary, selectDictionary.FemaleHash);
+		if (gender == "Male") (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setDecoration', selectMenu.tattooId, JSON.stringify(selectDictionary.Slots), selectDictionary.Dictionary, selectDictionary.MaleHash); else (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setDecoration', selectMenu.tattooId, JSON.stringify(selectDictionary.Slots), selectDictionary.Dictionary, selectDictionary.FemaleHash);
 		OnInitConditions();
 	};
 
@@ -69735,36 +70092,36 @@ function instance($$self, $$props, $$invalidate) {
 	let selectOpacity = 100;
 
 	const OnSelectColor = colorId => {
-		$$invalidate(6, selectSort = 1);
-		$$invalidate(10, selectColor = colorId);
+		$$invalidate(8, selectSort = 1);
+		$$invalidate(12, selectColor = colorId);
 		const func = selectMenu.function;
 
 		if (func && func[1] && func[1].event) {
-			if (selectMenu.dictionary == "Hair") (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setHairColor', selectColor, selectColorHighlight); else if (func[1].overlayID) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setHeadOverlayColor', func[1].overlayID, func[1].colorType, selectColor);
+			if (selectMenu.dictionary == "Hair") (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setHairColor', selectColor, selectColorHighlight); else if (func[1].overlayID) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setHeadOverlayColor', func[1].overlayID, func[1].colorType, selectColor);
 		}
 
 		OnInitConditions();
 	};
 
 	const OnSelectColorHighlight = colorId => {
-		$$invalidate(6, selectSort = 2);
-		$$invalidate(13, selectColorHighlight = colorId);
+		$$invalidate(8, selectSort = 2);
+		$$invalidate(15, selectColorHighlight = colorId);
 		const func = selectMenu.function;
 
 		if (func && func[1] && func[1].event) {
-			if (selectMenu.dictionary == "Hair") (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setHairColor', selectColor, selectColorHighlight);
+			if (selectMenu.dictionary == "Hair") (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setHairColor', selectColor, selectColorHighlight);
 		}
 
 		OnInitConditions();
 	};
 
 	const OnSelectOpacity = opacity => {
-		$$invalidate(14, selectOpacity = opacity);
+		$$invalidate(16, selectOpacity = opacity);
 		const func = selectMenu.function;
 
 		if (func && func[0] && func[0].event) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setHeadOverlay', func[0].overlayID, selectDictionary.Variation, selectOpacity);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setHeadOverlayColor', func[1].overlayID, func[1].colorType, selectColor);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setHeadOverlay', func[0].overlayID, selectDictionary.Variation, selectOpacity);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setHeadOverlayColor', func[1].overlayID, func[1].colorType, selectColor);
 		}
 
 		OnInitConditions();
@@ -69772,30 +70129,30 @@ function instance($$self, $$props, $$invalidate) {
 
 	const getName = name => {
 		if (typeof name == "number") {
-			if (_views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_9__.clothesName[`${selectMenu.dictionary}_${name}_${gender}`]) name = _views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_9__.clothesName[`${selectMenu.dictionary}_${name}_${gender}`]; else if (_views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_9__.clothesName[`${selectMenu.dictionary}_${name}`]) name = _views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_9__.clothesName[`${selectMenu.dictionary}_${name}`]; else name = `#${name}`;
+			if (_views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_12__.clothesName[`${selectMenu.dictionary}_${name}_${gender}`]) name = _views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_12__.clothesName[`${selectMenu.dictionary}_${name}_${gender}`]; else if (_views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_12__.clothesName[`${selectMenu.dictionary}_${name}`]) name = _views_player_menu_elements_inventory_functions_js__WEBPACK_IMPORTED_MODULE_12__.clothesName[`${selectMenu.dictionary}_${name}`]; else name = `#${name}`;
 		}
 
 		return name;
 	};
 
 	const MouseUse = toggled => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)("client.camera.toggled", toggled);
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)("client.camera.toggled", toggled);
 	};
 
 	//
 	const OnSettingConditions = () => {
 		if (["Body", "Torso", "LeftArm", "RightArm"].includes(selectMenu.dictionary) || selectDictionary && selectDictionary.Torso != undefined) {
 			//Если передеваем верх            
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.getTorso');
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.getTorso');
 		}
 
 		if (selectDictionary && selectDictionary.Torsos != undefined) {
 			//Если передеваем верх            
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.getTop');
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.getTop');
 		}
 
 		if (selectMenu.color != undefined) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.getColor', selectMenu.isHair);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.getColor', selectMenu.isHair);
 		}
 	};
 
@@ -69806,7 +70163,7 @@ function instance($$self, $$props, $$invalidate) {
 
 		if (!defaultTorsos.includes(drawable)) {
 			//15 дефолтный пустой торс
-			const torsosData = JSON.parse((0,json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.getClothesDictionary)(gender, "Torsos"));
+			const torsosData = JSON.parse((0,json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.getClothesDictionary)(gender, "Torsos"));
 
 			Object.values(torsosData).forEach(data => {
 				if (data && data.Torsos && Object.values(data.Torsos)) {
@@ -69825,11 +70182,11 @@ function instance($$self, $$props, $$invalidate) {
 	window.events.addEvent("cef.clothes.getTorso", GetTorso);
 
 	const GetTop = drawable => {
-		torso = json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3];
+		torso = json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3];
 
 		if (torso != drawable) {
 			let isSuccess = false;
-			const topsData = JSON.parse((0,json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.getClothesDictionary)(gender, "Tops"));
+			const topsData = JSON.parse((0,json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.getClothesDictionary)(gender, "Tops"));
 
 			Object.values(topsData).forEach(data => {
 				if (data && data.Variation == drawable) {
@@ -69840,7 +70197,7 @@ function instance($$self, $$props, $$invalidate) {
 
 			//
 			if (!isSuccess) {
-				const undershortData = JSON.parse((0,json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.getClothesDictionary)(gender, "Undershort"));
+				const undershortData = JSON.parse((0,json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.getClothesDictionary)(gender, "Undershort"));
 
 				Object.values(undershortData).forEach(data => {
 					if (data && data.Variation == drawable) {
@@ -69858,62 +70215,62 @@ function instance($$self, $$props, $$invalidate) {
 	const OnInitConditions = () => {
 		if (selectDictionary && selectDictionary.Torso != undefined) {
 			//Если передеваем верх
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 8, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][8], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 8, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][8], 0, false);
 
-			if (torsos[selectDictionary.Torso]) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, torsos[selectDictionary.Torso], torsosTexture, false); else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, selectDictionary.Torso, torsosTexture, false);
+			if (torsos[selectDictionary.Torso]) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, torsos[selectDictionary.Torso], torsosTexture, false); else (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, selectDictionary.Torso, torsosTexture, false);
 		}
 
 		if (selectDictionary.IsHair != undefined) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 2, 0, 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 2, 0, 0, false);
 		}
 
 		if (selectDictionary.IsHat != undefined) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearProp', 0);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearProp', 0);
 		}
 
 		if (selectDictionary.IsGlasses != undefined) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearProp', 1);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearProp', 2);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearProp', 1);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearProp', 2);
 		}
 
 		if (["Masks"].includes(selectMenu.dictionary)) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearMask');
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearMask');
 		}
 
 		if (["Hat", "Glasses", "Ears"].includes(selectMenu.dictionary)) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 1, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][1], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 1, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][1], 0, false);
 		}
 
 		//Барбер
 		if (["Hair", "Beard", "Eyebrows", "Eyes", "Lips", "Palette", "Makeup"].includes(selectMenu.dictionary)) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 1, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][1], 0, false);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearProp', 0);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 1, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][1], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearProp', 0);
 		}
 
 		if (["Eyebrows", "Eyes", "Makeup"].includes(selectMenu.dictionary)) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearProp', 1);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearProp', 1);
 		}
 
 		if (["Body"].includes(selectMenu.dictionary)) {
-			if (torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3]]) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3]], torsosTexture, false); else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3], torsosTexture, false);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 8, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][8], 0, false);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 11, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][11], 0, false);
+			if (torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3]]) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3]], torsosTexture, false); else (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3], torsosTexture, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 8, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][8], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 11, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][11], 0, false);
 		}
 
 		//Тату
 		if (["Head"].includes(selectMenu.dictionary)) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 1, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][1], 0, false);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.clearProp', 0);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 1, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][1], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.clearProp', 0);
 		}
 
 		if (["Torso", "LeftArm", "RightArm"].includes(selectMenu.dictionary)) {
-			if (torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3]]) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3]], torsosTexture, false); else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 3, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][3], torsosTexture, false);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 8, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][8], 0, false);
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 11, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][11], 0, false);
+			if (torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3]]) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, torsos[json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3]], torsosTexture, false); else (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 3, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][3], torsosTexture, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 8, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][8], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 11, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][11], 0, false);
 		}
 
 		if (["LeftLeg", "RightLeg"].includes(selectMenu.dictionary)) {
-			(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.clothes.setComponentVariation', 4, json_clothes_js__WEBPACK_IMPORTED_MODULE_8__.clothesEmpty[gender][4], 0, false);
+			(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.clothes.setComponentVariation', 4, json_clothes_js__WEBPACK_IMPORTED_MODULE_11__.clothesEmpty[gender][4], 0, false);
 		}
 	};
 
@@ -69952,12 +70309,12 @@ function instance($$self, $$props, $$invalidate) {
     }
 }*/
 	const GetColor = json => {
-		$$invalidate(8, colorsData = JSON.parse(json));
-		$$invalidate(9, colorsDataSort = colorsData.slice(0, length));
+		$$invalidate(10, colorsData = JSON.parse(json));
+		$$invalidate(11, colorsDataSort = colorsData.slice(0, length));
 
 		if (selectMenu.colorHighlight) {
-			$$invalidate(11, colorsHighlightData = colorsData);
-			$$invalidate(12, colorsHighlightDataSort = colorsDataSort);
+			$$invalidate(13, colorsHighlightData = colorsData);
+			$$invalidate(14, colorsHighlightDataSort = colorsDataSort);
 		}
 	};
 
@@ -69995,7 +70352,7 @@ function instance($$self, $$props, $$invalidate) {
 					OnSelectDictionary(dictionaryData[index]);
 					const el = document.querySelector(`#menu_${index}`);
 					const bounds = el.getBoundingClientRect();
-					$$invalidate(7, refCategory.scrollTop = bounds.height * index + bounds.height / 10 * index, refCategory);
+					$$invalidate(9, refCategory.scrollTop = bounds.height * index + bounds.height / 10 * index, refCategory);
 					break;
 				}
 			case 40:
@@ -70007,7 +70364,7 @@ function instance($$self, $$props, $$invalidate) {
 					OnSelectDictionary(dictionaryData[index]);
 					const el = document.querySelector(`#menu_${index}`);
 					const bounds = el.getBoundingClientRect();
-					$$invalidate(7, refCategory.scrollTop = bounds.height * index + bounds.height / 10 * index, refCategory);
+					$$invalidate(9, refCategory.scrollTop = bounds.height * index + bounds.height / 10 * index, refCategory);
 					break;
 				}
 			case 37:
@@ -70018,20 +70375,20 @@ function instance($$self, $$props, $$invalidate) {
 						if (selectDictionary.Textures[index - 1] === undefined) return;
 						OnSelectClothes(selectDictionary.Textures[index - 1]);
 						let returnSort = SplitColorsArray(selectTexture, selectDictionary.Textures, textureSort);
-						if (returnSort != -1) $$invalidate(5, textureSort = returnSort);
+						if (returnSort != -1) $$invalidate(7, textureSort = returnSort);
 						break;
 					case 1:
-						if ($$invalidate(10, --selectColor) < 0) $$invalidate(10, selectColor = 0); else {
+						if ($$invalidate(12, --selectColor) < 0) $$invalidate(12, selectColor = 0); else {
 							OnSelectColor(selectColor);
 							let returnSort = SplitColorsArray(selectColor, colorsDataSort, colorsData);
-							if (returnSort != -1) $$invalidate(9, colorsDataSort = returnSort);
+							if (returnSort != -1) $$invalidate(11, colorsDataSort = returnSort);
 						}
 						break;
 					case 2:
-						if ($$invalidate(13, --selectColorHighlight) < 0) $$invalidate(13, selectColorHighlight = 0); else {
+						if ($$invalidate(15, --selectColorHighlight) < 0) $$invalidate(15, selectColorHighlight = 0); else {
 							OnSelectColorHighlight(selectColorHighlight);
 							let returnSort = SplitColorsArray(selectColorHighlight, colorsHighlightDataSort, colorsHighlightData);
-							if (returnSort != -1) $$invalidate(12, colorsHighlightDataSort = returnSort);
+							if (returnSort != -1) $$invalidate(14, colorsHighlightDataSort = returnSort);
 						}
 						break;
 				}
@@ -70044,20 +70401,20 @@ function instance($$self, $$props, $$invalidate) {
 						if (selectDictionary.Textures[index + 1] === undefined) return;
 						OnSelectClothes(selectDictionary.Textures[index + 1]);
 						let returnSort = SplitColorsArray(selectTexture, selectDictionary.Textures, textureSort);
-						if (returnSort != -1) $$invalidate(5, textureSort = returnSort);
+						if (returnSort != -1) $$invalidate(7, textureSort = returnSort);
 						break;
 					case 1:
-						if ($$invalidate(10, ++selectColor) > colorsData.length - 1) $$invalidate(10, selectColor = colorsData.length - 1); else {
+						if ($$invalidate(12, ++selectColor) > colorsData.length - 1) $$invalidate(12, selectColor = colorsData.length - 1); else {
 							OnSelectColor(selectColor);
 							let returnSort = SplitColorsArray(selectColor, colorsDataSort, colorsData);
-							if (returnSort != -1) $$invalidate(9, colorsDataSort = returnSort);
+							if (returnSort != -1) $$invalidate(11, colorsDataSort = returnSort);
 						}
 						break;
 					case 2:
-						if ($$invalidate(13, ++selectColorHighlight) > colorsHighlightData.length - 1) $$invalidate(13, selectColorHighlight = colorsHighlightData.length - 1); else {
+						if ($$invalidate(15, ++selectColorHighlight) > colorsHighlightData.length - 1) $$invalidate(15, selectColorHighlight = colorsHighlightData.length - 1); else {
 							OnSelectColorHighlight(selectColorHighlight);
 							let returnSort = SplitColorsArray(selectColorHighlight, colorsHighlightDataSort, colorsHighlightData);
-							if (returnSort != -1) $$invalidate(12, colorsHighlightDataSort = returnSort);
+							if (returnSort != -1) $$invalidate(14, colorsHighlightDataSort = returnSort);
 						}
 						break;
 				}
@@ -70079,7 +70436,7 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const OnExit = () => {
-		(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)('client.shop.close');
+		(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)('client.shop.close');
 	};
 
 	const OnBuy = () => {
@@ -70089,49 +70446,43 @@ function instance($$self, $$props, $$invalidate) {
 
 		switch (viewData.type) {
 			case "clothes":
-				if (!isFraction) (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)(`client.clothes.buy`, selectMenu.dictionary, selectDictionary.Id, selectTexture); else (0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)(`client.table.editClothingSet`, selectMenu.dictionary, selectDictionary.Id, selectTexture);
+				if (!isFraction) (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)(`client.clothes.buy`, selectMenu.dictionary, selectDictionary.Id, selectTexture); else (0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)(`client.table.editClothingSet`, selectMenu.dictionary, selectDictionary.Id, selectTexture);
 				break;
 			case "barber":
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)(`client.barber.buy`, selectMenu.dictionary, selectDictionary.Id, selectColor, selectColorHighlight, selectOpacity);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)(`client.barber.buy`, selectMenu.dictionary, selectDictionary.Id, selectColor, selectColorHighlight, selectOpacity);
 				break;
 			case "tattoo":
-				(0,api_rage__WEBPACK_IMPORTED_MODULE_3__.executeClient)(`client.tattoo.buy`, selectMenu.dictionary, selectDictionary.Id);
+				(0,api_rage__WEBPACK_IMPORTED_MODULE_7__.executeClient)(`client.tattoo.buy`, selectMenu.dictionary, selectDictionary.Id);
 				break;
 		}
 	};
 
 	const click_handler = data => onSelectMenu(data);
-	const mouseenter_handler = () => MouseUse(false);
-	const mouseleave_handler = () => MouseUse(true);
 	const click_handler_1 = data => OnSelectDictionary(data);
 
-	function div12_binding($$value) {
+	function div4_binding($$value) {
 		svelte_internal__WEBPACK_IMPORTED_MODULE_0__.binding_callbacks[$$value ? 'unshift' : 'push'](() => {
 			refCategory = $$value;
-			$$invalidate(7, refCategory);
+			$$invalidate(9, refCategory);
 		});
 	}
 
-	const mouseenter_handler_1 = () => MouseUse(false);
-	const mouseleave_handler_1 = () => MouseUse(true);
 	const click_handler_2 = index => OnSelectClothes(index);
-	const mouseenter_handler_2 = () => MouseUse(false);
-	const mouseleave_handler_2 = () => MouseUse(true);
 	const click_handler_3 = data => OnSelectColor(data.gtaid);
-	const mouseenter_handler_3 = () => MouseUse(false);
-	const mouseleave_handler_3 = () => MouseUse(true);
 	const click_handler_4 = data => OnSelectColorHighlight(data.gtaid);
-	const mouseenter_handler_4 = () => MouseUse(false);
-	const mouseleave_handler_4 = () => MouseUse(true);
 	const func = newvalue => OnSelectOpacity(newvalue);
+	const mouseenter_handler = () => MouseUse(false);
+	const mouseleave_handler = () => MouseUse(true);
 
 	$$self.$$set = $$props => {
-		if ('viewData' in $$props) $$invalidate(29, viewData = $$props.viewData);
+		if ('viewData' in $$props) $$invalidate(0, viewData = $$props.viewData);
 	};
 
 	return [
+		viewData,
 		menuData,
 		selectMenu,
+		isLoad,
 		selectDictionary,
 		selectTexture,
 		dictionaryData,
@@ -70145,7 +70496,11 @@ function instance($$self, $$props, $$invalidate) {
 		colorsHighlightDataSort,
 		selectColorHighlight,
 		selectOpacity,
-		$serverDateTime,
+		$charMoney,
+		catName,
+		SHOP_TITLE,
+		SHOP_ICON,
+		SHOP_BG,
 		isFraction,
 		onSelectMenu,
 		OnSelectDictionary,
@@ -70159,31 +70514,22 @@ function instance($$self, $$props, $$invalidate) {
 		handleKeyUp,
 		OnExit,
 		OnBuy,
-		viewData,
 		click_handler,
-		mouseenter_handler,
-		mouseleave_handler,
 		click_handler_1,
-		div12_binding,
-		mouseenter_handler_1,
-		mouseleave_handler_1,
+		div4_binding,
 		click_handler_2,
-		mouseenter_handler_2,
-		mouseleave_handler_2,
 		click_handler_3,
-		mouseenter_handler_3,
-		mouseleave_handler_3,
 		click_handler_4,
-		mouseenter_handler_4,
-		mouseleave_handler_4,
-		func
+		func,
+		mouseenter_handler,
+		mouseleave_handler
 	];
 }
 
 class Clothes extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { viewData: 29 }, null, [-1, -1, -1]);
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, { viewData: 0 }, null, [-1, -1, -1]);
 	}
 }
 
@@ -70416,14 +70762,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var svelte_internal__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! svelte/internal */ "./node_modules/svelte/internal/index.mjs");
 /* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lang */ "./lang/index.js");
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
-/* harmony import */ var _css_main_sass__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./css/main.sass */ "./src/views/business/menu/css/main.sass");
-/* harmony import */ var _css_main_sass__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_css_main_sass__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! json/itemsInfo.js */ "./src/json/itemsInfo.js");
-/* harmony import */ var _getPng_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./getPng.js */ "./src/views/business/menu/getPng.js");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @/ui/ds/tokens.css */ "./src/ui/ds/tokens.css");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var _ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @/ui/ds/store-ds.scss */ "./src/ui/ds/store-ds.scss");
+/* harmony import */ var _ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _store_icons_css__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./store-icons.css */ "./src/views/business/menu/store-icons.css");
+/* harmony import */ var _store_icons_css__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_store_icons_css__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
+/* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
+/* harmony import */ var json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! json/itemsInfo.js */ "./src/json/itemsInfo.js");
+/* harmony import */ var _getPng_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./getPng.js */ "./src/views/business/menu/getPng.js");
 /* src\views\business\menu\index.svelte generated by Svelte v3.59.2 */
 
 
 const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.globals;
+
+
+
+
 
 
 
@@ -70435,182 +70791,312 @@ const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.global
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[11] = list[i];
-	child_ctx[13] = i;
+	child_ctx[26] = list[i];
 	return child_ctx;
 }
 
-// (161:28) {:else}
-function create_else_block(ctx) {
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[29] = list[i];
+	return child_ctx;
+}
+
+// (169:8) {#if groups.length > 1}
+function create_if_block_3(ctx) {
 	let div;
-	let img;
-	let img_src_value;
+	let each_value_1 = ["Все", .../*groups*/ ctx[9]];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_1.length; i += 1) {
+		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
+	}
 
 	return {
 		c() {
 			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			img = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("img");
-			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = (0,_getPng_js__WEBPACK_IMPORTED_MODULE_5__.getPng)(/*value*/ ctx[11], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*value*/ ctx[11].ItemId]))) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "item-img");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "spc");
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, img);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div, null);
+				}
+			}
 		},
 		p(ctx, dirty) {
-			if (dirty & /*elements*/ 8 && !(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = (0,_getPng_js__WEBPACK_IMPORTED_MODULE_5__.getPng)(/*value*/ ctx[11], json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_4__.itemsInfo[/*value*/ ctx[11].ItemId]))) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
+			if (dirty[0] & /*group, groups*/ 514) {
+				each_value_1 = ["Все", .../*groups*/ ctx[9]];
+				let i;
+
+				for (i = 0; i < each_value_1.length; i += 1) {
+					const child_ctx = get_each_context_1(ctx, each_value_1, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_1(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_1.length;
 			}
 		},
 		d(detaching) {
 			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 		}
 	};
 }
 
-// (159:25) {#if value.ItemId == 0}
-function create_if_block_1(ctx) {
-	let div;
-	let img;
-	let img_src_value;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			img = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("img");
-			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = /*getOtherImageUrl*/ ctx[5](/*value*/ ctx[11].Name))) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "item-img");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, img);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*elements*/ 8 && !(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = /*getOtherImageUrl*/ ctx[5](/*value*/ ctx[11].Name))) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (165:24) {#if value.Price}
-function create_if_block(ctx) {
-	let div;
-	let t0_value = /*value*/ ctx[11].Price.replace(/[^\d]+/g, '') + "";
-	let t0;
-	let t1;
-	let span;
-	let t2_value = /*value*/ ctx[11].Price.replace(/[0-9]+/, '') + "";
-	let t2;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "green");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "price");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
-		},
-		p(ctx, dirty) {
-			if (dirty & /*elements*/ 8 && t0_value !== (t0_value = /*value*/ ctx[11].Price.replace(/[^\d]+/g, '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
-			if (dirty & /*elements*/ 8 && t2_value !== (t2_value = /*value*/ ctx[11].Price.replace(/[0-9]+/, '') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (150:16) {#each elements as value, index}
-function create_each_block(ctx) {
-	let li;
-	let div1;
-	let div0;
-	let raw_value = /*value*/ ctx[11].Name + "";
-	let t0;
-	let t1;
-	let t2;
-	let div2;
-
-	let t3_value = /*getTypeName*/ ctx[6](/*value*/ ctx[11].Name.match(/Сдать/g)
-	? 2
-	: /*type*/ ctx[4]) + "";
-
-	let t3;
-	let div2_class_value;
-	let t4;
-	let li_id_value;
-	let li_key_value;
+// (170:29) {#each ["Все", ...groups] as g}
+function create_each_block_1(ctx) {
+	let button;
+	let t_value = /*g*/ ctx[29] + "";
+	let t;
 	let mounted;
 	let dispose;
 
-	function select_block_type(ctx, dirty) {
-		if (/*value*/ ctx[11].ItemId == 0) return create_if_block_1;
-		return create_else_block;
-	}
-
-	let current_block_type = select_block_type(ctx, -1);
-	let if_block0 = current_block_type(ctx);
-	let if_block1 = /*value*/ ctx[11].Price && create_if_block(ctx);
-
 	function click_handler() {
-		return /*click_handler*/ ctx[9](/*value*/ ctx[11]);
+		return /*click_handler*/ ctx[19](/*g*/ ctx[29]);
 	}
 
 	return {
 		c() {
-			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if_block0.c();
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block1) if_block1.c();
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "name");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value = "btn " + /*btn*/ ctx[2]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "id", li_id_value = /*value*/ ctx[11].id);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "key", li_key_value = /*index*/ ctx[13]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", "block");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*group*/ ctx[1] === /*g*/ ctx[29]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			div0.innerHTML = raw_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
-			if_block0.m(div1, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			if (if_block1) if_block1.m(div1, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li, "click", click_handler);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
-			if (dirty & /*elements*/ 8 && raw_value !== (raw_value = /*value*/ ctx[11].Name + "")) div0.innerHTML = raw_value;;
+			if (dirty[0] & /*groups*/ 512 && t_value !== (t_value = /*g*/ ctx[29] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty[0] & /*group, groups*/ 514) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*group*/ ctx[1] === /*g*/ ctx[29]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (179:12) {:else}
+function create_else_block_1(ctx) {
+	let div;
+
+	return {
+		c() {
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `<span class="sst__i"><i class="ic ic-package" aria-hidden="true"></i></span><b>Пусто</b><span>Здесь пока нет товаров.</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "sst");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (175:141) {:else}
+function create_else_block(ctx) {
+	let i;
+
+	return {
+		c() {
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "class", "ic ic-package");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i, "aria-hidden", "true");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, i, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(i);
+		}
+	};
+}
+
+// (175:41) {#if imgOf(x.v)}
+function create_if_block_2(ctx) {
+	let img;
+	let img_src_value;
+	let mounted;
+	let dispose;
+
+	return {
+		c() {
+			img = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("img");
+			if (!(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = /*imgOf*/ ctx[10](/*x*/ ctx[26].v))) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "alt", "");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, img, anchor);
+
+			if (!mounted) {
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(img, "error", error_handler);
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*shown*/ 256 && !(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.src_url_equal)(img.src, img_src_value = /*imgOf*/ ctx[10](/*x*/ ctx[26].v))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(img, "src", img_src_value);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(img);
+			mounted = false;
+			dispose();
+		}
+	};
+}
+
+// (177:20) {#if x.v.Price}
+function create_if_block_1(ctx) {
+	let span;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*priceNum*/ ctx[12](/*x*/ ctx[26].v)) + "";
+	let t0;
+	let t1;
+	let t2_value = /*priceCur*/ ctx[13](/*x*/ ctx[26].v) + "";
+	let t2;
+
+	return {
+		c() {
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", "spr__p");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, span, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*shown*/ 256 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*priceNum*/ ctx[12](/*x*/ ctx[26].v)) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*shown*/ 256 && t2_value !== (t2_value = /*priceCur*/ ctx[13](/*x*/ ctx[26].v) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(span);
+		}
+	};
+}
+
+// (173:12) {#each shown as x (x.i)}
+function create_each_block(key_1, ctx) {
+	let button;
+	let span0;
+	let show_if;
+	let t0;
+	let span1;
+	let b;
+	let t1_value = /*strip*/ ctx[11](/*x*/ ctx[26].v.Name) + "";
+	let t1;
+	let small;
+	let t2_value = /*groupOf*/ ctx[4](/*x*/ ctx[26].v) + "";
+	let t2;
+	let t3;
+	let t4;
+	let mounted;
+	let dispose;
+
+	function select_block_type(ctx, dirty) {
+		if (dirty[0] & /*shown*/ 256) show_if = null;
+		if (show_if == null) show_if = !!/*imgOf*/ ctx[10](/*x*/ ctx[26].v);
+		if (show_if) return create_if_block_2;
+		return create_else_block;
+	}
+
+	let current_block_type = select_block_type(ctx, [-1, -1]);
+	let if_block0 = current_block_type(ctx);
+	let if_block1 = /*x*/ ctx[26].v.Price && create_if_block_1(ctx);
+
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[20](/*x*/ ctx[26]);
+	}
+
+	function dblclick_handler() {
+		return /*dblclick_handler*/ ctx[21](/*x*/ ctx[26]);
+	}
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			if_block0.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block1) if_block1.c();
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "spr__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "spr__m");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "spr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*sel*/ ctx[2] === /*x*/ ctx[26].i);
+			this.first = button;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span0);
+			if_block0.m(span0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, small);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t3);
+			if (if_block1) if_block1.m(button, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t4);
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "dblclick", dblclick_handler)
+				];
+
+				mounted = true;
+			}
+		},
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
 
 			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block0) {
 				if_block0.p(ctx, dirty);
@@ -70620,181 +71106,426 @@ function create_each_block(ctx) {
 
 				if (if_block0) {
 					if_block0.c();
-					if_block0.m(div1, t1);
+					if_block0.m(span0, null);
 				}
 			}
 
-			if (/*value*/ ctx[11].Price) {
+			if (dirty[0] & /*shown*/ 256 && t1_value !== (t1_value = /*strip*/ ctx[11](/*x*/ ctx[26].v.Name) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*groupOf, shown*/ 272 && t2_value !== (t2_value = /*groupOf*/ ctx[4](/*x*/ ctx[26].v) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+
+			if (/*x*/ ctx[26].v.Price) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
-					if_block1 = create_if_block(ctx);
+					if_block1 = create_if_block_1(ctx);
 					if_block1.c();
-					if_block1.m(div1, null);
+					if_block1.m(button, t4);
 				}
 			} else if (if_block1) {
 				if_block1.d(1);
 				if_block1 = null;
 			}
 
-			if (dirty & /*elements, type*/ 24 && t3_value !== (t3_value = /*getTypeName*/ ctx[6](/*value*/ ctx[11].Name.match(/Сдать/g)
-			? 2
-			: /*type*/ ctx[4]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-
-			if (dirty & /*btn*/ 4 && div2_class_value !== (div2_class_value = "btn " + /*btn*/ ctx[2])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", div2_class_value);
-			}
-
-			if (dirty & /*elements*/ 8 && li_id_value !== (li_id_value = /*value*/ ctx[11].id)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "id", li_id_value);
+			if (dirty[0] & /*sel, shown*/ 260) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*sel*/ ctx[2] === /*x*/ ctx[26].i);
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
 			if_block0.d();
 			if (if_block1) if_block1.d();
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-function create_fragment(ctx) {
-	let div7;
-	let div6;
-	let div4;
-	let div1;
-	let div0;
-	let span;
-	let span_class_value;
-	let t0;
-	let t1;
-	let div3;
-	let div2;
-	let t3;
-	let div5;
-	let ul;
-	let mounted;
-	let dispose;
-	let each_value = /*elements*/ ctx[3];
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*title*/ ctx[0]);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_1__.translateText)('business', 'Выйти')}`;
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = "i-title " + /*titleIcon*/ ctx[1]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "l");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "btn red");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "button-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "box-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "items");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "item-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box-ch");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "id", "shop");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div7, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, ul);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(ul, null);
-				}
-			}
-
-			if (!mounted) {
-				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*HandleKeyDown*/ ctx[7]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div2, "click", /*ClickExit*/ ctx[8])
-				];
-
-				mounted = true;
-			}
-		},
-		p(ctx, [dirty]) {
-			if (dirty & /*titleIcon*/ 2 && span_class_value !== (span_class_value = "i-title " + /*titleIcon*/ ctx[1])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
-			}
-
-			if (dirty & /*title*/ 1) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, /*title*/ ctx[0]);
-
-			if (dirty & /*elements, executeClient, btn, getTypeName, type, getOtherImageUrl, getPng, itemsInfo*/ 124) {
-				each_value = /*elements*/ ctx[3];
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(ul, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 			mounted = false;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
+// (184:90) {#if cur && cur.Price}
+function create_if_block(ctx) {
+	let b;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*priceNum*/ ctx[12](/*cur*/ ctx[3])) + "";
+	let t0;
+	let t1;
+	let t2_value = /*priceCur*/ ctx[13](/*cur*/ ctx[3]) + "";
+	let t2;
+
+	return {
+		c() {
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*lack*/ ctx[7] > 0);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t2);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*cur*/ 8 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*priceNum*/ ctx[12](/*cur*/ ctx[3])) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*cur*/ 8 && t2_value !== (t2_value = /*priceCur*/ ctx[13](/*cur*/ ctx[3]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+
+			if (dirty[0] & /*lack*/ 128) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*lack*/ ctx[7] > 0);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
+		}
+	};
+}
+
+function create_fragment(ctx) {
+	let div9;
+	let div8;
+	let div1;
+	let span0;
+	let t0;
+	let div0;
+	let b0;
+	let small;
+
+	let t1_value = (/*type*/ ctx[0] == 1
+	? 'Выдача'
+	: /*type*/ ctx[0] == 2 ? 'Приём' : 'Оплата наличными') + "";
+
+	let t1;
+	let t2;
+	let button0;
+	let t3;
+	let div2;
+	let i2;
+	let span1;
+	let span2;
+	let b1;
+	let t5_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*$charMoney*/ ctx[5]) + "";
+	let t5;
+	let t6;
+	let t7;
+	let t8;
+	let div3;
+	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let t9;
+	let div7;
+	let div4;
+	let span3;
+
+	let t10_value = (/*cur*/ ctx[3]
+	? /*strip*/ ctx[11](/*cur*/ ctx[3].Name)
+	: 'Выберите позицию') + "";
+
+	let t10;
+	let t11;
+	let div5;
+	let button1;
+	let t13;
+	let button2;
+
+	let t14_value = (/*lack*/ ctx[7] > 0
+	? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*lack*/ ctx[7])} $`
+	: /*cur*/ ctx[3]
+		? /*getTypeName*/ ctx[14](/*cur*/ ctx[3])
+		: 'Выберите позицию') + "";
+
+	let t14;
+	let button2_disabled_value;
+	let t15;
+	let div6;
+	let span4;
+	let kbd0;
+
+	let t17_value = (/*cur*/ ctx[3]
+	? /*getTypeName*/ ctx[14](/*cur*/ ctx[3]).toLowerCase()
+	: 'выбор') + "";
+
+	let t17;
+	let span5;
+	let span6;
+	let div8_aria_label_value;
+	let mounted;
+	let dispose;
+	let if_block0 = /*groups*/ ctx[9].length > 1 && create_if_block_3(ctx);
+	let each_value = /*shown*/ ctx[8];
+	const get_key = ctx => /*x*/ ctx[26].i;
+
+	for (let i = 0; i < each_value.length; i += 1) {
+		let child_ctx = get_each_context(ctx, each_value, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block(key, child_ctx));
+	}
+
+	let each_1_else = null;
+
+	if (!each_value.length) {
+		each_1_else = create_else_block_1(ctx);
+	}
+
+	let if_block1 = /*cur*/ ctx[3] && /*cur*/ ctx[3].Price && create_if_block(ctx);
+
+	return {
+		c() {
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.innerHTML = `<i class="ic ic-shopping-bag" aria-hidden="true"></i>`;
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			b0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button0.innerHTML = `<i class="ic ic-sm ic-x" aria-hidden="true"></i>`;
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			i2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Наличные";
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t5_value);
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block0) if_block0.c();
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			if (each_1_else) {
+				each_1_else.c();
+			}
+
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t10_value);
+			if (if_block1) if_block1.c();
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button1.textContent = "Выйти";
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t14_value);
+			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			kbd0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("kbd");
+			kbd0.textContent = "Enter";
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t17_value);
+			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span5.innerHTML = `<kbd>Esc</kbd>выйти`;
+			span6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span6.textContent = "двойной клик — сразу";
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "sp__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "sp__t");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "spx");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "aria-label", "Закрыть (Esc)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "sp__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "class", "ic ic-sm ic-banknote");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "grow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "sp__w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "sp__b");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "sp__sum");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "sbt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "class", "sbt sbt--pri");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button2, "type", "button");
+			button2.disabled = button2_disabled_value = !/*cur*/ ctx[3] || /*lack*/ ctx[7] > 0;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "sp__btns");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "sp__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "sp__f");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "sp");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "role", "dialog");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "aria-label", div8_aria_label_value = /*strip*/ ctx[11](/*title*/ ctx[6]));
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "srv-ui st-ds");
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div9, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div9, div8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, b0);
+			b0.innerHTML = /*title*/ ctx[6];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, small);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, i2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, b1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t7);
+			if (if_block0) if_block0.m(div8, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div3);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div3, null);
+				}
+			}
+
+			if (each_1_else) {
+				each_1_else.m(div3, null);
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t10);
+			if (if_block1) if_block1.m(div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t13);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, button2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button2, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t15);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, kbd0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, span6);
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*HandleKeyDown*/ ctx[16]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*ClickExit*/ ctx[17]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*ClickExit*/ ctx[17]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button2, "click", /*buy*/ ctx[15])
+				];
+
+				mounted = true;
+			}
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*title*/ 64) b0.innerHTML = /*title*/ ctx[6];;
+
+			if (dirty[0] & /*type*/ 1 && t1_value !== (t1_value = (/*type*/ ctx[0] == 1
+			? 'Выдача'
+			: /*type*/ ctx[0] == 2 ? 'Приём' : 'Оплата наличными') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+
+			if (dirty[0] & /*$charMoney*/ 32 && t5_value !== (t5_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*$charMoney*/ ctx[5]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t5, t5_value);
+
+			if (/*groups*/ ctx[9].length > 1) {
+				if (if_block0) {
+					if_block0.p(ctx, dirty);
+				} else {
+					if_block0 = create_if_block_3(ctx);
+					if_block0.c();
+					if_block0.m(div8, t8);
+				}
+			} else if (if_block0) {
+				if_block0.d(1);
+				if_block0 = null;
+			}
+
+			if (dirty[0] & /*sel, shown, buy, priceCur, priceNum, groupOf, strip, imgOf*/ 48404) {
+				each_value = /*shown*/ ctx[8];
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div3, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block, null, get_each_context);
+
+				if (!each_value.length && each_1_else) {
+					each_1_else.p(ctx, dirty);
+				} else if (!each_value.length) {
+					each_1_else = create_else_block_1(ctx);
+					each_1_else.c();
+					each_1_else.m(div3, null);
+				} else if (each_1_else) {
+					each_1_else.d(1);
+					each_1_else = null;
+				}
+			}
+
+			if (dirty[0] & /*cur*/ 8 && t10_value !== (t10_value = (/*cur*/ ctx[3]
+			? /*strip*/ ctx[11](/*cur*/ ctx[3].Name)
+			: 'Выберите позицию') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t10, t10_value);
+
+			if (/*cur*/ ctx[3] && /*cur*/ ctx[3].Price) {
+				if (if_block1) {
+					if_block1.p(ctx, dirty);
+				} else {
+					if_block1 = create_if_block(ctx);
+					if_block1.c();
+					if_block1.m(div4, null);
+				}
+			} else if (if_block1) {
+				if_block1.d(1);
+				if_block1 = null;
+			}
+
+			if (dirty[0] & /*lack, cur*/ 136 && t14_value !== (t14_value = (/*lack*/ ctx[7] > 0
+			? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_7__.format)("money", /*lack*/ ctx[7])} $`
+			: /*cur*/ ctx[3]
+				? /*getTypeName*/ ctx[14](/*cur*/ ctx[3])
+				: 'Выберите позицию') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t14, t14_value);
+
+			if (dirty[0] & /*cur, lack*/ 136 && button2_disabled_value !== (button2_disabled_value = !/*cur*/ ctx[3] || /*lack*/ ctx[7] > 0)) {
+				button2.disabled = button2_disabled_value;
+			}
+
+			if (dirty[0] & /*cur*/ 8 && t17_value !== (t17_value = (/*cur*/ ctx[3]
+			? /*getTypeName*/ ctx[14](/*cur*/ ctx[3]).toLowerCase()
+			: 'выбор') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t17, t17_value);
+
+			if (dirty[0] & /*title*/ 64 && div8_aria_label_value !== (div8_aria_label_value = /*strip*/ ctx[11](/*title*/ ctx[6]))) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "aria-label", div8_aria_label_value);
+			}
+		},
+		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div9);
+			if (if_block0) if_block0.d();
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d();
+			}
+
+			if (each_1_else) each_1_else.d();
+			if (if_block1) if_block1.d();
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+const error_handler = e => e.target.style.visibility = "hidden";
+
 function instance($$self, $$props, $$invalidate) {
+	let groupOf;
+	let groups;
+	let shown;
+	let cur;
+	let lack;
+	let $charMoney;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_6__.charMoney, $$value => $$invalidate(5, $charMoney = $$value));
 	let title = '', titleIcon = '', btn = '', elements = [], type = 0;
 
 	window.smOpen = (_title, _titleIcon, _btn, _json, _type = 0) => {
-		$$invalidate(0, title = _title);
-		$$invalidate(1, titleIcon = _titleIcon);
-		$$invalidate(2, btn = _btn);
-		$$invalidate(3, elements = JSON.parse(_json));
-		$$invalidate(4, type = _type);
+		$$invalidate(6, title = _title);
+		titleIcon = _titleIcon;
+		btn = _btn;
+		$$invalidate(18, elements = JSON.parse(_json));
+		$$invalidate(0, type = _type);
 	};
 
 	const configImages = [
@@ -71132,18 +71863,42 @@ function instance($$self, $$props, $$invalidate) {
 		}
 	];
 
+	// Картинка товара: предмет — по itemId (getPng), услуга (ItemId 0) — по имени из configImages
 	const getOtherImageUrl = name => {
-		let ind = configImages.findIndex(x => x.name === name);
-		let url = document.cloud + configImages[ind].url;
-		return url;
+		const ind = configImages.findIndex(x => x.name === name);
+		return ind === -1 ? "" : document.cloud + configImages[ind].url;
 	};
 
-	const getTypeName = type => {
-		if (!type) return `Купить`; else if (type == 1) return `Взять`; else return `Сдать`;
+	const imgOf = v => {
+		try {
+			return v.ItemId == 0
+			? getOtherImageUrl(v.Name)
+			: (0,_getPng_js__WEBPACK_IMPORTED_MODULE_9__.getPng)(v, json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_8__.itemsInfo[v.ItemId]);
+		} catch(e) {
+			return "";
+		}
+	};
+
+	const strip = t => String(t || "").replace(/<[^>]*>/g, "");
+	const priceNum = v => Number(String(v.Price || "").replace(/[^\d]+/g, "")) || 0;
+	const priceCur = v => String(v.Price || "").replace(/[0-9\s.,]+/g, "").trim() || "$";
+
+	const getTypeName = v => {
+		if (strip(v.Name).match(/Сдать/)) return "Сдать";
+		if (!type) return "Купить"; else if (type == 1) return "Взять";
+		return "Сдать";
+	};
+
+	let group = "Все";
+	let sel = -1;
+
+	const buy = () => {
+		if (cur) (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)('client.sm.click', cur.Id);
 	};
 
 	const HandleKeyDown = event => {
 		const { keyCode } = event;
+		if (keyCode === 13 && cur) buy();
 		if (keyCode !== 27) return;
 		ClickExit();
 	};
@@ -71152,26 +71907,75 @@ function instance($$self, $$props, $$invalidate) {
 		(0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)('client.sm.exit');
 	};
 
-	const click_handler = value => (0,api_rage__WEBPACK_IMPORTED_MODULE_2__.executeClient)('client.sm.click', value.Id);
+	const click_handler = g => $$invalidate(1, group = g);
+	const click_handler_1 = x => $$invalidate(2, sel = x.i);
+
+	const dblclick_handler = x => {
+		$$invalidate(2, sel = x.i);
+		buy();
+	};
+
+	$$self.$$.update = () => {
+		if ($$self.$$.dirty[0] & /*elements, groupOf*/ 262160) {
+			$: $$invalidate(9, groups = [...new Set(elements.map(groupOf))]);
+		}
+
+		if ($$self.$$.dirty[0] & /*elements*/ 262144) {
+			$: if (elements) {
+				$$invalidate(2, sel = -1);
+				$$invalidate(1, group = "Все");
+			}
+		}
+
+		if ($$self.$$.dirty[0] & /*elements, group, groupOf*/ 262162) {
+			$: $$invalidate(8, shown = elements.map((v, i) => ({ v, i })).filter(x => group === "Все" || groupOf(x.v) === group));
+		}
+
+		if ($$self.$$.dirty[0] & /*sel, elements*/ 262148) {
+			$: $$invalidate(3, cur = sel >= 0 ? elements[sel] : null);
+		}
+
+		if ($$self.$$.dirty[0] & /*cur, type, $charMoney*/ 41) {
+			$: $$invalidate(7, lack = cur && !type && priceCur(cur) === "$" && priceNum(cur) > ($charMoney || 0)
+			? priceNum(cur) - ($charMoney || 0)
+			: 0);
+		}
+	};
+
+	$: $$invalidate(4, groupOf = v => v.ItemId == 0
+	? "Услуги"
+	: json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_8__.itemsInfo[v.ItemId] && json_itemsInfo_js__WEBPACK_IMPORTED_MODULE_8__.itemsInfo[v.ItemId].Type || "Разное");
 
 	return [
-		title,
-		titleIcon,
-		btn,
-		elements,
 		type,
-		getOtherImageUrl,
+		group,
+		sel,
+		cur,
+		groupOf,
+		$charMoney,
+		title,
+		lack,
+		shown,
+		groups,
+		imgOf,
+		strip,
+		priceNum,
+		priceCur,
 		getTypeName,
+		buy,
 		HandleKeyDown,
 		ClickExit,
-		click_handler
+		elements,
+		click_handler,
+		click_handler_1,
+		dblclick_handler
 	];
 }
 
 class Menu extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {
 	constructor(options) {
 		super();
-		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {});
+		(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.init)(this, options, instance, create_fragment, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.safe_not_equal, {}, null, [-1, -1]);
 	}
 }
 
@@ -72499,8 +73303,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lang__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! lang */ "./lang/index.js");
 /* harmony import */ var _assets_js_weaponsinfo__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./assets/js/weaponsinfo */ "./src/views/business/weaponshop/assets/js/weaponsinfo.js");
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
-/* harmony import */ var _assets_sass_weaponshop_sass__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./assets/sass/weaponshop.sass */ "./src/views/business/weaponshop/assets/sass/weaponshop.sass");
-/* harmony import */ var _assets_sass_weaponshop_sass__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_assets_sass_weaponshop_sass__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @/ui/ds/tokens.css */ "./src/ui/ds/tokens.css");
+/* harmony import */ var _ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_tokens_css__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @/ui/ds/store-ds.scss */ "./src/ui/ds/store-ds.scss");
+/* harmony import */ var _ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_ui_ds_store_ds_scss__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var _weapon_ds_scss__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./weapon-ds.scss */ "./src/views/business/weaponshop/weapon-ds.scss");
+/* harmony import */ var _weapon_ds_scss__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_weapon_ds_scss__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var _weapon_icons_css__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./weapon-icons.css */ "./src/views/business/weaponshop/weapon-icons.css");
+/* harmony import */ var _weapon_icons_css__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_weapon_icons_css__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var store_chars__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! store/chars */ "./src/store/chars.js");
 /* src\views\business\weaponshop\index.svelte generated by Svelte v3.59.2 */
 
 
@@ -72511,96 +73322,255 @@ const { window: window_1 } = svelte_internal__WEBPACK_IMPORTED_MODULE_0__.global
 
 
 
-function get_each_context_1(ctx, list, i) {
-	const child_ctx = ctx.slice();
-	child_ctx[40] = list[i];
-	child_ctx[39] = i;
-	return child_ctx;
-}
+
+
+
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[37] = list[i];
-	child_ctx[39] = i;
+	child_ctx[40] = list[i];
+	return child_ctx;
+}
+
+function get_each_context_1(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[43] = list[i];
 	return child_ctx;
 }
 
 function get_each_context_3(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[42] = list[i];
-	child_ctx[39] = i;
+	child_ctx[49] = list[i];
+	child_ctx[51] = i;
 	return child_ctx;
 }
 
 function get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[42] = list[i];
-	child_ctx[39] = i;
+	child_ctx[46] = list[i];
 	return child_ctx;
 }
 
-// (203:16) {:else}
-function create_else_block_5(ctx) {
-	let div;
-	let mounted;
-	let dispose;
+function get_each_context_5(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[52] = list[i];
+	child_ctx[51] = i;
+	return child_ctx;
+}
+
+function get_each_context_4(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[52] = list[i];
+	return child_ctx;
+}
+
+// (210:12) {:else}
+function create_else_block_3(ctx) {
+	let each_1_anchor;
+	let each_value_5 = /*category*/ ctx[15];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_5.length; i += 1) {
+		each_blocks[i] = create_each_block_5(get_each_context_5(ctx, each_value_5, i));
+	}
 
 	return {
 		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Выйти')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "btn red");
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			each_1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(target, anchor);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, each_1_anchor, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*activeWeaponCategory, onClickWeaponCategory, category*/ 2129924) {
+				each_value_5 = /*category*/ ctx[15];
+				let i;
+
+				for (i = 0; i < each_value_5.length; i += 1) {
+					const child_ctx = get_each_context_5(ctx, each_value_5, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_5(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(each_1_anchor.parentNode, each_1_anchor);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_5.length;
+			}
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(each_1_anchor);
+		}
+	};
+}
+
+// (208:12) {#if ctypes.length}
+function create_if_block_4(ctx) {
+	let each_1_anchor;
+	let each_value_4 = /*ctypes*/ ctx[7];
+	let each_blocks = [];
+
+	for (let i = 0; i < each_value_4.length; i += 1) {
+		each_blocks[i] = create_each_block_4(get_each_context_4(ctx, each_value_4, i));
+	}
+
+	return {
+		c() {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			each_1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+		},
+		m(target, anchor) {
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(target, anchor);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, each_1_anchor, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*activeComponentCategory, ctypes, onClickComponentCategory, CTYPE_NAME*/ 8454784) {
+				each_value_4 = /*ctypes*/ ctx[7];
+				let i;
+
+				for (i = 0; i < each_value_4.length; i += 1) {
+					const child_ctx = get_each_context_4(ctx, each_value_4, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block_4(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(each_1_anchor.parentNode, each_1_anchor);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value_4.length;
+			}
+		},
+		d(detaching) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(each_1_anchor);
+		}
+	};
+}
+
+// (211:16) {#each category as value, index}
+function create_each_block_5(ctx) {
+	let button;
+	let t_value = /*value*/ ctx[52] + "";
+	let t;
+	let mounted;
+	let dispose;
+
+	function click_handler_1() {
+		return /*click_handler_1*/ ctx[32](/*index*/ ctx[51]);
+	}
+
+	return {
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeWeaponCategory*/ ctx[2] === /*index*/ ctx[51]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*onExit*/ ctx[24]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_1);
 				mounted = true;
 			}
 		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (dirty[0] & /*activeWeaponCategory*/ 4) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeWeaponCategory*/ ctx[2] === /*index*/ ctx[51]);
+			}
+		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-// (201:16) {#if (ctypes.length)}
-function create_if_block_6(ctx) {
-	let div;
+// (209:16) {#each ctypes as value}
+function create_each_block_4(ctx) {
+	let button;
+	let t_value = (/*CTYPE_NAME*/ ctx[16][/*value*/ ctx[52]] || 'Модуль') + "";
+	let t;
 	let mounted;
 	let dispose;
 
+	function click_handler() {
+		return /*click_handler*/ ctx[31](/*value*/ ctx[52]);
+	}
+
 	return {
 		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Назад')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "btn blue");
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeComponentCategory*/ ctx[9] === /*value*/ ctx[52]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div, "click", /*onBack*/ ctx[27]);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler);
 				mounted = true;
 			}
 		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+			if (dirty[0] & /*ctypes*/ 128 && t_value !== (t_value = (/*CTYPE_NAME*/ ctx[16][/*value*/ ctx[52]] || 'Модуль') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t, t_value);
+
+			if (dirty[0] & /*activeComponentCategory, ctypes*/ 640) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeComponentCategory*/ ctx[9] === /*value*/ ctx[52]);
+			}
+		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-// (216:8) {:else}
-function create_else_block_4(ctx) {
-	let ul;
-	let each_value_3 = /*category*/ ctx[13];
+// (225:12) {:else}
+function create_else_block_2(ctx) {
+	let each_1_anchor;
+	let each_value_3 = /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]] || [];
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value_3.length; i += 1) {
@@ -72609,26 +73579,24 @@ function create_else_block_4(ctx) {
 
 	return {
 		c() {
-			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "main");
+			each_1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
-
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(ul, null);
+					each_blocks[i].m(target, anchor);
 				}
 			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, each_1_anchor, anchor);
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*activeWeaponCategory, onClickWeaponCategory, category*/ 139268) {
-				each_value_3 = /*category*/ ctx[13];
+			if (dirty[0] & /*activeWeaponId, onClickWeapon, weapons, activeWeaponCategory, category*/ 4227094) {
+				each_value_3 = /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]] || [];
 				let i;
 
 				for (i = 0; i < each_value_3.length; i += 1) {
@@ -72639,7 +73607,7 @@ function create_else_block_4(ctx) {
 					} else {
 						each_blocks[i] = create_each_block_3(child_ctx);
 						each_blocks[i].c();
-						each_blocks[i].m(ul, null);
+						each_blocks[i].m(each_1_anchor.parentNode, each_1_anchor);
 					}
 				}
 
@@ -72651,210 +73619,363 @@ function create_else_block_4(ctx) {
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(each_1_anchor);
 		}
 	};
 }
 
-// (210:8) {#if (ctypes.length)}
-function create_if_block_5(ctx) {
-	let ul;
-	let each_value_2 = /*ctypes*/ ctx[6];
+// (215:12) {#if ctypes.length}
+function create_if_block_3(ctx) {
 	let each_blocks = [];
+	let each_1_lookup = new Map();
+	let each_1_anchor;
+	let each_value_2 = /*components*/ ctx[6].map(func).filter(/*func_1*/ ctx[33]);
+	const get_key = ctx => /*x*/ ctx[46].i;
 
 	for (let i = 0; i < each_value_2.length; i += 1) {
-		each_blocks[i] = create_each_block_2(get_each_context_2(ctx, each_value_2, i));
+		let child_ctx = get_each_context_2(ctx, each_value_2, i);
+		let key = get_key(child_ctx);
+		each_1_lookup.set(key, each_blocks[i] = create_each_block_2(key, child_ctx));
+	}
+
+	let each_1_else = null;
+
+	if (!each_value_2.length) {
+		each_1_else = create_else_block_1(ctx);
 	}
 
 	return {
 		c() {
-			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "main");
+			each_1_anchor = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.empty)();
+
+			if (each_1_else) {
+				each_1_else.c();
+			}
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
-
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(ul, null);
+					each_blocks[i].m(target, anchor);
 				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, each_1_anchor, anchor);
+
+			if (each_1_else) {
+				each_1_else.m(target, anchor);
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*activeComponentCategory, ctypes, onClickComponentCategory, wComponentsType*/ 528704) {
-				each_value_2 = /*ctypes*/ ctx[6];
-				let i;
+			if (dirty[0] & /*activeComponentId, components, activeComponentCategory, onClickComponent, CTYPE_NAME, wComponentsType*/ 16859968) {
+				each_value_2 = /*components*/ ctx[6].map(func).filter(/*func_1*/ ctx[33]);
+				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value_2, each_1_lookup, each_1_anchor.parentNode, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_block, create_each_block_2, each_1_anchor, get_each_context_2);
 
-				for (i = 0; i < each_value_2.length; i += 1) {
-					const child_ctx = get_each_context_2(ctx, each_value_2, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block_2(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(ul, null);
-					}
+				if (!each_value_2.length && each_1_else) {
+					each_1_else.p(ctx, dirty);
+				} else if (!each_value_2.length) {
+					each_1_else = create_else_block_1(ctx);
+					each_1_else.c();
+					each_1_else.m(each_1_anchor.parentNode, each_1_anchor);
+				} else if (each_1_else) {
+					each_1_else.d(1);
+					each_1_else = null;
 				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value_2.length;
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].d(detaching);
+			}
+
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(each_1_anchor);
+			if (each_1_else) each_1_else.d(detaching);
 		}
 	};
 }
 
-// (218:12) {#each category as value, index}
+// (226:16) {#each (weapons[activeWeaponCategory] || []) as w, index}
 function create_each_block_3(ctx) {
-	let li;
-	let raw_value = /*value*/ ctx[42] + "";
-	let li_key_value;
-	let li_class_value;
+	let button;
+	let span1;
+	let span0;
+	let span0_class_value;
+	let t0;
+	let span2;
+	let b;
+	let raw_value = /*w*/ ctx[49].Name + "";
+	let small;
+	let t1_value = /*category*/ ctx[15][/*activeWeaponCategory*/ ctx[2]] + "";
+	let t1;
+	let t2;
+	let span3;
+	let t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*w*/ ctx[49].Mats) + "";
+	let t3;
+	let t4;
+	let t5;
 	let mounted;
 	let dispose;
 
-	function click_handler_1() {
-		return /*click_handler_1*/ ctx[30](/*index*/ ctx[39]);
+	function click_handler_3() {
+		return /*click_handler_3*/ ctx[35](/*index*/ ctx[51]);
 	}
 
 	return {
 		c() {
-			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "key", li_key_value = /*index*/ ctx[39]);
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value = "main-small" + (/*activeWeaponCategory*/ ctx[2] === /*index*/ ctx[39]
-			? " active"
-			: ""));
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value = "wp-ic " + /*w*/ ctx[49].Icon);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "spr__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "spr__m");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "spr__p");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "spr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeWeaponId*/ ctx[1] === /*index*/ ctx[51]);
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
-			li.innerHTML = raw_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, b);
+			b.innerHTML = raw_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, small);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t5);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li, "click", click_handler_1);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_3);
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*activeWeaponCategory*/ 4 && li_class_value !== (li_class_value = "main-small" + (/*activeWeaponCategory*/ ctx[2] === /*index*/ ctx[39]
-			? " active"
-			: ""))) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value);
+			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && span0_class_value !== (span0_class_value = "wp-ic " + /*w*/ ctx[49].Icon)) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value);
+			}
+
+			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && raw_value !== (raw_value = /*w*/ ctx[49].Name + "")) b.innerHTML = raw_value;;
+			if (dirty[0] & /*activeWeaponCategory*/ 4 && t1_value !== (t1_value = /*category*/ ctx[15][/*activeWeaponCategory*/ ctx[2]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && t3_value !== (t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*w*/ ctx[49].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (dirty[0] & /*activeWeaponId*/ 2) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeWeaponId*/ ctx[1] === /*index*/ ctx[51]);
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-// (212:12) {#each ctypes as value, index}
-function create_each_block_2(ctx) {
-	let li;
-	let span;
-	let span_class_value;
-	let li_key_value;
-	let li_class_value;
-	let mounted;
-	let dispose;
-
-	function click_handler() {
-		return /*click_handler*/ ctx[29](/*value*/ ctx[42]);
-	}
+// (222:16) {:else}
+function create_else_block_1(ctx) {
+	let div;
 
 	return {
 		c() {
-			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value = `${/*wComponentsType*/ ctx[12][/*value*/ ctx[42]]} iconData`);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "key", li_key_value = /*index*/ ctx[39]);
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value = "main-icon" + (/*activeComponentCategory*/ ctx[8] === /*value*/ ctx[42]
-			? " active"
-			: ""));
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div.innerHTML = `<span class="sst__i"><i class="ic ic-crosshair" aria-hidden="true"></i></span><b>Нет модулей</b><span>Для этого оружия модули не продаются.</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "sst");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+		},
+		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+		}
+	};
+}
+
+// (216:16) {#each components.map((c, i) => ({ c, i })).filter(x => x.c.type == activeComponentCategory) as x (x.i)}
+function create_each_block_2(key_1, ctx) {
+	let button;
+	let span1;
+	let span0;
+	let span0_class_value;
+	let t0;
+	let span2;
+	let b;
+	let raw_value = /*x*/ ctx[46].c.Name + "";
+	let small;
+	let t1_value = (/*CTYPE_NAME*/ ctx[16][/*x*/ ctx[46].c.type] || 'Модуль') + "";
+	let t1;
+	let t2;
+	let span3;
+	let t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*x*/ ctx[46].c.Mats) + "";
+	let t3;
+	let t4;
+	let t5;
+	let mounted;
+	let dispose;
+
+	function click_handler_2() {
+		return /*click_handler_2*/ ctx[34](/*x*/ ctx[46]);
+	}
+
+	return {
+		key: key_1,
+		first: null,
+		c() {
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value = "wp-ic " + /*wComponentsType*/ ctx[14][/*activeComponentCategory*/ ctx[9]]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "spr__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "spr__m");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span3, "class", "spr__p");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "spr");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeComponentId*/ ctx[8] === /*x*/ ctx[46].i);
+			this.first = button;
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, button, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, b);
+			b.innerHTML = raw_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span2, small);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, span3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span3, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t5);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li, "click", click_handler);
+				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", click_handler_2);
 				mounted = true;
 			}
 		},
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (dirty[0] & /*ctypes*/ 64 && span_class_value !== (span_class_value = `${/*wComponentsType*/ ctx[12][/*value*/ ctx[42]]} iconData`)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span, "class", span_class_value);
+			if (dirty[0] & /*activeComponentCategory*/ 512 && span0_class_value !== (span0_class_value = "wp-ic " + /*wComponentsType*/ ctx[14][/*activeComponentCategory*/ ctx[9]])) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value);
 			}
 
-			if (dirty[0] & /*activeComponentCategory, ctypes*/ 320 && li_class_value !== (li_class_value = "main-icon" + (/*activeComponentCategory*/ ctx[8] === /*value*/ ctx[42]
-			? " active"
-			: ""))) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value);
+			if (dirty[0] & /*components, activeComponentCategory*/ 576 && raw_value !== (raw_value = /*x*/ ctx[46].c.Name + "")) b.innerHTML = raw_value;;
+			if (dirty[0] & /*components, activeComponentCategory*/ 576 && t1_value !== (t1_value = (/*CTYPE_NAME*/ ctx[16][/*x*/ ctx[46].c.type] || 'Модуль') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
+			if (dirty[0] & /*components, activeComponentCategory*/ 576 && t3_value !== (t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*x*/ ctx[46].c.Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (dirty[0] & /*activeComponentId, components, activeComponentCategory*/ 832) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(button, "is-on", /*activeComponentId*/ ctx[8] === /*x*/ ctx[46].i);
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(button);
 			mounted = false;
 			dispose();
 		}
 	};
 }
 
-// (240:16) {:else}
-function create_else_block_2(ctx) {
-	let ul;
-	let each_value_1 = new Array(/*getLengthFix*/ ctx[25](/*weapons*/ ctx[4].length)).fill(0);
+// (240:86) {#each [0, 1, 2, 3, 4] as k}
+function create_each_block_1(ctx) {
+	let i;
+
+	return {
+		c() {
+			i = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(i, "on", /*activeWeaponInfo*/ ctx[11] && /*k*/ ctx[43] < /*activeWeaponInfo*/ ctx[11][/*st*/ ctx[40][1]]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, i, anchor);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*activeWeaponInfo, STATS*/ 133120) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(i, "on", /*activeWeaponInfo*/ ctx[11] && /*k*/ ctx[43] < /*activeWeaponInfo*/ ctx[11][/*st*/ ctx[40][1]]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(i);
+		}
+	};
+}
+
+// (239:20) {#each STATS as st}
+function create_each_block(ctx) {
+	let div;
+	let span0;
+	let t_value = /*st*/ ctx[40][0] + "";
+	let t;
+	let span1;
+	let each_value_1 = [0, 1, 2, 3, 4];
 	let each_blocks = [];
 
-	for (let i = 0; i < each_value_1.length; i += 1) {
+	for (let i = 0; i < 5; i += 1) {
 		each_blocks[i] = create_each_block_1(get_each_context_1(ctx, each_value_1, i));
 	}
 
 	return {
 		c() {
-			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t_value);
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 
-			for (let i = 0; i < each_blocks.length; i += 1) {
+			for (let i = 0; i < 5; i += 1) {
 				each_blocks[i].c();
 			}
 
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "items");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "wp-bar");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "wp-stat");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span1);
 
-			for (let i = 0; i < each_blocks.length; i += 1) {
+			for (let i = 0; i < 5; i += 1) {
 				if (each_blocks[i]) {
-					each_blocks[i].m(ul, null);
+					each_blocks[i].m(span1, null);
 				}
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*weapons, activeWeaponCategory, activeWeaponId, onClickWeapon*/ 262166) {
-				each_value_1 = new Array(/*getLengthFix*/ ctx[25](/*weapons*/ ctx[4].length)).fill(0);
+			if (dirty[0] & /*activeWeaponInfo, STATS*/ 133120) {
+				each_value_1 = [0, 1, 2, 3, 4];
 				let i;
 
-				for (i = 0; i < each_value_1.length; i += 1) {
+				for (i = 0; i < 5; i += 1) {
 					const child_ctx = get_each_context_1(ctx, each_value_1, i);
 
 					if (each_blocks[i]) {
@@ -72862,1040 +73983,615 @@ function create_else_block_2(ctx) {
 					} else {
 						each_blocks[i] = create_each_block_1(child_ctx);
 						each_blocks[i].c();
-						each_blocks[i].m(ul, null);
+						each_blocks[i].m(span1, null);
 					}
 				}
 
-				for (; i < each_blocks.length; i += 1) {
+				for (; i < 5; i += 1) {
 					each_blocks[i].d(1);
 				}
-
-				each_blocks.length = each_value_1.length;
 			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
 		}
 	};
 }
 
-// (226:12) {#if (ctypes.length)}
+// (245:12) {#if !ctypes.length}
 function create_if_block_2(ctx) {
-	let ul;
-	let each_value = /*getLengthFixToComponents*/ ctx[26](/*activeComponentCategory*/ ctx[8]);
-	let each_blocks = [];
-
-	for (let i = 0; i < each_value.length; i += 1) {
-		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
-	}
-
-	return {
-		c() {
-			ul = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				each_blocks[i].c();
-			}
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(ul, "class", "items");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, ul, anchor);
-
-			for (let i = 0; i < each_blocks.length; i += 1) {
-				if (each_blocks[i]) {
-					each_blocks[i].m(ul, null);
-				}
-			}
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*getLengthFixToComponents, activeComponentCategory, activeComponentId, onClickComponent, wComponentsType*/ 68161920) {
-				each_value = /*getLengthFixToComponents*/ ctx[26](/*activeComponentCategory*/ ctx[8]);
-				let i;
-
-				for (i = 0; i < each_value.length; i += 1) {
-					const child_ctx = get_each_context(ctx, each_value, i);
-
-					if (each_blocks[i]) {
-						each_blocks[i].p(child_ctx, dirty);
-					} else {
-						each_blocks[i] = create_each_block(child_ctx);
-						each_blocks[i].c();
-						each_blocks[i].m(ul, null);
-					}
-				}
-
-				for (; i < each_blocks.length; i += 1) {
-					each_blocks[i].d(1);
-				}
-
-				each_blocks.length = each_value.length;
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(ul);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
-		}
-	};
-}
-
-// (248:24) {:else}
-function create_else_block_3(ctx) {
-	let div;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Пусто')}`;
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (244:24) {#if weapons[activeWeaponCategory][index]}
-function create_if_block_4(ctx) {
-	let div4;
-	let div2;
 	let div0;
-	let raw_value = /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]].Name + "";
-	let div1;
-	let t0;
 	let span0;
-	let span0_class_value;
-	let t1;
-	let div3;
 	let span1;
-	let t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]].Mats) + "";
-	let t3;
-	let div3_class_value;
-
-	return {
-		c() {
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "$";
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "item-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value = "item-img " + /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]].Icon);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", div3_class_value =  true ? 'price' : 0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "box");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			div0.innerHTML = raw_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && raw_value !== (raw_value = /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]].Name + "")) div0.innerHTML = raw_value;;
-
-			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && span0_class_value !== (span0_class_value = "item-img " + /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]].Icon)) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value);
-			}
-
-			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && t3_value !== (t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
-		}
-	};
-}
-
-// (242:20) {#each new Array(getLengthFix (weapons.length)).fill(0) as _, index}
-function create_each_block_1(ctx) {
-	let li;
-	let t;
-	let li_class_value;
-	let mounted;
-	let dispose;
-
-	function select_block_type_4(ctx, dirty) {
-		if (/*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]]) return create_if_block_4;
-		return create_else_block_3;
-	}
-
-	let current_block_type = select_block_type_4(ctx, [-1, -1]);
-	let if_block = current_block_type(ctx);
-
-	function click_handler_3() {
-		return /*click_handler_3*/ ctx[32](/*index*/ ctx[39]);
-	}
-
-	return {
-		c() {
-			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			if_block.c();
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value = /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]]
-			? 'item'
-			: 'empty');
-
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "active", /*activeWeaponId*/ ctx[1] === /*index*/ ctx[39]);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
-			if_block.m(li, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li, "click", function () {
-					if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]]
-					? click_handler_3
-					: null)) (/*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]]
-					? click_handler_3
-					: null).apply(this, arguments);
-				});
-
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-
-			if (current_block_type === (current_block_type = select_block_type_4(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
-			} else {
-				if_block.d(1);
-				if_block = current_block_type(ctx);
-
-				if (if_block) {
-					if_block.c();
-					if_block.m(li, t);
-				}
-			}
-
-			if (dirty[0] & /*weapons, activeWeaponCategory*/ 20 && li_class_value !== (li_class_value = /*weapons*/ ctx[4][/*activeWeaponCategory*/ ctx[2]][/*index*/ ctx[39]]
-			? 'item'
-			: 'empty')) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value);
-			}
-
-			if (dirty[0] & /*weapons, activeWeaponCategory, activeWeaponId*/ 22) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "active", /*activeWeaponId*/ ctx[1] === /*index*/ ctx[39]);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
-			if_block.d();
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (234:24) {:else}
-function create_else_block_1(ctx) {
-	let div;
-
-	return {
-		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Пусто')}`;
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-		},
-		p: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
-		}
-	};
-}
-
-// (230:24) {#if item != 0}
-function create_if_block_3(ctx) {
-	let div4;
-	let div2;
-	let div0;
-	let raw_value = /*item*/ ctx[37].Name + "";
-	let div1;
-	let t0;
-	let span0;
-	let span0_class_value;
 	let t1;
-	let div3;
-	let span1;
-	let t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*item*/ ctx[37].Mats) + "";
-	let t3;
-	let div3_class_value;
-
-	return {
-		c() {
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = "$";
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "item-title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value = "item-img " + /*wComponentsType*/ ctx[12][/*activeComponentCategory*/ ctx[8]]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", div3_class_value =  true ? 'price' : 0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "box");
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div4, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div0);
-			div0.innerHTML = raw_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t3);
-		},
-		p(ctx, dirty) {
-			if (dirty[0] & /*activeComponentCategory*/ 256 && raw_value !== (raw_value = /*item*/ ctx[37].Name + "")) div0.innerHTML = raw_value;;
-
-			if (dirty[0] & /*activeComponentCategory*/ 256 && span0_class_value !== (span0_class_value = "item-img " + /*wComponentsType*/ ctx[12][/*activeComponentCategory*/ ctx[8]])) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", span0_class_value);
-			}
-
-			if (dirty[0] & /*activeComponentCategory*/ 256 && t3_value !== (t3_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*item*/ ctx[37].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div4);
-		}
-	};
-}
-
-// (228:20) {#each getLengthFixToComponents(activeComponentCategory) as item, index}
-function create_each_block(ctx) {
-	let li;
-	let t;
-	let li_class_value;
-	let li_key_value;
-	let mounted;
-	let dispose;
-
-	function select_block_type_3(ctx, dirty) {
-		if (/*item*/ ctx[37] != 0) return create_if_block_3;
-		return create_else_block_1;
-	}
-
-	let current_block_type = select_block_type_3(ctx, [-1, -1]);
-	let if_block = current_block_type(ctx);
-
-	function click_handler_2() {
-		return /*click_handler_2*/ ctx[31](/*item*/ ctx[37]);
-	}
-
-	return {
-		c() {
-			li = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("li");
-			if_block.c();
-			t = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value = /*item*/ ctx[37] != 0 ? 'item' : 'empty');
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "key", li_key_value = /*index*/ ctx[39]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "active", /*item*/ ctx[37] && /*activeComponentId*/ ctx[7] === /*item*/ ctx[37].index);
-		},
-		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, li, anchor);
-			if_block.m(li, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(li, t);
-
-			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(li, "click", function () {
-					if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*item*/ ctx[37] != 0 ? click_handler_2 : null)) (/*item*/ ctx[37] != 0 ? click_handler_2 : null).apply(this, arguments);
-				});
-
-				mounted = true;
-			}
-		},
-		p(new_ctx, dirty) {
-			ctx = new_ctx;
-
-			if (current_block_type === (current_block_type = select_block_type_3(ctx, dirty)) && if_block) {
-				if_block.p(ctx, dirty);
-			} else {
-				if_block.d(1);
-				if_block = current_block_type(ctx);
-
-				if (if_block) {
-					if_block.c();
-					if_block.m(li, t);
-				}
-			}
-
-			if (dirty[0] & /*activeComponentCategory*/ 256 && li_class_value !== (li_class_value = /*item*/ ctx[37] != 0 ? 'item' : 'empty')) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(li, "class", li_class_value);
-			}
-
-			if (dirty[0] & /*activeComponentCategory, getLengthFixToComponents, activeComponentCategory, activeComponentId*/ 67109248) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(li, "active", /*item*/ ctx[37] && /*activeComponentId*/ ctx[7] === /*item*/ ctx[37].index);
-			}
-		},
-		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(li);
-			if_block.d();
-			mounted = false;
-			dispose();
-		}
-	};
-}
-
-// (290:16) {:else}
-function create_else_block(ctx) {
-	let div14;
-	let div4;
-	let div0;
-	let span0;
-	let t1;
-	let ul0;
-
-	let raw0_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].damage
-	: 0) + "";
-
+	let t2_value = /*ammo*/ ctx[5][/*activeWeaponCategory*/ ctx[2]] + "";
 	let t2;
-	let div1;
-	let span1;
+	let t3;
 	let t4;
-	let ul1;
-
-	let raw1_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].ratefire
-	: 0) + "";
-
-	let t5;
-	let div2;
-	let span2;
-	let t7;
-	let ul2;
-
-	let raw2_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].accuracy
-	: 0) + "";
-
-	let t8;
-	let div3;
-	let span3;
-	let t10;
-	let ul3;
-
-	let raw3_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].range
-	: 0) + "";
-
-	let t11;
-	let div6;
-	let div5;
-	let span4;
-	let t12_value = /*selectIWeapon*/ ctx[9].Name + "";
-	let t12;
-	let t13;
-	let p;
-
-	let t14_value = (/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].desc
-	: "Нет") + "";
-
-	let t14;
-	let t15;
-	let div8;
-	let div7;
-	let t16_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Купить патроны') + "";
-	let t16;
-	let t17;
-	let span5;
-	let t18;
-	let t19_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'патрон') + "";
-	let t19;
-	let t20;
-	let t21_value = /*ammo*/ ctx[5][/*activeWeaponCategory*/ ctx[2]] + "";
-	let t21;
-	let t22;
-	let t23;
-	let t24;
-	let div10;
+	let div1;
 	let input;
-	let t25;
-	let div9;
-	let t27;
-	let div13;
-	let div11;
-	let t28_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Купить за') + "";
-	let t28;
-	let t29;
-	let t30_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*selectIWeapon*/ ctx[9].Mats) + "";
-	let t30;
-	let t31;
-	let t32;
-	let div12;
+	let input_value_value;
+	let input_placeholder_value;
+	let t5;
+	let button;
+
+	let t6_value = (/*sumAmmo*/ ctx[0] > 0
+	? `Купить · ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*sumAmmo*/ ctx[0])} $`
+	: 'Купить') + "";
+
+	let t6;
+	let button_disabled_value;
 	let mounted;
 	let dispose;
-	let if_block = /*sumAmmo*/ ctx[0] > 0 && create_if_block_1(ctx);
 
 	return {
 		c() {
-			div14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Урон')}`;
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0.textContent = "Патроны";
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Скорострельность')}`;
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("1 шт. = ");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Точность')}`;
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Дальность')}`;
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t12_value);
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t14_value);
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t18 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("1 ");
-			t19 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t19_value);
-			t20 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" = ");
-			t21 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t21_value);
-			t22 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("$");
-			t23 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			if (if_block) if_block.c();
-			t24 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			input = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("input");
-			t25 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div9.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Купить')}`;
-			t27 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t28 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t28_value);
-			t29 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t30 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t30_value);
-			t31 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("$");
-			t32 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div12.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Модификации')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "specification");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "title x2");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "title x3");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "class", "input");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", "Введите кол-во патронов");
+			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "spl");
+			input.value = input_value_value = /*cntAmmo*/ ctx[3] || '';
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", input_placeholder_value = "Сколько патронов (до " + /*maxAmmo*/ ctx[18][/*activeWeaponCategory*/ ctx[2]] + ")");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "maxlength", "6");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "butammo");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "inputblock");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "btn white");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div11, "width", "58%");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "btn min blue");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div12, "width", "38%");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div13, "class", "box-btn");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div14, "class", "c");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "aria-label", "Количество патронов");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "sbt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			button.disabled = button_disabled_value = !/*cntAmmo*/ ctx[3];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "wp-ammo");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div14, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, ul0);
-			ul0.innerHTML = raw0_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, ul1);
-			ul1.innerHTML = raw1_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, ul2);
-			ul2.innerHTML = raw2_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, ul3);
-			ul3.innerHTML = raw3_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span4, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, p);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(p, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t17);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, span5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t18);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t19);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t20);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t21);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span5, t22);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t23);
-			if (if_block) if_block.m(div8, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t24);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, input);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*cntAmmo*/ ctx[3]);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t25);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, t27);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div14, div13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t28);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t29);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t30);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t31);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, t32);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div13, div12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t4, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, input);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, t6);
 
 			if (!mounted) {
 				dispose = [
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_input_handler*/ ctx[33]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[34]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div9, "click", /*onBuyAmmo*/ ctx[22]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div11, "click", /*onBuy*/ ctx[21]),
-					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div12, "click", /*onSelectComponent*/ ctx[16])
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(input, "input", /*input_handler*/ ctx[36]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", /*onBuyAmmo*/ ctx[26])
 				];
 
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw0_value !== (raw0_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].damage
-			: 0) + "")) ul0.innerHTML = raw0_value;;
+			if (dirty[0] & /*ammo, activeWeaponCategory*/ 36 && t2_value !== (t2_value = /*ammo*/ ctx[5][/*activeWeaponCategory*/ ctx[2]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
 
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw1_value !== (raw1_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].ratefire
-			: 0) + "")) ul1.innerHTML = raw1_value;;
-
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw2_value !== (raw2_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].accuracy
-			: 0) + "")) ul2.innerHTML = raw2_value;;
-
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw3_value !== (raw3_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].range
-			: 0) + "")) ul3.innerHTML = raw3_value;;
-
-			if (dirty[0] & /*selectIWeapon*/ 512 && t12_value !== (t12_value = /*selectIWeapon*/ ctx[9].Name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t12, t12_value);
-
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && t14_value !== (t14_value = (/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].desc
-			: "Нет") + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t14, t14_value);
-
-			if (dirty[0] & /*ammo, activeWeaponCategory*/ 36 && t21_value !== (t21_value = /*ammo*/ ctx[5][/*activeWeaponCategory*/ ctx[2]] + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t21, t21_value);
-
-			if (/*sumAmmo*/ ctx[0] > 0) {
-				if (if_block) {
-					if_block.p(ctx, dirty);
-				} else {
-					if_block = create_if_block_1(ctx);
-					if_block.c();
-					if_block.m(div8, null);
-				}
-			} else if (if_block) {
-				if_block.d(1);
-				if_block = null;
+			if (dirty[0] & /*cntAmmo*/ 8 && input_value_value !== (input_value_value = /*cntAmmo*/ ctx[3] || '') && input.value !== input_value_value) {
+				input.value = input_value_value;
 			}
 
-			if (dirty[0] & /*cntAmmo*/ 8 && input.value !== /*cntAmmo*/ ctx[3]) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_input_value)(input, /*cntAmmo*/ ctx[3]);
+			if (dirty[0] & /*activeWeaponCategory*/ 4 && input_placeholder_value !== (input_placeholder_value = "Сколько патронов (до " + /*maxAmmo*/ ctx[18][/*activeWeaponCategory*/ ctx[2]] + ")")) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(input, "placeholder", input_placeholder_value);
 			}
 
-			if (dirty[0] & /*selectIWeapon*/ 512 && t30_value !== (t30_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*selectIWeapon*/ ctx[9].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t30, t30_value);
+			if (dirty[0] & /*sumAmmo*/ 1 && t6_value !== (t6_value = (/*sumAmmo*/ ctx[0] > 0
+			? `Купить · ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*sumAmmo*/ ctx[0])} $`
+			: 'Купить') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+
+			if (dirty[0] & /*cntAmmo*/ 8 && button_disabled_value !== (button_disabled_value = !/*cntAmmo*/ ctx[3])) {
+				button.disabled = button_disabled_value;
+			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div14);
-			if (if_block) if_block.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t4);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
 			mounted = false;
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
-// (257:16) {#if (ctypes.length)}
-function create_if_block(ctx) {
-	let div8;
-	let div4;
+// (261:12) {:else}
+function create_else_block(ctx) {
 	let div0;
-	let span0;
+	let span;
+	let t0_value = /*selectIWeapon*/ ctx[10].Name + "";
+	let t0;
+	let b;
+	let t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*selectIWeapon*/ ctx[10].Mats) + "";
 	let t1;
-	let ul0;
-
-	let raw0_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].damage
-	: 0) + "";
-
 	let t2;
+	let t3;
 	let div1;
-	let span1;
-	let t4;
-	let ul1;
-
-	let raw1_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].ratefire
-	: 0) + "";
-
+	let button0;
 	let t5;
-	let div2;
-	let span2;
-	let t7;
-	let ul2;
+	let button1;
 
-	let raw2_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].accuracy
-	: 0) + "";
+	let t6_value = (/*selectIWeapon*/ ctx[10].Mats > /*$charMoney*/ ctx[13]
+	? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*selectIWeapon*/ ctx[10].Mats - /*$charMoney*/ ctx[13])} $`
+	: 'Купить оружие') + "";
 
-	let t8;
-	let div3;
-	let span3;
-	let t10;
-	let ul3;
-
-	let raw3_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-	? /*activeWeaponInfo*/ ctx[10].range
-	: 0) + "";
-
-	let t11;
-	let div6;
-	let div5;
-	let span4;
-	let raw4_value = /*activeComponentInfo*/ ctx[11].Name + "";
-	let t12;
-	let p;
-	let raw5_value = /*activeComponentInfo*/ ctx[11].Desc + "";
-	let t13;
-	let div7;
-	let t14_value = (0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Купить за') + "";
-	let t14;
-	let t15;
-	let t16_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*activeComponentInfo*/ ctx[11].Mats) + "";
-	let t16;
-	let t17;
+	let t6;
+	let button1_disabled_value;
 	let mounted;
 	let dispose;
 
 	return {
 		c() {
-			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Урон')}`;
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t1_value);
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Скорострельность')}`;
-			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button0.textContent = "Модули";
 			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span2.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Точность')}`;
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span3.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Дальность')}`;
-			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			ul3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("ul");
-			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
-			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t14_value);
-			t15 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t16_value);
-			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)("$");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "contein");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "specification");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "title x2");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "box-column");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "btn white");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "c");
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*selectIWeapon*/ ctx[10].Mats > /*$charMoney*/ ctx[13]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "sp__sum");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "sbt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "sbt sbt--pri");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			button1.disabled = button1_disabled_value = /*selectIWeapon*/ ctx[10].Mats > /*$charMoney*/ ctx[13];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "sp__btns");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div8, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, ul0);
-			ul0.innerHTML = raw0_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, ul1);
-			ul1.innerHTML = raw1_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span2);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, t7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, ul2);
-			ul2.innerHTML = raw2_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t8);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, span3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t10);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, ul3);
-			ul3.innerHTML = raw3_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t11);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, span4);
-			span4.innerHTML = raw4_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t12);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, p);
-			p.innerHTML = raw5_value;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t13);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t14);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t15);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t16);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div7, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, b);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t3, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t5);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t6);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(div7, "click", /*onBuyComponent*/ ctx[23]);
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*onSelectComponent*/ ctx[20]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*onBuy*/ ctx[25])
+				];
+
 				mounted = true;
 			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw0_value !== (raw0_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].damage
-			: 0) + "")) ul0.innerHTML = raw0_value;;
+			if (dirty[0] & /*selectIWeapon*/ 1024 && t0_value !== (t0_value = /*selectIWeapon*/ ctx[10].Name + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+			if (dirty[0] & /*selectIWeapon*/ 1024 && t1_value !== (t1_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*selectIWeapon*/ ctx[10].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t1, t1_value);
 
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw1_value !== (raw1_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].ratefire
-			: 0) + "")) ul1.innerHTML = raw1_value;;
+			if (dirty[0] & /*selectIWeapon, $charMoney*/ 9216) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*selectIWeapon*/ ctx[10].Mats > /*$charMoney*/ ctx[13]);
+			}
 
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw2_value !== (raw2_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].accuracy
-			: 0) + "")) ul2.innerHTML = raw2_value;;
+			if (dirty[0] & /*selectIWeapon, $charMoney*/ 9216 && t6_value !== (t6_value = (/*selectIWeapon*/ ctx[10].Mats > /*$charMoney*/ ctx[13]
+			? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*selectIWeapon*/ ctx[10].Mats - /*$charMoney*/ ctx[13])} $`
+			: 'Купить оружие') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
 
-			if (dirty[0] & /*activeWeaponInfo*/ 1024 && raw3_value !== (raw3_value = /*Specifications*/ ctx[15](/*activeWeaponInfo*/ ctx[10]
-			? /*activeWeaponInfo*/ ctx[10].range
-			: 0) + "")) ul3.innerHTML = raw3_value;;
-
-			if (dirty[0] & /*activeComponentInfo*/ 2048 && raw4_value !== (raw4_value = /*activeComponentInfo*/ ctx[11].Name + "")) span4.innerHTML = raw4_value;;
-			if (dirty[0] & /*activeComponentInfo*/ 2048 && raw5_value !== (raw5_value = /*activeComponentInfo*/ ctx[11].Desc + "")) p.innerHTML = raw5_value;;
-			if (dirty[0] & /*activeComponentInfo*/ 2048 && t16_value !== (t16_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*activeComponentInfo*/ ctx[11].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t16, t16_value);
+			if (dirty[0] & /*selectIWeapon, $charMoney*/ 9216 && button1_disabled_value !== (button1_disabled_value = /*selectIWeapon*/ ctx[10].Mats > /*$charMoney*/ ctx[13])) {
+				button1.disabled = button1_disabled_value;
+			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div8);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t3);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
 			mounted = false;
-			dispose();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
-// (320:24) {#if sumAmmo > 0}
-function create_if_block_1(ctx) {
-	let div;
-	let span0;
+// (255:12) {#if ctypes.length}
+function create_if_block(ctx) {
+	let div0;
+	let span;
+
+	let raw_value = (/*activeComponentInfo*/ ctx[12]
+	? /*activeComponentInfo*/ ctx[12].Name
+	: 'Выберите модуль') + "";
+
 	let t0;
-	let t1;
-	let b;
+	let div1;
+	let button0;
+	let t2;
+	let button1;
+
+	let t3_value = (/*activeComponentInfo*/ ctx[12] && /*activeComponentInfo*/ ctx[12].Mats > /*$charMoney*/ ctx[13]
+	? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*activeComponentInfo*/ ctx[12].Mats - /*$charMoney*/ ctx[13])} $`
+	: 'Купить модуль') + "";
+
 	let t3;
-	let span1;
+	let button1_disabled_value;
+	let mounted;
+	let dispose;
+	let if_block = /*activeComponentInfo*/ ctx[12] && create_if_block_1(ctx);
 
 	return {
 		c() {
-			div = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(/*sumAmmo*/ ctx[0]);
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
-			b.textContent = "$";
-			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
-			span1.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Цена')}`;
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "priceAmmo");
+			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			if (if_block) if_block.c();
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			button0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			button0.textContent = "Назад";
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t3_value);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "sp__sum");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "class", "sbt");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button0, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "class", "sbt sbt--pri");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button1, "type", "button");
+			button1.disabled = button1_disabled_value = !/*activeComponentInfo*/ ctx[12] || /*activeComponentInfo*/ ctx[12].Mats > /*$charMoney*/ ctx[13];
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "sp__btns");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(span0, b);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, t3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, span);
+			span.innerHTML = raw_value;
+			if (if_block) if_block.m(div0, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, t0, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div1, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button1, t3);
+
+			if (!mounted) {
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button0, "click", /*onBack*/ ctx[29]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button1, "click", /*onBuyComponent*/ ctx[27])
+				];
+
+				mounted = true;
+			}
 		},
 		p(ctx, dirty) {
-			if (dirty[0] & /*sumAmmo*/ 1) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, /*sumAmmo*/ ctx[0]);
+			if (dirty[0] & /*activeComponentInfo*/ 4096 && raw_value !== (raw_value = (/*activeComponentInfo*/ ctx[12]
+			? /*activeComponentInfo*/ ctx[12].Name
+			: 'Выберите модуль') + "")) span.innerHTML = raw_value;;
+
+			if (/*activeComponentInfo*/ ctx[12]) {
+				if (if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block = create_if_block_1(ctx);
+					if_block.c();
+					if_block.m(div0, null);
+				}
+			} else if (if_block) {
+				if_block.d(1);
+				if_block = null;
+			}
+
+			if (dirty[0] & /*activeComponentInfo, $charMoney*/ 12288 && t3_value !== (t3_value = (/*activeComponentInfo*/ ctx[12] && /*activeComponentInfo*/ ctx[12].Mats > /*$charMoney*/ ctx[13]
+			? `Не хватает ${(0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*activeComponentInfo*/ ctx[12].Mats - /*$charMoney*/ ctx[13])} $`
+			: 'Купить модуль') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t3, t3_value);
+
+			if (dirty[0] & /*activeComponentInfo, $charMoney*/ 12288 && button1_disabled_value !== (button1_disabled_value = !/*activeComponentInfo*/ ctx[12] || /*activeComponentInfo*/ ctx[12].Mats > /*$charMoney*/ ctx[13])) {
+				button1.disabled = button1_disabled_value;
+			}
 		},
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div0);
+			if (if_block) if_block.d();
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(t0);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div1);
+			mounted = false;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
+		}
+	};
+}
+
+// (256:124) {#if activeComponentInfo}
+function create_if_block_1(ctx) {
+	let b;
+	let t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*activeComponentInfo*/ ctx[12].Mats) + "";
+	let t0;
+	let t1;
+
+	return {
+		c() {
+			b = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t0_value);
+			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*activeComponentInfo*/ ctx[12].Mats > /*$charMoney*/ ctx[13]);
+		},
+		m(target, anchor) {
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, b, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b, t1);
+		},
+		p(ctx, dirty) {
+			if (dirty[0] & /*activeComponentInfo*/ 4096 && t0_value !== (t0_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*activeComponentInfo*/ ctx[12].Mats) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t0, t0_value);
+
+			if (dirty[0] & /*activeComponentInfo, $charMoney*/ 12288) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(b, "bad", /*activeComponentInfo*/ ctx[12].Mats > /*$charMoney*/ ctx[13]);
+			}
+		},
+		d(detaching) {
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(b);
 		}
 	};
 }
 
 function create_fragment(ctx) {
-	let div6;
-	let div5;
-	let div3;
+	let div12;
+	let div11;
 	let div1;
+	let span0;
+	let t0;
 	let div0;
-	let t1;
-	let p;
+	let b0;
+	let small;
+
+	let t2_value = (/*ctypes*/ ctx[7].length
+	? `Модули для ${/*selectIWeapon*/ ctx[10].Name}`
+	: 'Нужна лицензия на оружие · оплата наличными') + "";
+
+	let t2;
+	let t3;
+	let button;
+	let i1;
+	let button_aria_label_value;
 	let t4;
 	let div2;
-	let t5;
+	let i2;
+	let span1;
+	let span2;
+	let b1;
+	let t6_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*$charMoney*/ ctx[13]) + "";
 	let t6;
-	let div4;
 	let t7;
+	let t8;
+	let div3;
+	let t9;
+	let div8;
+	let t10;
+	let div6;
+	let div4;
+	let b2;
+
+	let raw0_value = (/*ctypes*/ ctx[7].length && /*activeComponentInfo*/ ctx[12]
+	? /*activeComponentInfo*/ ctx[12].Name
+	: /*selectIWeapon*/ ctx[10].Name) + "";
+
+	let t11;
+	let div5;
+	let t12;
+	let p;
+
+	let raw1_value = (/*ctypes*/ ctx[7].length && /*activeComponentInfo*/ ctx[12]
+	? /*activeComponentInfo*/ ctx[12].Desc
+	: /*activeWeaponInfo*/ ctx[11]
+		? /*activeWeaponInfo*/ ctx[11].desc
+		: '') + "";
+
+	let t13;
+	let t14;
+	let div7;
+	let t16;
+	let div10;
+	let t17;
+	let div9;
 	let mounted;
 	let dispose;
 
 	function select_block_type(ctx, dirty) {
-		if (/*ctypes*/ ctx[6].length) return create_if_block_6;
-		return create_else_block_5;
+		if (/*ctypes*/ ctx[7].length) return create_if_block_4;
+		return create_else_block_3;
 	}
 
 	let current_block_type = select_block_type(ctx, [-1, -1]);
 	let if_block0 = current_block_type(ctx);
 
 	function select_block_type_1(ctx, dirty) {
-		if (/*ctypes*/ ctx[6].length) return create_if_block_5;
-		return create_else_block_4;
+		if (/*ctypes*/ ctx[7].length) return create_if_block_3;
+		return create_else_block_2;
 	}
 
 	let current_block_type_1 = select_block_type_1(ctx, [-1, -1]);
 	let if_block1 = current_block_type_1(ctx);
+	let each_value = /*STATS*/ ctx[17];
+	let each_blocks = [];
 
-	function select_block_type_2(ctx, dirty) {
-		if (/*ctypes*/ ctx[6].length) return create_if_block_2;
-		return create_else_block_2;
+	for (let i = 0; i < each_value.length; i += 1) {
+		each_blocks[i] = create_each_block(get_each_context(ctx, each_value, i));
 	}
 
-	let current_block_type_2 = select_block_type_2(ctx, [-1, -1]);
-	let if_block2 = current_block_type_2(ctx);
+	let if_block2 = !/*ctypes*/ ctx[7].length && create_if_block_2(ctx);
 
-	function select_block_type_5(ctx, dirty) {
-		if (/*ctypes*/ ctx[6].length) return create_if_block;
+	function select_block_type_2(ctx, dirty) {
+		if (/*ctypes*/ ctx[7].length) return create_if_block;
 		return create_else_block;
 	}
 
-	let current_block_type_3 = select_block_type_5(ctx, [-1, -1]);
-	let if_block3 = current_block_type_3(ctx);
+	let current_block_type_2 = select_block_type_2(ctx, [-1, -1]);
+	let if_block3 = current_block_type_2(ctx);
 
 	return {
 		c() {
-			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			span0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span0.innerHTML = `<i class="ic ic-crosshair" aria-hidden="true"></i>`;
+			t0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			div0.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Магазин Оружия')}`;
-			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
-			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
-			p.textContent = `${(0,lang__WEBPACK_IMPORTED_MODULE_2__.translateText)('business', 'Легальный магазин огнестрельного оружия, если вы имеете лицензию на ношение оружия, то сможете приобрести любое понравившееся вам оружие для самообороны')}.`;
+			b0 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			b0.textContent = "Ammu-Nation";
+			small = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("small");
+			t2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t2_value);
+			t3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			button = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("button");
+			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
 			t4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			div2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			i2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
+			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			span1.textContent = "Наличные";
+			span2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
+			b1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(t6_value);
+			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.text)(" $");
+			t8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div3 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			if_block0.c();
-			t5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div8 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			if_block1.c();
-			t6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			t10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div6 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			div4 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
-			if_block2.c();
-			t7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			b2 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("b");
+			t11 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div5 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				each_blocks[i].c();
+			}
+
+			t12 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			p = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("p");
+			t13 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			if (if_block2) if_block2.c();
+			t14 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div7 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div7.innerHTML = `<i class="ic ic-sm ic-info" aria-hidden="true"></i><span>Без лицензии на оружие покупка не пройдёт. Оружие и модули кладутся в инвентарь — нужен свободный слот.</span>`;
+			t16 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div10 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
 			if_block3.c();
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "title");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "l");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "button-box");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "box-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "item-info");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "box-ch");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "id", "weaponshop");
+			t17 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
+			div9 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("div");
+			div9.innerHTML = `<span><kbd>Esc</kbd>выйти</span>`;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "sp__i");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(span0, "background", "linear-gradient(135deg, #8a2a1c, #d76a3a)");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "sp__t");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "class", "ic ic-sm ic-x");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i1, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "class", "spx");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "type", "button");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value = /*ctypes*/ ctx[7].length ? 'Назад' : 'Закрыть (Esc)');
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "sp__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "class", "ic ic-sm ic-banknote");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i2, "aria-hidden", "true");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span2, "class", "grow");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div2, "class", "sp__w");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div3, "class", "spc");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div4, "class", "wp-card__h");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div5, "class", "wp-stats");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div6, "class", "wp-card");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div7, "class", "info2");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div8, "class", "sp__b");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div9, "class", "sp__k");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div10, "class", "sp__f");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "class", "sp");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "role", "dialog");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div11, "aria-label", "Ammu-Nation");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div12, "class", "srv-ui st-ds wp-ds");
 		},
 		m(target, anchor) {
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div6, anchor);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div3);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div12, anchor);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div12, div11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, span0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t0);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, div0);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t1);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, p);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, t4);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div3, div2);
-			if_block0.m(div2, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t5);
-			if_block1.m(div5, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, t6);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div5, div4);
-			if_block2.m(div4, null);
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, t7);
-			if_block3.m(div4, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, b0);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div0, small);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(small, t2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, t3);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div1, button);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(button, i1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, i2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, span2);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div2, b1);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b1, t6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(b1, t7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t8);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div3);
+			if_block0.m(div3, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t9);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div8);
+			if_block1.m(div8, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t10);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div6);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div4);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div4, b2);
+			b2.innerHTML = raw0_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t11);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, div5);
+
+			for (let i = 0; i < each_blocks.length; i += 1) {
+				if (each_blocks[i]) {
+					each_blocks[i].m(div5, null);
+				}
+			}
+
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, t12);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div6, p);
+			p.innerHTML = raw1_value;
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t13);
+			if (if_block2) if_block2.m(div8, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, t14);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div8, div7);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, t16);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div11, div10);
+			if_block3.m(div10, null);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, t17);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.append)(div10, div9);
 
 			if (!mounted) {
-				dispose = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*HandleKeyDown*/ ctx[28]);
+				dispose = [
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(window_1, "keyup", /*HandleKeyDown*/ ctx[30]),
+					(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.listen)(button, "click", function () {
+						if ((0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.is_function)(/*ctypes*/ ctx[7].length
+						? /*onBack*/ ctx[29]
+						: /*onExit*/ ctx[28])) (/*ctypes*/ ctx[7].length
+						? /*onBack*/ ctx[29]
+						: /*onExit*/ ctx[28]).apply(this, arguments);
+					})
+				];
+
 				mounted = true;
 			}
 		},
-		p(ctx, dirty) {
+		p(new_ctx, dirty) {
+			ctx = new_ctx;
+
+			if (dirty[0] & /*ctypes, selectIWeapon*/ 1152 && t2_value !== (t2_value = (/*ctypes*/ ctx[7].length
+			? `Модули для ${/*selectIWeapon*/ ctx[10].Name}`
+			: 'Нужна лицензия на оружие · оплата наличными') + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t2, t2_value);
+
+			if (dirty[0] & /*ctypes*/ 128 && button_aria_label_value !== (button_aria_label_value = /*ctypes*/ ctx[7].length ? 'Назад' : 'Закрыть (Esc)')) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(button, "aria-label", button_aria_label_value);
+			}
+
+			if (dirty[0] & /*$charMoney*/ 8192 && t6_value !== (t6_value = (0,api_formatter__WEBPACK_IMPORTED_MODULE_4__.format)("money", /*$charMoney*/ ctx[13]) + "")) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_data)(t6, t6_value);
+
 			if (current_block_type === (current_block_type = select_block_type(ctx, dirty)) && if_block0) {
 				if_block0.p(ctx, dirty);
 			} else {
@@ -73904,7 +74600,7 @@ function create_fragment(ctx) {
 
 				if (if_block0) {
 					if_block0.c();
-					if_block0.m(div2, null);
+					if_block0.m(div3, null);
 				}
 			}
 
@@ -73916,49 +74612,89 @@ function create_fragment(ctx) {
 
 				if (if_block1) {
 					if_block1.c();
-					if_block1.m(div5, t6);
+					if_block1.m(div8, t10);
 				}
 			}
 
-			if (current_block_type_2 === (current_block_type_2 = select_block_type_2(ctx, dirty)) && if_block2) {
-				if_block2.p(ctx, dirty);
-			} else {
-				if_block2.d(1);
-				if_block2 = current_block_type_2(ctx);
+			if (dirty[0] & /*ctypes, activeComponentInfo, selectIWeapon*/ 5248 && raw0_value !== (raw0_value = (/*ctypes*/ ctx[7].length && /*activeComponentInfo*/ ctx[12]
+			? /*activeComponentInfo*/ ctx[12].Name
+			: /*selectIWeapon*/ ctx[10].Name) + "")) b2.innerHTML = raw0_value;;
 
+			if (dirty[0] & /*activeWeaponInfo, STATS*/ 133120) {
+				each_value = /*STATS*/ ctx[17];
+				let i;
+
+				for (i = 0; i < each_value.length; i += 1) {
+					const child_ctx = get_each_context(ctx, each_value, i);
+
+					if (each_blocks[i]) {
+						each_blocks[i].p(child_ctx, dirty);
+					} else {
+						each_blocks[i] = create_each_block(child_ctx);
+						each_blocks[i].c();
+						each_blocks[i].m(div5, null);
+					}
+				}
+
+				for (; i < each_blocks.length; i += 1) {
+					each_blocks[i].d(1);
+				}
+
+				each_blocks.length = each_value.length;
+			}
+
+			if (dirty[0] & /*ctypes, activeComponentInfo, activeWeaponInfo*/ 6272 && raw1_value !== (raw1_value = (/*ctypes*/ ctx[7].length && /*activeComponentInfo*/ ctx[12]
+			? /*activeComponentInfo*/ ctx[12].Desc
+			: /*activeWeaponInfo*/ ctx[11]
+				? /*activeWeaponInfo*/ ctx[11].desc
+				: '') + "")) p.innerHTML = raw1_value;;
+
+			if (!/*ctypes*/ ctx[7].length) {
 				if (if_block2) {
+					if_block2.p(ctx, dirty);
+				} else {
+					if_block2 = create_if_block_2(ctx);
 					if_block2.c();
-					if_block2.m(div4, t7);
+					if_block2.m(div8, t14);
 				}
+			} else if (if_block2) {
+				if_block2.d(1);
+				if_block2 = null;
 			}
 
-			if (current_block_type_3 === (current_block_type_3 = select_block_type_5(ctx, dirty)) && if_block3) {
+			if (current_block_type_2 === (current_block_type_2 = select_block_type_2(ctx, dirty)) && if_block3) {
 				if_block3.p(ctx, dirty);
 			} else {
 				if_block3.d(1);
-				if_block3 = current_block_type_3(ctx);
+				if_block3 = current_block_type_2(ctx);
 
 				if (if_block3) {
 					if_block3.c();
-					if_block3.m(div4, null);
+					if_block3.m(div10, t17);
 				}
 			}
 		},
 		i: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		o: svelte_internal__WEBPACK_IMPORTED_MODULE_0__.noop,
 		d(detaching) {
-			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div6);
+			if (detaching) (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.detach)(div12);
 			if_block0.d();
 			if_block1.d();
-			if_block2.d();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.destroy_each)(each_blocks, detaching);
+			if (if_block2) if_block2.d();
 			if_block3.d();
 			mounted = false;
-			dispose();
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.run_all)(dispose);
 		}
 	};
 }
 
+const func = (c, i) => ({ c, i });
+
 function instance($$self, $$props, $$invalidate) {
+	let $charMoney;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_chars__WEBPACK_IMPORTED_MODULE_9__.charMoney, $$value => $$invalidate(13, $charMoney = $$value));
+
 	const wComponentsType = {
 		1: "inv-item-Varmod", //-
 		2: "inv-item-Clips",
@@ -73972,7 +74708,7 @@ function instance($$self, $$props, $$invalidate) {
 		
 	};
 
-	let category = ['Пистолеты', 'Дробовики', 'Пистолеты пулеметы', 'Штурмовые винтовки'],
+	let category = ['Пистолеты', 'Дробовики', 'Пистолеты-пулемёты', 'Винтовки'],
 		sumAmmo = 0,
 		activeWeaponId = 0,
 		activeWeaponCategory = 0,
@@ -74000,6 +74736,27 @@ function instance($$self, $$props, $$invalidate) {
 	let selectIWeapon = weapons[activeWeaponCategory][activeWeaponId];
 	let activeWeaponInfo = _assets_js_weaponsinfo__WEBPACK_IMPORTED_MODULE_3__.default[selectIWeapon.Name];
 	let activeComponentInfo = components[activeComponentId];
+
+	// Названия типов модулей (ctypes с сервера, как wComponentsType) и строки характеристик
+	const CTYPE_NAME = {
+		1: "Раскраска",
+		2: "Магазин",
+		3: "Глушитель",
+		4: "Прицел",
+		5: "Дульный тормоз",
+		6: "Ствол",
+		7: "Фонарик",
+		8: "Рукоятка",
+		9: "Раскраска"
+	};
+
+	const STATS = [
+		["Урон", "damage"],
+		["Скорострельность", "ratefire"],
+		["Точность", "accuracy"],
+		["Дальность", "range"]
+	];
+
 	const maxAmmo = [100, 50, 300, 250, 48];
 
 	const onHandleInput = value => {
@@ -74021,8 +74778,8 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	window.weaponshopcomponents = (componentsJson, ctypesJson) => {
-		components = JSON.parse(componentsJson);
-		$$invalidate(6, ctypes = JSON.parse(ctypesJson));
+		$$invalidate(6, components = JSON.parse(componentsJson));
+		$$invalidate(7, ctypes = JSON.parse(ctypesJson));
 		onClickComponentCategory(ctypes[0]);
 	};
 
@@ -74046,35 +74803,35 @@ function instance($$self, $$props, $$invalidate) {
 		$$invalidate(1, activeWeaponId = 0);
 		$$invalidate(3, cntAmmo = 0);
 		$$invalidate(0, sumAmmo = 0);
-		$$invalidate(9, selectIWeapon = weapons[activeWeaponCategory][activeWeaponId]);
-		$$invalidate(10, activeWeaponInfo = _assets_js_weaponsinfo__WEBPACK_IMPORTED_MODULE_3__.default[selectIWeapon.Name]);
+		$$invalidate(10, selectIWeapon = weapons[activeWeaponCategory][activeWeaponId]);
+		$$invalidate(11, activeWeaponInfo = _assets_js_weaponsinfo__WEBPACK_IMPORTED_MODULE_3__.default[selectIWeapon.Name]);
 	};
 
 	const onClickWeapon = id => {
 		$$invalidate(1, activeWeaponId = id);
 		$$invalidate(3, cntAmmo = 0);
 		$$invalidate(0, sumAmmo = 0);
-		$$invalidate(9, selectIWeapon = weapons[activeWeaponCategory][activeWeaponId]);
-		$$invalidate(10, activeWeaponInfo = _assets_js_weaponsinfo__WEBPACK_IMPORTED_MODULE_3__.default[selectIWeapon.Name]);
+		$$invalidate(10, selectIWeapon = weapons[activeWeaponCategory][activeWeaponId]);
+		$$invalidate(11, activeWeaponInfo = _assets_js_weaponsinfo__WEBPACK_IMPORTED_MODULE_3__.default[selectIWeapon.Name]);
 	};
 
 	const onClickComponentCategory = id => {
-		$$invalidate(8, activeComponentCategory = id);
+		$$invalidate(9, activeComponentCategory = id);
 		let updateComponentId = false;
 
 		components.forEach((item, index) => {
 			if (item.type == id && !updateComponentId) {
-				$$invalidate(7, activeComponentId = index);
+				$$invalidate(8, activeComponentId = index);
 				updateComponentId = true;
 			}
 		});
 
-		$$invalidate(11, activeComponentInfo = components[activeComponentId]);
+		$$invalidate(12, activeComponentInfo = components[activeComponentId]);
 	};
 
 	const onClickComponent = id => {
-		$$invalidate(7, activeComponentId = id);
-		$$invalidate(11, activeComponentInfo = components[activeComponentId]);
+		$$invalidate(8, activeComponentId = id);
+		$$invalidate(12, activeComponentInfo = components[activeComponentId]);
 	};
 
 	const onBuy = () => {
@@ -74144,11 +74901,11 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	const onBack = () => {
-		components = [];
-		$$invalidate(6, ctypes = []);
-		$$invalidate(7, activeComponentId = 0);
-		$$invalidate(8, activeComponentCategory = 0);
-		$$invalidate(11, activeComponentInfo = components[activeComponentId]);
+		$$invalidate(6, components = []);
+		$$invalidate(7, ctypes = []);
+		$$invalidate(8, activeComponentId = 0);
+		$$invalidate(9, activeComponentCategory = 0);
+		$$invalidate(12, activeComponentInfo = components[activeComponentId]);
 	};
 
 	const HandleKeyDown = event => {
@@ -74159,14 +74916,9 @@ function instance($$self, $$props, $$invalidate) {
 
 	const click_handler = value => onClickComponentCategory(value);
 	const click_handler_1 = index => onClickWeaponCategory(index);
-	const click_handler_2 = item => onClickComponent(item.index);
+	const func_1 = x => x.c.type == activeComponentCategory;
+	const click_handler_2 = x => onClickComponent(x.i);
 	const click_handler_3 = index => onClickWeapon(index);
-
-	function input_input_handler() {
-		cntAmmo = this.value;
-		$$invalidate(3, cntAmmo);
-	}
-
 	const input_handler = event => onHandleInput(event.target.value);
 
 	return [
@@ -74176,16 +74928,20 @@ function instance($$self, $$props, $$invalidate) {
 		cntAmmo,
 		weapons,
 		ammo,
+		components,
 		ctypes,
 		activeComponentId,
 		activeComponentCategory,
 		selectIWeapon,
 		activeWeaponInfo,
 		activeComponentInfo,
+		$charMoney,
 		wComponentsType,
 		category,
+		CTYPE_NAME,
+		STATS,
+		maxAmmo,
 		onHandleInput,
-		Specifications,
 		onSelectComponent,
 		onClickWeaponCategory,
 		onClickWeapon,
@@ -74195,15 +74951,13 @@ function instance($$self, $$props, $$invalidate) {
 		onBuyAmmo,
 		onBuyComponent,
 		onExit,
-		getLengthFix,
-		getLengthFixToComponents,
 		onBack,
 		HandleKeyDown,
 		click_handler,
 		click_handler_1,
+		func_1,
 		click_handler_2,
 		click_handler_3,
-		input_input_handler,
 		input_handler
 	];
 }
@@ -196153,7 +196907,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var api_formatter__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! api/formatter */ "./src/api/formatter.js");
 /* harmony import */ var store_settings__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! store/settings */ "./src/store/settings.js");
 /* harmony import */ var api_rage__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! api/rage */ "./src/api/rage.js");
+/* harmony import */ var store_hud__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! store/hud */ "./src/store/hud.js");
 /* src\views\player\hudevo\elements\notification\index.svelte generated by Svelte v3.59.2 */
+
 
 
 
@@ -196164,12 +196920,12 @@ __webpack_require__.r(__webpack_exports__);
 
 function get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[8] = list[i];
-	child_ctx[10] = i;
+	child_ctx[9] = list[i];
+	child_ctx[11] = i;
 	return child_ctx;
 }
 
-// (44:0) {#if notifications.length > 0}
+// (45:0) {#if notifications.length > 0}
 function create_if_block(ctx) {
 	let div;
 	let each_blocks = [];
@@ -196177,7 +196933,7 @@ function create_if_block(ctx) {
 	let t;
 	let current;
 	let each_value = /*notifications*/ ctx[1].slice(0, /*limit*/ ctx[2]);
-	const get_key = ctx => /*index*/ ctx[10];
+	const get_key = ctx => /*index*/ ctx[11];
 
 	for (let i = 0; i < each_value.length; i += 1) {
 		let child_ctx = get_each_context(ctx, each_value, i);
@@ -196200,6 +196956,7 @@ function create_if_block(ctx) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "class", "srv-ui hd hd-nts");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div, "aria-live", "polite");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "night", /*night*/ ctx[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "is-phone", /*$isPhone*/ ctx[4]);
 		},
 		m(target, anchor) {
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.insert)(target, div, anchor);
@@ -196215,7 +196972,7 @@ function create_if_block(ctx) {
 			current = true;
 		},
 		p(ctx, dirty) {
-			if (dirty & /*kind, notifications, limit*/ 22) {
+			if (dirty & /*kind, notifications, limit*/ 38) {
 				each_value = /*notifications*/ ctx[1].slice(0, /*limit*/ ctx[2]);
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.group_outros)();
 				each_blocks = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.update_keyed_each)(each_blocks, dirty, get_key, 1, ctx, each_value, each_1_lookup, div, svelte_internal__WEBPACK_IMPORTED_MODULE_0__.outro_and_destroy_block, create_each_block, t, get_each_context);
@@ -196237,6 +196994,10 @@ function create_if_block(ctx) {
 
 			if (!current || dirty & /*night*/ 1) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "night", /*night*/ ctx[0]);
+			}
+
+			if (!current || dirty & /*$isPhone*/ 16) {
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.toggle_class)(div, "is-phone", /*$isPhone*/ ctx[4]);
 			}
 		},
 		i(local) {
@@ -196267,7 +197028,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (46:8) {#each notifications.slice(0, limit) as n, index (index)}
+// (47:8) {#each notifications.slice(0, limit) as n, index (index)}
 function create_each_block(key_1, ctx) {
 	let div1;
 	let span0;
@@ -196275,7 +197036,7 @@ function create_each_block(key_1, ctx) {
 	let i0_class_value;
 	let t0;
 	let div0;
-	let raw_value = /*n*/ ctx[8].elements + "";
+	let raw_value = /*n*/ ctx[9].elements + "";
 	let t1;
 	let span1;
 	let i1;
@@ -196295,15 +197056,15 @@ function create_each_block(key_1, ctx) {
 			t1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.space)();
 			span1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("span");
 			i1 = (0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.element)("i");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-sm ic-" + /*kind*/ ctx[4](/*n*/ ctx[8].type)[1]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value = "ic ic-sm ic-" + /*kind*/ ctx[5](/*n*/ ctx[9].type)[1]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "aria-hidden", "true");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span0, "class", "nt__i");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div0, "class", "nt__x");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "width", /*n*/ ctx[8].percent + "%");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "transition-duration", (/*n*/ ctx[8].percent === 0 ? /*n*/ ctx[8].timeout : 0) + "ms");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "width", /*n*/ ctx[9].percent + "%");
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "transition-duration", (/*n*/ ctx[9].percent === 0 ? /*n*/ ctx[9].timeout : 0) + "ms");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(span1, "class", "nt__bar");
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "class", "pl nt");
-			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "--nc", /*kind*/ ctx[4](/*n*/ ctx[8].type)[0]);
+			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "--nc", /*kind*/ ctx[5](/*n*/ ctx[9].type)[0]);
 			(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(div1, "role", "status");
 			this.first = div1;
 		},
@@ -196322,22 +197083,22 @@ function create_each_block(key_1, ctx) {
 		p(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (!current || dirty & /*notifications, limit*/ 6 && i0_class_value !== (i0_class_value = "ic ic-sm ic-" + /*kind*/ ctx[4](/*n*/ ctx[8].type)[1])) {
+			if (!current || dirty & /*notifications, limit*/ 6 && i0_class_value !== (i0_class_value = "ic ic-sm ic-" + /*kind*/ ctx[5](/*n*/ ctx[9].type)[1])) {
 				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.attr)(i0, "class", i0_class_value);
 			}
 
-			if ((!current || dirty & /*notifications, limit*/ 6) && raw_value !== (raw_value = /*n*/ ctx[8].elements + "")) div0.innerHTML = raw_value;;
+			if ((!current || dirty & /*notifications, limit*/ 6) && raw_value !== (raw_value = /*n*/ ctx[9].elements + "")) div0.innerHTML = raw_value;;
 
 			if (!current || dirty & /*notifications, limit*/ 6) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "width", /*n*/ ctx[8].percent + "%");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "width", /*n*/ ctx[9].percent + "%");
 			}
 
 			if (!current || dirty & /*notifications, limit*/ 6) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "transition-duration", (/*n*/ ctx[8].percent === 0 ? /*n*/ ctx[8].timeout : 0) + "ms");
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(i1, "transition-duration", (/*n*/ ctx[9].percent === 0 ? /*n*/ ctx[9].timeout : 0) + "ms");
 			}
 
 			if (!current || dirty & /*notifications, limit*/ 6) {
-				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "--nc", /*kind*/ ctx[4](/*n*/ ctx[8].type)[0]);
+				(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.set_style)(div1, "--nc", /*kind*/ ctx[5](/*n*/ ctx[9].type)[0]);
 			}
 		},
 		i(local) {
@@ -196364,7 +197125,7 @@ function create_each_block(key_1, ctx) {
 	};
 }
 
-// (53:8) {#if more > 0}
+// (54:8) {#if more > 0}
 function create_if_block_1(ctx) {
 	let span;
 	let t0;
@@ -196450,7 +197211,9 @@ function instance($$self, $$props, $$invalidate) {
 	let limit;
 	let more;
 	let $storeSettings;
-	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_settings__WEBPACK_IMPORTED_MODULE_4__.storeSettings, $$value => $$invalidate(5, $storeSettings = $$value));
+	let $isPhone;
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_settings__WEBPACK_IMPORTED_MODULE_4__.storeSettings, $$value => $$invalidate(6, $storeSettings = $$value));
+	(0,svelte_internal__WEBPACK_IMPORTED_MODULE_0__.component_subscribe)($$self, store_hud__WEBPACK_IMPORTED_MODULE_6__.isPhone, $$value => $$invalidate(4, $isPhone = $$value));
 	let notifications = [];
 
 	window.notification = json => {
@@ -196488,7 +197251,7 @@ function instance($$self, $$props, $$invalidate) {
 	};
 
 	$$self.$$.update = () => {
-		if ($$self.$$.dirty & /*$storeSettings*/ 32) {
+		if ($$self.$$.dirty & /*$storeSettings*/ 64) {
 			$: $$invalidate(2, limit = Math.max(1, Math.min(5, Number($storeSettings.notifCount) || 2)));
 		}
 
@@ -196497,7 +197260,7 @@ function instance($$self, $$props, $$invalidate) {
 		}
 	};
 
-	return [night, notifications, limit, more, kind, $storeSettings];
+	return [night, notifications, limit, more, $isPhone, kind, $storeSettings];
 }
 
 class Notification extends svelte_internal__WEBPACK_IMPORTED_MODULE_0__.SvelteComponent {

@@ -146,6 +146,8 @@
 .hd .indb .indb__k { position: absolute; top: calc(var(--u) * -8); right: calc(var(--u) * -4); min-width: calc(var(--u) * 18); height: calc(var(--u) * 16); padding: 0 calc(var(--u) * 3); font-size: calc(var(--u) * 9); background: #1a2133; color: #fff; }
 // ── Уведомления (вне #hudevo, видны и при F5) — справа под колонкой балансов ──
 .srv-ui.hd.hd-nts { position: fixed; right: calc(var(--u) * 32); top: calc(var(--u) * 430); z-index: 5; display: flex; flex-direction: column; align-items: stretch; gap: calc(var(--u) * 8); width: calc(var(--u) * 340); }
+// Телефон открыт (справа) — уведомления встают левее, чтобы не закрывать экран телефона
+.srv-ui.hd.hd-nts.is-phone { right: calc(var(--u) * 400); }
 .hd .nt { position: relative; display: flex; align-items: flex-start; gap: calc(var(--u) * 10); padding: calc(var(--u) * 10) calc(var(--u) * 12) calc(var(--u) * 12); box-sizing: border-box; border-left: calc(var(--u) * 3) solid var(--nc); overflow: hidden; }
 .hd .nt__i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: calc(var(--u) * 30); height: calc(var(--u) * 30); border-radius: calc(var(--u) * 8); color: var(--nc); background: rgba(255, 255, 255, 0.06); }
 .hd .nt__x { min-width: 0; font-size: calc(var(--u) * 13); color: var(--text-primary); line-height: 1.45; word-break: break-word; }

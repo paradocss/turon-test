@@ -1520,10 +1520,29 @@ namespace NeptuneEvo.Chars
                             }
                             if (!success && BusinessManager.BusProductsData.ContainsKey(returnPlayerData.Item.Name))
                             {
-                                ItemId nameWeapon = ItemId.CarCoupon;
-                                AddNewItemWarehouse(player, nameWeapon, 1, returnPlayerData.Item.Name);
-                                GameLog.Money($"system", $"player({characterData.UUID})", 1, $"caseWinItem({nameWeapon},{returnPlayerData.Item.Name})");
-                                Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.YouGetItemSclad, returnPlayerData.Item.Name), 3000);
+                                // Машина из кейса — сразу в «Мои машины» (как активация купона, ItemsUse → CarCoupon).
+                                // Раньше всегда выдавался купон на склад посылок GoPostal — игроки не находили машину.
+                                // Если места под машину нет — по-старому купон на склад, с понятным сообщением.
+                                var carsCount = VehicleManager.GetVehiclesCarCountToPlayer(player.Name);
+                                var carsMax = GarageManager.MaxGarageCars;
+                                var carHouse = HouseManager.GetHouse(player, true);
+                                var carGarage = carHouse?.GetGarageData();
+                                if (carGarage != null && GarageManager.GarageTypes.ContainsKey(carGarage.Type))
+                                    carsMax = Math.Min(carsMax, GarageManager.GarageTypes[carGarage.Type].MaxCars);
+                                if (carHouse != null && carGarage == null)
+                                    carsMax = 0;
+                                if (carsCount < carsMax)
+                                {
+                                    VehicleManager.Create(player, returnPlayerData.Item.Name, new Color(225, 225, 225), new Color(225, 225, 225), Text: LangFunc.GetText(LangType.Ru, DataName.CouponActivate, returnPlayerData.Item.Name), Logs: $"caseWinCar({returnPlayerData.Item.Name})");
+                                    Notify.Send(player, NotifyType.Success, NotifyPosition.BottomCenter, $"{returnPlayerData.Item.Name} — ваша! Смотрите в телефоне «Мои машины» или в меню M → Персонаж → Транспорт", 7000);
+                                }
+                                else
+                                {
+                                    ItemId nameWeapon = ItemId.CarCoupon;
+                                    AddNewItemWarehouse(player, nameWeapon, 1, returnPlayerData.Item.Name);
+                                    GameLog.Money($"system", $"player({characterData.UUID})", 1, $"caseWinItem({nameWeapon},{returnPlayerData.Item.Name})");
+                                    Notify.Send(player, NotifyType.Info, NotifyPosition.BottomCenter, $"Мест под машины нет — купон на {returnPlayerData.Item.Name} лежит на складе посылок GoPostal (метка на карте). Освободите место и используйте купон.", 9000);
+                                }
                             }
                             /*if (!success && BusinessManager.ProductsOrderPrice.ContainsKey(returnPlayerData.Item.Name))
                             {

@@ -7,6 +7,7 @@
     import { format } from 'api/formatter'
     import { storeSettings } from 'store/settings'
     import { executeClient } from 'api/rage'
+    import { isPhone } from 'store/hud'
 
     let notifications = [];
 
@@ -42,7 +43,7 @@
 </script>
 
 {#if notifications.length > 0}
-    <div class="srv-ui hd hd-nts" class:night={night} aria-live="polite">
+    <div class="srv-ui hd hd-nts" class:night={night} class:is-phone={$isPhone} aria-live="polite">
         {#each notifications.slice(0, limit) as n, index (index)}
             <div class="pl nt" style="--nc: {kind(n.type)[0]};" role="status" in:fly={{ x: 50, duration: 350 }} out:fly={{ x: 50, duration: 250 }}>
                 <span class="nt__i"><i class="ic ic-sm ic-{kind(n.type)[1]}" aria-hidden="true"></i></span>
