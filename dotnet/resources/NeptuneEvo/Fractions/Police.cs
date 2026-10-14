@@ -370,11 +370,25 @@ namespace NeptuneEvo.Fractions
             }
         }
 
+        /// <summary>
+        /// Доступ к компьютеру полиции — как в openCopCarMenu: полицейская фракция, водитель полицейской машины.
+        /// Раньше clearWantedLvl / checkNumber / checkPerson этого не проверяли: любой клиент мог снять себе розыск
+        /// или пробить человека по базе, вызвав событие напрямую.
+        /// </summary>
+        private static bool CanUsePoliceComputer(ExtPlayer player)
+        {
+            if (!player.IsCharacterData() || !Configs.IsFractionPolic(player.GetFractionId())) return false;
+            if (!NAPI.Player.IsPlayerInAnyVehicle(player) || player.VehicleSeat != (int)VehicleSeat.Driver) return false;
+            var vehicleLocalData = ((ExtVehicle)player.Vehicle).GetVehicleLocalData();
+            return vehicleLocalData != null && vehicleLocalData.Access == VehicleAccess.Fraction && Configs.IsFractionPolic(vehicleLocalData.Fraction);
+        }
+
         [RemoteEvent("clearWantedLvl")]
         public static void clearWantedLvl(ExtPlayer sender, params object[] arguments)
         {
             try
             {
+                if (!CanUsePoliceComputer(sender)) return;
                 if (!sender.IsCharacterData()) return;
                 string target = (string)arguments[0];
                 string vehiclenumb = "null";
@@ -482,6 +496,7 @@ namespace NeptuneEvo.Fractions
         {
             try
             {
+                if (!CanUsePoliceComputer(sender)) return;
                 if (!sender.IsCharacterData()) return;
                 string number = (string)arguments[0];
                 var vehicleData = VehicleManager.GetVehicleToNumber(number);
@@ -503,6 +518,7 @@ namespace NeptuneEvo.Fractions
         {
             try
             {
+                if (!CanUsePoliceComputer(player)) return;
                 if (!player.IsCharacterData()) return;
                 string data = (string)arguments[0];
                 ExtPlayer target = null;
@@ -634,6 +650,7 @@ namespace NeptuneEvo.Fractions
         {
             try
             {
+                if (!CanUsePoliceComputer(sender)) return;
                 if (!sender.IsCharacterData() || !NAPI.Player.IsPlayerInAnyVehicle(sender)) return;
                 var vehicle = (ExtVehicle)sender.Vehicle;
                 var vehicleLocalData = vehicle.GetVehicleLocalData();
