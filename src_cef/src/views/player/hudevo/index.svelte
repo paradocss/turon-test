@@ -101,6 +101,17 @@
                 map.style.height = (screenY * 10.6875 * aspectRatio) + "px";
             }
         },
+        // Точная рамка радара: доли экрана от клиента (player/hud.js getMinimapAnchor), рамка — fixed поверх радара
+        updateMapRect: (l, t, w, h, status) => {
+            const f = document.querySelector('.hd-radar');
+            if (!f) return;
+            f.style.display = status == 3 ? 'none' : 'block';
+            // рамка на 4px шире радара с каждой стороны
+            f.style.left = `calc(${l * 100}vw - 4px)`;
+            f.style.top = `calc(${t * 100}vh - 4px)`;
+            f.style.width = `calc(${w * 100}vw + 8px)`;
+            f.style.height = `calc(${h * 100}vh + 8px)`;
+        },
         updateMapWidth: (width) => {
             const map = document.querySelector('.hudevo__map');
             map.style.width = width + "px";
@@ -171,6 +182,7 @@
         </div>
         <div class="hudevo__left_bottom">
             <div class="hudevo__map"></div>
+            <div class="hd-radar" aria-hidden="true"></div>
             <PlaceTime {SafeSone} />
         </div>
     </div>

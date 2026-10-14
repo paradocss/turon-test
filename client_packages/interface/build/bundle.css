@@ -372268,9 +372268,16 @@ body #newauthentication.cs-legacy .cs-legacy__gap {
 }
 #hudevo .hudevo__map {
   box-sizing: border-box;
+}
+
+#hudevo .hd-radar {
+  display: none;
+  position: fixed;
+  box-sizing: border-box;
   border: 2px solid rgba(10, 14, 28, 0.9);
   border-radius: 12px;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  pointer-events: none;
 }
 
 .hd .hd-bals {
@@ -372364,16 +372371,16 @@ body #newauthentication.cs-legacy .cs-legacy__gap {
 
 .hd .gg .arw {
   position: absolute;
-  top: calc(var(--u) * 78);
+  top: calc(var(--u) * 138);
   font-size: calc(var(--u) * 14);
 }
 
 .hd .gg .arw--l {
-  left: calc(var(--u) * 52);
+  left: calc(var(--u) * 68);
 }
 
 .hd .gg .arw--r {
-  right: calc(var(--u) * 52);
+  right: calc(var(--u) * 68);
 }
 
 .hd .gg {
@@ -372405,12 +372412,12 @@ body #newauthentication.cs-legacy .cs-legacy__gap {
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(var(--u) * 56);
+  top: calc(var(--u) * 72);
   text-align: center;
 }
 
 .hd .gg__v {
-  font-size: calc(var(--u) * 52);
+  font-size: calc(var(--u) * 40);
   font-weight: 600;
   line-height: 1;
 }

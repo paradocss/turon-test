@@ -97,7 +97,9 @@
 @keyframes hd-eq { 0%, 100% { height: calc(var(--u) * 5); } 50% { height: calc(var(--u) * 18); } }
 
 // Рамка вокруг радара GTA: сам радар рисует игра, мы только обводим его место (размер — updateMapSize)
-#hudevo .hudevo__map { box-sizing: border-box; border: 2px solid rgba(10, 14, 28, 0.9); border-radius: 12px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+// .hudevo__map — только место под радар в раскладке (ширину ставит игра), рамка — .hd-radar по точному прямоугольнику
+#hudevo .hudevo__map { box-sizing: border-box; }
+#hudevo .hd-radar { display: none; position: fixed; box-sizing: border-box; border: 2px solid rgba(10, 14, 28, 0.9); border-radius: 12px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.06); pointer-events: none; }
 .hd .hd-bals { display: flex; flex-direction: column; align-items: flex-end; gap: calc(var(--u) * 6); }
 .hd .hd-bals.is-gone { display: none; }
 
@@ -118,14 +120,14 @@
 .hd .arw { font-style: normal; font-size: calc(var(--u) * 11); color: rgba(255, 255, 255, 0.18); }
 .hd .arw.on { color: var(--success); }
 // поворотники — по бокам от цифры скорости, чтобы не отнимать место у названия и номера в шапке
-.hd .gg .arw { position: absolute; top: calc(var(--u) * 78); font-size: calc(var(--u) * 14); }
-.hd .gg .arw--l { left: calc(var(--u) * 52); }
-.hd .gg .arw--r { right: calc(var(--u) * 52); }
+.hd .gg .arw { position: absolute; top: calc(var(--u) * 138); font-size: calc(var(--u) * 14); }
+.hd .gg .arw--l { left: calc(var(--u) * 68); }
+.hd .gg .arw--r { right: calc(var(--u) * 68); }
 .hd .gg { position: relative; width: calc(var(--u) * 190); height: calc(var(--u) * 178); margin: calc(var(--u) * 6) auto 0; }
 .hd .gg svg { position: absolute; left: 0; top: 0; width: calc(var(--u) * 190); height: calc(var(--u) * 190); }
 .hd .gg__l { position: absolute; transform: translate(-50%, -50%); font-family: var(--font-display); font-size: calc(var(--u) * 10); font-weight: 600; color: var(--text-muted); text-shadow: none; }
-.hd .gg__c { position: absolute; left: 0; right: 0; top: calc(var(--u) * 56); text-align: center; }
-.hd .gg__v { font-size: calc(var(--u) * 52); font-weight: 600; line-height: 1; }
+.hd .gg__c { position: absolute; left: 0; right: 0; top: calc(var(--u) * 72); text-align: center; }
+.hd .gg__v { font-size: calc(var(--u) * 40); font-weight: 600; line-height: 1; }
 .hd .gg__v.is-off { color: var(--text-disabled); }
 .hd .gg__v.is-off + .gg__u { color: var(--danger); }
 .hd .gg__u { font-size: calc(var(--u) * 12); color: var(--text-muted); font-weight: 700; letter-spacing: 0.06em; }
