@@ -5,6 +5,30 @@
 
 ---
 
+## 14.10.2026 — ответ после блока 8 (карты и оружие лобби)
+
+```
+Все 8 блоков приняты — спасибо, отличная работа. Данные для окна «Создать лобби» (из сервера):
+
+КАРТЫ
+- Арена: Дамба, Казино, Высотка Vinewood, Обсерватория, Крыша (только режим «1×1 до первого убийства»), Лесник, Dust.
+- «Мафия»: Казино, Костёр.
+- Танки: Порт (одна карта, выбора нет).
+
+ОРУЖИЕ АРЕНЫ (выбирается одно на лобби, 31 вариант — сделай выпадающий список с группами):
+- Пистолеты: Revolver, Heavy Revolver Mk II, Navy Revolver, Double Action Revolver, Marksman Pistol, Pistol .50
+- Особое: Ray Pistol, Rail Gun, RPG
+- Пистолеты-пулемёты: Assault SMG, Micro SMG, Mini SMG, SMG, Combat PDW
+- Дробовики: Heavy Shotgun, Musket, Assault Shotgun
+- Винтовки: Assault Rifle, Assault Rifle Mk II, Carbine Rifle, Carbine Rifle Mk II, Special Carbine, Compact Rifle
+- Пулемёты: Combat MG, Combat MG Mk II, MG, Gusenberg Sweeper
+- Снайперские: Marksman Rifle, Sniper Rifle, Heavy Sniper, Heavy Sniper Mk II
+
+Дальше я переношу макеты в игру (инвентарь уже в игре). Если будут вопросы по экранам при переносе — напишу сюда. Новых блоков пока не нужно.
+```
+
+---
+
 ## 14.10.2026 — ответ на открытые вопросы после блоков 1–6
 
 ```
