@@ -546760,6 +546760,16 @@ body #hudevo .hudevo__chat-block.hdchat .hudevo__chat .hudevo__chat_buttons_help
 .srv-ui .mm-cases .cs-nav {
   display: none;
 }
+
+.mm-scr.mm-scr--ShopPacks .win-body {
+  overflow-y: auto;
+}
+
+.mm-scr.mm-scr--ShopPacks .grid {
+  flex: none;
+  grid-template-rows: none;
+  grid-auto-rows: minmax(min-content, auto);
+}
 @charset "UTF-8";
 /* menu.css — СГЕНЕРИРОВАНО src_cef/src/views/mainmenu/gen_menu.mjs из макета Claude Design «Главное меню игрока». Не править руками. */
 .mm-scr {

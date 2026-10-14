@@ -159523,7 +159523,7 @@ function get_each_context_1(ctx, list, i) {
 	return child_ctx;
 }
 
-// (113:0) {:else}
+// (115:0) {:else}
 function create_else_block(ctx) {
 	let section0;
 	let div4;
@@ -159882,7 +159882,7 @@ function create_else_block(ctx) {
 	};
 }
 
-// (110:16) 
+// (112:16) 
 function create_if_block_1(ctx) {
 	let section0;
 	let t;
@@ -159955,7 +159955,7 @@ function create_if_block_1(ctx) {
 	};
 }
 
-// (108:0) {#if failed}
+// (110:0) {#if failed}
 function create_if_block(ctx) {
 	let div2;
 	let div1;
@@ -160015,7 +160015,7 @@ function create_if_block(ctx) {
 	};
 }
 
-// (131:4) {#if sub}
+// (133:4) {#if sub}
 function create_if_block_6(ctx) {
 	let section;
 	let div2;
@@ -160156,7 +160156,7 @@ function create_if_block_6(ctx) {
 	};
 }
 
-// (142:24) {:else}
+// (144:24) {:else}
 function create_else_block_2(ctx) {
 	let i;
 	let i_class_value;
@@ -160188,7 +160188,7 @@ function create_else_block_2(ctx) {
 	};
 }
 
-// (141:24) {#if /кейс/i.test(g)}
+// (143:24) {#if /кейс/i.test(g)}
 function create_if_block_10(ctx) {
 	let span;
 	let caseart;
@@ -160225,7 +160225,7 @@ function create_if_block_10(ctx) {
 	};
 }
 
-// (139:16) {#each (sub.list || []).slice(0, 3) as g, i}
+// (141:16) {#each (sub.list || []).slice(0, 3) as g, i}
 function create_each_block_4(ctx) {
 	let div;
 	let show_if;
@@ -160314,7 +160314,7 @@ function create_each_block_4(ctx) {
 	};
 }
 
-// (155:16) {:else}
+// (157:16) {:else}
 function create_else_block_1(ctx) {
 	let div1;
 	let div0;
@@ -160388,7 +160388,7 @@ function create_else_block_1(ctx) {
 	};
 }
 
-// (151:46) 
+// (153:46) 
 function create_if_block_8(ctx) {
 	let div2;
 	let div0;
@@ -160448,7 +160448,7 @@ function create_if_block_8(ctx) {
 	};
 }
 
-// (148:16) {#if subState === "none"}
+// (150:16) {#if subState === "none"}
 function create_if_block_7(ctx) {
 	let div1;
 	let span;
@@ -160511,7 +160511,7 @@ function create_if_block_7(ctx) {
 	};
 }
 
-// (156:126) {#if subLeft}
+// (158:126) {#if subLeft}
 function create_if_block_9(ctx) {
 	let div;
 	let t0;
@@ -160543,7 +160543,7 @@ function create_if_block_9(ctx) {
 	};
 }
 
-// (177:20) {#if c.isCurrent}
+// (179:20) {#if c.isCurrent}
 function create_if_block_5(ctx) {
 	let span;
 
@@ -160564,7 +160564,7 @@ function create_if_block_5(ctx) {
 	};
 }
 
-// (178:20) {#if c.kind === "upgrade" && c.o.credit}
+// (180:20) {#if c.kind === "upgrade" && c.o.credit}
 function create_if_block_4(ctx) {
 	let span;
 	let t0;
@@ -160592,7 +160592,7 @@ function create_if_block_4(ctx) {
 	};
 }
 
-// (180:323) {#if c.pay < c.full}
+// (182:323) {#if c.pay < c.full}
 function create_if_block_3(ctx) {
 	let s;
 	let t_value = (0,_ui_ds_fmt_js__WEBPACK_IMPORTED_MODULE_6__.fmt)(/*c*/ ctx[47].full) + "";
@@ -160617,7 +160617,7 @@ function create_if_block_3(ctx) {
 	};
 }
 
-// (182:20) {#if c.note}
+// (184:20) {#if c.note}
 function create_if_block_2(ctx) {
 	let div;
 	let i;
@@ -160655,7 +160655,7 @@ function create_if_block_2(ctx) {
 	};
 }
 
-// (186:20) {#each (c.v.list || []) as p}
+// (188:20) {#each (c.v.list || []) as p}
 function create_each_block_3(ctx) {
 	let div;
 	let span;
@@ -160683,7 +160683,7 @@ function create_each_block_3(ctx) {
 	};
 }
 
-// (174:8) {#each cards as c (c.v.id)}
+// (176:8) {#each cards as c (c.v.id)}
 function create_each_block_2(key_1, ctx) {
 	let article;
 	let div0;
@@ -160949,7 +160949,7 @@ function create_each_block_2(key_1, ctx) {
 	};
 }
 
-// (111:99) {#each [1, 2] as _}
+// (113:99) {#each [1, 2] as _}
 function create_each_block_1(ctx) {
 	let div1;
 
@@ -160969,7 +160969,7 @@ function create_each_block_1(ctx) {
 	};
 }
 
-// (112:126) {#each [1, 2, 3, 4] as _}
+// (114:126) {#each [1, 2, 3, 4] as _}
 function create_each_block(ctx) {
 	let div;
 
@@ -161286,8 +161286,10 @@ function instance($$self, $$props, $$invalidate) {
 			$: $$invalidate(16, subState = !subActive ? "none" : rewardIn > 0 ? "wait" : "ready");
 		}
 
-		if ($$self.$$.dirty[0] & /*vips, term, myVip, vipActive, isMedia*/ 268435514) {
-			$: $$invalidate(15, cards = vips.map(v => {
+		if ($$self.$$.dirty[0] & /*offers, vips, term, myVip, vipActive, isMedia*/ 335544378) {
+			// offers указан явно: offerOf читает его внутри функции, и без этого Svelte не пересчитывает карточки, когда
+			// приходит ответ сервера (кнопки оставались «Загрузка…»)
+			$: $$invalidate(15, cards = (offers, vips.map(v => {
 				const o = offerOf(v.id);
 				const full = o ? term === 90 ? o.full90 : o.full30 : v.price;
 				const pay = o ? term === 90 ? o.price90 : o.price30 : v.price;
@@ -161319,7 +161321,7 @@ function instance($$self, $$props, $$invalidate) {
 						: "",
 					noteIcon: kind === "upgrade" ? "percent" : "calendar"
 				};
-			}));
+			})));
 		}
 
 		if ($$self.$$.dirty[0] & /*offers*/ 67108864) {
