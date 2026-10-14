@@ -622,7 +622,7 @@ namespace Localization
             RuText[DataName.Greetings1] = "Добро пожаловать на сервер!"; //NOT WORKING
             RuText[DataName.Greetings2] = "Желаем приятной игры.";//NOT WORKING
             RuText[DataName.Greetings3] = "Соблюдай правила сервера и уважай других игроков.";//NOT WORKING
-            RuText[DataName.Greetings4] = "Для связи с администрацией используй !{{#ff3333}}/report!{{#FFF}}. Открыть FAQ по серверу: !{{#ff3333}}F10!{{#FFF}}.";//NOT WORKING
+            RuText[DataName.Greetings4] = "Для связи с администрацией используй !{{#35d0f0}}/report!{{#FFF}}. Открыть FAQ по серверу: !{{#35d0f0}}F10!{{#FFF}}.";//NOT WORKING
             RuText[DataName.Greetings5] = "";//NOT WORKING
             RuText[DataName.Parking] = "Парковка";
             RuText[DataName.Theather] = "Амфитеатр";

@@ -34,7 +34,7 @@ gm.events.add('client:OnOpenHelpMenu', () => {
             global.localplayer.freezePosition(true);
 
             setTimeout(function() {
-                mp.gui.chat.push(translateText("Не забудь подойти к !{#ff3333}NPC Виталий ЗДебич!{#FFF}, чтобы начать стартовую линейку квестов, которая познакомит тебя с нашим чудесным штатом!"));
+                mp.gui.chat.push(translateText("Не забудь подойти к !{#35d0f0}NPC Виталий Дебич!{#FFF}, чтобы начать стартовую линейку квестов, которая познакомит тебя с нашим чудесным штатом!"));
 
                 global.cameraManager.deleteCamera ('peds', true, 500);
                 global.localplayer.freezePosition(false);
