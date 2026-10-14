@@ -68,7 +68,6 @@
             <div class="sp__h">
                 <i class="ic ic-sm ic-car" aria-hidden="true" style="color: var(--accent);"></i>
                 <span class="ell">{model || "Транспорт"}</span>
-                <span class="sp__lr"><i class="arw" class:on={leftIL}>◀</i><i class="arw" class:on={rightIL}>▶</i></span>
                 {#if plate}<Plate number={plate} size="s" />{/if}
             </div>
             <div class="gg">
@@ -78,7 +77,8 @@
                     <path d="M54.85 165.15 A78 78 0 1 1 165.15 165.15" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="6" pathLength="240" stroke-dasharray="1 19"></path>
                 </svg>
                 {#each labels as t}<span class="gg__l" style="left: calc(var(--u) * {t.x.toFixed(1)}); top: calc(var(--u) * {t.y.toFixed(1)});">{t.v}</span>{/each}
-                <div class="gg__c"><div class="gg__v num" class:is-off={!engine}>{shown}</div><div class="gg__u">КМ/Ч</div>{#if !engine}<div class="gg__w">Двигатель заглушён</div>{/if}</div>
+                <i class="arw arw--l" class:on={leftIL}>◀</i><i class="arw arw--r" class:on={rightIL}>▶</i>
+                <div class="gg__c"><div class="gg__v num" class:is-off={!engine}>{shown}</div><div class="gg__u">{engine ? "КМ/Ч" : "ЗАГЛУШЁН"}</div></div>
             </div>
             <div class="fuel" title="Топливо"><i class="ic ic-sm ic-fuel" aria-hidden="true" style="color: {fuelColor};"></i><span class="fuel__t"><i style="width: {fuelPct}%; background: {fuelColor};"></i></span><span class="num" style="color: {fuelColor};">{Math.round(fuel)} л</span></div>
             {#each warns as x}<div class="warn {x.cls}"><i class="ic ic-sm ic-{x.icon}" aria-hidden="true"></i><span>{x.t}</span></div>{/each}

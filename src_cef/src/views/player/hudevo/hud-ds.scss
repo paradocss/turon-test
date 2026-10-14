@@ -117,12 +117,17 @@
 .hd .sp__lr { display: flex; gap: calc(var(--u) * 2); }
 .hd .arw { font-style: normal; font-size: calc(var(--u) * 11); color: rgba(255, 255, 255, 0.18); }
 .hd .arw.on { color: var(--success); }
+// поворотники — по бокам от цифры скорости, чтобы не отнимать место у названия и номера в шапке
+.hd .gg .arw { position: absolute; top: calc(var(--u) * 78); font-size: calc(var(--u) * 14); }
+.hd .gg .arw--l { left: calc(var(--u) * 52); }
+.hd .gg .arw--r { right: calc(var(--u) * 52); }
 .hd .gg { position: relative; width: calc(var(--u) * 190); height: calc(var(--u) * 178); margin: calc(var(--u) * 6) auto 0; }
 .hd .gg svg { position: absolute; left: 0; top: 0; width: calc(var(--u) * 190); height: calc(var(--u) * 190); }
 .hd .gg__l { position: absolute; transform: translate(-50%, -50%); font-family: var(--font-display); font-size: calc(var(--u) * 10); font-weight: 600; color: var(--text-muted); text-shadow: none; }
 .hd .gg__c { position: absolute; left: 0; right: 0; top: calc(var(--u) * 56); text-align: center; }
-.hd .gg__v { font-size: calc(var(--u) * 52); font-weight: 800; line-height: 1; }
+.hd .gg__v { font-size: calc(var(--u) * 52); font-weight: 600; line-height: 1; }
 .hd .gg__v.is-off { color: var(--text-disabled); }
+.hd .gg__v.is-off + .gg__u { color: var(--danger); }
 .hd .gg__u { font-size: calc(var(--u) * 12); color: var(--text-muted); font-weight: 700; letter-spacing: 0.06em; }
 .hd .gg__w { margin-top: 2px; font-size: calc(var(--u) * 11); font-weight: 700; color: var(--danger); }
 .hd .fuel { display: flex; align-items: center; gap: calc(var(--u) * 8); margin-top: 2px; font-size: calc(var(--u) * 12); font-weight: 700; }
@@ -177,4 +182,30 @@ body #hudevo .hudevo__chat-block.hdchat {
     .hudevo__chat .hudevo__chat_buttons_helpcmd .hudevo__chat_buttons_helpcmd_text { font-family: var(--font-text); font-size: calc(var(--u) * 13); color: var(--text-primary); line-height: 1.6; }
     .hudevo__chat .hudevo__chat_buttons_helpcmd .hudevo__chat_buttons_helpcmd_text b { color: var(--accent); }
     .hudevo__chat .hudevo__chat_buttons_helpcmd .hudevo__chat_buttons_helpcmd_text .desc { color: var(--text-muted); }
-}
+}// ── Анонсы по центру сверху (событие, уровень, задание, война, недельная награда) — одна карточка, цвет из --ac ──
+// Стоят в потоке .hudevo__center, поэтому несколько анонсов сразу встают столбиком, а не друг на друга.
+.srv-ui.hd.hd-an { --ac: var(--accent); position: relative; display: flex; align-items: center; gap: calc(var(--u) * 14); width: calc(var(--u) * 560); box-sizing: border-box; margin: calc(var(--u) * 14) auto 0; padding: calc(var(--u) * 12) calc(var(--u) * 16); border-radius: calc(var(--u) * 14); background: rgba(10, 14, 28, 0.9); border: 1px solid rgba(255, 255, 255, 0.1); border-top: calc(var(--u) * 3) solid var(--ac); box-shadow: 0 calc(var(--u) * 8) calc(var(--u) * 28) rgba(0, 0, 0, 0.4); text-align: left; }
+.srv-ui.hd.hd-an.is-warn { --ac: var(--warning); }
+.srv-ui.hd.hd-an.is-danger { --ac: var(--danger); }
+.srv-ui.hd.hd-an.is-success { --ac: var(--success); }
+.srv-ui.hd.hd-an.is-donate { --ac: var(--donate); }
+.hd .an__a { position: relative; display: flex; align-items: center; justify-content: center; flex: none; width: calc(var(--u) * 56); height: calc(var(--u) * 56); border-radius: calc(var(--u) * 12); background: rgba(255, 255, 255, 0.06); color: var(--ac); overflow: hidden; }
+.hd .an__a img { width: 86%; height: 86%; object-fit: contain; }
+.hd .an__b { flex: 1; min-width: 0; }
+.hd .an__tag { display: inline-block; padding: 1px calc(var(--u) * 8); border-radius: 999px; background: var(--ac); color: #04121a; font-size: calc(var(--u) * 10); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; text-shadow: none; }
+.hd .an__t { margin-top: calc(var(--u) * 4); font-size: calc(var(--u) * 17); font-weight: 800; line-height: 1.25; }
+.hd .an__s { margin-top: calc(var(--u) * 3); font-size: calc(var(--u) * 13); color: var(--text-secondary); line-height: 1.45; }
+.hd .an__s b { color: var(--text-primary); }
+.hd .an__f { margin-top: calc(var(--u) * 6); font-size: calc(var(--u) * 12); color: var(--text-muted); }
+.hd .an__kv { display: flex; flex-wrap: wrap; gap: calc(var(--u) * 4) calc(var(--u) * 14); margin-top: calc(var(--u) * 6); font-size: calc(var(--u) * 12); color: var(--text-muted); }
+.hd .an__kv b { color: var(--text-primary); font-weight: 700; }
+.hd .an__bar { height: calc(var(--u) * 6); margin-top: calc(var(--u) * 8); border-radius: calc(var(--u) * 3); background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+.hd .an__bar i { display: block; height: 100%; border-radius: calc(var(--u) * 3); background: var(--ac); transition: width 1.2s ease; }
+.hd .an__lv { display: flex; align-items: center; gap: calc(var(--u) * 6); flex: none; font-family: var(--font-display); font-size: calc(var(--u) * 22); font-weight: 800; }
+.hd .an__lv span { display: inline-flex; align-items: center; justify-content: center; width: calc(var(--u) * 44); height: calc(var(--u) * 44); border-radius: calc(var(--u) * 10); background: rgba(255, 255, 255, 0.06); }
+.hd .an__lv span.is-next { background: var(--accent-soft); color: var(--ac); box-shadow: inset 0 0 0 1px var(--ac); }
+.hd .an__lv em { font-style: normal; color: var(--text-muted); font-size: calc(var(--u) * 16); }
+// ── Подсказки взаимодействия по центру снизу («E — Войти в дом») и удержание клавиши ──
+.srv-ui.hd.hd-ia { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 6); margin-bottom: calc(var(--u) * 8); }
+.hd .ia { display: flex; align-items: center; gap: calc(var(--u) * 10); height: calc(var(--u) * 38); padding: 0 calc(var(--u) * 14) 0 calc(var(--u) * 7); box-sizing: border-box; border-radius: calc(var(--u) * 10); font-size: calc(var(--u) * 14); font-weight: 600; white-space: nowrap; }
+.hd .ia .k { min-width: calc(var(--u) * 26); height: calc(var(--u) * 26); background: var(--accent-soft); border-color: rgba(53, 208, 240, 0.55); color: var(--accent); }

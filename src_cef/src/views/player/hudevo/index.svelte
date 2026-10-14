@@ -18,7 +18,6 @@
     import PetControl from './elements/petcontrol.svelte';
     import Check from './elements/check.svelte';
     import PlaceTime from './elements/placetime.svelte';
-    import BattlepassNotification from './elements/battlepassnotification.svelte';
     import Notification from './elements/notification/index.svelte';
     import UseButton from './elements/usebutton.svelte';
     import KeyClamp from './elements/keyClamp.svelte';
@@ -176,7 +175,6 @@
         </div>
     </div>
     <div class="hudevo__center">
-        <BattlepassNotification {SafeSone} />
         <Level />
         <ActiveCapt />
         <WarInfo />
