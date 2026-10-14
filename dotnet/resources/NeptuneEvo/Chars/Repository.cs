@@ -2428,6 +2428,10 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 Name = Name.Split('_').Length > 0 ? Name.Split('_')[0] : Name;
                 OtherClose(player);
                 sessionData.InventoryOtherLocationName = locationName;
+                sessionData.InventoryOtherId = OtherId;
+                sessionData.InventoryOtherIsArmyCar = IsArmyCar;
+                sessionData.InventoryOtherIsMyTent = isMyTent;
+                sessionData.InventoryOtherSelectItemId = selectItemId ?? "";
                 if (!InventoryOtherPlayers.ContainsKey(locationName)) InventoryOtherPlayers.TryAdd(locationName, new List<ExtPlayer>());
                 if (!InventoryOtherPlayers[locationName].Contains(player)) InventoryOtherPlayers[locationName].Add(player);
                 if (Name != "warehouse")
@@ -4420,11 +4424,25 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                 Log.Write($"ItemsOtherUpdate Exception: {e.ToString()}");
             }
         }
+        /// <summary>
+        /// Итог серверной проверки переноса от клиента (InventoryMoveRules): при отказе — уведомление
+        /// и возврат клиенту настоящего содержимого обоих слотов (клиент уже переложил предмет у себя).
+        /// </summary>
+        private static bool CheckClientMove(ExtPlayer player, string selectLocation, int selectSlotId, string hoverLocation, int hoverSlotId, string error)
+        {
+            if (error == null) return true;
+            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, error, 3000);
+            InventoryMoveRules.ResyncSlot(player, selectLocation, selectSlotId);
+            InventoryMoveRules.ResyncSlot(player, hoverLocation, hoverSlotId);
+            return false;
+        }
         public static void ItemsMoveStack(ExtPlayer player, string selectLocation, int selectSlotId, string hoverLocation, int hoverSlotId, int count)
         {
             try
             {
                 if (!player.IsCharacterData()) return;
+                if (!CheckClientMove(player, selectLocation, selectSlotId, hoverLocation, hoverSlotId,
+                        InventoryMoveRules.CheckMoveStack(player, selectLocation, selectSlotId, hoverLocation, hoverSlotId, count))) return;
                 InventoryItemData _sItem = GetItemData(player, selectLocation, selectSlotId);
                 InventoryItemData _hItem = GetItemData(player, hoverLocation, hoverSlotId);
                 ItemsInfo _hInfoItem = ItemsInfo[_hItem.ItemId];
@@ -4475,6 +4493,8 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                         return;
                     }
                 }*/
+                if (!CheckClientMove(player, selectLocation, selectSlotId, hoverLocation, hoverSlotId,
+                        InventoryMoveRules.CheckMove(player, selectLocation, selectSlotId, hoverLocation, hoverSlotId))) return;
                 InventoryItemData _sItem = GetItemData(player, selectLocation, selectSlotId);
                 InventoryItemData _hItem = GetItemData(player, hoverLocation, hoverSlotId);
                 ItemsInfo _hInfoItem = ItemsInfo[_hItem.ItemId];
@@ -7033,6 +7053,10 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
 
                     sessionData.InventoryOtherLocationName = null;
                 }
+                sessionData.InventoryOtherId = 0;
+                sessionData.InventoryOtherIsArmyCar = false;
+                sessionData.InventoryOtherIsMyTent = false;
+                sessionData.InventoryOtherSelectItemId = "";
             }
             catch (Exception e)
             {
@@ -7881,6 +7905,20 @@ public static IReadOnlyDictionary<ClothesComponent, ItemId> ClothesComponentToIt
                     else if (sessionData.InventoryOtherLocationName == null && sessionData.ItemsTrade != null) Location = "trade";
                     else if (sessionData.InventoryOtherLocationName == null && isBackpackItemsData(player) != 0) Location = "backpack";
                     if (Location == null) return;
+
+                    if (!isBuy)
+                    {
+                        // Куда уходит предмет в терминах клиента: хранилище, рюкзак, обмен или свой инвентарь
+                        string toLocation = Location == "inventory" ? "inventory"
+                            : Location == "backpack" ? "backpack"
+                            : Location == "trade" ? "trade" : "other";
+                        string moveError = InventoryMoveRules.CheckTransfer(player, ArrayName, Item, toLocation);
+                        if (moveError != null)
+                        {
+                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, moveError, 3000);
+                            return;
+                        }
+                    }
 
                     if (Location == "tent")
                     {
