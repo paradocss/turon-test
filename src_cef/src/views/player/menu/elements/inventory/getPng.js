@@ -155,7 +155,8 @@ export const getPng = (localItem, iconInfo) => {
                     break;
             }
             pngDirectory += `/${drawableId}_${textureId}`
-            return (document.cloudClothes || document.cloud) + pngDirectory + '.png'; // clothes icons (3 GB) are served over HTTP, not shipped in client_packages
+            // Иконки одежды — WebP 160px в client_packages (cloud/inventoryItems/clothes, ~130 МБ); внешний сервер (ClothesCdnUrl) — PNG
+            return document.cloudClothes ? document.cloudClothes + pngDirectory + '.png' : document.cloud + pngDirectory + '.webp';
         } else if (localItem.ItemId === ItemId.VehicleNumber) {
             return plateSvgUrl (localItem.Data);
         } else if (localItem.ItemId === ItemId.CarCoupon) {

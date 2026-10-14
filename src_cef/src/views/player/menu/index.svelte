@@ -145,7 +145,9 @@
     }
 </script>
 <svelte:window on:keyup={onKeyUp} />
-<div id="box-menu" style="display: {visible ? 'flex' : 'none'}">
+<div id="box-menu" class:is-inv={selectView === "Inventory"} style="display: {visible ? 'flex' : 'none'}">
+    <!-- У инвентаря своя шапка с вкладками (макет Inventory.dc.html) — старая навигация только для квестов/мероприятия -->
+    {#if selectView !== "Inventory"}
     <div class="box-nav">
         <div class="header" />
         <div class="nav">
@@ -185,6 +187,7 @@
             </div>
         </div>
     </div>
+    {/if}
     <Inventory visible={selectView === "Inventory"} />
     <svelte:component this={Views[selectView]} {visible} {selectView} />
 </div>
