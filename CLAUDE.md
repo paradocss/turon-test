@@ -43,28 +43,40 @@ direct connect — риск остаётся, владелец в курсе.
 - Перед изменением данных на живом сервере — бэкап (`D:\redage\backups`), миграции идемпотентные, сначала dry-run.
 - Коммиты небольшие, с понятным русским описанием.
 
-## Состояние на 14.10.2026 (ночь)
+## Состояние на 14.10.2026 (вечер)
 Всё ниже выложено на живой сервер (`E:\redage\server`, `scripts/deploy-full.ps1`; миграции UZC и телефонов применены).
+Ветка `claude/main-menu-stage2` (PR #1 уже влит в main, дальше коммиты в ту же ветку).
 - Ранее: аудит безопасности, мгновенное сохранение (PersistenceService, 3 с), админ-панель F6, новые кейсы
   (`Cases/CaseService.cs`), VIP-магазин (`Chars/VipShop.cs`), «Сапёр», RB → UZC (`docs/UZC-CONVERSION.md`), номера авто
   РУз (`Core/Plates.cs`, `Core/PlateShop.cs`), номера телефонов +998 (`Players/Phone/Sim/Repository.cs` + `api/phone.js`).
-- Главное меню (`src_cef/src/views/mainmenu`, клавиша **M**, F9 — сразу «Магазин»): Персонаж (основное, статистика,
-  транспорт `server.mainmenu.cars`, имущество `server.mainmenu.prop` + оплата налога, навыки, работы), Фракция (API
-  планшета), Магазин целиком, Кейсы, Награды (BP, ежедневные, донат), Мини-игры, Поддержка, Настройки. Стили экранов
-  генерируются из макета: `views/mainmenu/gen_menu.mjs` (canvas Claude Design → menu.gen.css / screens.gen.css).
-- Репорты — диалоги (`Core/ReportDialogs.cs`, таблица `report_messages` создаётся при старте): закрывает игрок или админ.
-- Клавиши: M — главное меню (бинд №63), телефон — стрелка вверх (№30), I — старое меню (инвентарь, квесты, мероприятие).
-- HUD по макету (`views/player/hudevo`: `hud-ds.scss` + `hud-icons.css` из `gen_hud_icons.mjs`, `keyLabel.js`): правый
-  верх, левый низ, спидометр, уведомления, баннер выигрыша. Чат и мелкие блоки (капты, войны) — ещё старые.
+- Главное меню (`src_cef/src/views/mainmenu`, клавиша **M**, F9 — «Магазин»), репорты-диалоги (`Core/ReportDialogs.cs`).
+- Перенесено на макеты Claude Design (холст https://claude.ai/artifact/SpNsnjiogVZJHzcideXbuF, файлы `project/*.dc.html`):
+  HUD (`views/player/hudevo`, рамка радара — `.hd-radar` по прямоугольнику от клиента `getMinimapAnchor`), инвентарь
+  (`views/player/menu/elements/inventory`, логика старая, разметка новая), вход/регистрация (`newauthentication/start`),
+  выбор персонажа (`newauthentication/chars/list`), создание персонажа (`chars/create`, оболочка; внутренние блоки старые),
+  экран загрузки (`components/fadecontainer`), банкомат (`views/player/atm`), магазины 24/7 (`business/menu`),
+  Ammu-Nation (`business/weaponshop`), одежда/барбер/тату (`business/clothes`), заправка (`views/player/gasStation`).
+  Общие стили: `ui/ds/store-ds.scss` (панель магазина), иконки для любого экрана — `node ui/ds/gen_icons.mjs <root> <out.css> <иконки…>`.
+- Иконки одежды — 160px WebP в `client_packages/interface/cloud/inventoryItems/clothes` (132 МБ, `scripts/clothes-icons-webp.js`).
+- Машина из кейса при «Забрать» создаётся сразу (`Chars/Repository.cs` RouletteGrant); нет места — купон на склад GoPostal.
+- Безопасность: компьютер полиции проверяет фракцию (`Fractions/Police.cs` CanUsePoliceComputer), штраф без денег не
+  начисляет казне, ставка Арены/Мафии 1..10000 на сервере. Розыск без компьютера — команда `/su` (оставить!).
 - Ответы/задания для Claude Design — `docs/CLAUDE-DESIGN-TASKS.md` (Claude Code не может писать в его чат сам).
 
+Идёт сейчас: проверка GPS — мод радара `x64/data/cdimages/scaleform_platform_pc.rpf` убран (копия в
+`D:\redage\backups\minimap-mod-20261014\`), ждём, появится ли линия маршрута. Не появится — вернуть файл.
+
+Дальше по списку (перенос макетов): LS Customs (`views/vehicle/lscustom`), автосалон, диалоги NPC и центр занятости,
+телефон (34 макета), дом/бизнес, компьютер полиции + окно штрафа, лобби мини-игр, мелкие окна, экраны-заглушки меню, чат HUD.
+
 Открытые вопросы:
-- Инвентарь в новом дизайне (макет на холсте, ждёт правок по `docs/CLAUDE-DESIGN-TASKS.md`); экраны «Анимации»,
-  «Задания», «Достижения» в меню; чат HUD.
-- Сервер не проверяет тип предмета при переносе в инвентаре (быстрые слоты, сейфы, склады) — только клиент; нужна
-  серверная проверка (`Chars/Repository.cs` ItemsMove).
-- Иконки одежды с `http://127.0.0.1:22012` блокируются браузером игры (Private Network Access).
-- Старый баг RedAge: `src_client/player/chat.js:92` эмитит `client.compass(...)` (ReferenceError в CEF).
-- `jobjoin` на сервере не проверяет, что игрок у центра занятости (можно устроиться удалённо).
+- Нужно от владельца: ссылки Telegram/Discord (экраны входа и загрузки), свой номерной знак РУз (DLC), адреса RedAge
+  (форум в подсказках, радио в телефоне), поднимать ли цены магазинов, отделения банков Fleeca на карте.
+- Для дизайна «нужен сервер»: розыск из компьютера полиции, хранение неоплаченных штрафов, права жильцов, график выручки
+  бизнеса, история операций банкомата.
+- Баги: «Script error.» при входе (нужна консоль CEF), банкомат после внесения не закрывается (`atmClose`/`closeatm`),
+  ползание не синхронизируется (`Snake`), `/businessmanage` открывает неработающее окно, `client.compass` в чате,
+  нет шкалы погрузки у армии (`showLoader`).
 - Узбекские машины — DLC-паки только с согласия владельца на каждый.
 - Массовые замены в PowerShell: в `@(@('a','b' + "`n" + 'c'))` запятая сильнее `+` — теряются строки (так ломалось меню).
+  Heredoc в Bash съедает `\` — скрипты с регулярками писать инструментом Write.
