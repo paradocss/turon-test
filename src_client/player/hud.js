@@ -836,7 +836,9 @@ const getMinimapAnchor = () => {
 
 		// Точный прямоугольник радара в долях экрана — HUD рисует рамку ровно по нему (window.hud.updateMapRect)
 		const bigK = global.bigMapStatus == 2 ? 2.242 : 1;
-		const rect = { l: minimap.leftX, t: minimap.bottomY - minimap.height * bigK, w: minimap.rightX - minimap.leftX, h: minimap.height * bigK };
+		// Экран шире 16:9 — GTA держит HUD в области 16:9 по центру: радар сдвинут вправо на половину лишней ширины
+		const wideShift = aspectRatio > 16 / 9 ? (1 - (16 / 9) / aspectRatio) / 2 : 0;
+		const rect = { l: minimap.leftX + wideShift, t: minimap.bottomY - minimap.height * bigK, w: minimap.rightX - minimap.leftX, h: minimap.height * bigK };
 		mp.gui.emmit(`window.hud.updateMapRect && window.hud.updateMapRect(${rect.l}, ${rect.t}, ${rect.w}, ${rect.h}, ${global.bigMapStatus})`);
 
 		if (global.bigMapStatus == 3) minimap.width = 0;
