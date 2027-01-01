@@ -5,6 +5,9 @@
     export let visible;
     import { isPlayer, isPhone } from 'store/hud'
     import './main.sass';
+    import '@/ui/ds/tokens.css';
+    import './hud-ds.scss';
+    import './hud-icons.css';
     import './fonts/style.css';
     import './fonts/hudfonts/style.css';
     import { fly } from 'svelte/transition';
@@ -15,7 +18,6 @@
     import PetControl from './elements/petcontrol.svelte';
     import Check from './elements/check.svelte';
     import PlaceTime from './elements/placetime.svelte';
-    import BattlepassNotification from './elements/battlepassnotification.svelte';
     import Notification from './elements/notification/index.svelte';
     import UseButton from './elements/usebutton.svelte';
     import KeyClamp from './elements/keyClamp.svelte';
@@ -88,6 +90,7 @@
         updateMapSize: (status) => {
             lastStatus = status;
             const map = document.querySelector('.hudevo__map');
+            if (map) map.style.visibility = status == 3 ? 'hidden' : 'visible'; // рамка радара не видна, когда радар скрыт
             if (status == 2) {
                 map.style.width = (screenX * 12.545 * aspectRatio) + "px";
                 map.style.height = (screenY * 23.96 * aspectRatio) + "px";
@@ -97,6 +100,17 @@
                 map.style.width = (screenX * 7.91 * aspectRatio) + "px";
                 map.style.height = (screenY * 10.6875 * aspectRatio) + "px";
             }
+        },
+        // Точная рамка радара: доли экрана от клиента (player/hud.js getMinimapAnchor), рамка — fixed поверх радара
+        updateMapRect: (l, t, w, h, status) => {
+            const f = document.querySelector('.hd-radar');
+            if (!f) return;
+            f.style.display = status == 3 ? 'none' : 'block';
+            // рамка на 4px шире радара с каждой стороны
+            f.style.left = `calc(${l * 100}vw - 4px)`;
+            f.style.top = `calc(${t * 100}vh - 4px)`;
+            f.style.width = `calc(${w * 100}vw + 8px)`;
+            f.style.height = `calc(${h * 100}vh + 8px)`;
         },
         updateMapWidth: (width) => {
             const map = document.querySelector('.hudevo__map');
@@ -168,11 +182,11 @@
         </div>
         <div class="hudevo__left_bottom">
             <div class="hudevo__map"></div>
+            <div class="hd-radar" aria-hidden="true"></div>
             <PlaceTime {SafeSone} />
         </div>
     </div>
     <div class="hudevo__center">
-        <BattlepassNotification {SafeSone} />
         <Level />
         <ActiveCapt />
         <WarInfo />
@@ -190,9 +204,10 @@
         </div>
     </div>
     <div class="hudevo__right">
-        <div class="box-flex flex-start justify-start">
-            <Quest />
+        <!-- Макет Hud.dc.html: одна колонка справа — ID/онлайн/логотип, балансы, затем задание -->
+        <div class="hd-rightcol">
             <PlayerInfo {SafeSone}/>
+            <Quest />
         </div>
         <!-- <Lobby /> -->
         <AdminInfo />

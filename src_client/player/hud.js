@@ -452,9 +452,12 @@ rpc.register("rpc.getAreaName", (pos) => {
 });
 
 
+let mapRectTick = 0;
 gm.events.add(global.renderName ["1s"], () => {
 	try {
 		getSafeZona ();
+		// рамка радара в HUD: раз в 5 с заново (HUD мог пересоздаться — рамка без размеров)
+		if (++mapRectTick % 5 === 0) getMinimapAnchor ();
 
 		// Обновляем онлайн в логотипе
 		if(global.hudstatus.online != mp.players.length)
@@ -722,6 +725,14 @@ const ShowSpeed = (vehicle) => {
 		mp.gui.emmit(`window.hudStore.inVehicle (true)`);	
 
 		mp.gui.emmit(`window.vehicleState.maxSpeed(${(mp.game.vehicle.getVehicleModelMaxSpeed(vehicle.model) * 3.6).toFixed()})`);
+		// Шапка спидометра (новый HUD): название модели из игры и номер
+		try {
+			const label = mp.game.vehicle.getDisplayNameFromVehicleModel(vehicle.model);
+			let name = label ? mp.game.ui.getLabelText(label) : "";
+			if (!name || name === "NULL") name = label || "";
+			const plate = String(vehicle.getNumberPlateText() || "").trim();
+			mp.gui.emmit(`window.vehicleState.info && window.vehicleState.info(${JSON.stringify(name)}, ${JSON.stringify(plate)})`);
+		} catch (e) {}
 
 		global.hudstatus.invehicle = true;
 		
@@ -802,7 +813,8 @@ const getMinimapAnchor = () => {
 	try {
 		const sfX = 1.0 / 20.0;
 		const sfY = 1.0 / 20.0;
-		const size = 1;//mp.game.graphics.getSafeZoneSize();
+		// Реальная безопасная зона из настроек игры (раньше было жёстко 1 — рамка радара съезжала, если зона < 100%)
+		const size = mp.game.graphics.getSafeZoneSize();
 		const aspectRatio = mp.game.graphics.getScreenAspectRatio(false);
 		const resolution = mp.game.graphics.getScreenActiveResolution(0, 0);
 		const scaleX = 1.0 / resolution.x;
@@ -821,6 +833,13 @@ const getMinimapAnchor = () => {
 		minimap.topY = minimap.bottomY - minimap.height;
 		
 		minimap.width = minimap.rightX * resolution.x;
+
+		// Точный прямоугольник радара в долях экрана — HUD рисует рамку ровно по нему (window.hud.updateMapRect)
+		const bigK = global.bigMapStatus == 2 ? 2.242 : 1;
+		// Экран шире 16:9 — GTA держит HUD в области 16:9 по центру: радар сдвинут вправо на половину лишней ширины
+		const wideShift = aspectRatio > 16 / 9 ? (1 - (16 / 9) / aspectRatio) / 2 : 0;
+		const rect = { l: minimap.leftX + wideShift, t: minimap.bottomY - minimap.height * bigK, w: minimap.rightX - minimap.leftX, h: minimap.height * bigK };
+		mp.gui.emmit(`window.hud.updateMapRect && window.hud.updateMapRect(${rect.l}, ${rect.t}, ${rect.w}, ${rect.h}, ${global.bigMapStatus})`);
 
 		if (global.bigMapStatus == 3) minimap.width = 0;
 		mp.gui.emmit(`window.hud.updateMapWidth(${minimap.width})`);

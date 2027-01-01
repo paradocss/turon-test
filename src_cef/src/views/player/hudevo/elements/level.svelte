@@ -43,14 +43,12 @@
     }
 </script>
 {#if visible}
-    <div class="hudevo__level" in:fly={{ y: -50, duration: 500 }} out:fly={{ y: -50, duration: 250 }}>
-        <div class="hudevo__level_image">
-            <div class="level">{level}</div>
-            <div class="newlevel">{level + 1}</div>
-        </div>
-        <div class="hudevo__notification_subtitle ">Ура! Вы стали опытнее</div>
-        <div class="hudevo__notification_title fs-14">
-            До следующего уровня осталось {(3 + level * 3) - $charEXP} EXP
+    <div class="srv-ui hd hd-an" role="status" in:fly={{ y: -30, duration: 400 }} out:fly={{ y: -30, duration: 250 }}>
+        <span class="an__lv"><span>{level}</span><em>→</em><span class="is-next">{level + 1}</span></span>
+        <div class="an__b">
+            <span class="an__tag">Опыт +1</span>
+            <div class="an__t">До {level + 1} уровня — {Math.max(0, (3 + level * 3) - $charEXP)} EXP</div>
+            <div class="an__bar"><i style="width: {progress}%"></i></div>
         </div>
     </div>
 {/if}

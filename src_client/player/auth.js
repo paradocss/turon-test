@@ -327,12 +327,7 @@ gm.events.add("initAwards", async (json) => {
 
     await global.wait(1000 * 30);
 
-    mp.gui.emmit(`window.listernEvent ('hud.bp.info', true);`);
-
-    await global.wait(1000 * 15);
-
-    mp.gui.emmit(`window.listernEvent ('hud.bp.info', false);`);
-    await global.wait(500);
+    // Баннер «Зимний фест уже в игре!» (hud.bp.info) от RedAge убран: такого события на сервере нет.
     mp.events.call('initWarZone', null, true);
 });
 

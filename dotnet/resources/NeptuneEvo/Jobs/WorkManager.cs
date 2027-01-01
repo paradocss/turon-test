@@ -214,6 +214,14 @@ namespace NeptuneEvo.Jobs
                         Layoff(player);
                         return;
                     default:
+                        // Устроиться можно только у NPC центра занятости (окно выбора работы открывается там);
+                        // раньше jobjoin с клиента принимался из любой точки карты
+                        if (player.Position.DistanceTo(Fractions.Cityhall.JobPosition) > 12f &&
+                            player.Position.DistanceTo(Fractions.Cityhall.JobPosition4) > 12f)
+                        {
+                            Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, "Устроиться на работу можно в центре занятости", 3000);
+                            return;
+                        }
                         JobJoin(player, act);
                         return;
                 }

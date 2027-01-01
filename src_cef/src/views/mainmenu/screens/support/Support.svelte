@@ -199,7 +199,7 @@
                         <span class="cnt" style="color: var({say.length >= SAY_MAX ? '--danger' : '--text-muted'});">{say.length} / {SAY_MAX}</span>
                         <span style="flex: 1;"></span>
                         <button class="ui-btn ui-btn--ghost ui-btn--s" class:is-confirm={confirmClose} type="button" on:click={closeDialog}><i class="ic ic-sm ic-lock" aria-hidden="true"></i><span>{confirmClose ? "Точно закрыть?" : "Закрыть диалог"}</span></button>
-                        <button class="ui-btn ui-btn--primary ui-btn--s" type="button" disabled={!say.trim()} on:click={sendSay}><i class="ic ic-sm ic-send" aria-hidden="true"></i><span>Отправить</span></button>
+                        <button class="ui-btn ui-btn--primary ui-btn--s" type="button" disabled={!say.trim()} on:click={sendSay}><i class="ic ic-sm ic-message-square" aria-hidden="true"></i><span>Отправить</span></button>
                     </div>
                 </div>
             {:else}
@@ -231,7 +231,11 @@
     .dlg__txt { white-space: pre-wrap; word-break: break-word; font-size: calc(0.9375 * var(--srv-rem)); line-height: 1.4; }
     .dlg__at { margin-top: calc(0.125 * var(--srv-rem)); text-align: right; color: var(--text-muted); font-size: calc(0.6875 * var(--srv-rem)); }
     .dlg__input { padding: calc(0.75 * var(--srv-rem)) calc(1.5 * var(--srv-rem)) calc(1 * var(--srv-rem)); border-top: 1px solid var(--border); }
-    .dlg__ta { min-height: calc(3.5 * var(--srv-rem)); height: calc(3.5 * var(--srv-rem)); resize: none; }
+    /* класс .ta описан только для экрана «Новый репорт» (screens.gen.css) — здесь полный стиль поля */
+    .dlg__ta { display: block; width: 100%; height: calc(3.5 * var(--srv-rem)); box-sizing: border-box; padding: calc(0.625 * var(--srv-rem)) calc(0.875 * var(--srv-rem)); border: 1px solid var(--border-control); border-radius: var(--radius-md); background: var(--surface-2); color: var(--text-primary); font: inherit; font-size: calc(0.9375 * var(--srv-rem)); line-height: 1.5; resize: none; outline: none; }
+    .dlg__ta:focus { border-color: var(--accent); }
+    .dlg__ta::-webkit-input-placeholder { color: var(--text-muted); }
+    .dlg__bar .cnt { font-size: calc(0.75 * var(--srv-rem)); font-variant-numeric: tabular-nums; }
     .dlg__bar { display: flex; align-items: center; gap: calc(0.5 * var(--srv-rem)); margin-top: calc(0.5 * var(--srv-rem)); }
     .dlg__closed { display: flex; align-items: center; gap: calc(0.75 * var(--srv-rem)); padding: calc(0.875 * var(--srv-rem)) calc(1.5 * var(--srv-rem)); border-top: 1px solid var(--border); }
     .is-confirm { color: var(--danger); }

@@ -384,3 +384,8 @@
     // Кейсы внутри меню: подразделы уже в шапке окна — собственную строку чипов CasesRoot прячем
     .mm-cases .cs-nav { display: none; }
 }
+
+// Наборы: в макете 2 ряда ровно по высоте окна — у длинных наборов (Легенда, Батя) цена и «Купить» вылезали за
+// карточку. Ряд — не ниже содержимого, если не влезает — окно прокручивается.
+.mm-scr.mm-scr--ShopPacks .win-body { overflow-y: auto; }
+.mm-scr.mm-scr--ShopPacks .grid { flex: none; grid-template-rows: none; grid-auto-rows: minmax(min-content, auto); }

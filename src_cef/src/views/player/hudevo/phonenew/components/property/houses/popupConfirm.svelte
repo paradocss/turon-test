@@ -18,7 +18,7 @@
         if (!window.loaderData.delay ("onResidentDell", 5))
             return;
 
-        executeClientToGroup ("client.house.rDell", selectedName);
+        executeClientToGroup ("house.rDell", selectedName);
 
         closePopup (true);
     }

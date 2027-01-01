@@ -7,9 +7,7 @@
 </head>
 <body>
 	<script>document.cloud = "package://interface/cloud/";
-		// clothing icons (~3 GB) are served by the server PC over HTTP instead of client_packages.
-		// For players outside this PC replace 127.0.0.1 with the server's public IP/domain (port 22012).
-		document.cloudClothes = "http://127.0.0.1:22012/cloud/";
+		// Иконки одежды лежат в cloud/inventoryItems/clothes (WebP). document.cloudClothes задаёт сервер (ClothesCdnUrl), если нужен внешний адрес.
 		// CEF errors -> client (utils/cef.js) -> server log ra3_mainlogs.client_tc (path "cef")
 		(function () {
 			var sent = 0;

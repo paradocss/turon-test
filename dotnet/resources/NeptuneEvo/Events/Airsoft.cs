@@ -454,6 +454,8 @@ namespace NeptuneEvo.Events
 
                 var characterData = player.GetCharacterData();
                 if (characterData == null) return;
+                // Ставку проверяет только интерфейс (1..10000): с отрицательной Wallet.Change(-price) начислял деньги
+                if (lobby_price < 1 || lobby_price > 10000) return;
 
                 else if (!FunctionsAccess.IsWorking("airsoft_createLobby_server"))
                 {

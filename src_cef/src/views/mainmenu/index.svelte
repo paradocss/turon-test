@@ -43,6 +43,8 @@
         else sub = firstSub(id);
     };
     const setSub = (id) => {
+        // «Инвентарь · I» — нового экрана пока нет: закрыть меню и открыть инвентарь, как клавиша I
+        if (tab === "char" && id === "inv") { executeClient("client.mainmenu.inventory"); return; }
         if (tab === "cases") casesGo(id);
         else sub = id;
     };

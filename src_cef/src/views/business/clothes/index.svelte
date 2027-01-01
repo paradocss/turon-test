@@ -1,5 +1,9 @@
 <script>
-    import './main.sass' 
+    import '@/ui/ds/tokens.css';
+    import '@/ui/ds/store-ds.scss';
+    import './clothes-ds.scss';
+    import './clothes-icons.css';
+    import { charMoney } from 'store/chars';
     import { translateText } from 'lang'
     import { executeClient } from 'api/rage'
     import { serverDateTime } from 'store/server'
@@ -25,6 +29,23 @@
     const gender = viewData.gender ? "Male" : "Female";
  
     let menuData = [];
+
+    // Вкладки: в json/clothes.js названия в родительном падеже (для старого «Выбор …») — здесь именительный
+    const CAT_NAME = {
+        "аксессуара": "Аксессуары", "бороды": "Борода", "ботинок": "Обувь", "браслетов": "Браслеты", "бровей": "Брови",
+        "бронежелет": "Бронежилеты", "верхней одежды": "Верх", "волос на груди": "Волосы на груди", "головного убора": "Головные уборы",
+        "декали": "Декали", "линз": "Линзы", "маски": "Маски", "нижней одежды": "Под верх", "очков": "Очки", "перчаток": "Перчатки",
+        "помады": "Помада", "прически": "Причёски", "румянца": "Румяна", "рюкзаков": "Рюкзаки", "серёжек": "Серьги",
+        "тату на голове": "Голова", "тату на левой ноге": "Левая нога", "тату на левой руке": "Левая рука",
+        "тату на правой ноге": "Правая нога", "тату на правой руке": "Правая рука", "тату на торсе": "Торс",
+        "теней": "Тени", "часов": "Часы", "штанов": "Штаны",
+    };
+    const catName = (t) => CAT_NAME[t] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "");
+
+    // Шапка окна по типу магазина (viewData.type)
+    const SHOP_TITLE = { clothes: "Магазин одежды", barber: "Барбершоп", tattoo: "Тату-салон" };
+    const SHOP_ICON = { clothes: "shirt", barber: "user", tattoo: "sparkles" };
+    const SHOP_BG = { clothes: "linear-gradient(135deg, #0099b5, #1eb53a)", barber: "linear-gradient(135deg, #5a2c7a, #c43a7a)", tattoo: "linear-gradient(135deg, #3a1a5a, #8e2a3a)" };
 
     let selectMenu = {};
 
@@ -742,150 +763,88 @@
 
 <svelte:window on:keyup={handleKeyUp} on:keydown={handleKeyDown} />
 
-<div id="newbarbershop">
-    <div class="box-date">
-        <div class="box-time">
-            <div class="time">{TimeFormat ($serverDateTime, "H:mm")}</div>
-            {TimeFormat ($serverDateTime, "DD.MM.YYYY")}
+<!-- Одежда / барбершоп / тату по макету Store.dc.html (общая панель ui/ds/store-ds.scss + clothes-ds.scss).
+     Логика выбора и примерки, клавиши (↑↓ позиция, ←→ вариация/цвет, Q/E категория, Enter купить, Esc выйти) — прежние. -->
+<div class="srv-ui st-ds cl-ds">
+    <div class="sp" role="dialog" aria-label={SHOP_TITLE[viewData.type] || 'Магазин'} on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
+        <div class="sp__h">
+            <span class="sp__i" style="background: {SHOP_BG[viewData.type] || 'linear-gradient(135deg, #0099b5, #1eb53a)'};"><i class="ic ic-{SHOP_ICON[viewData.type] || 'shirt'}" aria-hidden="true"></i></span>
+            <div class="sp__t"><b>{SHOP_TITLE[viewData.type] || 'Магазин'}</b><small>{isFraction ? 'Форма фракции' : 'Примерка бесплатна · оплата при покупке'}</small></div>
+            <button class="spx" type="button" on:click={OnExit} aria-label="Закрыть (Esc)"><i class="ic ic-sm ic-x" aria-hidden="true"></i></button>
         </div>
-    </div>
-    <div class="newbarbershop__top">
-        <div class="newbarbershop__top_header" on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
-            <div class="newbarbershop__button">
-                Q
-            </div>
-            {#each menuData as data, index}
-                <div class="newbarbershop__category" class:active={selectMenu == data} on:click={() => onSelectMenu (data)}>
-                    <div class="{data.icon} newbarbershop__category_icon"></div>
-                </div>
+        {#if !isFraction}
+            <div class="sp__w"><i class="ic ic-sm ic-banknote" aria-hidden="true"></i><span>Наличные</span><span class="grow"></span><b>{format("money", $charMoney)} $</b></div>
+        {/if}
+        <div class="spc">
+            {#each menuData as data}
+                <button type="button" class:is-on={selectMenu == data} on:click={() => onSelectMenu (data)}>{catName (data.title)}</button>
             {/each}
-            <div class="newbarbershop__button">
-                E
+        </div>
+        <div class="sp__b" bind:this={refCategory}>
+            <div class="spl"><span>{catName (selectMenu.title)}</span><span>{dictionaryData.length} шт.</span></div>
+            {#each dictionaryData as data, index}
+                <button class="spr" id="menu_{index}" class:is-on={data === selectDictionary} type="button" on:click={() => OnSelectDictionary (data)}>
+                    <span class="spr__m"><b>{@html getName(data.descName)}</b>{#if data.Textures && data.Textures.length > 1}<small>{data.Textures.length} вариаций</small>{/if}</span>
+                    {#if data.Donate > 0 && !isFraction}
+                        <span class="spr__p cl-uzc">{format("money", data.Donate)} UZC</span>
+                    {:else if data.Price > 0 && !isFraction}
+                        <span class="spr__p">{format("money", data.Price)} $</span>
+                    {/if}
+                </button>
+            {:else}
+                <div class="sst"><span class="sst__i"><i class="ic ic-{SHOP_ICON[viewData.type] || 'shirt'}" aria-hidden="true"></i></span><b>{isLoad ? 'Загрузка…' : 'Пусто'}</b><span>{isLoad ? 'Подбираем ассортимент' : 'В этой категории пока ничего нет.'}</span></div>
+            {/each}
+        </div>
+
+        <!-- Вариации и цвета выбранной позиции -->
+        {#if (selectDictionary && selectDictionary.Textures && selectDictionary.Textures.length > 0) || (selectMenu.color && colorsData.length > 0) || (selectMenu.colorHighlight && colorsHighlightData.length > 0) || selectMenu.opacity}
+            <div class="cl-opts">
+                {#if selectDictionary && selectDictionary.Textures && selectDictionary.Textures.length > 0}
+                    <div class="spl" class:is-dim={selectSort != 0}><span>Вариация · ← →</span><span>{selectDictionary.Textures.length} шт.</span></div>
+                    <div class="cl-vars">
+                        {#each textureSort as index}
+                            <button class="vn" type="button" class:is-on={selectTexture === index} id="texture_{index}" on:click={() => OnSelectClothes (index)}>{index}</button>
+                        {/each}
+                    </div>
+                {/if}
+                {#if selectMenu.color && colorsData.length > 0}
+                    <div class="spl" class:is-dim={selectSort != 1}><span>Цвет</span><span>{colorsData.length}</span></div>
+                    <div class="cl-vars">
+                        {#each colorsDataSort as data, index}
+                            <button class="sw" type="button" style="--sw: rgba({data.r}, {data.g}, {data.b}, {data.a});" class:is-on={selectColor === data.gtaid} id="colors_{index}" on:click={() => OnSelectColor (data.gtaid)} aria-label="Цвет {data.gtaid}"></button>
+                        {/each}
+                    </div>
+                {/if}
+                {#if selectMenu.colorHighlight && colorsHighlightData.length > 0}
+                    <div class="spl" class:is-dim={selectSort != 2}><span>Второй цвет</span><span>{colorsHighlightData.length}</span></div>
+                    <div class="cl-vars">
+                        {#each colorsHighlightDataSort as data, index}
+                            <button class="sw" type="button" style="--sw: rgba({data.r}, {data.g}, {data.b}, {data.a});" class:is-on={selectColorHighlight === data.gtaid} id="colorsHighlight_{index}" on:click={() => OnSelectColorHighlight (data.gtaid)} aria-label="Цвет {data.gtaid}"></button>
+                        {/each}
+                    </div>
+                {/if}
+                {#if selectMenu.opacity}
+                    <div class="spl"><span>Насыщенность</span></div>
+                    <InputBlock id="selectOpacity" leftText="0" centerText="" rightText="100" step={0.1} min={0} max={1} value={selectOpacity} callback={newvalue => OnSelectOpacity (newvalue)} />
+                {/if}
             </div>
-        </div>
-        <div class="newbarbershop__text">
-            {translateText('business', 'Выбор категории')}
-        </div>
-    </div>
-    <div class="newbarbershop__center">
-        <div class="newbarbershop__menu">
-            <div class="box-flex">
-                <div class="newbarbershop__button">
-                    <span class="newbarbershopicons-updown"></span>
-                </div>
-                <div>{translateText('business', 'Выбор')} {selectMenu.title}</div>
+        {/if}
+
+        <div class="sp__f">
+            <div class="sp__sum">
+                <span>{@html selectDictionary ? getName(selectDictionary.descName) : 'Выберите позицию'}</span>
+                {#if selectDictionary && !isFraction}
+                    {#if selectDictionary.Donate > 0}<b class="cl-uzc">{format("money", selectDictionary.Donate)} UZC</b>
+                    {:else if selectDictionary.Price > 0}<b class:bad={selectDictionary.Price > $charMoney}>{format("money", selectDictionary.Price)} $</b>{/if}
+                {/if}
             </div>
-            <div class="newbarbershop__menu_info">{translateText('business', 'В ассортименте')} {dictionaryData.length} {translateText('business', 'шт.')}.</div>
-            <div class="newbarbershop__menu_list" bind:this={refCategory} on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
-                {#each dictionaryData as data, index}
-                    <div class="newbarbershop__menu_element" id="menu_{index}" class:active={data === selectDictionary} on:click={() => OnSelectDictionary (data)}>
-                        <div class="newbarbershop__menu_element-absolute"></div>
-                        <div class="newbarbershop__menu_name">{@html getName(data.descName)}</div>
-                        {#if data.Donate > 0 && !isFraction}
-                        <div class="newbarbershop__menu_price">{format("money", data.Donate)} UZC</div>
-                        {:else if data.Price > 0 && !isFraction}
-                        <div class="newbarbershop__menu_price">$ {format("money", data.Price)}</div>
-                        {/if}
-                    </div>
-                {/each}
+            <div class="sp__btns">
+                <button class="sbt" type="button" on:click={OnExit}>Выйти</button>
+                <button class="sbt sbt--pri" type="button" disabled={!selectDictionary || (!isFraction && !(selectDictionary.Donate > 0) && selectDictionary.Price > $charMoney)} on:click={OnBuy}>
+                    {!selectDictionary ? 'Выберите позицию' : isFraction ? 'Установить' : (!(selectDictionary.Donate > 0) && selectDictionary.Price > $charMoney) ? `Не хватает ${format("money", selectDictionary.Price - $charMoney)} $` : 'Купить'}
+                </button>
             </div>
-            {#if (selectDictionary.Textures && selectDictionary.Textures.length > 0)}
-                <div class="newbarbershop__menu_info box-flex" style="opacity: {selectSort == 0 ? 1 : 0.5};">
-                    <div class="newbarbershop__button">
-                        <span class="newbarbershopicons-leftright"></span>
-                    </div>
-                    {translateText('business', 'Вариаций')}: {selectDictionary.Textures.length} {translateText('business', 'шт')}.
-                </div>
-                <div class="newbarbershop__menu_colors textures"  on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
-                    {#each textureSort as index, _}
-                    <div class="newbarbershop__menu_color" 
-                        class:active={selectTexture === index} 
-                        id="texture_{index}" 
-                        on:click={() => OnSelectClothes (index)}>{index}</div>                        
-                    {/each}
-                </div>
-            {/if}
-            {#if selectMenu.color && colorsData.length > 0}
-                <div class="newbarbershop__menu_info box-flex box-flex" style="opacity: {selectSort == 1 ? 1 : 0.5};">
-                    <div class="newbarbershop__button">
-                        <span class="newbarbershopicons-leftright"></span>
-                    </div>
-                    {translateText('business', 'На выбор')} {colorsData.length} {translateText('business', 'цвета')}
-                </div>
-                <div class="newbarbershop__menu_colors" on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
-                    {#each colorsDataSort as data, index}
-                    <div class="newbarbershop__menu_color" 
-                        style="background: rgba({data.r}, {data.g}, {data.b}, {data.a});"
-                        class:active={selectColor === data.gtaid} 
-                        id="colors_{index}" 
-                        on:click={() => OnSelectColor (data.gtaid)}>{data.gtaid}</div> 
-                    {/each}
-                </div>
-            {/if}
-            {#if selectMenu.colorHighlight && colorsHighlightData.length > 0}
-                <div class="newbarbershop__menu_info box-flex" style="opacity: {selectSort == 2 ? 1 : 0.5};">
-                    <div class="newbarbershop__button">
-                        <span class="newbarbershopicons-leftright"></span>
-                    </div>
-                    {translateText('business', 'Второй цвет - тоже')} {colorsHighlightData.length} {translateText('business', 'шт')}.
-                </div>
-                <div class="newbarbershop__menu_colors" on:mouseenter={() => MouseUse (false)} on:mouseleave={() => MouseUse (true)}>
-                    {#each colorsHighlightDataSort as data, index}
-                    <div class="newbarbershop__menu_color" 
-                        style="background: rgba({data.r}, {data.g}, {data.b}, {data.a});"
-                        class:active={selectColorHighlight === data.gtaid}
-                        id="colorsHighlight_{index}"
-                        on:click={() => OnSelectColorHighlight (data.gtaid)}>{data.gtaid}</div> 
-                    {/each}
-                </div>
-            {/if}
-            {#if selectMenu.opacity}
-                <InputBlock
-                    id="selectOpacity"
-                    leftText="0"
-                    centerText="Насыщенность"
-                    rightText="100"
-                    step={0.1}
-                    min={0}
-                    max={1}
-                    value={selectOpacity}
-                    callback={newvalue => OnSelectOpacity (newvalue)} />
-            {/if}
-        </div>
-        <!--
-            Нет функционал дальше
-        -->
-        <div class="newbarbershop__help">
-            <div class="newbarbershop__help_img"></div>
-            <div class="newbarbershop__help_main">
-                <div class="newbarbershop__help_text">{translateText('business', 'Используйте горячие клавиши для быстрого перемещения по интерфейсу')}:</div>
-                <div class="box-between">
-                    <div class="newbarbershop__button">
-                        <span class="newbarbershopicons-leftright"></span>
-                    </div>
-                    <div class="newbarbershop__button">
-                        <div class="newbarbershop__button">
-                            <span class="newbarbershopicons-updown"></span>
-                        </div>
-                    </div>
-                    <div class="newbarbershop__button">
-                        Q
-                    </div>
-                    <div class="newbarbershop__button">
-                        E
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="newbarbershop__bottom">
-        <div class="box-flex">
-            <div class="newbarbershop__button">Enter</div>
-            <div on:click={OnBuy}>{!isFraction ? "Купить" : "Установить"}</div>
-        </div>
-        <div class="box-flex">
-            <div>{translateText('business', 'Выйти')}</div>
-            <div class="newbarbershop__button" on:click={OnExit}>ESC</div>
+            <div class="sp__k"><span><kbd>↑↓</kbd>позиция</span><span><kbd>←→</kbd>вариация</span><span><kbd>Q</kbd><kbd>E</kbd>категория</span><span><kbd>Enter</kbd>купить</span></div>
         </div>
     </div>
 </div>

@@ -1,7 +1,11 @@
 <script>
     import { translateText } from 'lang'
     import { executeClient } from 'api/rage'
-    import './css/main.sass'
+    import '@/ui/ds/tokens.css';
+    import '@/ui/ds/store-ds.scss';
+    import './store-icons.css';
+    import { charMoney } from 'store/chars';
+    import { format } from 'api/formatter';
     //import './fonts/style.css'
     import { ItemType, itemsInfo, ItemId } from 'json/itemsInfo.js'
     import { getPng } from './getPng.js' 
@@ -111,20 +115,38 @@
 
     ];
 
+    // Картинка товара: предмет — по itemId (getPng), услуга (ItemId 0) — по имени из configImages
     const getOtherImageUrl = (name) => {
-        let ind = configImages.findIndex(x => x.name === name);
-        let url = document.cloud + configImages[ind].url;
-        return url;
+        const ind = configImages.findIndex(x => x.name === name);
+        return ind === -1 ? "" : document.cloud + configImages[ind].url;
+    }
+    const imgOf = (v) => { try { return v.ItemId == 0 ? getOtherImageUrl(v.Name) : getPng(v, itemsInfo[v.ItemId]); } catch (e) { return ""; } }
+    const strip = (t) => String(t || "").replace(/<[^>]*>/g, "");
+    const priceNum = (v) => Number(String(v.Price || "").replace(/[^\d]+/g, "")) || 0;
+    const priceCur = (v) => String(v.Price || "").replace(/[0-9\s.,]+/g, "").trim() || "$";
+
+    const getTypeName = (v) => {
+        if (strip(v.Name).match(/Сдать/)) return "Сдать";
+        if (!type) return "Купить";
+        else if (type == 1) return "Взять";
+        return "Сдать";
     }
 
-    const getTypeName = (type) => {
-        if(!type) return `Купить`;
-        else if(type == 1) return `Взять`;
-        else return `Сдать`;
-    }
+    // Окно по макету Store.dc.html: категории — по типу предмета (itemsInfo.Type), услуги — отдельной группой
+    $: groupOf = (v) => v.ItemId == 0 ? "Услуги" : ((itemsInfo[v.ItemId] && itemsInfo[v.ItemId].Type) || "Разное");
+    $: groups = [...new Set(elements.map(groupOf))];
+    let group = "Все";
+    let sel = -1;
+    $: if (elements) { sel = -1; group = "Все"; }
+    $: shown = elements.map((v, i) => ({ v, i })).filter(x => group === "Все" || groupOf(x.v) === group);
+    $: cur = sel >= 0 ? elements[sel] : null;
+    $: lack = cur && !type && priceCur(cur) === "$" && priceNum(cur) > ($charMoney || 0) ? priceNum(cur) - ($charMoney || 0) : 0;
+
+    const buy = () => { if (cur) executeClient ('client.sm.click', cur.Id); };
 
     const HandleKeyDown = (event) => {
         const { keyCode } = event;
+        if (keyCode === 13 && cur) buy();
         if (keyCode !== 27) return;
         ClickExit();
     }
@@ -134,48 +156,37 @@
     }
 </script>
 <svelte:window on:keyup={HandleKeyDown} />
-<div id='shop'>
-    <div class="box-ch">
-        <div class="box-info">
-            <div class="l">
-                <div class="title"><span class="i-title {titleIcon}" />{title}</div>
-            </div>
-            <div class="button-box">
-                <div class="btn red" on:click={ClickExit}>{translateText('business', 'Выйти')}</div>
-            </div>
+<!-- 24/7, чёрный рынок, склады фракций: smOpen(title, icon, btn, json [{Id, Name, Price, ItemId, Data}], type 0 купить / 1 взять / 2 сдать).
+     Клик по позиции — выбор, «Купить» — client.sm.click(Id) (как раньше клик по карточке), Esc — client.sm.exit. -->
+<div class="srv-ui st-ds">
+    <div class="sp" role="dialog" aria-label={strip(title)}>
+        <div class="sp__h">
+            <span class="sp__i"><i class="ic ic-shopping-bag" aria-hidden="true"></i></span>
+            <div class="sp__t"><b>{@html title}</b><small>{type == 1 ? 'Выдача' : type == 2 ? 'Приём' : 'Оплата наличными'}</small></div>
+            <button class="spx" type="button" on:click={ClickExit} aria-label="Закрыть (Esc)"><i class="ic ic-sm ic-x" aria-hidden="true"></i></button>
         </div>
-        <div class="item-info">
-
-            <ul class="items">
-                {#each elements as value, index}
-                <li id={value.id} key={index} class="block" on:click={() => executeClient ('client.sm.click', value.Id)}>
-                    <div class="box">
-                        <div class="name">{@html value.Name}</div>
-                       <!--<div class="name">{@html getPng(value, itemsInfo[value.ItemId])}</div>
-                          <span class="item-img {value.Icon}" />  
-                         <img src="{getPng(value, itemsInfo[value.ItemId])}">
-                         <span class="item-img" style="background-image: url({getPng(value, itemsInfo[value.ItemId])})" />-->
-
-                         {#if value.ItemId == 0}
-                            <div class="item-img"><img src="{getOtherImageUrl(value.Name)}"></div>
-                            {:else}
-                            <div class="item-img"><img src="{getPng(value, itemsInfo[value.ItemId])}"></div>
-                        {/if}
-
-                        {#if value.Price}
-                            <div class="price">
-                                {value.Price.replace(/[^\d]+/g,'')}
-                                <span class="green"> {value.Price.replace(/[0-9]+/,'')}</span>
-                            </div>
-                        {/if}
-                    </div>
-                    <div class="btn {btn}">{getTypeName(value.Name.match(/Сдать/g) ? 2 : type)}</div>
-                </li>
-                {/each}
-            </ul>
-
+        <div class="sp__w"><i class="ic ic-sm ic-banknote" aria-hidden="true"></i><span>Наличные</span><span class="grow"></span><b>{format("money", $charMoney)} $</b></div>
+        {#if groups.length > 1}
+            <div class="spc">{#each ["Все", ...groups] as g}<button type="button" class:is-on={group === g} on:click={() => group = g}>{g}</button>{/each}</div>
+        {/if}
+        <div class="sp__b">
+            {#each shown as x (x.i)}
+                <button class="spr" class:is-on={sel === x.i} type="button" on:click={() => sel = x.i} on:dblclick={() => { sel = x.i; buy(); }}>
+                    <span class="spr__i">{#if imgOf(x.v)}<img src={imgOf(x.v)} alt="" on:error={(e) => e.target.style.visibility = "hidden"}>{:else}<i class="ic ic-package" aria-hidden="true"></i>{/if}</span>
+                    <span class="spr__m"><b>{strip(x.v.Name)}</b><small>{groupOf(x.v)}</small></span>
+                    {#if x.v.Price}<span class="spr__p">{format("money", priceNum(x.v))} {priceCur(x.v)}</span>{/if}
+                </button>
+            {:else}
+                <div class="sst"><span class="sst__i"><i class="ic ic-package" aria-hidden="true"></i></span><b>Пусто</b><span>Здесь пока нет товаров.</span></div>
+            {/each}
         </div>
-        
-        
+        <div class="sp__f">
+            <div class="sp__sum"><span>{cur ? strip(cur.Name) : 'Выберите позицию'}</span>{#if cur && cur.Price}<b class:bad={lack > 0}>{format("money", priceNum(cur))} {priceCur(cur)}</b>{/if}</div>
+            <div class="sp__btns">
+                <button class="sbt" type="button" on:click={ClickExit}>Выйти</button>
+                <button class="sbt sbt--pri" type="button" disabled={!cur || lack > 0} on:click={buy}>{lack > 0 ? `Не хватает ${format("money", lack)} $` : cur ? getTypeName(cur) : 'Выберите позицию'}</button>
+            </div>
+            <div class="sp__k"><span><kbd>Enter</kbd>{cur ? getTypeName(cur).toLowerCase() : 'выбор'}</span><span><kbd>Esc</kbd>выйти</span><span>двойной клик — сразу</span></div>
+        </div>
     </div>
 </div>

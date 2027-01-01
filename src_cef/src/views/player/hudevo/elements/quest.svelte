@@ -5,6 +5,7 @@
     import { storeQuests, selectQuest } from 'store/quest'
     import keys from 'store/keys'
     import keysName from 'json/keys.js'
+    import { keyLabel } from '../keyLabel.js'
     import { executeClient } from 'api/rage'
     import { isHelp } from 'store/hud'
 
@@ -38,7 +39,9 @@
                     QuestsList.push ({
                         ActorName: questData.ActorName,
                         Title: questInfo.Title,
-                        Text: questInfo.Tasks [questData.Stage]
+                        Text: questInfo.Tasks [questData.Stage],
+                        Stage: questData.Stage,
+                        Total: questInfo.Tasks.length
                     });
                 }
             });
@@ -59,35 +62,13 @@
     });
 </script>
 {#if quest && quest.Title && $isHelp}
-    <div class="hudevo__quests" in:fly={{ y: 50, duration: 500 }} out:fly={{ y: 50, duration: 250 }}>
-        <div class="hudevo__quest">
-            <div class="box-flex mb-6">
-                <div class="hudevo__quest_circle"><div class="questcircle"></div></div>
-                <div class="hudevo__quest_title">{@html quest.Title}</div>
-            </div>
-            <div class="box-flex ml-13 mb-6">
-                <div class="hudevo__quest_square"></div>
-                <div class="hudevo__quest_subtitle">{@html quest.Text}</div>
-            </div>
-            <div class="box-flex ml-13">
-                <!-- I открывает меню с инвентарём; задания — его вкладка «Задания» -->
-                <div class="hudevo__quest_button">{keysName[$keys[12]]}</div>
-                <div class="hudevo__quest_info">Меню → Задания</div>
-            </div>
+    <!-- Макет Hud.dc.html: задание справа под балансами; I открывает меню с вкладкой «Квесты» -->
+    <div class="srv-ui hd hd-q" in:fly={{ y: 50, duration: 500 }} out:fly={{ y: 50, duration: 250 }}>
+        <div class="pl q" role="status" title="Окно по I, вкладка «Квесты»">
+            <div class="q__h"><i class="ic ic-sm ic-flag" aria-hidden="true"></i><span class="clamp2">{@html quest.Title}</span></div>
+            <div class="q__s clamp2">{#if quest.Total > 1}{quest.Stage + 1}/{quest.Total} · {/if}{@html quest.Text}</div>
+            {#if quest.Total > 1}<div class="q__bar" aria-hidden="true">{#each Array(quest.Total) as _, i}<i class:on={i <= quest.Stage}></i>{/each}</div>{/if}
+            <div class="q__f"><span class="k" class:is-none={!keyLabel($keys[12])}>{keyLabel($keys[12]) || "—"}</span><span>Меню → Задания</span></div>
         </div>
-    <!--     <div class="hudevo__quest">
-            <div class="box-flex mb-6">
-                <div class="hudevo__quest_circle"><div class="questcircle purple"></div></div>
-                <div class="hudevo__quest_title">Боевой пропуск</div>
-            </div>
-            <div class="box-flex ml-13 mb-6">
-                <div class="hudevo__quest_square"></div>
-                <div class="hudevo__quest_subtitle">Доберись до Виталия Дебича</div>
-            </div>
-            <div class="box-flex ml-13">
-                <div class="hudevo__quest_button purple">F2</div>
-                <div class="hudevo__quest_info">Информация</div>
-            </div>
-        </div> -->
     </div>
 {/if}

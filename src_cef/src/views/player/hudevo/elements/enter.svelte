@@ -2,7 +2,7 @@
     import { translateText } from 'lang'
     import { fly } from 'svelte/transition';
     import keys from 'store/keys'
-    import keysName from 'json/keys.js'
+    import { keyLabel } from '../keyLabel.js'
 
     const InfoData = {
         Warehouse: translateText('player2', 'Открыть склад'),
@@ -61,19 +61,13 @@
     }
 </script>
 {#if visible}
-    {#if typeof visible == "string"}
-    <div class="box-flex box-center">
-        <div class="buttonsinfo__button mr-6">{keysName[$keys[9]]}</div>
-        <div class="hudevo-usebutton__text">{visible}</div>
-    </div>
-    {:else}    
-        <div class="box-column box-center hudevo__enters">
-            {#each visible as item}            
-                <div class="hudevo__enter mb-5">
-                    <div class="buttonsinfo__button mr-6">{keysName[$keys[item.key]]}</div>
-                    <div class="hudevo-usebutton__text">{item.text}</div>
-                </div>
+    <div class="srv-ui hd hd-ia" role="status">
+        {#if typeof visible == "string"}
+            <div class="ia pl"><span class="k">{keyLabel($keys[9]) || '—'}</span><span>{visible}</span></div>
+        {:else}
+            {#each visible as item}
+                <div class="ia pl"><span class="k">{keyLabel($keys[item.key]) || '—'}</span><span>{item.text}</span></div>
             {/each}
-        </div>
-    {/if}
+        {/if}
+    </div>
 {/if}

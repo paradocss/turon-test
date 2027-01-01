@@ -127,6 +127,11 @@ namespace NeptuneEvo.Players.Models
         public bool WasOnStartCapture { get; set; } = false;
         public int IsInBoomboxShape { get; set; } = -1;
         public string InventoryOtherLocationName { get; set; } = null;
+        // Тип открытого хранилища (OtherId из LoadOtherItemsData, как otherType в CEF) — для серверной проверки переносов
+        public int InventoryOtherId { get; set; } = 0;
+        public bool InventoryOtherIsArmyCar { get; set; } = false;
+        public bool InventoryOtherIsMyTent { get; set; } = false;
+        public string InventoryOtherSelectItemId { get; set; } = "";
         public InventoryTentData InventoryTentData { get; set; } = null;
         public int TentIndex { get; set; } = -1;
         public ExtPed MyPed { get; set; } = null;

@@ -80,5 +80,9 @@ export const translateText = (...keys) => {
         result = format(result.text, ...result.formatArgs);
     }
 
-    return isString(result) ? result : `Неизвестный ключ ${keys.join(".")}`;
+    // Нет в ru.json — ключ и есть русский текст (translateText('player1', 'Установить на машину')): показываем его,
+    // а не «Неизвестный ключ player1.…». Подставляем {0}… из остальных аргументов, если они есть.
+    if (isString(result)) return result;
+    const last = keys.length > 1 ? keys[1] : keys[0];
+    return isString(last) ? format(last, ...keys.slice(2)) : String(keys.join("."));
 };

@@ -103,7 +103,9 @@
         <div class="pcol" style="grid-template-rows: auto auto auto; align-content: start;">
             <div class="tile pempty">
                 <span style="display: flex; align-items: center; justify-content: center; width: calc(4 * var(--srv-rem)); height: calc(4 * var(--srv-rem)); border-radius: 50%; background: var(--surface-2); color: var(--text-muted); flex: none;"><i class="ic ic-house ic-lg" aria-hidden="true"></i></span>
-                <div><div class="mid">Имущества пока нет</div><div class="t-secondary" style="font-size: calc(0.875 * var(--srv-rem));">Купленные дома и бизнесы появятся здесь вместе с налогом, гаражом и доходом.</div></div>
+                <div style="flex: 1;"><div class="mid">Имущества пока нет</div><div class="t-secondary" style="font-size: calc(0.875 * var(--srv-rem));">Купленные дома и бизнесы появятся здесь вместе с налогом, гаражом и доходом. Свободные дома видны значком «Дом» на мини-карте, список — у риелтора.</div></div>
+                <!-- Риелтор «Илон Таск» (Houses/Rieltagency/Repository.cs) -->
+                <button class="ui-btn ui-btn--primary" type="button" style="flex: none;" on:click={() => { executeClient("client.mainmenu.waypoint", -710.49, 267.87); toast("map-pin", "Метка поставлена", "Риелтор — агентство недвижимости"); }}><i class="ic ic-sm ic-map-pin" aria-hidden="true"></i><span>Метка на риелтора</span></button>
             </div>
             <h2 class="mm-h2">С чего начать</h2>
             <div class="pkinds">

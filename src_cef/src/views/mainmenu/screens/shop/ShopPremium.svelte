@@ -60,7 +60,9 @@
     let term = 30;
     const offerOf = (id) => offers && offers.offers ? offers.offers.find((o) => o.level === id) : null;
     const CTA = { buy: "Купить", extend: "Продлить", upgrade: "Повысить" };
-    $: cards = vips.map((v) => {
+    // offers указан явно: offerOf читает его внутри функции, и без этого Svelte не пересчитывает карточки, когда
+    // приходит ответ сервера (кнопки оставались «Загрузка…»)
+    $: cards = (offers, vips.map((v) => {
         const o = offerOf(v.id);
         const full = o ? (term === 90 ? o.full90 : o.full30) : v.price;
         const pay = o ? (term === 90 ? o.price90 : o.price30) : v.price;
@@ -73,7 +75,7 @@
             note: kind === "upgrade" ? `Зачёт ${don(o.credit)} за оставшиеся дни, срок станет ${dn(term)}` : kind === "extend" ? `${dn(term)} добавятся к текущему сроку` : "",
             noteIcon: kind === "upgrade" ? "percent" : "calendar",
         };
-    });
+    }));
     $: discount90 = offers && offers.discount90 ? Math.round(offers.discount90 * 100) : 0;
     $: bar = vipActive
         ? { icon: "info", text: isMedia ? "У вас Media VIP — статус не меняется." : `У вас VIP ${myVip ? myVip.name : ""} · ещё ${dn(vipLeft)}. Продление добавит дни, более высокий уровень — с зачётом остатка.` }

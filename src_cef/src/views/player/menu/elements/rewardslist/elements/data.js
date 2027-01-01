@@ -19,7 +19,13 @@ const getPngToItemId = (item) => {
     return getPng (itemData, window.getItem (item.itemId))
 }
 
+// В БД наград (ra3_mainconfig.everydayaward.pngUrl) зашиты адреса облака RedAge, которого больше нет — те же файлы
+// лежат у нас в client_packages/interface/cloud. Предметы строим по itemId (одежда — через свой сервер иконок).
+const redageCloud = /^https?:\/\/cloud\.redage\.net\/cloud\//i;
+
 export const getPngUrl = (item) => {
+    if (typeof item.image === "string" && redageCloud.test(item.image))
+        return item.type === 0 ? getPngToItemId (item) : item.image.replace(redageCloud, document.cloud);
     if (isPng(item.image))
         return item.image;
     else

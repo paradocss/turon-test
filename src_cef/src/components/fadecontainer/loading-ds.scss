@@ -1,0 +1,63 @@
+// Экран загрузки — макет Claude Design LoadingScreen.dc.html. Размеры макета через u(N) = N px при 1080p.
+// Chromium 97: без inset — left/top/right/bottom.
+@function u($n) { @return calc(var(--u) * #{$n}); }
+
+.srv-ui.ls-ds {
+    --u: calc(var(--srv-rem) / 16);
+    position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 998; overflow: hidden;
+    font-family: var(--font-text); color: var(--text-primary); line-height: 1.45;
+    background: linear-gradient(180deg, #071021 0%, #0b1a33 45%, #10243d 62%, #05070b 100%);
+    -webkit-user-select: none; user-select: none;
+}
+.srv-ui.ls-ds.is-fade { background: #05070b; }
+.ls-ds {
+    *, *::before, *::after { box-sizing: border-box; }
+    .ls__sky { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: radial-gradient(ellipse 45% 35% at 72% 30%, rgba(0, 153, 181, 0.28), transparent 70%), radial-gradient(ellipse 30% 25% at 20% 20%, rgba(30, 181, 58, 0.1), transparent 70%); }
+    .moon { position: absolute; left: u(1430); top: u(150); width: u(90); height: u(90); border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f3f5f9, #b6bfcf); box-shadow: 0 0 u(80) rgba(243, 245, 249, 0.25); opacity: 0.85; }
+    .city { position: absolute; left: 0; right: 0; bottom: u(180); height: u(520); }
+    .b { position: absolute; bottom: 0; background: linear-gradient(180deg, #14223a, #0a1222); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04); }
+    .b i { position: absolute; width: u(6); height: u(8); background: rgba(255, 197, 61, 0.55); }
+    .dome { position: absolute; bottom: 0; border-radius: 50% 50% 0 0; background: linear-gradient(180deg, #0b5a6c, #0a1f2e); }
+    .min { position: absolute; bottom: 0; width: u(22); background: linear-gradient(180deg, #123049, #0a1424); border-radius: u(8) u(8) 0 0; }
+    .tower { position: absolute; bottom: 0; left: u(1180); width: u(16); height: u(430); background: linear-gradient(180deg, #1a2c46, #0a1222); }
+    .tower::before { content: ""; position: absolute; left: u(-22); top: u(120); width: u(60); height: u(36); border-radius: 50%; background: #16304b; box-shadow: 0 0 u(30) rgba(53, 208, 240, 0.25); }
+    .tower::after { content: ""; position: absolute; left: u(6); top: u(-40); width: u(4); height: u(40); background: #ff4848; box-shadow: 0 0 u(10) #ff4848; animation: ls-blink 2s infinite; }
+    .road { position: absolute; left: 0; right: 0; bottom: 0; height: u(180); background: linear-gradient(180deg, #0a1222, #05070b); }
+    .lights { position: absolute; left: 0; right: 0; bottom: u(140); height: u(3); background: repeating-linear-gradient(90deg, rgba(255, 197, 61, 0.6) 0 u(18), transparent u(18) u(70)); animation: ls-drive 4s linear infinite; opacity: 0.6; }
+    .shade { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: linear-gradient(90deg, rgba(5, 7, 11, 0.85) 0%, rgba(5, 7, 11, 0.4) 45%, transparent 70%), linear-gradient(0deg, rgba(5, 7, 11, 0.92) 0%, transparent 40%); }
+    .brand { position: absolute; left: u(140); top: u(250); width: u(640); }
+    .brand img { height: u(190); width: auto; display: block; }
+    .brand p { margin: u(20) 0 0; font-size: u(20); color: var(--text-secondary); line-height: 1.5; }
+    .prog { position: absolute; left: u(140); bottom: u(200); width: u(760); }
+    .prog__h { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: u(12); }
+    .prog__t { font-family: var(--font-display); font-size: u(22); font-weight: 800; letter-spacing: 0.03em; }
+    .prog__p { font-size: u(15); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+    // Сколько осталось — неизвестно: полоса «бегает» (неопределённый прогресс)
+    .bar { height: u(8); border-radius: u(4); background: rgba(255, 255, 255, 0.08); overflow: hidden; position: relative; }
+    .bar i { position: absolute; top: 0; bottom: 0; width: 38%; border-radius: u(4); background: linear-gradient(90deg, #0099b5, #35d0f0); animation: ls-indet 1.8s ease-in-out infinite; }
+    .steps { display: flex; gap: u(28); margin-top: u(14); font-size: u(14); color: var(--text-muted); }
+    .steps > span { display: inline-flex; align-items: center; gap: u(8); }
+    .steps b { width: u(20); height: u(20); border-radius: 50%; border: 1.5px solid var(--border-control); display: inline-flex; align-items: center; justify-content: center; font-size: u(11); }
+    .steps .is-done { color: var(--text-secondary); }
+    .steps .is-done b { background: var(--success); border-color: var(--success); color: #041219; }
+    .steps .is-cur { color: var(--text-primary); font-weight: 700; }
+    .steps .is-cur b { border-color: var(--accent); border-top-color: transparent; animation: ls-sp 1s linear infinite; }
+    .long { margin-top: u(16); padding: u(12) u(14); border-radius: var(--radius-md); background: rgba(255, 197, 61, 0.12); color: #ffd98a; font-size: u(14); }
+    .tips { position: absolute; right: u(140); bottom: u(200); width: u(560); height: u(150); padding: u(20) u(24); border-radius: var(--radius-lg); background: rgba(10, 14, 28, 0.78); border: 1px solid var(--glass-border); }
+    .tips__h { font-size: u(12); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: u(10); }
+    .tip { position: absolute; left: u(24); right: u(24); top: u(52); font-size: u(17); line-height: 1.5; color: var(--text-primary); opacity: 0; animation-name: ls-tip; animation-iteration-count: infinite; animation-timing-function: linear; }
+    .foot { position: absolute; left: u(140); right: u(140); bottom: u(56); display: flex; align-items: center; gap: u(36); font-size: u(14); color: var(--text-muted); }
+    .keys { margin-left: auto; display: flex; gap: u(18); }
+    .k { display: inline-flex; align-items: center; gap: u(8); }
+    .k b { min-width: u(26); height: u(26); padding: 0 u(6); border-radius: u(6); background: rgba(255, 255, 255, 0.08); border: 1px solid var(--glass-border); display: inline-flex; align-items: center; justify-content: center; font-size: u(13); color: var(--text-primary); }
+
+    .fade { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: u(28); }
+    .fade img { height: u(120); width: auto; opacity: 0.95; }
+    .ring { width: u(44); height: u(44); border-radius: 50%; border: 3px solid rgba(255, 255, 255, 0.1); border-top-color: var(--accent); animation: ls-sp 1s linear infinite; }
+}
+@keyframes ls-blink { 50% { opacity: 0.2; } }
+@keyframes ls-drive { to { background-position: u(-700) 0; } }
+@keyframes ls-sp { to { transform: rotate(360deg); } }
+@keyframes ls-indet { 0% { left: -38%; } 100% { left: 100%; } }
+// 6 советов по 7 с: каждый виден ~1/6 цикла
+@keyframes ls-tip { 0% { opacity: 0; transform: translateY(6px); } 2% { opacity: 1; transform: none; } 15% { opacity: 1; } 17% { opacity: 0; } 100% { opacity: 0; } }

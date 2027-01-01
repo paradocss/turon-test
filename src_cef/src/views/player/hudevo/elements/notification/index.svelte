@@ -1,20 +1,15 @@
 <script>
-    import { fly, fade } from 'svelte/transition';
+    // HUD · уведомления (макет Hud.dc.html): справа, под колонкой балансов/задания. Количество — настройка
+    // «Уведомлений на экране» (notifCount, 1–5), остальные — «ещё N». Вне #hudevo: видны и при скрытом HUD (F5).
+    // Данные — window.notification(json [{type information|error|success, elements, timeout, percent}]) из src_client/player/hud.js.
+    import { fly } from 'svelte/transition';
     import './main.sass';
     import { format } from 'api/formatter'
     import { storeSettings } from 'store/settings'
     import { executeClient } from 'api/rage'
+    import { isPhone } from 'store/hud'
 
     let notifications = [];
-
-/*     let notifications = [{
-        type: "black",
-		title: "ЕTitle",
-		elements: "ХУй",
-		timeout: 12,
-		endtime: -1,
-		percent: 100,
-    }]; */
 
     window.notification = (json) => {
         if (json) {
@@ -24,8 +19,7 @@
                     json [i].text = format("parse", json [i].text);
             }
         }
-
-        notifications = json;
+        notifications = json || [];
     }
 
     window.notificationAdd = (type, _, msg, time) => {
@@ -38,23 +32,25 @@
 
     export let night;
 
+    const KIND = {
+        success: ["var(--success)", "circle-check"],
+        error: ["var(--danger)", "triangle-alert"],
+        information: ["var(--info)", "info"],
+    };
+    const kind = (t) => KIND[t] || KIND.information;
+    $: limit = Math.max(1, Math.min(5, Number($storeSettings.notifCount) || 2));
+    $: more = Math.max(0, notifications.length - limit);
 </script>
 
 {#if notifications.length > 0}
-    <div class="newhud__notification list" class:night={night}>
-        <div class="newhud__notification_list">
-            {#each new Array($storeSettings.notifCount <= 1 ? 1 : $storeSettings.notifCount) as _, index}
-                {#if notifications[index]}
-                <div class="hudevo__notification {notifications[index].type}" in:fly={{ y: 50, duration: 350 }} out:fly={{ y: 50, duration: 350 }} on:click={() => onDelete(index)}>
-                    <!--<div class="hudevo__notification_title">Уведомление</div>-->
-                    <div class="hudevo__notification_count">
-                        <div class="activeline {notifications[index].type}" style={
-                            `width: ${notifications[index].percent}%;` + `transition-duration:${notifications[index].percent === 0 ? notifications[index].timeout : 0}ms;`}></div>
-                    </div>
-                    <div class="hudevo__notification_text">{@html notifications[index].elements}</div>
-                </div>
-                {/if}
-            {/each}
-        </div>
+    <div class="srv-ui hd hd-nts" class:night={night} class:is-phone={$isPhone} aria-live="polite">
+        {#each notifications.slice(0, limit) as n, index (index)}
+            <div class="pl nt" style="--nc: {kind(n.type)[0]};" role="status" in:fly={{ x: 50, duration: 350 }} out:fly={{ x: 50, duration: 250 }}>
+                <span class="nt__i"><i class="ic ic-sm ic-{kind(n.type)[1]}" aria-hidden="true"></i></span>
+                <div class="nt__x">{@html n.elements}</div>
+                <span class="nt__bar"><i style="width: {n.percent}%; transition-duration: {n.percent === 0 ? n.timeout : 0}ms;"></i></span>
+            </div>
+        {/each}
+        {#if more > 0}<span class="more">ещё {more}</span>{/if}
     </div>
 {/if}

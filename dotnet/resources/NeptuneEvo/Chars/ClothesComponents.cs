@@ -1,4 +1,4 @@
-﻿using Database;
+using Database;
 using GTANetworkAPI;
 using NeptuneEvo.Handles;
 using NeptuneEvo.Chars.Models;
@@ -1001,7 +1001,9 @@ namespace NeptuneEvo.Chars
                 }
                 else
                 {
-                    SetAccessories(player, 0, hatData[playerHatData["Variation"]].Variation, playerHatData["Texture"]);
+                    // нет такой шапки для пола персонажа (удалена / другой пол) — снять, а не уронить весь SetHat (KeyNotFound в логе)
+                    if (hatData.TryGetValue(playerHatData["Variation"], out var hat)) SetAccessories(player, 0, hat.Variation, playerHatData["Texture"]);
+                    else ClearAccessory(player, 0, isBlock: false);
                 }
 
                 var playerEars = GetItemData(player, "accessories", 2);
@@ -1013,8 +1015,10 @@ namespace NeptuneEvo.Chars
                 }
                 else
                 {
-                    var earsData = ClothesComponentData[gender][ClothesComponent.Hat];
-                    SetAccessories(player, 2, earsData[playerEarsData["Variation"]].Variation, playerEarsData["Texture"]);
+                    // серьги — из таблицы Ears (раньше по ошибке из Hat; магазин серёг тоже берёт Ears — Core/Businesses.cs)
+                    var earsData = ClothesComponentData[gender][ClothesComponent.Ears];
+                    if (earsData.TryGetValue(playerEarsData["Variation"], out var ears)) SetAccessories(player, 2, ears.Variation, playerEarsData["Texture"]);
+                    else ClearAccessory(player, 2, isBlock: false);
                 }
 
                 var playerGlasses = GetItemData(player, "accessories", 3);
@@ -1027,7 +1031,8 @@ namespace NeptuneEvo.Chars
                 else
                 {
                     var glassesData = ClothesComponentData[gender][ClothesComponent.Glasses];
-                    SetAccessories(player, 1, glassesData[playerGlassesData["Variation"]].Variation, playerGlassesData["Texture"]);
+                    if (glassesData.TryGetValue(playerGlassesData["Variation"], out var glasses)) SetAccessories(player, 1, glasses.Variation, playerGlassesData["Texture"]);
+                    else ClearAccessory(player, 1, isBlock: false);
                 }
 
                 if (!isMask || playerMask.ItemId == ItemId.Debug)

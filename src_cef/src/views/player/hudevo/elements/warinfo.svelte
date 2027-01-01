@@ -1,12 +1,10 @@
 <script>
+    // HUD · забита война за влияние (hud.war.info из table/war.js). Стиль .hd-an.
     import { fly } from 'svelte/transition';
-
     import { addListernEvent } from "api/functions";
-
     import { typeBattle, composition, weaponsCategory } from '@/popups/war/data'
 
     let visible = false;
-
     let isAttack = false;
     let mapName = "";
     let selectTypeBattle = 0;
@@ -27,19 +25,18 @@
 </script>
 
 {#if visible}
-<div class="hudevo__event" in:fly={{ x: 50, duration: 500 }} out:fly={{ x: 50, duration: 250 }}>
-    <div class="hudevo__notification_subtitle">Война за влияние</div>
-    <div class="hudevo__notification_title">
-        {isAttack ? 'Вы забили войну' : 'Вам забили войну'}
-    </div>
-    <div class="hudevo__notification_text medium">
-        {#if mapName && mapName.length > 1}
-            <div>Зона: <b>{mapName}</b></div>
-        {/if}
-        <div>Тип битвы: <b>{typeBattle[selectTypeBattle]}</b></div>
-        <div>Время: <b>{time}</b></div>
-        <div>Кол-во: <b>{selectComposition == -1 ? composition [0] : composition [selectComposition] }</b></div>
-        <div>Оружие: <b>{weaponsCategory [selectWeaponsCategory] }</b></div>
+<div class="srv-ui hd hd-an is-danger" role="status" in:fly={{ y: -30, duration: 400 }} out:fly={{ y: -30, duration: 250 }}>
+    <span class="an__a"><i class="ic ic-lg ic-flag" aria-hidden="true"></i></span>
+    <div class="an__b">
+        <span class="an__tag">Война за влияние</span>
+        <div class="an__t">{isAttack ? 'Вы забили войну' : 'Вам забили войну'}</div>
+        <div class="an__kv">
+            {#if mapName && mapName.length > 1}<span>Зона: <b>{mapName}</b></span>{/if}
+            <span>Тип: <b>{typeBattle[selectTypeBattle]}</b></span>
+            <span>Время: <b>{time}</b></span>
+            <span>Состав: <b>{selectComposition == -1 ? composition [0] : composition [selectComposition]}</b></span>
+            <span>Оружие: <b>{weaponsCategory [selectWeaponsCategory]}</b></span>
+        </div>
     </div>
 </div>
 {/if}

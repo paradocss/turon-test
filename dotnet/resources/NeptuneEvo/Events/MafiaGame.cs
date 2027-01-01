@@ -311,6 +311,8 @@ namespace NeptuneEvo.Core
             {
                 var characterData = player.GetCharacterData();
                 if (characterData == null) return;
+                // Ставку проверяет только интерфейс (1..10000): с отрицательной Wallet.Change(-price) начислял деньги
+                if (lobby_price < 1 || lobby_price > 10000) return;
                 
                 if (!FunctionsAccess.IsWorking("CreateMafiaLobby"))
                 {
@@ -657,7 +659,7 @@ namespace NeptuneEvo.Core
                                 if (MafiaPlayer.IsCharacterData() && foreachSessionData != null)
                                 {
                                     Notify.Send(MafiaPlayer, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.NoPlayersMafia), 3000);
-                                    Trigger.ClientEvent(MafiaPlayer, "mafiaLobbyFunctions_client", 2);
+                                    Trigger.ClientEvent(MafiaPlayer, "airsoft_lobbyMenuHandler", 2); // закрыть окно ожидания (обработчика mafiaLobbyFunctions_client на клиенте нет)
                                     Wallet.Change(MafiaPlayer, +Math.Abs(LobbyList[index].LobbyPrice));
                                     foreachSessionData.InMafiaLobby = -1;
                                 }
